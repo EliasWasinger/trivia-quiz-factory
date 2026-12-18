@@ -1,0 +1,14 @@
+{
+  "name": "trivia-quiz-factory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated trivia quiz videos (flags, countries, food, celebrities, brands) rendered with Playwright + FFmpeg in GitHub Actions.",
+  "scripts": {
+    "render": "node renderer/render_episode.mjs",
+    "preview": "node tools/serve.mjs renderer 8766"
+  },
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}

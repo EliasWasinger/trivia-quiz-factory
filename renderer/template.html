@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trivia template prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;600;800&family=Great+Vibes&family=Orbitron:wght@600;800&family=Poiret+One&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden;
+           font-family: Inter, sans-serif; color: var(--ink); background: var(--bg); }
+  #decor { position: absolute; inset: 0; pointer-events: none; }
+
+  .top { position: absolute; left: 80px; right: 80px; top: 44px; height: 80px;
+         display: flex; align-items: center; justify-content: space-between; }
+  .series { font-family: var(--display); font-size: 46px; letter-spacing: .08em; color: var(--accent);
+            text-transform: uppercase; text-shadow: var(--glow); }
+  .progress { display: flex; align-items: center; gap: 22px; font-size: 28px; font-weight: 600; }
+  .bar { width: 320px; height: 8px; border-radius: 4px; background: var(--track); overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); box-shadow: var(--glow); }
+
+  .question { position: absolute; left: 80px; top: 150px; width: 900px; font-family: var(--qfont, var(--display));
+              font-size: 46px; line-height: 1.1; white-space: nowrap; }
+
+  .frame { position: absolute; left: 80px; top: 240px; width: 1000px; height: 690px; box-sizing: border-box; }
+  .imgwrap { position: absolute; inset: 60px 70px 90px; }
+  .full, .sil { position: absolute; inset: 0; background-position: center; background-size: contain; background-repeat: no-repeat; }
+  .sil { background: var(--sil); -webkit-mask: var(--src) center / contain no-repeat; mask: var(--src) center / contain no-repeat;
+         filter: var(--silfx); }
+  .caption { position: absolute; left: 0; right: 0; bottom: 26px; text-align: center; font-family: var(--display);
+             font-size: 46px; color: var(--accent); text-shadow: var(--glow); }
+
+  .timer { position: absolute; left: 990px; top: 170px; width: 170px; height: 170px; }
+  .timer svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .timer .num { position: absolute; inset: 0; display: grid; place-items: center; font-size: 68px; font-weight: 800;
+                font-family: var(--numfont); color: var(--ink); }
+
+  .options { position: absolute; left: 1220px; top: 300px; width: 620px; display: flex; flex-direction: column; gap: 30px; }
+  .opt { position: relative; height: 112px; box-sizing: border-box; display: flex; align-items: center; padding: 0 32px;
+         font-size: 40px; font-weight: 600; background: var(--pill); border: 2px solid var(--pillborder);
+         border-radius: var(--radius); color: var(--ink); }
+  .opt .letter { flex: none; width: 66px; height: 66px; border-radius: var(--lradius); display: grid; place-items: center;
+                 margin-right: 28px; background: var(--accent); color: var(--onaccent); font-weight: 800; font-size: 34px;
+                 font-family: var(--numfont); }
+  .opt .check { position: absolute; right: 30px; font-size: 44px; color: var(--onaccent); }
+
+  .fact { position: absolute; left: 80px; right: 80px; top: 966px; height: 74px; display: flex; align-items: center; gap: 22px;
+          font-size: 30px; padding: 0 30px; box-sizing: border-box; border-radius: var(--radius);
+          background: var(--factbg); border-left: 6px solid var(--accent); }
+  .fact b { color: var(--accent); font-family: var(--display); font-size: 32px; letter-spacing: .05em; white-space: nowrap; }
+  .credit { position: absolute; right: 18px; bottom: 6px; font: 400 15px Inter, sans-serif; opacity: .55; color: var(--ink); }
+  .tag { position: absolute; right: 24px; top: 18px; font: 600 18px Inter; letter-spacing: .1em; opacity: .55; }
+
+  /* ---------- 9:16 Shorts layout (1080×1920). Key content stays out of the Shorts UI zones (see #safe). ---------- */
+  html.short, html.short body, html.short #stage { width: 1080px; height: 1920px; }
+  .short .top { left: 60px; right: 60px; top: 110px; height: auto; flex-direction: column; align-items: flex-start; gap: 14px; }
+  .short .series { font-size: 46px; }
+  .short .bar { width: 420px; }
+  .short .question { left: 60px; top: 250px; width: 880px; white-space: normal; font-size: 52px; }
+  .short .frame { left: 60px; top: 400px; width: 900px; height: 640px; }
+  .short .imgwrap { inset: 40px 50px 86px; }
+  .short .timer { left: 820px; top: 320px; width: 150px; height: 150px; }
+  .short .timer .num { font-size: 60px; }
+  .short .options { left: 60px; top: 1070px; width: 880px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .short .opt { height: 120px; font-size: 36px; padding: 0 22px; }
+  .short .opt .letter { width: 56px; height: 56px; margin-right: 18px; font-size: 30px; }
+  .short .opt .check { right: 18px; }
+  .short .fact { left: 60px; right: auto; width: 880px; top: 1350px; height: auto; min-height: 130px; padding: 18px 26px;
+                 flex-direction: column; align-items: flex-start; gap: 6px; font-size: 32px; line-height: 1.25; }
+  #safe { display: none; position: absolute; inset: 0; pointer-events: none; z-index: 99; }
+  .short.safe #safe { display: block; }
+  #safe i { position: absolute; background: rgba(255,0,0,.28); outline: 2px dashed #ff3b3b; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="decor"></div>
+  <div class="top"><div class="series" id="series"></div>
+    <div class="progress"><span id="counter"></span><div class="bar"><i id="barfill"></i></div></div></div>
+  <div class="question" id="question"></div>
+  <div class="frame" id="frame">
+    <div class="imgwrap" id="imgwrap"><div class="full" id="full"></div><div class="sil" id="sil"></div></div>
+    <div class="caption" id="caption"></div>
+    <div class="tag" id="tag"></div>
+    <div class="credit" id="credit"></div>
+  </div>
+  <div class="timer" id="timer">
+    <svg viewBox="0 0 170 170"><circle cx="85" cy="85" r="74" fill="var(--timerbg)" stroke="var(--track)" stroke-width="10"/>
+      <circle id="ring" cx="85" cy="85" r="74" fill="none" stroke="var(--accent)" stroke-width="10" stroke-linecap="round"/></svg>
+    <div class="num" id="num"></div>
+  </div>
+  <div class="options" id="options"></div>
+  <div class="fact" id="fact"></div>
+  <!-- Approximate Shorts UI overlays: top bar, right action buttons, bottom title/channel/music -->
+  <div id="safe"><i style="left:0;right:0;top:0;height:90px"></i><i style="right:0;width:120px;top:960px;height:600px"></i>
+    <i style="left:0;right:0;bottom:0;height:360px"></i></div>
+</div>
+
+<script>
+/* ---------- Real images (Wikimedia Commons, license-checked) + silhouettes built from the real image ---------- */
+const COMMONS = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/';
+const IMG = {
+  flagBrazil: COMMONS + '0/05/Flag_of_Brazil.svg/1920px-Flag_of_Brazil.svg.png',
+  italyOutline: COMMONS + '2/2d/Italy_blank.svg/1920px-Italy_blank.svg.png',
+  italyLocator: COMMONS + 'b/ba/EU-Italy.svg/1920px-EU-Italy.svg.png',
+  paella: 'https://upload.wikimedia.org/wikipedia/commons/e/ed/01_Paella_Valenciana_original.jpg',
+  graceKelly: 'https://upload.wikimedia.org/wikipedia/commons/3/3a/Grace_Kelly_MGM_photo.jpg',
+  atari: COMMONS + '5/58/Atari_Official_2012_Logo.svg/1920px-Atari_Official_2012_Logo.svg.png',
+};
+const loadImg = src => new Promise((res, rej) => {
+  const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = () => rej(new Error('image failed: ' + src)); i.src = src;
+});
+/* Silhouette from the real image (prototype; CI will use a segmentation model after audit).
+   mode 'flood': background = region connected to the chosen edges with similar colour (or transparent).
+   mode 'light': foreground = light pixels (white symbol on a coloured logo). crop = [x, y, w, h] fractions. */
+async function makeSilhouette(src, opt = {}) {
+  const img = await loadImg(src);
+  const [cx, cy, cw, ch] = opt.crop || [0, 0, 1, 1];
+  const sx = cx * img.naturalWidth, sy = cy * img.naturalHeight, sw = cw * img.naturalWidth, sh = ch * img.naturalHeight;
+  const W = 640, H = Math.round(W * sh / sw);
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const ctx = c.getContext('2d', { willReadFrequently: true });
+  ctx.drawImage(img, sx, sy, sw, sh, 0, 0, W, H);
+  const d = ctx.getImageData(0, 0, W, H), p = d.data, fg = new Uint8Array(W * H);
+  const lum = i => 0.299 * p[i * 4] + 0.587 * p[i * 4 + 1] + 0.114 * p[i * 4 + 2];
+  if (opt.mode === 'light') {
+    for (let i = 0; i < W * H; i++) fg[i] = p[i * 4 + 3] > 128 && lum(i) > 200 ? 1 : 0;
+  } else {
+    const bg = new Uint8Array(W * H), stack = [], edges = opt.edges || 'tlrb', tol = opt.tol ?? 22, seedTol = opt.seedTol ?? 70;
+    const clear = i => p[i * 4 + 3] < 40;
+    const dist = (a, b) => Math.abs(p[a * 4] - p[b * 4]) + Math.abs(p[a * 4 + 1] - p[b * 4 + 1]) + Math.abs(p[a * 4 + 2] - p[b * 4 + 2]);
+    const seeds = [];
+    for (let x = 0; x < W; x++) { if (edges.includes('t')) seeds.push(x); if (edges.includes('b')) seeds.push((H - 1) * W + x); }
+    for (let y = 0; y < H; y++) { if (edges.includes('l')) seeds.push(y * W); if (edges.includes('r')) seeds.push(y * W + W - 1); }
+    const opaque = seeds.filter(i => !clear(i));
+    const avg = [0, 1, 2].map(k => opaque.reduce((s, i) => s + p[i * 4 + k], 0) / Math.max(1, opaque.length));
+    const nearSeed = i => Math.abs(p[i * 4] - avg[0]) + Math.abs(p[i * 4 + 1] - avg[1]) + Math.abs(p[i * 4 + 2] - avg[2]) < seedTol * 3;
+    // Each background region keeps the colour of the edge seed it grew from (handles gradient / two-tone backdrops).
+    const ref = new Int32Array(W * H).fill(-1), minLum = opt.minSeedLum ?? 0;
+    const nearRef = (n, s) => opt.localRef ? dist(n, s) < seedTol * 3 : nearSeed(n);
+    for (const s of seeds) if (clear(s) || (lum(s) >= minLum && (opt.localRef || nearSeed(s)))) { bg[s] = 1; ref[s] = s; stack.push(s); }
+    while (stack.length) {
+      const i = stack.pop(), x = i % W, y = (i / W) | 0;
+      for (const n of [x > 0 ? i - 1 : -1, x < W - 1 ? i + 1 : -1, y > 0 ? i - W : -1, y < H - 1 ? i + W : -1]) {
+        if (n < 0 || bg[n]) continue;
+        if ((clear(n) && clear(i)) || (!clear(n) && !clear(i) && dist(i, n) < tol && nearRef(n, ref[i]))) { bg[n] = 1; ref[n] = ref[i]; stack.push(n); }
+      }
+    }
+    for (let i = 0; i < W * H; i++) fg[i] = bg[i] ? 0 : 1;
+  }
+  for (let i = 0; i < W * H; i++) { p[i * 4] = p[i * 4 + 1] = p[i * 4 + 2] = 0; p[i * 4 + 3] = fg[i] ? 255 : 0; }
+  ctx.putImageData(d, 0, 0);
+  const o = document.createElement('canvas'); o.width = W * 2; o.height = H * 2;
+  const octx = o.getContext('2d'); octx.filter = 'blur(1.2px)'; octx.drawImage(c, 0, 0, W * 2, H * 2);
+  return o.toDataURL('image/png');
+}
+
+/* ---------- Theme skins ---------- */
+const THEMES = {
+  flags: { series: 'Guess the Flag', silhouette: false, vars: {
+      '--bg': 'radial-gradient(1200px 800px at 30% 40%, #13254a, #070e1f 70%)', '--ink': '#f3ead6', '--accent': '#d9b45b',
+      '--onaccent': '#0b1630', '--display': "'Cinzel', serif", '--qfont': "'Playfair Display', serif", '--numfont': "'Cinzel', serif", '--pill': 'rgba(255,255,255,.05)',
+      '--pillborder': 'rgba(217,180,91,.45)', '--track': 'rgba(217,180,91,.18)', '--timerbg': '#0b1630', '--radius': '6px',
+      '--lradius': '50%', '--factbg': 'rgba(217,180,91,.08)', '--glow': 'none', '--sil': '#000', '--silfx': 'none' },
+    frameCss: 'border:3px solid #d9b45b; outline:1px solid rgba(217,180,91,.5); outline-offset:-16px; background:linear-gradient(160deg,#0f1f40,#0a1530);',
+    imgCss: 'filter: drop-shadow(0 18px 28px rgba(0,0,0,.55));',
+    decor: `<svg width='1920' height='1080'><defs><pattern id='d' width='60' height='60' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'>
+      <line x1='0' y1='0' x2='0' y2='60' stroke='rgba(217,180,91,.05)' stroke-width='2'/></pattern></defs><rect width='1920' height='1080' fill='url(#d)'/>
+      <rect x='30' y='20' width='1860' height='1040' fill='none' stroke='rgba(217,180,91,.25)' stroke-width='1.5'/></svg>` },
+
+  countries: { series: 'Guess the Country', silhouette: true, vars: {
+      '--bg': 'radial-gradient(1400px 900px at 40% 45%, #f4e6c4, #d9c095 75%, #b89a68)', '--ink': '#3b2a1a', '--accent': '#8b2e1f',
+      '--onaccent': '#f4e6c4', '--display': "'Playfair Display', serif", '--numfont': "'Playfair Display', serif",
+      '--pill': 'rgba(255,248,230,.55)', '--pillborder': 'rgba(59,42,26,.35)', '--track': 'rgba(59,42,26,.15)', '--timerbg': '#f4e6c4',
+      '--radius': '4px', '--lradius': '4px', '--factbg': 'rgba(255,248,230,.6)', '--glow': 'none', '--sil': '#3b2a1a', '--silfx': 'none' },
+    frameCss: 'border:2px solid rgba(59,42,26,.6); background:repeating-linear-gradient(0deg,transparent 0 68px,rgba(59,42,26,.08) 68px 70px),repeating-linear-gradient(90deg,transparent 0 68px,rgba(59,42,26,.08) 68px 70px), rgba(255,248,230,.35); box-shadow: inset 0 0 60px rgba(120,80,30,.25);',
+    imgCss: 'mix-blend-mode: multiply; filter: sepia(.35);',
+    decor: `<svg width='1920' height='1080'><g transform='translate(1730 120)' stroke='#8b2e1f' fill='none' opacity='.35'>
+      <circle r='62'/><circle r='48' stroke-dasharray='3 5'/><path d='M0-80 L10 0 L0 80 L-10 0Z' fill='#8b2e1f'/><path d='M-80 0 L0 10 L80 0 L0-10Z'/>
+      <text y='-88' text-anchor='middle' fill='#8b2e1f' stroke='none' font-family='Playfair Display' font-size='22'>N</text></g></svg>` },
+
+  food: { series: 'Guess the Dish', silhouette: false, vars: {
+      '--bg': 'linear-gradient(135deg,#f7f0e3,#efe3cd)', '--ink': '#3a2a20', '--accent': '#b5652b', '--onaccent': '#fff8ee',
+      '--display': "'Playfair Display', serif", '--numfont': "'Playfair Display', serif", '--pill': '#fffaf1',
+      '--pillborder': 'rgba(181,101,43,.35)', '--track': 'rgba(181,101,43,.15)', '--timerbg': '#fffaf1', '--radius': '60px',
+      '--lradius': '50%', '--factbg': '#fffaf1', '--glow': 'none', '--sil': '#000', '--silfx': 'none' },
+    frameCss: 'background:#fffaf1; border:2px solid #b5652b; outline:1px solid rgba(181,101,43,.5); outline-offset:-14px; border-radius:18px; box-shadow:0 24px 60px rgba(90,50,20,.18);',
+    imgCss: 'filter: drop-shadow(0 22px 26px rgba(60,30,10,.35));',
+    seriesFont: "'Great Vibes', cursive", seriesSize: '64px', seriesCase: 'none',
+    decor: `<svg width='1920' height='1080'><g fill='none' stroke='rgba(181,101,43,.25)' stroke-width='2'>
+      <path d='M60 1030 Q960 1000 1860 1030'/><circle cx='1780' cy='150' r='46'/><circle cx='1780' cy='150' r='32'/></g></svg>` },
+
+  celebs: { series: 'Guess the Star · 1950s', silhouette: true, vars: {
+      '--bg': 'radial-gradient(1100px 800px at 30% 50%, #1d1a14, #0a0907 75%)', '--ink': '#f2e6c9', '--accent': '#e0c27a',
+      '--onaccent': '#14110b', '--display': "'Poiret One', 'Cinzel', serif", '--numfont': "'Cinzel', serif",
+      '--pill': 'rgba(224,194,122,.06)', '--pillborder': 'rgba(224,194,122,.5)', '--track': 'rgba(224,194,122,.16)', '--timerbg': '#14110b',
+      '--radius': '0px', '--lradius': '0px', '--factbg': 'rgba(224,194,122,.07)', '--glow': '0 0 18px rgba(224,194,122,.35)',
+      '--sil': 'linear-gradient(180deg,#f3dc9c,#b8913f)', '--silfx': 'drop-shadow(0 0 22px rgba(224,194,122,.35))' },
+    frameCss: 'border:2px solid #e0c27a; background:repeating-conic-gradient(from 0deg at 50% 100%, rgba(224,194,122,.07) 0 4deg, transparent 4deg 10deg), #110f0a;',
+    imgCss: '',
+    frameDecor: `<svg width='1000' height='690' style='position:absolute;inset:0'><g stroke='#e0c27a' fill='none' stroke-width='2'>
+      <path d='M14 90 L14 14 L90 14 M30 70 L30 30 L70 30'/><path d='M986 90 L986 14 L910 14 M970 70 L970 30 L930 30'/>
+      <path d='M14 600 L14 676 L90 676 M30 620 L30 660 L70 660'/><path d='M986 600 L986 676 L910 676 M970 620 L970 660 L930 660'/></g></svg>`,
+    decor: `<svg width='1920' height='1080'><g stroke='rgba(224,194,122,.22)' fill='none'><path d='M0 1060 H1920'/><path d='M0 1066 H1920'/>
+      <path d='M960 0 V20 M940 0 L960 20 L980 0'/></g></svg>` },
+
+  brands: { series: 'Guess the Brand · 1980s', silhouette: true, vars: {
+      '--bg': 'linear-gradient(180deg,#120428 0%,#2a0a4a 58%,#0b0217 100%)', '--ink': '#f5eaff', '--accent': '#ff4fd8',
+      '--onaccent': '#12031f', '--display': "'Orbitron', sans-serif", '--qfont': "'Inter', sans-serif", '--numfont': "'Orbitron', sans-serif",
+      '--pill': 'rgba(57,230,255,.06)', '--pillborder': 'rgba(57,230,255,.55)', '--track': 'rgba(255,79,216,.18)', '--timerbg': '#12031f',
+      '--radius': '14px', '--lradius': '10px', '--factbg': 'rgba(57,230,255,.07)', '--glow': '0 0 16px rgba(255,79,216,.7)',
+      '--sil': '#39e6ff', '--silfx': 'drop-shadow(0 0 18px rgba(57,230,255,.8))' },
+    frameCss: 'border:3px solid #39e6ff; border-radius:18px; box-shadow:0 0 30px rgba(57,230,255,.5), inset 0 0 40px rgba(57,230,255,.15); background:rgba(10,2,25,.7);',
+    imgCss: '', seriesSize: '40px',
+    decor: `<svg width='1920' height='1080'><defs><linearGradient id='s' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffb347'/><stop offset='1' stop-color='#ff4fd8'/></linearGradient></defs>
+      <circle cx='1530' cy='1010' r='130' fill='url(#s)' opacity='.3'/>
+      <g stroke='rgba(255,79,216,.35)' stroke-width='2'>${Array.from({length:9},(_,i)=>`<line x1='0' x2='1920' y1='${880+i*i*3+i*8}' y2='${880+i*i*3+i*8}'/>`).join('')}
+      ${Array.from({length:25},(_,i)=>`<line x1='${960+(i-12)*40}' y1='880' x2='${960+(i-12)*260}' y2='1080'/>`).join('')}</g></svg>` },
+};
+
+/* ---------- Demo questions (real images; credits shown on screen and in the description) ---------- */
+const DEMO = {
+  flags: { question: 'Which country does this flag belong to?', image: IMG.flagBrazil, fit: 'contain',
+           options: ['Portugal', 'Brazil', 'Colombia', 'Jamaica'], correct: 1, answer: 'Brazil',
+           fact: 'Its 27 stars show the sky over Rio de Janeiro on 15 November 1889.', credit: 'Flag: public domain · Wikimedia Commons' },
+  countries: { question: 'Which country has this shape?', image: IMG.italyLocator, fit: 'contain',
+           sil: { src: IMG.italyOutline, mode: 'flood', edges: 'tlrb' },
+           options: ['Greece', 'Croatia', 'Italy', 'Portugal'], correct: 2, answer: 'Italy',
+           fact: 'Two independent states sit entirely inside Italy: San Marino and Vatican City.',
+           credit: 'Maps: Davide101, NuclearVacuum · CC BY-SA 3.0 · Wikimedia Commons' },
+  food: { question: 'Which country is this dish from?', image: IMG.paella, fit: 'cover',
+           options: ['Mexico', 'Spain', 'Italy', 'Portugal'], correct: 1, answer: 'Paella · Valencia, Spain',
+           fact: 'The original Valencian paella uses rabbit, chicken and green beans, not seafood.',
+           credit: 'Photo: Jan Harenburg · CC BY-SA 4.0 · Wikimedia Commons' },
+  celebs: { question: 'Who is this Hollywood star?', image: IMG.graceKelly, fit: 'contain',
+           sil: { src: IMG.graceKelly, mode: 'flood', edges: 'tlr', tol: 30, seedTol: 40, localRef: true, minSeedLum: 120 },
+           options: ['Audrey Hepburn', 'Grace Kelly', 'Marilyn Monroe', 'Elizabeth Taylor'], correct: 1, answer: 'Grace Kelly',
+           fact: 'She won the Best Actress Oscar for The Country Girl (1954) and became Princess of Monaco in 1956.',
+           credit: 'Photo: MGM publicity still · public domain · Wikimedia Commons' },
+  brands: { question: 'Which brand is behind this logo?', image: IMG.atari, fit: 'contain',
+           sil: { src: IMG.atari, mode: 'light', crop: [0.08, 0.06, 0.84, 0.56] },
+           options: ['Commodore', 'Nintendo', 'Atari', 'Sega'], correct: 2, answer: 'Atari',
+           fact: 'The "Fuji" symbol was designed in 1972 by George Opperman.',
+           credit: 'Logo: Atari · public domain (simple logo) · trademark of its owner' },
+};
+
+/* ---------- Scene contract ---------- */
+const T_IN = 0.5, T_GUESS = 5, T_REVEAL = 0.7, T_HOLD = 2.8;
+window.SCENE_DURATION = T_IN + T_GUESS + T_REVEAL + T_HOLD; // 9 s per question
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const ease = x => 1 - Math.pow(1 - x, 3);
+const RING = 2 * Math.PI * 74;
+let S = null;
+
+window.initScene = async function (cfg) {
+  const th = THEMES[cfg.theme], q = cfg.q;
+  S = { th, q, silhouette: !!q.sil };
+  const st = $('stage');
+  document.documentElement.classList.toggle('short', cfg.format === 'short');
+  document.documentElement.classList.toggle('safe', !!cfg.showSafeZone);
+  for (const [k, v] of Object.entries(th.vars)) st.style.setProperty(k, v);
+  $('decor').innerHTML = th.decor || '';
+  // Decor is drawn on a 1920×1080 canvas; in 9:16 it covers the stage anchored at the bottom centre.
+  $('decor').querySelectorAll('svg').forEach(s => { s.setAttribute('viewBox', '0 0 1920 1080'); s.setAttribute('width', '100%');
+    s.setAttribute('height', '100%'); s.setAttribute('preserveAspectRatio', 'xMidYMax slice'); });
+  $('series').textContent = cfg.series || th.series;
+  if (th.seriesFont) $('series').style.fontFamily = th.seriesFont;
+  if (th.seriesSize) $('series').style.fontSize = th.seriesSize;
+  if (th.seriesCase) $('series').style.textTransform = th.seriesCase;
+  $('counter').textContent = `Question ${q.n} / ${q.total}`;
+  $('barfill').style.width = (100 * q.n / q.total) + '%';
+  $('question').textContent = q.question;
+  $('frame').style.cssText = th.frameCss;
+  if (th.frameDecor) {
+    $('frame').insertAdjacentHTML('beforeend', th.frameDecor);
+    const fd = $('frame').lastElementChild;
+    fd.setAttribute('viewBox', '0 0 1000 690'); fd.setAttribute('preserveAspectRatio', 'none');
+    fd.setAttribute('width', '100%'); fd.setAttribute('height', '100%');
+  }
+  $('full').style.cssText = th.imgCss + `background-image:url("${q.image}");background-size:${q.fit || 'contain'};`;
+  if (q.fit === 'cover') $('imgwrap').style.cssText = 'inset:24px 24px 84px; border-radius:10px; overflow:hidden;';
+  $('caption').textContent = q.answer;
+  $('tag').textContent = q.tag || '';
+  $('credit').textContent = q.credit || '';
+  $('ring').setAttribute('stroke-dasharray', RING);
+  $('options').innerHTML = q.options.map((o, i) =>
+    `<div class="opt" id="opt${i}"><span class="letter">${'ABCD'[i]}</span><span>${o}</span><span class="check"></span></div>`).join('');
+  $('fact').innerHTML = `<b>Did you know?</b><span>${q.fact}</span>`;
+  const waits = [loadImg(q.image), document.fonts.ready];
+  if (q.sil) waits.push(makeSilhouette(q.sil.src, q.sil).then(url => st.style.setProperty('--src', `url("${url}")`)));
+  await Promise.all(waits);
+};
+
+window.renderAtTime = function (t) {
+  const { th, q } = S;
+  const enter = ease(clamp(t / T_IN));
+  const left = Math.max(0, T_GUESS - (t - T_IN));
+  const r = ease(clamp((t - T_IN - T_GUESS) / T_REVEAL));
+
+  for (const id of ['question', 'frame', 'timer']) {
+    $(id).style.opacity = enter; $(id).style.transform = `translateY(${(1 - enter) * 30}px)`;
+  }
+  q.options.forEach((_, i) => {
+    const e = ease(clamp((t - 0.1 * i) / T_IN)), el = $('opt' + i), ok = i === q.correct;
+    el.style.opacity = e * (ok ? 1 : 1 - 0.6 * r);
+    el.style.transform = `translateX(${(1 - e) * 60}px) scale(${ok ? 1 + 0.04 * r : 1})`;
+    el.style.background = ok && r > 0 ? `color-mix(in srgb, var(--accent) ${Math.round(r * 100)}%, var(--pill))` : '';
+    el.style.color = ok && r > 0.5 ? 'var(--onaccent)' : '';
+    el.style.boxShadow = ok && r > 0 ? `0 0 ${30 * r}px color-mix(in srgb, var(--accent) 60%, transparent)` : '';
+    el.querySelector('.letter').style.background = ok && r > 0.5 ? 'var(--onaccent)' : '';
+    el.querySelector('.letter').style.color = ok && r > 0.5 ? 'var(--accent)' : '';
+    el.querySelector('.check').textContent = ok && r > 0.5 ? '✓' : '';
+  });
+
+  const frac = left / T_GUESS;
+  $('ring').setAttribute('stroke-dashoffset', RING * (1 - frac));
+  $('ring').setAttribute('stroke', left < 2 && left > 0 ? '#e5484d' : 'var(--accent)');
+  $('num').textContent = t < T_IN ? T_GUESS : (left > 0 ? Math.ceil(left) : '✓');
+  $('timer').style.transform += ` scale(${left < 2 && left > 0 ? 1 + 0.05 * Math.sin((left % 1) * Math.PI) : 1})`;
+
+  if (S.silhouette) { $('sil').style.opacity = 1 - r; $('full').style.opacity = r; }
+  else { $('sil').style.opacity = 0; $('full').style.opacity = 1; }
+  $('caption').style.opacity = r; $('caption').style.transform = `translateY(${(1 - r) * 20}px)`;
+  $('fact').style.opacity = r; $('fact').style.transform = `translateY(${(1 - r) * 24}px)`;
+};
+
+/* ---------- Standalone preview: ?theme=flags&t=3  or  ?theme=flags&play=1 ---------- */
+const P = new URLSearchParams(location.search);
+const theme = P.get('theme') || 'flags';
+if (P.get('sil')) Object.assign(DEMO[theme].sil, JSON.parse(P.get('sil'))); // tuning: &sil={"tol":20}
+const short = P.get('format') === 'short';
+// The renderer loads this page with ?render=1 and calls initScene()/renderAtTime() itself.
+if (!P.get('render')) window.sceneReady = initScene({ theme, format: short ? 'short' : 'long', showSafeZone: !!P.get('safe'),
+  q: Object.assign(short ? { n: 3, total: 6 } : { n: 12, total: 100 }, DEMO[theme]) }).then(() => {
+  if (P.get('play')) {
+    const t0 = performance.now();
+    const loop = now => { renderAtTime(((now - t0) / 1000) % SCENE_DURATION); requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  } else renderAtTime(parseFloat(P.get('t') ?? '3'));
+}).catch(e => { document.body.insertAdjacentHTML('beforeend', `<pre style="position:absolute;top:0;color:red;font-size:30px">${e}</pre>`); });
+</script>
+</body>
+</html>

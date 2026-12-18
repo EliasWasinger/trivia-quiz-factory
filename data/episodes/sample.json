@@ -1,0 +1,65 @@
+{
+  "id": "sample",
+  "title": "Pipeline test: one question per theme",
+  "theme": "flags",
+  "questions": [
+    {
+      "theme": "flags",
+      "question": "Which country does this flag belong to?",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/1920px-Flag_of_Brazil.svg.png",
+      "fit": "contain",
+      "options": ["Portugal", "Brazil", "Colombia", "Jamaica"],
+      "correct": 1,
+      "answer": "Brazil",
+      "fact": "Its 27 stars show the sky over Rio de Janeiro on 15 November 1889.",
+      "credit": "Flag: public domain · Wikimedia Commons"
+    },
+    {
+      "theme": "countries",
+      "question": "Which country has this shape?",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/EU-Italy.svg/1920px-EU-Italy.svg.png",
+      "fit": "contain",
+      "sil": { "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Italy_blank.svg/1920px-Italy_blank.svg.png", "mode": "flood", "edges": "tlrb" },
+      "options": ["Greece", "Croatia", "Italy", "Portugal"],
+      "correct": 2,
+      "answer": "Italy",
+      "fact": "Two independent states sit entirely inside Italy: San Marino and Vatican City.",
+      "credit": "Maps: Davide101, NuclearVacuum · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+      "theme": "food",
+      "question": "Which country is this dish from?",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/01_Paella_Valenciana_original.jpg",
+      "fit": "cover",
+      "options": ["Mexico", "Spain", "Italy", "Portugal"],
+      "correct": 1,
+      "answer": "Paella · Valencia, Spain",
+      "fact": "The original Valencian paella uses rabbit, chicken and green beans, not seafood.",
+      "credit": "Photo: Jan Harenburg · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+      "theme": "celebs",
+      "question": "Who is this Hollywood star?",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Grace_Kelly_MGM_photo.jpg",
+      "fit": "contain",
+      "sil": { "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Grace_Kelly_MGM_photo.jpg", "mode": "flood", "edges": "tlr", "tol": 30, "seedTol": 40, "localRef": true, "minSeedLum": 120 },
+      "options": ["Audrey Hepburn", "Grace Kelly", "Marilyn Monroe", "Elizabeth Taylor"],
+      "correct": 1,
+      "answer": "Grace Kelly",
+      "fact": "She won the Best Actress Oscar for The Country Girl (1954) and became Princess of Monaco in 1956.",
+      "credit": "Photo: MGM publicity still · public domain · Wikimedia Commons"
+    },
+    {
+      "theme": "brands",
+      "question": "Which brand is behind this logo?",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Atari_Official_2012_Logo.svg/1920px-Atari_Official_2012_Logo.svg.png",
+      "fit": "contain",
+      "sil": { "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Atari_Official_2012_Logo.svg/1920px-Atari_Official_2012_Logo.svg.png", "mode": "light", "crop": [0.08, 0.06, 0.84, 0.56] },
+      "options": ["Commodore", "Nintendo", "Atari", "Sega"],
+      "correct": 2,
+      "answer": "Atari",
+      "fact": "The \"Fuji\" symbol was designed in 1972 by George Opperman.",
+      "credit": "Logo: Atari · public domain (simple logo) · trademark of its owner"
+    }
+  ]
+}

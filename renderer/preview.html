@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trivia templates — preview</title>
+<style>
+  body { margin: 0; padding: 24px; background: #1a1a1a; color: #eee; font: 14px Inter, system-ui, sans-serif; }
+  h1 { font-size: 20px; margin: 0 0 6px; } p { margin: 0 0 16px; color: #aaa; }
+  nav { display: flex; gap: 8px; margin-bottom: 20px; align-items: center; }
+  nav button { background: #333; color: #eee; border: 1px solid #555; border-radius: 6px; padding: 6px 14px; cursor: pointer; font: inherit; }
+  nav button.on { background: #8ab4ff; color: #111; border-color: #8ab4ff; }
+  nav label { margin-left: 12px; color: #bbb; }
+  .row { margin-bottom: 26px; }
+  .row h2 { font-size: 15px; margin: 0 0 8px; display: flex; gap: 12px; align-items: center; }
+  .row h2 a { color: #8ab4ff; font-weight: 400; font-size: 13px; }
+  .grid { display: flex; gap: 16px; flex-wrap: wrap; }
+  .cell { width: var(--w); height: var(--h); overflow: hidden; position: relative; border-radius: 6px; background: #000; flex: none; }
+  .cell iframe { border: 0; transform-origin: 0 0; position: absolute; }
+  .cell span { position: absolute; right: 8px; top: 6px; font-size: 11px; background: rgba(0,0,0,.6); padding: 2px 6px; border-radius: 4px; }
+  .shorts .row { display: inline-block; vertical-align: top; margin-right: 18px; }
+</style>
+</head>
+<body>
+<h1>Trivia templates — prototypes</h1>
+<p>Each theme in two moments: during the 5 s guess (t = 3 s) and at the answer reveal (t = 7.5 s). "Play" opens the animated loop (9 s per question).</p>
+<nav>
+  <button data-f="long">Long video 16:9</button><button data-f="short">Shorts 9:16</button>
+  <label><input type="checkbox" id="safe"> Show the Shorts UI zones (red)</label>
+</nav>
+<div id="rows"></div>
+<script>
+  const Q = new URLSearchParams(location.search);
+  const format = Q.get('format') === 'short' ? 'short' : 'long', safe = Q.get('safe') ? '&safe=1' : '';
+  document.querySelectorAll('nav button').forEach(b => {
+    b.classList.toggle('on', b.dataset.f === format);
+    b.onclick = () => { Q.set('format', b.dataset.f); location.search = Q; };
+  });
+  const cb = document.getElementById('safe'); cb.checked = !!safe;
+  cb.onchange = () => { cb.checked ? Q.set('safe', '1') : Q.delete('safe'); location.search = Q; };
+
+  const [FW, FH] = format === 'short' ? [1080, 1920] : [1920, 1080];
+  const W = format === 'short' ? 180 : Math.min(560, Math.floor((innerWidth - 80) / 2));
+  const k = W / FW, H = Math.round(FH * k);
+  document.documentElement.style.setProperty('--w', W + 'px');
+  document.documentElement.style.setProperty('--h', H + 'px');
+  const themes = [['flags', 'Flags — "Embassy"'], ['countries', 'Countries — "Atlas"'], ['food', 'Typical food — "Bistro menu"'],
+                  ['celebs', 'Celebrities 1950s — "Art-deco stage"'], ['brands', 'Brands 1980s — "Neon billboard"']];
+  const src = (id, t) => `template.html?theme=${id}&format=${format}${safe}&${t}`;
+  const cell = (id, t, label) => `<div class="cell"><iframe style="width:${FW}px;height:${FH}px;transform:scale(${k})"
+      src="${src(id, t)}"></iframe><span>${label}</span></div>`;
+  const rows = document.getElementById('rows');
+  rows.className = format === 'short' ? 'shorts' : '';
+  rows.innerHTML = themes.map(([id, name]) => `
+    <div class="row"><h2>${name} <a href="${src(id, 'play=1')}" target="_blank">Play ▶</a></h2>
+      <div class="grid">${cell(id, 't=3', 'guess')}${cell(id, 't=7.5', 'reveal')}</div></div>`).join('');
+</script>
+</body>
+</html>

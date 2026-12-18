@@ -1,0 +1,68 @@
+name: Render episode (dry run)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode file to render"
+        default: "data/episodes/sample.json"
+        type: string
+      format:
+        description: "Which formats to render"
+        default: "both"
+        type: choice
+        options: [both, long, short]
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install FFmpeg and fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+
+      - name: Install dependencies
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: Check syntax
+        run: node --check renderer/render_episode.mjs
+
+      - name: Render
+        env:
+          EPISODE: ${{ inputs.episode }}
+          FORMAT: ${{ inputs.format }}
+        run: node renderer/render_episode.mjs "$EPISODE" --format "$FORMAT" --out out/render
+
+      - name: Measure output
+        run: |
+          for f in out/render/*.mp4; do
+            echo "== $f"
+            ffprobe -v error -show_entries format=duration:stream=codec_type,width,height -of compact "$f"
+            ffmpeg -hide_banner -i "$f" -af volumedetect -vn -f null - 2>&1 | grep -E "mean_volume|max_volume"
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: render-${{ github.run_id }}
+          path: |
+            out/render/*.mp4
+            out/render/thumb.jpg
+          retention-days: 7
