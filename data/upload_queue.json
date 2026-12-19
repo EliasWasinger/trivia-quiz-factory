@@ -136,12 +136,6 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/xmas-us-001.json",
-   "format": "long",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
    "episode": "data/episodes/xmas-uk-001.json",
    "format": "long",
    "added": "2026-12-19",
@@ -406,6 +400,17 @@
    "video_id": "HLu2Go9ZHAc",
    "privacy": "public",
    "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/xmas-us-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "nOn0c1gxj0g",
+   "privacy": "public",
+   "thumb_pending": true,
+   "title": "Christmas Quiz 🎄 | Guess the Treats, Songs & Traditions | 24 Questions",
    "date": "2026-12-19"
   }
  ]

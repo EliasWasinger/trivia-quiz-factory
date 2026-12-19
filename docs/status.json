@@ -1,7 +1,7 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-19T18:32:18.908Z",
+ "updated": "2026-12-19T19:36:11.797Z",
  "published_today": [
   {
    "title": "Guess the Flag Quiz | Can You Name All 50 Flags?",
@@ -56,14 +56,20 @@
    "url": "https://youtu.be/HLu2Go9ZHAc",
    "privacy": "public",
    "format": "short"
+  },
+  {
+   "title": "Christmas Quiz 🎄 | Guess the Treats, Songs & Traditions | 24 Questions",
+   "url": "https://youtu.be/nOn0c1gxj0g",
+   "privacy": "public",
+   "format": "long"
   }
  ],
- "uploaded_total": 9,
+ "uploaded_total": 10,
  "pending": {
-  "long": 0,
-  "short": 0
+  "long": 9,
+  "short": 20
  },
- "thumbnails_pending": 4,
+ "thumbnails_pending": 5,
  "catalog": {
   "flags": {
    "approved": 195,
@@ -85,5 +91,7 @@
    "rejected": 16
   }
  },
- "notes": []
+ "notes": [
+  "Error on xmas-uk-001 (long): videos.insert: HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+ ]
 }
