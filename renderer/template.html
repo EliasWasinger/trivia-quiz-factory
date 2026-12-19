@@ -50,6 +50,9 @@
   .fact b { color: var(--accent); font-family: var(--display); font-size: 32px; letter-spacing: .05em; white-space: nowrap; }
   .credit { position: absolute; right: 18px; bottom: 6px; font: 400 15px Inter, sans-serif; opacity: .55; color: var(--ink); }
   .tag { position: absolute; right: 24px; top: 18px; font: 600 18px Inter; letter-spacing: .1em; opacity: .55; }
+  .brand { position: absolute; left: 0; right: 0; top: 1046px; text-align: center; font-family: var(--display);
+           font-size: 22px; letter-spacing: .32em; text-transform: uppercase; color: var(--accent); opacity: .7; }
+  .brand::before, .brand::after { content: '◆'; font-size: 12px; vertical-align: middle; margin: 0 18px; opacity: .8; }
 
   /* ---------- 9:16 Shorts layout (1080×1920). Key content stays out of the Shorts UI zones (see #safe). ---------- */
   html.short, html.short body, html.short #stage { width: 1080px; height: 1920px; }
@@ -67,6 +70,7 @@
   .short .opt .check { right: 18px; }
   .short .fact { left: 60px; right: auto; width: 880px; top: 1350px; height: auto; min-height: 130px; padding: 18px 26px;
                  flex-direction: column; align-items: flex-start; gap: 6px; font-size: 32px; line-height: 1.25; }
+  .short .brand { display: none; } /* the Shorts UI already shows the channel name; no free space that never collides */
   #safe { display: none; position: absolute; inset: 0; pointer-events: none; z-index: 99; }
   .short.safe #safe { display: block; }
   #safe i { position: absolute; background: rgba(255,0,0,.28); outline: 2px dashed #ff3b3b; }
@@ -91,6 +95,7 @@
   </div>
   <div class="options" id="options"></div>
   <div class="fact" id="fact"></div>
+  <div class="brand" id="brand">The Guess Gallery</div>
   <!-- Approximate Shorts UI overlays: top bar, right action buttons, bottom title/channel/music -->
   <div id="safe"><i style="left:0;right:0;top:0;height:90px"></i><i style="right:0;width:120px;top:960px;height:600px"></i>
     <i style="left:0;right:0;bottom:0;height:360px"></i></div>

@@ -1,4 +1,4 @@
-# Trivia Quiz Factory
+# The Guess Gallery — Trivia Quiz Factory
 
 Automated trivia videos (flags, countries, typical food, celebrities and brands 1940–2010) for YouTube.
 Long videos (16:9) and Shorts (9:16) are rendered in GitHub Actions with Playwright and FFmpeg.

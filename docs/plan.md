@@ -1,4 +1,4 @@
-# Trivia Quiz Channel — Plan (draft, 2026-12-18)
+# The Guess Gallery — Trivia Quiz Channel Plan (draft, 2026-12-18)
 
 Main channel in **English**; **Spanish** tested in phase 2. Fully automated, cloud-run, reusing the
 `birthday-video-factory` / `christmas-video-factory` architecture (skill `automated-video-channel`).
@@ -114,7 +114,8 @@ Not legal advice: the brand series should start small and be watched for claims.
 8. **Measure**: daily stats report (reuse `channel_stats.py`), double down on the winning series.
 
 ## 9. Open decisions
-- [ ] Channel name / handle (EN), and ES strategy (2nd channel vs audio tracks).
+- [x] Channel name: **The Guess Gallery** (handle `@TheGuessGallery`, free on 2026-12-19; the user creates the channel).
+- [ ] ES strategy (2nd channel vs audio tracks); a Spanish name could be "La Galería de Adivinanzas".
 - [x] Public repo, decided 2026-12-18. Secrets live only in GitHub Secrets.
 - [ ] Narrator voice vs music-only (voice recommended for policy + retention).
 - [ ] Brands series: start now or after launch.

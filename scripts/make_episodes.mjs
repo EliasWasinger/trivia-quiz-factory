@@ -78,7 +78,7 @@ for (let e = 0; e < count; e++) {
              fact: it.fact, credit: it.credit, qa: it.qa.status };
   });
   const credits = [...new Set(picked.map((i) => `${i.answer.en}: ${i.credit}${i.source?.commons ? " (" + i.source.commons + ")" : ""}`))];
-  const ep = { id, theme, format: short ? "short" : "long", series: TEXT.series, title: TEXT.title(nQ),
+  const ep = { id, channel: "The Guess Gallery", theme, format: short ? "short" : "long", series: TEXT.series, title: TEXT.title(nQ),
                created: new Date().toISOString().slice(0, 10), test_only: questions.some((q) => q.qa !== "approved"),
                credits, questions };
   fs.writeFileSync(path.join("data/episodes", `${id}.json`), JSON.stringify(ep, null, 1) + "\n");
