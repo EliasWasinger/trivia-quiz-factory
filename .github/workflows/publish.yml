@@ -13,11 +13,11 @@ on:
         default: true
         type: boolean
       mode:
-        description: "publish = next items from the queue; thumbs = only set thumbnails that failed earlier"
+        description: "publish = next items from the queue; thumbs = set thumbnails that failed; publicize = make private uploads public"
         required: false
         default: "publish"
         type: choice
-        options: [publish, thumbs]
+        options: [publish, thumbs, publicize]
       privacy:
         description: "YouTube privacy for new uploads"
         required: false
@@ -60,7 +60,7 @@ jobs:
           YOUTUBE_PRIVACY: ${{ inputs.privacy || vars.SCHEDULED_PRIVACY || 'private' }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
         run: |
-          if [ "${{ inputs.mode }}" = "thumbs" ]; then node scripts/publish.mjs thumbs; else node scripts/publish.mjs next --render; fi
+          case "${{ inputs.mode }}" in thumbs) node scripts/publish.mjs thumbs ;; publicize) node scripts/publish.mjs publicize ;; *) node scripts/publish.mjs next --render ;; esac
       - name: Upload rendered files (dry run check)
         if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         uses: actions/upload-artifact@v4

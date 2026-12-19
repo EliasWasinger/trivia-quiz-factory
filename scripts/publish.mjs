@@ -3,6 +3,7 @@
 //   node scripts/publish.mjs next [--dry-run] [--render]               publish the next items (pace in settings)
 //   node scripts/publish.mjs status [--write]                           print the queue [and refresh docs/status.json]
 //   node scripts/publish.mjs thumbs                                     set thumbnails that failed earlier
+//   node scripts/publish.mjs publicize                                  make every private uploaded video public (owner OK only)
 //   node scripts/publish.mjs refill                                     generate episodes when the queue runs low
 // Every "next" run also writes docs/status.json (read by the shared daily report).
 // "next" renders the episode (with --render), writes credits/<id>.md, builds the metadata and uploads the video,
@@ -12,7 +13,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { buildMetadata, creditsMarkdown } from "./lib/metadata.mjs";
-import { hasCredentials, uploadVideo, setThumbnail, addToPlaylist, bestEffort } from "./lib/youtube.mjs";
+import { hasCredentials, uploadVideo, setThumbnail, addToPlaylist, ensurePlaylist, setVideoPrivacy, bestEffort } from "./lib/youtube.mjs";
 
 const QUEUE = "data/upload_queue.json";
 const [cmd, ...rest] = process.argv.slice(2);
@@ -77,6 +78,26 @@ if (cmd === "refill") {
   const q = load();
   console.log(`pending ${q.pending.length}:`); q.pending.forEach((x) => console.log(`  ${x.format.padEnd(5)} ${x.episode}${x.video_id ? " (uploaded, finishing)" : ""}`));
   console.log(`uploaded ${q.uploaded.length}:`); q.uploaded.slice(-10).forEach((x) => console.log(`  ${x.format.padEnd(5)} ${x.episode} -> https://youtu.be/${x.video_id} (${x.privacy})`));
+} else if (cmd === "publicize") {
+  if (!hasCredentials()) { console.error("YouTube secrets are missing."); process.exit(1); }
+  const q = load();
+  for (const item of q.uploaded.filter((x) => x.privacy !== "public")) {
+    try {
+      await setVideoPrivacy(item.video_id, "public");
+      item.privacy = "public";
+      const ep = JSON.parse(fs.readFileSync(item.episode, "utf8"));
+      const m = buildMetadata({ ...ep, format: item.format });
+      await bestEffort(() => ensurePlaylist(m.playlist, "public"), `playlist ${m.playlist}`);
+      report.push(`- **${item.title}** is now public → https://youtu.be/${item.video_id}`);
+    } catch (e) { report.push(`- Error making ${item.title} public: ${e.message.slice(0, 200)}`); }
+  }
+  save(q);
+  if (!report.length) report.push("- No private videos to publish.");
+  fs.mkdirSync("out", { recursive: true });
+  fs.writeFileSync("out/report.md", `## Made public\n${report.join("\n")}\n`);
+  writeStatus(report);
+  console.log(report.join("\n"));
+  if (report.some((l) => l.startsWith("- Error"))) process.exitCode = 1;
 } else if (cmd === "thumbs") {
   if (!hasCredentials()) { console.error("YouTube secrets are missing."); process.exit(1); }
   const q = load(), todo = q.uploaded.filter((x) => x.thumb_pending);

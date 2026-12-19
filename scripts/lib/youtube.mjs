@@ -85,7 +85,14 @@ export async function setThumbnail(videoId, jpg) {
 }
 
 const playlists = new Map();
-export async function addToPlaylist(videoId, title, privacyStatus) {
+// Change an uploaded video's privacy. containsSyntheticMedia is not returned by videos.list, so it is resent.
+export async function setVideoPrivacy(videoId, privacyStatus) {
+  await call("PUT", `${API}/videos?part=status`, { id: videoId, status: { privacyStatus, selfDeclaredMadeForKids: false,
+    containsSyntheticMedia: false, license: "youtube", embeddable: true, publicStatsViewable: true } }, "videos.update");
+}
+
+// Find (or create) a series playlist; a public video makes it public too.
+export async function ensurePlaylist(title, privacyStatus) {
   if (!playlists.has(title)) {
     let page = "", found = null;
     do {
@@ -100,6 +107,11 @@ export async function addToPlaylist(videoId, title, privacyStatus) {
       { snippet: { title: title.slice(0, 150), description: `${title} quizzes by The Guess Gallery.` }, status: { privacyStatus } }, "playlists.insert")).id;
     playlists.set(title, id);
   }
+  return playlists.get(title);
+}
+
+export async function addToPlaylist(videoId, title, privacyStatus) {
+  await ensurePlaylist(title, privacyStatus);
   await call("POST", `${API}/playlistItems?part=snippet`,
     { snippet: { playlistId: playlists.get(title), resourceId: { kind: "youtube#video", videoId } } }, "playlistItems.insert");
 }
