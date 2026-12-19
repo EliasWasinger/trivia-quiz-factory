@@ -63,7 +63,7 @@ function distractors(item, r) {
 }
 
 fs.mkdirSync("data/episodes", { recursive: true });
-const existing = fs.readdirSync("data/episodes").filter((f) => f.startsWith(usedKey + "-")).length;
+const existing = fs.readdirSync("data/episodes").filter((f) => new RegExp(`^${usedKey}-\\d{3}\\.json$`).test(f)).length;
 for (let e = 0; e < count; e++) {
   const id = `${usedKey}-${String(existing + e + 1).padStart(3, "0")}`;
   const r = rng(id);

@@ -135,7 +135,7 @@ window.initScene = async function (cfg) {
     [0, 1, 2, 3, 4].forEach(i => $('i-wall').append(frame(null, i === 2 ? 300 : 240, i === 2 ? 300 : 240)));
   } else if (cfg.kind === 'outro') {
     const r = RANKS[cfg.theme], cut = [0, .4, .7].map(f => Math.round(f * total)).concat(total - 1);
-    $('o-ladder').innerHTML = r.map((name, i) => `<div class="rung"><b>${i === 3 ? `All ${total}` : `${cut[i] + (i ? 1 : 0)}–${cut[i + 1]}`}</b>${name}</div>`).join('');
+    $('o-ladder').innerHTML = r.map((name, i) => `<div class="rung"><b>${i === 3 ? `All ${total}` : (lo => lo >= cut[i + 1] ? `${cut[i + 1]}` : `${lo}–${cut[i + 1]}`)(cut[i] + (i ? 1 : 0))}</b>${name}</div>`).join('');
   } else {
     $('t-l1').textContent = base.replace(/\s+\S+$/, ''); $('t-l2').textContent = base.split(' ').pop();
     fontFix($('t-l1')); fontFix($('t-l2'));
