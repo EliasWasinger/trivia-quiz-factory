@@ -129,9 +129,9 @@
   "short_plan_next": 2,
   "boost": {
    "until": "2026-12-24",
-   "long_per_run": 3,
-   "short_per_run": 1,
-   "note": "Christmas quizzes (10 locales) go first; normal pace again from 2026-12-25."
+   "long_per_run": 2,
+   "short_per_run": 4,
+   "note": "Christmas quizzes go first. The channel hit uploadLimitExceeded after 6 uploads on 2026-12-19, so 6 a day (2 long + 4 Shorts) until 2026-12-24; normal pace from 2026-12-25."
   }
  },
  "pending": [
