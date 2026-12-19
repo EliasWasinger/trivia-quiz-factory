@@ -1,0 +1,154 @@
+{
+ "id": "states-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "states",
+ "format": "short",
+ "series": "Guess the US State",
+ "title": "Guess the US State by Its Shape | 6 States Quiz",
+ "level": null,
+ "region": null,
+ "created": "2026-12-19",
+ "test_only": false,
+ "credits": [
+  "California: Map data: Natural Earth · public domain",
+  "Hawaii: Map data: Natural Earth · public domain",
+  "Florida: Map data: Natural Earth · public domain",
+  "Texas: Map data: Natural Earth · public domain",
+  "New York: Map data: Natural Earth · public domain",
+  "Arizona: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "state-ca",
+   "theme": "states",
+   "question": "Which US state has this shape?",
+   "image": "/assets/states/ca-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ca-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "New Mexico",
+    "Nevada",
+    "California",
+    "Alaska"
+   ],
+   "correct": 2,
+   "answer": "California",
+   "fact": "Its capital is Sacramento, and about 40 million people live in the state.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "state-hi",
+   "theme": "states",
+   "question": "Which US state has this shape?",
+   "image": "/assets/states/hi-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/hi-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Arizona",
+    "Alaska",
+    "Washington",
+    "Hawaii"
+   ],
+   "correct": 3,
+   "answer": "Hawaii",
+   "fact": "Its capital is Honolulu, and about 1 million people live in the state.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "state-fl",
+   "theme": "states",
+   "question": "Which US state has this shape?",
+   "image": "/assets/states/fl-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/fl-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Florida",
+    "Georgia",
+    "Tennessee",
+    "Delaware"
+   ],
+   "correct": 0,
+   "answer": "Florida",
+   "fact": "Its capital is Tallahassee, and about 22 million people live in the state.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "state-tx",
+   "theme": "states",
+   "question": "Which US state has this shape?",
+   "image": "/assets/states/tx-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/tx-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Mississippi",
+    "Oklahoma",
+    "Kentucky",
+    "Texas"
+   ],
+   "correct": 3,
+   "answer": "Texas",
+   "fact": "Its capital is Austin, and about 29 million people live in the state.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "state-ny",
+   "theme": "states",
+   "question": "Which US state has this shape?",
+   "image": "/assets/states/ny-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ny-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Maine",
+    "New York",
+    "New Hampshire",
+    "Massachusetts"
+   ],
+   "correct": 1,
+   "answer": "New York",
+   "fact": "Its capital is Albany, and about 20 million people live in the state.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "state-az",
+   "theme": "states",
+   "question": "Which US state has this shape?",
+   "image": "/assets/states/az-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/az-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "New Mexico",
+    "Washington",
+    "Arizona",
+    "Alaska"
+   ],
+   "correct": 2,
+   "answer": "Arizona",
+   "fact": "Its capital is Phoenix, and about 7 million people live in the state.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

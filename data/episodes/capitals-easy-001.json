@@ -1,0 +1,776 @@
+{
+ "id": "capitals-easy-001",
+ "channel": "The Guess Gallery",
+ "theme": "capitals",
+ "format": "long",
+ "series": "Guess the Capital · Easy",
+ "title": "Guess the Capital City on the Map · Easy Level (1/4) | Can You Name These 40 Capitals?",
+ "level": "easy",
+ "region": null,
+ "created": "2026-12-19",
+ "test_only": false,
+ "credits": [
+  "Ankara: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Paris: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Washington, D.C.: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Moscow: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Tokyo: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "New Delhi: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Helsinki: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Mexico City: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Beijing: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Canberra: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Ottawa: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "London: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Oslo: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Cairo: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Warsaw: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Kyiv: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Tirana: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Brasília: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Bern: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Brussels: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Tehran: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Athens: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Algiers: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Buenos Aires: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Vienna: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Hanoi: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Stockholm: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Bogotá: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Jakarta: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Baku: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Sofia: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Minsk: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Islamabad: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Budapest: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Zagreb: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Yerevan: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Bangkok: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Seoul: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Reykjavík: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+  "Wellington: Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)"
+ ],
+ "questions": [
+  {
+   "id": "capital-tr",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/tr.svg",
+   "fit": "contain",
+   "options": [
+    "Ankara",
+    "Yerevan",
+    "Abu Dhabi",
+    "Manama"
+   ],
+   "correct": 0,
+   "answer": "Ankara · Turkey",
+   "fact": "Ankara is the capital of Turkey.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-fr",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/fr.svg",
+   "fit": "contain",
+   "options": [
+    "Vaduz",
+    "Brussels",
+    "Paris",
+    "Amsterdam"
+   ],
+   "correct": 2,
+   "answer": "Paris · France",
+   "fact": "Paris is the capital of France.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-us",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/us.svg",
+   "fit": "contain",
+   "options": [
+    "Panama City",
+    "Belmopan",
+    "Ottawa",
+    "Washington, D.C."
+   ],
+   "correct": 3,
+   "answer": "Washington, D.C. · United States",
+   "fact": "Washington, D.C. is the capital of United States.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-ru",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/ru.svg",
+   "fit": "contain",
+   "options": [
+    "Prague",
+    "Moscow",
+    "Bucharest",
+    "Bratislava"
+   ],
+   "correct": 1,
+   "answer": "Moscow · Russia",
+   "fact": "Moscow is the capital of Russia.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-jp",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/jp.svg",
+   "fit": "contain",
+   "options": [
+    "Beijing",
+    "Taipei",
+    "Seoul",
+    "Tokyo"
+   ],
+   "correct": 3,
+   "answer": "Tokyo · Japan",
+   "fact": "Tokyo is the capital of Japan.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-in",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/in.svg",
+   "fit": "contain",
+   "options": [
+    "New Delhi",
+    "Thimphu",
+    "Kathmandu",
+    "Islamabad"
+   ],
+   "correct": 0,
+   "answer": "New Delhi · India",
+   "fact": "New Delhi is the capital of India.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-fi",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/fi.svg",
+   "fit": "contain",
+   "options": [
+    "Tallinn",
+    "Vilnius",
+    "Riga",
+    "Helsinki"
+   ],
+   "correct": 3,
+   "answer": "Helsinki · Finland",
+   "fact": "Helsinki is the capital of Finland.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-mx",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/mx.svg",
+   "fit": "contain",
+   "options": [
+    "Panama City",
+    "Belmopan",
+    "Mexico City",
+    "San Salvador"
+   ],
+   "correct": 2,
+   "answer": "Mexico City · Mexico",
+   "fact": "Mexico City is the capital of Mexico.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-cn",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/cn.svg",
+   "fit": "contain",
+   "options": [
+    "Taipei",
+    "Pyongyang",
+    "Ulaanbaatar",
+    "Beijing"
+   ],
+   "correct": 3,
+   "answer": "Beijing · China",
+   "fact": "Beijing is the capital of China.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-au",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/au.svg",
+   "fit": "contain",
+   "options": [
+    "Apia",
+    "Port Vila",
+    "Canberra",
+    "Honiara"
+   ],
+   "correct": 2,
+   "answer": "Canberra · Australia",
+   "fact": "Canberra is the capital of Australia.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-ca",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/ca.svg",
+   "fit": "contain",
+   "options": [
+    "Ottawa",
+    "Santo Domingo",
+    "Kingston",
+    "Washington, D.C."
+   ],
+   "correct": 0,
+   "answer": "Ottawa · Canada",
+   "fact": "Ottawa is the capital of Canada.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-gb",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/gb.svg",
+   "fit": "contain",
+   "options": [
+    "Riga",
+    "Tallinn",
+    "Dublin",
+    "London"
+   ],
+   "correct": 3,
+   "answer": "London · United Kingdom",
+   "fact": "London is the capital of United Kingdom.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-no",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/no.svg",
+   "fit": "contain",
+   "options": [
+    "Tallinn",
+    "Dublin",
+    "Riga",
+    "Oslo"
+   ],
+   "correct": 3,
+   "answer": "Oslo · Norway",
+   "fact": "Oslo is the capital of Norway.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-eg",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/eg.svg",
+   "fit": "contain",
+   "options": [
+    "Algiers",
+    "Cairo",
+    "Khartoum",
+    "Tripoli"
+   ],
+   "correct": 1,
+   "answer": "Cairo · Egypt",
+   "fact": "Cairo is the capital of Egypt.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-pl",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/pl.svg",
+   "fit": "contain",
+   "options": [
+    "Budapest",
+    "Chișinău",
+    "Moscow",
+    "Warsaw"
+   ],
+   "correct": 3,
+   "answer": "Warsaw · Poland",
+   "fact": "Warsaw is the capital of Poland.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-ua",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/ua.svg",
+   "fit": "contain",
+   "options": [
+    "Kyiv",
+    "Budapest",
+    "Chișinău",
+    "Minsk"
+   ],
+   "correct": 0,
+   "answer": "Kyiv · Ukraine",
+   "fact": "Kyiv is the capital of Ukraine.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-al",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/al.svg",
+   "fit": "contain",
+   "options": [
+    "Andorra la Vella",
+    "Belgrade",
+    "Valletta",
+    "Tirana"
+   ],
+   "correct": 3,
+   "answer": "Tirana · Albania",
+   "fact": "Tirana is the capital of Albania.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-br",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/br.svg",
+   "fit": "contain",
+   "options": [
+    "Brasília",
+    "Buenos Aires",
+    "Caracas",
+    "Bogotá"
+   ],
+   "correct": 0,
+   "answer": "Brasília · Brazil",
+   "fact": "Brasília is the capital of Brazil.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-ch",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/ch.svg",
+   "fit": "contain",
+   "options": [
+    "Bern",
+    "Vaduz",
+    "Paris",
+    "Luxembourg"
+   ],
+   "correct": 0,
+   "answer": "Bern · Switzerland",
+   "fact": "Bern is the capital of Switzerland.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-be",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/be.svg",
+   "fit": "contain",
+   "options": [
+    "Vienna",
+    "Brussels",
+    "Vaduz",
+    "Luxembourg"
+   ],
+   "correct": 1,
+   "answer": "Brussels · Belgium",
+   "fact": "Brussels is the capital of Belgium.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-ir",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/ir.svg",
+   "fit": "contain",
+   "options": [
+    "Kabul",
+    "New Delhi",
+    "Tehran",
+    "Islamabad"
+   ],
+   "correct": 2,
+   "answer": "Tehran · Iran",
+   "fact": "Tehran is the capital of Iran.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-gr",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/gr.svg",
+   "fit": "contain",
+   "options": [
+    "Andorra la Vella",
+    "Tirana",
+    "Belgrade",
+    "Athens"
+   ],
+   "correct": 3,
+   "answer": "Athens · Greece",
+   "fact": "Athens is the capital of Greece.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-dz",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/dz.svg",
+   "fit": "contain",
+   "options": [
+    "Tripoli",
+    "Rabat",
+    "Algiers",
+    "Khartoum"
+   ],
+   "correct": 2,
+   "answer": "Algiers · Algeria",
+   "fact": "Algiers is the capital of Algeria.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-ar",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/ar.svg",
+   "fit": "contain",
+   "options": [
+    "Santiago",
+    "Lima",
+    "Quito",
+    "Buenos Aires"
+   ],
+   "correct": 3,
+   "answer": "Buenos Aires · Argentina",
+   "fact": "Buenos Aires is the capital of Argentina.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-at",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/at.svg",
+   "fit": "contain",
+   "options": [
+    "Vienna",
+    "Amsterdam",
+    "Luxembourg",
+    "Vaduz"
+   ],
+   "correct": 0,
+   "answer": "Vienna · Austria",
+   "fact": "Vienna is the capital of Austria.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-vn",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/vn.svg",
+   "fit": "contain",
+   "options": [
+    "Bandar Seri Begawan",
+    "Jakarta",
+    "Hanoi",
+    "Vientiane"
+   ],
+   "correct": 2,
+   "answer": "Hanoi · Vietnam",
+   "fact": "Hanoi is the capital of Vietnam.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-se",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/se.svg",
+   "fit": "contain",
+   "options": [
+    "Stockholm",
+    "London",
+    "Riga",
+    "Vilnius"
+   ],
+   "correct": 0,
+   "answer": "Stockholm · Sweden",
+   "fact": "Stockholm is the capital of Sweden.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-co",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/co.svg",
+   "fit": "contain",
+   "options": [
+    "Asunción",
+    "Bogotá",
+    "Quito",
+    "Montevideo"
+   ],
+   "correct": 1,
+   "answer": "Bogotá · Colombia",
+   "fact": "Bogotá is the capital of Colombia.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-id",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/id.svg",
+   "fit": "contain",
+   "options": [
+    "Hanoi",
+    "Vientiane",
+    "Naypyidaw",
+    "Jakarta"
+   ],
+   "correct": 3,
+   "answer": "Jakarta · Indonesia",
+   "fact": "Jakarta is the capital of Indonesia.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-az",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/az.svg",
+   "fit": "contain",
+   "options": [
+    "Baghdad",
+    "Baku",
+    "Abu Dhabi",
+    "Riyadh"
+   ],
+   "correct": 1,
+   "answer": "Baku · Azerbaijan",
+   "fact": "Baku is the capital of Azerbaijan.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-bg",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/bg.svg",
+   "fit": "contain",
+   "options": [
+    "Chișinău",
+    "Minsk",
+    "Budapest",
+    "Sofia"
+   ],
+   "correct": 3,
+   "answer": "Sofia · Bulgaria",
+   "fact": "Sofia is the capital of Bulgaria.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-by",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/by.svg",
+   "fit": "contain",
+   "options": [
+    "Minsk",
+    "Prague",
+    "Bratislava",
+    "Moscow"
+   ],
+   "correct": 0,
+   "answer": "Minsk · Belarus",
+   "fact": "Minsk is the capital of Belarus.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-pk",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/pk.svg",
+   "fit": "contain",
+   "options": [
+    "New Delhi",
+    "Islamabad",
+    "Tehran",
+    "Kabul"
+   ],
+   "correct": 1,
+   "answer": "Islamabad · Pakistan",
+   "fact": "Islamabad is the capital of Pakistan.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-hu",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/hu.svg",
+   "fit": "contain",
+   "options": [
+    "Bucharest",
+    "Kyiv",
+    "Budapest",
+    "Minsk"
+   ],
+   "correct": 2,
+   "answer": "Budapest · Hungary",
+   "fact": "Budapest is the capital of Hungary.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-hr",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/hr.svg",
+   "fit": "contain",
+   "options": [
+    "Zagreb",
+    "Ljubljana",
+    "Vatican City",
+    "Rome"
+   ],
+   "correct": 0,
+   "answer": "Zagreb · Croatia",
+   "fact": "Zagreb is the capital of Croatia.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-am",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/am.svg",
+   "fit": "contain",
+   "options": [
+    "Amman",
+    "Nicosia",
+    "Damascus",
+    "Yerevan"
+   ],
+   "correct": 3,
+   "answer": "Yerevan · Armenia",
+   "fact": "Yerevan is the capital of Armenia.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-th",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/th.svg",
+   "fit": "contain",
+   "options": [
+    "Jakarta",
+    "Bangkok",
+    "Naypyidaw",
+    "Kuala Lumpur"
+   ],
+   "correct": 1,
+   "answer": "Bangkok · Thailand",
+   "fact": "Bangkok is the capital of Thailand.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-kr",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/kr.svg",
+   "fit": "contain",
+   "options": [
+    "Ulaanbaatar",
+    "Taipei",
+    "Seoul",
+    "Beijing"
+   ],
+   "correct": 2,
+   "answer": "Seoul · South Korea",
+   "fact": "Seoul is the capital of South Korea.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-is",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/is.svg",
+   "fit": "contain",
+   "options": [
+    "Reykjavík",
+    "Vilnius",
+    "Dublin",
+    "London"
+   ],
+   "correct": 0,
+   "answer": "Reykjavík · Iceland",
+   "fact": "Reykjavík is the capital of Iceland.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  },
+  {
+   "id": "capital-nz",
+   "theme": "capitals",
+   "question": "Which capital city is marked on the map?",
+   "image": "/assets/capitals/nz.svg",
+   "fit": "contain",
+   "options": [
+    "Port Vila",
+    "Suva",
+    "Wellington",
+    "Honiara"
+   ],
+   "correct": 2,
+   "answer": "Wellington · New Zealand",
+   "fact": "Wellington is the capital of New Zealand.",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "qa": "approved"
+  }
+ ]
+}

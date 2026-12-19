@@ -1,0 +1,4946 @@
+{
+ "theme": "capitals",
+ "generated": "2026-12-19",
+ "items": [
+  {
+   "id": "capital-tr",
+   "theme": "capitals",
+   "answer": {
+    "en": "Ankara",
+    "es": "Ankara"
+   },
+   "country": "Turkey",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 434,
+   "image": "/assets/capitals/tr.svg",
+   "fit": "contain",
+   "caption": "Ankara · Turkey",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3640"
+   },
+   "fact": "Ankara is the capital of Turkey.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-fr",
+   "theme": "capitals",
+   "answer": {
+    "en": "Paris",
+    "es": "Paris"
+   },
+   "country": "France",
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 428,
+   "image": "/assets/capitals/fr.svg",
+   "fit": "contain",
+   "caption": "Paris · France",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q90"
+   },
+   "fact": "Paris is the capital of France.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-us",
+   "theme": "capitals",
+   "answer": {
+    "en": "Washington, D.C.",
+    "es": "Washington, D.C."
+   },
+   "country": "United States",
+   "group": "North America",
+   "region": "North America",
+   "popularity": 427,
+   "image": "/assets/capitals/us.svg",
+   "fit": "contain",
+   "caption": "Washington, D.C. · United States",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q61"
+   },
+   "fact": "Washington, D.C. is the capital of United States.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ru",
+   "theme": "capitals",
+   "answer": {
+    "en": "Moscow",
+    "es": "Moscow"
+   },
+   "country": "Russia",
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 421,
+   "image": "/assets/capitals/ru.svg",
+   "fit": "contain",
+   "caption": "Moscow · Russia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q649"
+   },
+   "fact": "Moscow is the capital of Russia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-jp",
+   "theme": "capitals",
+   "answer": {
+    "en": "Tokyo",
+    "es": "Tokyo"
+   },
+   "country": "Japan",
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 419,
+   "image": "/assets/capitals/jp.svg",
+   "fit": "contain",
+   "caption": "Tokyo · Japan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1490"
+   },
+   "fact": "Tokyo is the capital of Japan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-it",
+   "theme": "capitals",
+   "answer": {
+    "en": "Rome",
+    "es": "Rome"
+   },
+   "country": "Italy",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 408,
+   "image": "/assets/capitals/it.svg",
+   "fit": "contain",
+   "caption": "Rome · Italy",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q220"
+   },
+   "fact": "Rome is the capital of Italy.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-in",
+   "theme": "capitals",
+   "answer": {
+    "en": "New Delhi",
+    "es": "New Delhi"
+   },
+   "country": "India",
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 404,
+   "image": "/assets/capitals/in.svg",
+   "fit": "contain",
+   "caption": "New Delhi · India",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q987"
+   },
+   "fact": "New Delhi is the capital of India.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-de",
+   "theme": "capitals",
+   "answer": {
+    "en": "Berlin",
+    "es": "Berlin"
+   },
+   "country": "Germany",
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 404,
+   "image": "/assets/capitals/de.svg",
+   "fit": "contain",
+   "caption": "Berlin · Germany",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q64"
+   },
+   "fact": "Berlin is the capital of Germany.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-fi",
+   "theme": "capitals",
+   "answer": {
+    "en": "Helsinki",
+    "es": "Helsinki"
+   },
+   "country": "Finland",
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 402,
+   "image": "/assets/capitals/fi.svg",
+   "fit": "contain",
+   "caption": "Helsinki · Finland",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1757"
+   },
+   "fact": "Helsinki is the capital of Finland.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mx",
+   "theme": "capitals",
+   "answer": {
+    "en": "Mexico City",
+    "es": "Mexico City"
+   },
+   "country": "Mexico",
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 402,
+   "image": "/assets/capitals/mx.svg",
+   "fit": "contain",
+   "caption": "Mexico City · Mexico",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1489"
+   },
+   "fact": "Mexico City is the capital of Mexico.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cn",
+   "theme": "capitals",
+   "answer": {
+    "en": "Beijing",
+    "es": "Beijing"
+   },
+   "country": "China",
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 402,
+   "image": "/assets/capitals/cn.svg",
+   "fit": "contain",
+   "caption": "Beijing · China",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q956"
+   },
+   "fact": "Beijing is the capital of China.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-au",
+   "theme": "capitals",
+   "answer": {
+    "en": "Canberra",
+    "es": "Canberra"
+   },
+   "country": "Australia",
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 401,
+   "image": "/assets/capitals/au.svg",
+   "fit": "contain",
+   "caption": "Canberra · Australia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3114"
+   },
+   "fact": "Canberra is the capital of Australia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ca",
+   "theme": "capitals",
+   "answer": {
+    "en": "Ottawa",
+    "es": "Ottawa"
+   },
+   "country": "Canada",
+   "group": "North America",
+   "region": "North America",
+   "popularity": 398,
+   "image": "/assets/capitals/ca.svg",
+   "fit": "contain",
+   "caption": "Ottawa · Canada",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1930"
+   },
+   "fact": "Ottawa is the capital of Canada.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-gb",
+   "theme": "capitals",
+   "answer": {
+    "en": "London",
+    "es": "London"
+   },
+   "country": "United Kingdom",
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 397,
+   "image": "/assets/capitals/gb.svg",
+   "fit": "contain",
+   "caption": "London · United Kingdom",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q84"
+   },
+   "fact": "London is the capital of United Kingdom.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-es",
+   "theme": "capitals",
+   "answer": {
+    "en": "Madrid",
+    "es": "Madrid"
+   },
+   "country": "Spain",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 396,
+   "image": "/assets/capitals/es.svg",
+   "fit": "contain",
+   "caption": "Madrid · Spain",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2807"
+   },
+   "fact": "Madrid is the capital of Spain.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-no",
+   "theme": "capitals",
+   "answer": {
+    "en": "Oslo",
+    "es": "Oslo"
+   },
+   "country": "Norway",
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 394,
+   "image": "/assets/capitals/no.svg",
+   "fit": "contain",
+   "caption": "Oslo · Norway",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q585"
+   },
+   "fact": "Oslo is the capital of Norway.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-eg",
+   "theme": "capitals",
+   "answer": {
+    "en": "Cairo",
+    "es": "Cairo"
+   },
+   "country": "Egypt",
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 393,
+   "image": "/assets/capitals/eg.svg",
+   "fit": "contain",
+   "caption": "Cairo · Egypt",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q85"
+   },
+   "fact": "Cairo is the capital of Egypt.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-pl",
+   "theme": "capitals",
+   "answer": {
+    "en": "Warsaw",
+    "es": "Warsaw"
+   },
+   "country": "Poland",
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 391,
+   "image": "/assets/capitals/pl.svg",
+   "fit": "contain",
+   "caption": "Warsaw · Poland",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q270"
+   },
+   "fact": "Warsaw is the capital of Poland.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ua",
+   "theme": "capitals",
+   "answer": {
+    "en": "Kyiv",
+    "es": "Kyiv"
+   },
+   "country": "Ukraine",
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 389,
+   "image": "/assets/capitals/ua.svg",
+   "fit": "contain",
+   "caption": "Kyiv · Ukraine",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1899"
+   },
+   "fact": "Kyiv is the capital of Ukraine.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-al",
+   "theme": "capitals",
+   "answer": {
+    "en": "Tirana",
+    "es": "Tirana"
+   },
+   "country": "Albania",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 388,
+   "image": "/assets/capitals/al.svg",
+   "fit": "contain",
+   "caption": "Tirana · Albania",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q19689"
+   },
+   "fact": "Tirana is the capital of Albania.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-br",
+   "theme": "capitals",
+   "answer": {
+    "en": "Brasília",
+    "es": "Brasília"
+   },
+   "country": "Brazil",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 387,
+   "image": "/assets/capitals/br.svg",
+   "fit": "contain",
+   "caption": "Brasília · Brazil",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2844"
+   },
+   "fact": "Brasília is the capital of Brazil.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ch",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bern",
+    "es": "Bern"
+   },
+   "country": "Switzerland",
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 386,
+   "image": "/assets/capitals/ch.svg",
+   "fit": "contain",
+   "caption": "Bern · Switzerland",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q70"
+   },
+   "fact": "Bern is the capital of Switzerland.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-be",
+   "theme": "capitals",
+   "answer": {
+    "en": "Brussels",
+    "es": "Brussels"
+   },
+   "country": "Belgium",
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 385,
+   "image": "/assets/capitals/be.svg",
+   "fit": "contain",
+   "caption": "Brussels · Belgium",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q239"
+   },
+   "fact": "Brussels is the capital of Belgium.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cl",
+   "theme": "capitals",
+   "answer": {
+    "en": "Santiago",
+    "es": "Santiago"
+   },
+   "country": "Chile",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 384,
+   "image": "/assets/capitals/cl.svg",
+   "fit": "contain",
+   "caption": "Santiago · Chile",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2887"
+   },
+   "fact": "Santiago is the capital of Chile.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-il",
+   "theme": "capitals",
+   "answer": {
+    "en": "Jerusalem",
+    "es": "Jerusalem"
+   },
+   "country": "Israel",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 380,
+   "image": "/assets/capitals/il.svg",
+   "fit": "contain",
+   "caption": "Jerusalem · Israel",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1218"
+   },
+   "fact": "Jerusalem is the capital of Israel.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ir",
+   "theme": "capitals",
+   "answer": {
+    "en": "Tehran",
+    "es": "Tehran"
+   },
+   "country": "Iran",
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 378,
+   "image": "/assets/capitals/ir.svg",
+   "fit": "contain",
+   "caption": "Tehran · Iran",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3616"
+   },
+   "fact": "Tehran is the capital of Iran.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-gr",
+   "theme": "capitals",
+   "answer": {
+    "en": "Athens",
+    "es": "Athens"
+   },
+   "country": "Greece",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 377,
+   "image": "/assets/capitals/gr.svg",
+   "fit": "contain",
+   "caption": "Athens · Greece",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1524"
+   },
+   "fact": "Athens is the capital of Greece.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-dz",
+   "theme": "capitals",
+   "answer": {
+    "en": "Algiers",
+    "es": "Algiers"
+   },
+   "country": "Algeria",
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 374,
+   "image": "/assets/capitals/dz.svg",
+   "fit": "contain",
+   "caption": "Algiers · Algeria",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3561"
+   },
+   "fact": "Algiers is the capital of Algeria.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ar",
+   "theme": "capitals",
+   "answer": {
+    "en": "Buenos Aires",
+    "es": "Buenos Aires"
+   },
+   "country": "Argentina",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 372,
+   "image": "/assets/capitals/ar.svg",
+   "fit": "contain",
+   "caption": "Buenos Aires · Argentina",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1486"
+   },
+   "fact": "Buenos Aires is the capital of Argentina.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-pt",
+   "theme": "capitals",
+   "answer": {
+    "en": "Lisbon",
+    "es": "Lisbon"
+   },
+   "country": "Portugal",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 372,
+   "image": "/assets/capitals/pt.svg",
+   "fit": "contain",
+   "caption": "Lisbon · Portugal",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q597"
+   },
+   "fact": "Lisbon is the capital of Portugal.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-at",
+   "theme": "capitals",
+   "answer": {
+    "en": "Vienna",
+    "es": "Vienna"
+   },
+   "country": "Austria",
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 372,
+   "image": "/assets/capitals/at.svg",
+   "fit": "contain",
+   "caption": "Vienna · Austria",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1741"
+   },
+   "fact": "Vienna is the capital of Austria.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-vn",
+   "theme": "capitals",
+   "answer": {
+    "en": "Hanoi",
+    "es": "Hanoi"
+   },
+   "country": "Vietnam",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 371,
+   "image": "/assets/capitals/vn.svg",
+   "fit": "contain",
+   "caption": "Hanoi · Vietnam",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1858"
+   },
+   "fact": "Hanoi is the capital of Vietnam.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-se",
+   "theme": "capitals",
+   "answer": {
+    "en": "Stockholm",
+    "es": "Stockholm"
+   },
+   "country": "Sweden",
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 369,
+   "image": "/assets/capitals/se.svg",
+   "fit": "contain",
+   "caption": "Stockholm · Sweden",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1754"
+   },
+   "fact": "Stockholm is the capital of Sweden.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-co",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bogotá",
+    "es": "Bogotá"
+   },
+   "country": "Colombia",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 367,
+   "image": "/assets/capitals/co.svg",
+   "fit": "contain",
+   "caption": "Bogotá · Colombia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2841"
+   },
+   "fact": "Bogotá is the capital of Colombia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-id",
+   "theme": "capitals",
+   "answer": {
+    "en": "Jakarta",
+    "es": "Jakarta"
+   },
+   "country": "Indonesia",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 366,
+   "image": "/assets/capitals/id.svg",
+   "fit": "contain",
+   "caption": "Jakarta · Indonesia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3630"
+   },
+   "fact": "Jakarta is the capital of Indonesia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-az",
+   "theme": "capitals",
+   "answer": {
+    "en": "Baku",
+    "es": "Baku"
+   },
+   "country": "Azerbaijan",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 364,
+   "image": "/assets/capitals/az.svg",
+   "fit": "contain",
+   "caption": "Baku · Azerbaijan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q9248"
+   },
+   "fact": "Baku is the capital of Azerbaijan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-af",
+   "theme": "capitals",
+   "answer": {
+    "en": "Kabul",
+    "es": "Kabul"
+   },
+   "country": "Afghanistan",
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 364,
+   "image": "/assets/capitals/af.svg",
+   "fit": "contain",
+   "caption": "Kabul · Afghanistan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q5838"
+   },
+   "fact": "Kabul is the capital of Afghanistan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bg",
+   "theme": "capitals",
+   "answer": {
+    "en": "Sofia",
+    "es": "Sofia"
+   },
+   "country": "Bulgaria",
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 361,
+   "image": "/assets/capitals/bg.svg",
+   "fit": "contain",
+   "caption": "Sofia · Bulgaria",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q472"
+   },
+   "fact": "Sofia is the capital of Bulgaria.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-by",
+   "theme": "capitals",
+   "answer": {
+    "en": "Minsk",
+    "es": "Minsk"
+   },
+   "country": "Belarus",
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 360,
+   "image": "/assets/capitals/by.svg",
+   "fit": "contain",
+   "caption": "Minsk · Belarus",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2280"
+   },
+   "fact": "Minsk is the capital of Belarus.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-hu",
+   "theme": "capitals",
+   "answer": {
+    "en": "Budapest",
+    "es": "Budapest"
+   },
+   "country": "Hungary",
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 358,
+   "image": "/assets/capitals/hu.svg",
+   "fit": "contain",
+   "caption": "Budapest · Hungary",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1781"
+   },
+   "fact": "Budapest is the capital of Hungary.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-hr",
+   "theme": "capitals",
+   "answer": {
+    "en": "Zagreb",
+    "es": "Zagreb"
+   },
+   "country": "Croatia",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 358,
+   "image": "/assets/capitals/hr.svg",
+   "fit": "contain",
+   "caption": "Zagreb · Croatia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1435"
+   },
+   "fact": "Zagreb is the capital of Croatia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-pk",
+   "theme": "capitals",
+   "answer": {
+    "en": "Islamabad",
+    "es": "Islamabad"
+   },
+   "country": "Pakistan",
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 358,
+   "image": "/assets/capitals/pk.svg",
+   "fit": "contain",
+   "caption": "Islamabad · Pakistan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1362"
+   },
+   "fact": "Islamabad is the capital of Pakistan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-am",
+   "theme": "capitals",
+   "answer": {
+    "en": "Yerevan",
+    "es": "Yerevan"
+   },
+   "country": "Armenia",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 357,
+   "image": "/assets/capitals/am.svg",
+   "fit": "contain",
+   "caption": "Yerevan · Armenia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1953"
+   },
+   "fact": "Yerevan is the capital of Armenia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-is",
+   "theme": "capitals",
+   "answer": {
+    "en": "Reykjavík",
+    "es": "Reykjavík"
+   },
+   "country": "Iceland",
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 356,
+   "image": "/assets/capitals/is.svg",
+   "fit": "contain",
+   "caption": "Reykjavík · Iceland",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1764"
+   },
+   "fact": "Reykjavík is the capital of Iceland.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-th",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bangkok",
+    "es": "Bangkok"
+   },
+   "country": "Thailand",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 356,
+   "image": "/assets/capitals/th.svg",
+   "fit": "contain",
+   "caption": "Bangkok · Thailand",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1861"
+   },
+   "fact": "Bangkok is the capital of Thailand.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-kr",
+   "theme": "capitals",
+   "answer": {
+    "en": "Seoul",
+    "es": "Seoul"
+   },
+   "country": "South Korea",
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 356,
+   "image": "/assets/capitals/kr.svg",
+   "fit": "contain",
+   "caption": "Seoul · South Korea",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q8684"
+   },
+   "fact": "Seoul is the capital of South Korea.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cz",
+   "theme": "capitals",
+   "answer": {
+    "en": "Prague",
+    "es": "Prague"
+   },
+   "country": "Czech Republic",
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 355,
+   "image": "/assets/capitals/cz.svg",
+   "fit": "contain",
+   "caption": "Prague · Czech Republic",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1085"
+   },
+   "fact": "Prague is the capital of Czech Republic.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-nz",
+   "theme": "capitals",
+   "answer": {
+    "en": "Wellington",
+    "es": "Wellington"
+   },
+   "country": "New Zealand",
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 354,
+   "image": "/assets/capitals/nz.svg",
+   "fit": "contain",
+   "caption": "Wellington · New Zealand",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q23661"
+   },
+   "fact": "Wellington is the capital of New Zealand.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ee",
+   "theme": "capitals",
+   "answer": {
+    "en": "Tallinn",
+    "es": "Tallinn"
+   },
+   "country": "Estonia",
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 353,
+   "image": "/assets/capitals/ee.svg",
+   "fit": "contain",
+   "caption": "Tallinn · Estonia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1770"
+   },
+   "fact": "Tallinn is the capital of Estonia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-lt",
+   "theme": "capitals",
+   "answer": {
+    "en": "Vilnius",
+    "es": "Vilnius"
+   },
+   "country": "Lithuania",
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 352,
+   "image": "/assets/capitals/lt.svg",
+   "fit": "contain",
+   "caption": "Vilnius · Lithuania",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q216"
+   },
+   "fact": "Vilnius is the capital of Lithuania.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-rs",
+   "theme": "capitals",
+   "answer": {
+    "en": "Belgrade",
+    "es": "Belgrade"
+   },
+   "country": "Serbia",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 351,
+   "image": "/assets/capitals/rs.svg",
+   "fit": "contain",
+   "caption": "Belgrade · Serbia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3711"
+   },
+   "fact": "Belgrade is the capital of Serbia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sa",
+   "theme": "capitals",
+   "answer": {
+    "en": "Riyadh",
+    "es": "Riyadh"
+   },
+   "country": "Saudi Arabia",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 351,
+   "image": "/assets/capitals/sa.svg",
+   "fit": "contain",
+   "caption": "Riyadh · Saudi Arabia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3692"
+   },
+   "fact": "Riyadh is the capital of Saudi Arabia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-kz",
+   "theme": "capitals",
+   "answer": {
+    "en": "Astana",
+    "es": "Astana"
+   },
+   "country": "Kazakhstan",
+   "group": "Central Asia",
+   "region": "Asia",
+   "popularity": 350,
+   "image": "/assets/capitals/kz.svg",
+   "fit": "contain",
+   "caption": "Astana · Kazakhstan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1520"
+   },
+   "fact": "Astana is the capital of Kazakhstan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-iq",
+   "theme": "capitals",
+   "answer": {
+    "en": "Baghdad",
+    "es": "Baghdad"
+   },
+   "country": "Iraq",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 350,
+   "image": "/assets/capitals/iq.svg",
+   "fit": "contain",
+   "caption": "Baghdad · Iraq",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1530"
+   },
+   "fact": "Baghdad is the capital of Iraq.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ge",
+   "theme": "capitals",
+   "answer": {
+    "en": "Tbilisi",
+    "es": "Tbilisi"
+   },
+   "country": "Georgia",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 350,
+   "image": "/assets/capitals/ge.svg",
+   "fit": "contain",
+   "caption": "Tbilisi · Georgia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q994"
+   },
+   "fact": "Tbilisi is the capital of Georgia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ng",
+   "theme": "capitals",
+   "answer": {
+    "en": "Abuja",
+    "es": "Abuja"
+   },
+   "country": "Nigeria",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 350,
+   "image": "/assets/capitals/ng.svg",
+   "fit": "contain",
+   "caption": "Abuja · Nigeria",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3787"
+   },
+   "fact": "Abuja is the capital of Nigeria.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-et",
+   "theme": "capitals",
+   "answer": {
+    "en": "Addis Ababa",
+    "es": "Addis Ababa"
+   },
+   "country": "Ethiopia",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 349,
+   "image": "/assets/capitals/et.svg",
+   "fit": "contain",
+   "caption": "Addis Ababa · Ethiopia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3624"
+   },
+   "fact": "Addis Ababa is the capital of Ethiopia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bd",
+   "theme": "capitals",
+   "answer": {
+    "en": "Dhaka",
+    "es": "Dhaka"
+   },
+   "country": "Bangladesh",
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 349,
+   "image": "/assets/capitals/bd.svg",
+   "fit": "contain",
+   "caption": "Dhaka · Bangladesh",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1354"
+   },
+   "fact": "Dhaka is the capital of Bangladesh.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ro",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bucharest",
+    "es": "Bucharest"
+   },
+   "country": "Romania",
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 348,
+   "image": "/assets/capitals/ro.svg",
+   "fit": "contain",
+   "caption": "Bucharest · Romania",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q19660"
+   },
+   "fact": "Bucharest is the capital of Romania.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ve",
+   "theme": "capitals",
+   "answer": {
+    "en": "Caracas",
+    "es": "Caracas"
+   },
+   "country": "Venezuela",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 347,
+   "image": "/assets/capitals/ve.svg",
+   "fit": "contain",
+   "caption": "Caracas · Venezuela",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1533"
+   },
+   "fact": "Caracas is the capital of Venezuela.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-va",
+   "theme": "capitals",
+   "answer": {
+    "en": "Vatican City",
+    "es": "Vatican City"
+   },
+   "country": "Vatican City",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 345,
+   "image": "/assets/capitals/va.svg",
+   "fit": "contain",
+   "caption": "Vatican City · Vatican City",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q237"
+   },
+   "fact": "Vatican City is the capital of Vatican City.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ie",
+   "theme": "capitals",
+   "answer": {
+    "en": "Dublin",
+    "es": "Dublin"
+   },
+   "country": "Ireland",
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 344,
+   "image": "/assets/capitals/ie.svg",
+   "fit": "contain",
+   "caption": "Dublin · Ireland",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1761"
+   },
+   "fact": "Dublin is the capital of Ireland.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-my",
+   "theme": "capitals",
+   "answer": {
+    "en": "Kuala Lumpur",
+    "es": "Kuala Lumpur"
+   },
+   "country": "Malaysia",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 343,
+   "image": "/assets/capitals/my.svg",
+   "fit": "contain",
+   "caption": "Kuala Lumpur · Malaysia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1865"
+   },
+   "fact": "Kuala Lumpur is the capital of Malaysia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ba",
+   "theme": "capitals",
+   "answer": {
+    "en": "Sarajevo",
+    "es": "Sarajevo"
+   },
+   "country": "Bosnia and Herzegovina",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 342,
+   "image": "/assets/capitals/ba.svg",
+   "fit": "contain",
+   "caption": "Sarajevo · Bosnia and Herzegovina",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q11194"
+   },
+   "fact": "Sarajevo is the capital of Bosnia and Herzegovina.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sk",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bratislava",
+    "es": "Bratislava"
+   },
+   "country": "Slovakia",
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 340,
+   "image": "/assets/capitals/sk.svg",
+   "fit": "contain",
+   "caption": "Bratislava · Slovakia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1780"
+   },
+   "fact": "Bratislava is the capital of Slovakia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ke",
+   "theme": "capitals",
+   "answer": {
+    "en": "Nairobi",
+    "es": "Nairobi"
+   },
+   "country": "Kenya",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 338,
+   "image": "/assets/capitals/ke.svg",
+   "fit": "contain",
+   "caption": "Nairobi · Kenya",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3870"
+   },
+   "fact": "Nairobi is the capital of Kenya.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sy",
+   "theme": "capitals",
+   "answer": {
+    "en": "Damascus",
+    "es": "Damascus"
+   },
+   "country": "Syria",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 338,
+   "image": "/assets/capitals/sy.svg",
+   "fit": "contain",
+   "caption": "Damascus · Syria",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3766"
+   },
+   "fact": "Damascus is the capital of Syria.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-lv",
+   "theme": "capitals",
+   "answer": {
+    "en": "Riga",
+    "es": "Riga"
+   },
+   "country": "Latvia",
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 335,
+   "image": "/assets/capitals/lv.svg",
+   "fit": "contain",
+   "caption": "Riga · Latvia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1773"
+   },
+   "fact": "Riga is the capital of Latvia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cd",
+   "theme": "capitals",
+   "answer": {
+    "en": "Kinshasa",
+    "es": "Kinshasa"
+   },
+   "country": "DR Congo",
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 335,
+   "image": "/assets/capitals/cd.svg",
+   "fit": "contain",
+   "caption": "Kinshasa · DR Congo",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3838"
+   },
+   "fact": "Kinshasa is the capital of DR Congo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ma",
+   "theme": "capitals",
+   "answer": {
+    "en": "Rabat",
+    "es": "Rabat"
+   },
+   "country": "Morocco",
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 335,
+   "image": "/assets/capitals/ma.svg",
+   "fit": "contain",
+   "caption": "Rabat · Morocco",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3551"
+   },
+   "fact": "Rabat is the capital of Morocco.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sd",
+   "theme": "capitals",
+   "answer": {
+    "en": "Khartoum",
+    "es": "Khartoum"
+   },
+   "country": "Sudan",
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 335,
+   "image": "/assets/capitals/sd.svg",
+   "fit": "contain",
+   "caption": "Khartoum · Sudan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1963"
+   },
+   "fact": "Khartoum is the capital of Sudan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ph",
+   "theme": "capitals",
+   "answer": {
+    "en": "Manila",
+    "es": "Manila"
+   },
+   "country": "Philippines",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 335,
+   "image": "/assets/capitals/ph.svg",
+   "fit": "contain",
+   "caption": "Manila · Philippines",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1461"
+   },
+   "fact": "Manila is the capital of Philippines.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-lu",
+   "theme": "capitals",
+   "answer": {
+    "en": "Luxembourg",
+    "es": "Luxembourg"
+   },
+   "country": "Luxembourg",
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 334,
+   "image": "/assets/capitals/lu.svg",
+   "fit": "contain",
+   "caption": "Luxembourg · Luxembourg",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1842"
+   },
+   "fact": "Luxembourg is the capital of Luxembourg.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ly",
+   "theme": "capitals",
+   "answer": {
+    "en": "Tripoli",
+    "es": "Tripoli"
+   },
+   "country": "Libya",
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 334,
+   "image": "/assets/capitals/ly.svg",
+   "fit": "contain",
+   "caption": "Tripoli · Libya",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3579"
+   },
+   "fact": "Tripoli is the capital of Libya.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sg",
+   "theme": "capitals",
+   "answer": {
+    "en": "Singapore",
+    "es": "Singapore"
+   },
+   "country": "Singapore",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 333,
+   "image": "/assets/capitals/sg.svg",
+   "fit": "contain",
+   "caption": "Singapore · Singapore",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q334"
+   },
+   "fact": "Singapore is the capital of Singapore.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-pe",
+   "theme": "capitals",
+   "answer": {
+    "en": "Lima",
+    "es": "Lima"
+   },
+   "country": "Peru",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 333,
+   "image": "/assets/capitals/pe.svg",
+   "fit": "contain",
+   "caption": "Lima · Peru",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2868"
+   },
+   "fact": "Lima is the capital of Peru.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-kh",
+   "theme": "capitals",
+   "answer": {
+    "en": "Phnom Penh",
+    "es": "Phnom Penh"
+   },
+   "country": "Cambodia",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 333,
+   "image": "/assets/capitals/kh.svg",
+   "fit": "contain",
+   "caption": "Phnom Penh · Cambodia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1850"
+   },
+   "fact": "Phnom Penh is the capital of Cambodia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ad",
+   "theme": "capitals",
+   "answer": {
+    "en": "Andorra la Vella",
+    "es": "Andorra la Vella"
+   },
+   "country": "Andorra",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 333,
+   "image": "/assets/capitals/ad.svg",
+   "fit": "contain",
+   "caption": "Andorra la Vella · Andorra",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1863"
+   },
+   "fact": "Andorra la Vella is the capital of Andorra.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-si",
+   "theme": "capitals",
+   "answer": {
+    "en": "Ljubljana",
+    "es": "Ljubljana"
+   },
+   "country": "Slovenia",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 331,
+   "image": "/assets/capitals/si.svg",
+   "fit": "contain",
+   "caption": "Ljubljana · Slovenia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q437"
+   },
+   "fact": "Ljubljana is the capital of Slovenia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-md",
+   "theme": "capitals",
+   "answer": {
+    "en": "Chișinău",
+    "es": "Chișinău"
+   },
+   "country": "Moldova",
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 330,
+   "image": "/assets/capitals/md.svg",
+   "fit": "contain",
+   "caption": "Chișinău · Moldova",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q21197"
+   },
+   "fact": "Chișinău is the capital of Moldova.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-lb",
+   "theme": "capitals",
+   "answer": {
+    "en": "Beirut",
+    "es": "Beirut"
+   },
+   "country": "Lebanon",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 330,
+   "image": "/assets/capitals/lb.svg",
+   "fit": "contain",
+   "caption": "Beirut · Lebanon",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3820"
+   },
+   "fact": "Beirut is the capital of Lebanon.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-tn",
+   "theme": "capitals",
+   "answer": {
+    "en": "Tunis",
+    "es": "Tunis"
+   },
+   "country": "Tunisia",
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 329,
+   "image": "/assets/capitals/tn.svg",
+   "fit": "contain",
+   "caption": "Tunis · Tunisia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3572"
+   },
+   "fact": "Tunis is the capital of Tunisia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mk",
+   "theme": "capitals",
+   "answer": {
+    "en": "Skopje",
+    "es": "Skopje"
+   },
+   "country": "North Macedonia",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 327,
+   "image": "/assets/capitals/mk.svg",
+   "fit": "contain",
+   "caption": "Skopje · North Macedonia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q384"
+   },
+   "fact": "Skopje is the capital of North Macedonia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cy",
+   "theme": "capitals",
+   "answer": {
+    "en": "Nicosia",
+    "es": "Nicosia"
+   },
+   "country": "Cyprus",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 327,
+   "image": "/assets/capitals/cy.svg",
+   "fit": "contain",
+   "caption": "Nicosia · Cyprus",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3856"
+   },
+   "fact": "Nicosia is the capital of Cyprus.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-gh",
+   "theme": "capitals",
+   "answer": {
+    "en": "Accra",
+    "es": "Accra"
+   },
+   "country": "Ghana",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 326,
+   "image": "/assets/capitals/gh.svg",
+   "fit": "contain",
+   "caption": "Accra · Ghana",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3761"
+   },
+   "fact": "Accra is the capital of Ghana.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mt",
+   "theme": "capitals",
+   "answer": {
+    "en": "Valletta",
+    "es": "Valletta"
+   },
+   "country": "Malta",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 326,
+   "image": "/assets/capitals/mt.svg",
+   "fit": "contain",
+   "caption": "Valletta · Malta",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q23800"
+   },
+   "fact": "Valletta is the capital of Malta.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ao",
+   "theme": "capitals",
+   "answer": {
+    "en": "Luanda",
+    "es": "Luanda"
+   },
+   "country": "Angola",
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 326,
+   "image": "/assets/capitals/ao.svg",
+   "fit": "contain",
+   "caption": "Luanda · Angola",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3897"
+   },
+   "fact": "Luanda is the capital of Angola.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-so",
+   "theme": "capitals",
+   "answer": {
+    "en": "Mogadishu",
+    "es": "Mogadishu"
+   },
+   "country": "Somalia",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 326,
+   "image": "/assets/capitals/so.svg",
+   "fit": "contain",
+   "caption": "Mogadishu · Somalia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2449"
+   },
+   "fact": "Mogadishu is the capital of Somalia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-uy",
+   "theme": "capitals",
+   "answer": {
+    "en": "Montevideo",
+    "es": "Montevideo"
+   },
+   "country": "Uruguay",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 325,
+   "image": "/assets/capitals/uy.svg",
+   "fit": "contain",
+   "caption": "Montevideo · Uruguay",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1335"
+   },
+   "fact": "Montevideo is the capital of Uruguay.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-np",
+   "theme": "capitals",
+   "answer": {
+    "en": "Kathmandu",
+    "es": "Kathmandu"
+   },
+   "country": "Nepal",
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 325,
+   "image": "/assets/capitals/np.svg",
+   "fit": "contain",
+   "caption": "Kathmandu · Nepal",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3037"
+   },
+   "fact": "Kathmandu is the capital of Nepal.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mn",
+   "theme": "capitals",
+   "answer": {
+    "en": "Ulaanbaatar",
+    "es": "Ulaanbaatar"
+   },
+   "country": "Mongolia",
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 323,
+   "image": "/assets/capitals/mn.svg",
+   "fit": "contain",
+   "caption": "Ulaanbaatar · Mongolia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q23430"
+   },
+   "fact": "Ulaanbaatar is the capital of Mongolia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-me",
+   "theme": "capitals",
+   "answer": {
+    "en": "Podgorica",
+    "es": "Podgorica"
+   },
+   "country": "Montenegro",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 322,
+   "image": "/assets/capitals/me.svg",
+   "fit": "contain",
+   "caption": "Podgorica · Montenegro",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q23564"
+   },
+   "fact": "Podgorica is the capital of Montenegro.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-kg",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bishkek",
+    "es": "Bishkek"
+   },
+   "country": "Kyrgyzstan",
+   "group": "Central Asia",
+   "region": "Asia",
+   "popularity": 322,
+   "image": "/assets/capitals/kg.svg",
+   "fit": "contain",
+   "caption": "Bishkek · Kyrgyzstan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q9361"
+   },
+   "fact": "Bishkek is the capital of Kyrgyzstan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mc",
+   "theme": "capitals",
+   "answer": {
+    "en": "Monaco",
+    "es": "Monaco"
+   },
+   "country": "Monaco",
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 321,
+   "image": "/assets/capitals/mc.svg",
+   "fit": "contain",
+   "caption": "Monaco · Monaco",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q235"
+   },
+   "fact": "Monaco is the capital of Monaco.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mg",
+   "theme": "capitals",
+   "answer": {
+    "en": "Antananarivo",
+    "es": "Antananarivo"
+   },
+   "country": "Madagascar",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 321,
+   "image": "/assets/capitals/mg.svg",
+   "fit": "contain",
+   "caption": "Antananarivo · Madagascar",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3915"
+   },
+   "fact": "Antananarivo is the capital of Madagascar.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-tz",
+   "theme": "capitals",
+   "answer": {
+    "en": "Dodoma",
+    "es": "Dodoma"
+   },
+   "country": "Tanzania",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 321,
+   "image": "/assets/capitals/tz.svg",
+   "fit": "contain",
+   "caption": "Dodoma · Tanzania",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3866"
+   },
+   "fact": "Dodoma is the capital of Tanzania.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-zw",
+   "theme": "capitals",
+   "answer": {
+    "en": "Harare",
+    "es": "Harare"
+   },
+   "country": "Zimbabwe",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 320,
+   "image": "/assets/capitals/zw.svg",
+   "fit": "contain",
+   "caption": "Harare · Zimbabwe",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3921"
+   },
+   "fact": "Harare is the capital of Zimbabwe.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-td",
+   "theme": "capitals",
+   "answer": {
+    "en": "N'Djamena",
+    "es": "N'Djamena"
+   },
+   "country": "Chad",
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 319,
+   "image": "/assets/capitals/td.svg",
+   "fit": "contain",
+   "caption": "N'Djamena · Chad",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3659"
+   },
+   "fact": "N'Djamena is the capital of Chad.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ae",
+   "theme": "capitals",
+   "answer": {
+    "en": "Abu Dhabi",
+    "es": "Abu Dhabi"
+   },
+   "country": "United Arab Emirates",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 319,
+   "image": "/assets/capitals/ae.svg",
+   "fit": "contain",
+   "caption": "Abu Dhabi · United Arab Emirates",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1519"
+   },
+   "fact": "Abu Dhabi is the capital of United Arab Emirates.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-la",
+   "theme": "capitals",
+   "answer": {
+    "en": "Vientiane",
+    "es": "Vientiane"
+   },
+   "country": "Laos",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 318,
+   "image": "/assets/capitals/la.svg",
+   "fit": "contain",
+   "caption": "Vientiane · Laos",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q9326"
+   },
+   "fact": "Vientiane is the capital of Laos.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mm",
+   "theme": "capitals",
+   "answer": {
+    "en": "Naypyidaw",
+    "es": "Naypyidaw"
+   },
+   "country": "Myanmar",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 318,
+   "image": "/assets/capitals/mm.svg",
+   "fit": "contain",
+   "caption": "Naypyidaw · Myanmar",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q37400"
+   },
+   "fact": "Naypyidaw is the capital of Myanmar.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-na",
+   "theme": "capitals",
+   "answer": {
+    "en": "Windhoek",
+    "es": "Windhoek"
+   },
+   "country": "Namibia",
+   "group": "Southern Africa",
+   "region": "Africa",
+   "popularity": 318,
+   "image": "/assets/capitals/na.svg",
+   "fit": "contain",
+   "caption": "Windhoek · Namibia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3935"
+   },
+   "fact": "Windhoek is the capital of Namibia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ec",
+   "theme": "capitals",
+   "answer": {
+    "en": "Quito",
+    "es": "Quito"
+   },
+   "country": "Ecuador",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 317,
+   "image": "/assets/capitals/ec.svg",
+   "fit": "contain",
+   "caption": "Quito · Ecuador",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2900"
+   },
+   "fact": "Quito is the capital of Ecuador.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-tw",
+   "theme": "capitals",
+   "answer": {
+    "en": "Taipei",
+    "es": "Taipei"
+   },
+   "country": "Taiwan",
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 317,
+   "image": "/assets/capitals/tw.svg",
+   "fit": "contain",
+   "caption": "Taipei · Taiwan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1867"
+   },
+   "fact": "Taipei is the capital of Taiwan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-jo",
+   "theme": "capitals",
+   "answer": {
+    "en": "Amman",
+    "es": "Amman"
+   },
+   "country": "Jordan",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 316,
+   "image": "/assets/capitals/jo.svg",
+   "fit": "contain",
+   "caption": "Amman · Jordan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3805"
+   },
+   "fact": "Amman is the capital of Jordan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-li",
+   "theme": "capitals",
+   "answer": {
+    "en": "Vaduz",
+    "es": "Vaduz"
+   },
+   "country": "Liechtenstein",
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 315,
+   "image": "/assets/capitals/li.svg",
+   "fit": "contain",
+   "caption": "Vaduz · Liechtenstein",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1844"
+   },
+   "fact": "Vaduz is the capital of Liechtenstein.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bw",
+   "theme": "capitals",
+   "answer": {
+    "en": "Gaborone",
+    "es": "Gaborone"
+   },
+   "country": "Botswana",
+   "group": "Southern Africa",
+   "region": "Africa",
+   "popularity": 315,
+   "image": "/assets/capitals/bw.svg",
+   "fit": "contain",
+   "caption": "Gaborone · Botswana",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3919"
+   },
+   "fact": "Gaborone is the capital of Botswana.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-kp",
+   "theme": "capitals",
+   "answer": {
+    "en": "Pyongyang",
+    "es": "Pyongyang"
+   },
+   "country": "North Korea",
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 314,
+   "image": "/assets/capitals/kp.svg",
+   "fit": "contain",
+   "caption": "Pyongyang · North Korea",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q18808"
+   },
+   "fact": "Pyongyang is the capital of North Korea.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cm",
+   "theme": "capitals",
+   "answer": {
+    "en": "Yaoundé",
+    "es": "Yaoundé"
+   },
+   "country": "Cameroon",
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 314,
+   "image": "/assets/capitals/cm.svg",
+   "fit": "contain",
+   "caption": "Yaoundé · Cameroon",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3808"
+   },
+   "fact": "Yaoundé is the capital of Cameroon.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ci",
+   "theme": "capitals",
+   "answer": {
+    "en": "Yamoussoukro",
+    "es": "Yamoussoukro"
+   },
+   "country": "Ivory Coast",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 314,
+   "image": "/assets/capitals/ci.svg",
+   "fit": "contain",
+   "caption": "Yamoussoukro · Ivory Coast",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3768"
+   },
+   "fact": "Yamoussoukro is the capital of Ivory Coast.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sm",
+   "theme": "capitals",
+   "answer": {
+    "en": "San Marino",
+    "es": "San Marino"
+   },
+   "country": "San Marino",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 313,
+   "image": "/assets/capitals/sm.svg",
+   "fit": "contain",
+   "caption": "San Marino · San Marino",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1848"
+   },
+   "fact": "San Marino is the capital of San Marino.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-py",
+   "theme": "capitals",
+   "answer": {
+    "en": "Asunción",
+    "es": "Asunción"
+   },
+   "country": "Paraguay",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 312,
+   "image": "/assets/capitals/py.svg",
+   "fit": "contain",
+   "caption": "Asunción · Paraguay",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2933"
+   },
+   "fact": "Asunción is the capital of Paraguay.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cu",
+   "theme": "capitals",
+   "answer": {
+    "en": "Havana",
+    "es": "Havana"
+   },
+   "country": "Cuba",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 312,
+   "image": "/assets/capitals/cu.svg",
+   "fit": "contain",
+   "caption": "Havana · Cuba",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1563"
+   },
+   "fact": "Havana is the capital of Cuba.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ml",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bamako",
+    "es": "Bamako"
+   },
+   "country": "Mali",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 312,
+   "image": "/assets/capitals/ml.svg",
+   "fit": "contain",
+   "caption": "Bamako · Mali",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3703"
+   },
+   "fact": "Bamako is the capital of Mali.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ug",
+   "theme": "capitals",
+   "answer": {
+    "en": "Kampala",
+    "es": "Kampala"
+   },
+   "country": "Uganda",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 312,
+   "image": "/assets/capitals/ug.svg",
+   "fit": "contain",
+   "caption": "Kampala · Uganda",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3894"
+   },
+   "fact": "Kampala is the capital of Uganda.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-uz",
+   "theme": "capitals",
+   "answer": {
+    "en": "Tashkent",
+    "es": "Tashkent"
+   },
+   "country": "Uzbekistan",
+   "group": "Central Asia",
+   "region": "Asia",
+   "popularity": 310,
+   "image": "/assets/capitals/uz.svg",
+   "fit": "contain",
+   "caption": "Tashkent · Uzbekistan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q269"
+   },
+   "fact": "Tashkent is the capital of Uzbekistan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-er",
+   "theme": "capitals",
+   "answer": {
+    "en": "Asmara",
+    "es": "Asmara"
+   },
+   "country": "Eritrea",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 309,
+   "image": "/assets/capitals/er.svg",
+   "fit": "contain",
+   "caption": "Asmara · Eritrea",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3642"
+   },
+   "fact": "Asmara is the capital of Eritrea.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sn",
+   "theme": "capitals",
+   "answer": {
+    "en": "Dakar",
+    "es": "Dakar"
+   },
+   "country": "Senegal",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 309,
+   "image": "/assets/capitals/sn.svg",
+   "fit": "contain",
+   "caption": "Dakar · Senegal",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3718"
+   },
+   "fact": "Dakar is the capital of Senegal.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-zm",
+   "theme": "capitals",
+   "answer": {
+    "en": "Lusaka",
+    "es": "Lusaka"
+   },
+   "country": "Zambia",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 309,
+   "image": "/assets/capitals/zm.svg",
+   "fit": "contain",
+   "caption": "Lusaka · Zambia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3881"
+   },
+   "fact": "Lusaka is the capital of Zambia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bf",
+   "theme": "capitals",
+   "answer": {
+    "en": "Ouagadougou",
+    "es": "Ouagadougou"
+   },
+   "country": "Burkina Faso",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 309,
+   "image": "/assets/capitals/bf.svg",
+   "fit": "contain",
+   "caption": "Ouagadougou · Burkina Faso",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3777"
+   },
+   "fact": "Ouagadougou is the capital of Burkina Faso.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-tj",
+   "theme": "capitals",
+   "answer": {
+    "en": "Dushanbe",
+    "es": "Dushanbe"
+   },
+   "country": "Tajikistan",
+   "group": "Central Asia",
+   "region": "Asia",
+   "popularity": 308,
+   "image": "/assets/capitals/tj.svg",
+   "fit": "contain",
+   "caption": "Dushanbe · Tajikistan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q9365"
+   },
+   "fact": "Dushanbe is the capital of Tajikistan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bj",
+   "theme": "capitals",
+   "answer": {
+    "en": "Porto-Novo",
+    "es": "Porto-Novo"
+   },
+   "country": "Benin",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 308,
+   "image": "/assets/capitals/bj.svg",
+   "fit": "contain",
+   "caption": "Porto-Novo · Benin",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3799"
+   },
+   "fact": "Porto-Novo is the capital of Benin.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bh",
+   "theme": "capitals",
+   "answer": {
+    "en": "Manama",
+    "es": "Manama"
+   },
+   "country": "Bahrain",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 307,
+   "image": "/assets/capitals/bh.svg",
+   "fit": "contain",
+   "caption": "Manama · Bahrain",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3882"
+   },
+   "fact": "Manama is the capital of Bahrain.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mr",
+   "theme": "capitals",
+   "answer": {
+    "en": "Nouakchott",
+    "es": "Nouakchott"
+   },
+   "country": "Mauritania",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 307,
+   "image": "/assets/capitals/mr.svg",
+   "fit": "contain",
+   "caption": "Nouakchott · Mauritania",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3688"
+   },
+   "fact": "Nouakchott is the capital of Mauritania.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-kw",
+   "theme": "capitals",
+   "answer": {
+    "en": "Kuwait City",
+    "es": "Kuwait City"
+   },
+   "country": "Kuwait",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 306,
+   "image": "/assets/capitals/kw.svg",
+   "fit": "contain",
+   "caption": "Kuwait City · Kuwait",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q35178"
+   },
+   "fact": "Kuwait City is the capital of Kuwait.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bt",
+   "theme": "capitals",
+   "answer": {
+    "en": "Thimphu",
+    "es": "Thimphu"
+   },
+   "country": "Bhutan",
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 306,
+   "image": "/assets/capitals/bt.svg",
+   "fit": "contain",
+   "caption": "Thimphu · Bhutan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q9270"
+   },
+   "fact": "Thimphu is the capital of Bhutan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-pa",
+   "theme": "capitals",
+   "answer": {
+    "en": "Panama City",
+    "es": "Panama City"
+   },
+   "country": "Panama",
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 304,
+   "image": "/assets/capitals/pa.svg",
+   "fit": "contain",
+   "caption": "Panama City · Panama",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3306"
+   },
+   "fact": "Panama City is the capital of Panama.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mz",
+   "theme": "capitals",
+   "answer": {
+    "en": "Maputo",
+    "es": "Maputo"
+   },
+   "country": "Mozambique",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 304,
+   "image": "/assets/capitals/mz.svg",
+   "fit": "contain",
+   "caption": "Maputo · Mozambique",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3889"
+   },
+   "fact": "Maputo is the capital of Mozambique.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-rw",
+   "theme": "capitals",
+   "answer": {
+    "en": "Kigali",
+    "es": "Kigali"
+   },
+   "country": "Rwanda",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 304,
+   "image": "/assets/capitals/rw.svg",
+   "fit": "contain",
+   "caption": "Kigali · Rwanda",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3859"
+   },
+   "fact": "Kigali is the capital of Rwanda.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bi",
+   "theme": "capitals",
+   "answer": {
+    "en": "Gitega",
+    "es": "Gitega"
+   },
+   "country": "Burundi",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 304,
+   "image": "/assets/capitals/bi.svg",
+   "fit": "contain",
+   "caption": "Gitega · Burundi",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q167551"
+   },
+   "fact": "Gitega is the capital of Burundi.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cr",
+   "theme": "capitals",
+   "answer": {
+    "en": "San José",
+    "es": "San José"
+   },
+   "country": "Costa Rica",
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 303,
+   "image": "/assets/capitals/cr.svg",
+   "fit": "contain",
+   "caption": "San José · Costa Rica",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3070"
+   },
+   "fact": "San José is the capital of Costa Rica.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-gn",
+   "theme": "capitals",
+   "answer": {
+    "en": "Conakry",
+    "es": "Conakry"
+   },
+   "country": "Guinea",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 302,
+   "image": "/assets/capitals/gn.svg",
+   "fit": "contain",
+   "caption": "Conakry · Guinea",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3733"
+   },
+   "fact": "Conakry is the capital of Guinea.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-gw",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bissau",
+    "es": "Bissau"
+   },
+   "country": "Guinea-Bissau",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 302,
+   "image": "/assets/capitals/gw.svg",
+   "fit": "contain",
+   "caption": "Bissau · Guinea-Bissau",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3739"
+   },
+   "fact": "Bissau is the capital of Guinea-Bissau.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-tg",
+   "theme": "capitals",
+   "answer": {
+    "en": "Lomé",
+    "es": "Lomé"
+   },
+   "country": "Togo",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 302,
+   "image": "/assets/capitals/tg.svg",
+   "fit": "contain",
+   "caption": "Lomé · Togo",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3792"
+   },
+   "fact": "Lomé is the capital of Togo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cf",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bangui",
+    "es": "Bangui"
+   },
+   "country": "Central African Republic",
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 302,
+   "image": "/assets/capitals/cf.svg",
+   "fit": "contain",
+   "caption": "Bangui · Central African Republic",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3832"
+   },
+   "fact": "Bangui is the capital of Central African Republic.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ne",
+   "theme": "capitals",
+   "answer": {
+    "en": "Niamey",
+    "es": "Niamey"
+   },
+   "country": "Niger",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 302,
+   "image": "/assets/capitals/ne.svg",
+   "fit": "contain",
+   "caption": "Niamey · Niger",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3674"
+   },
+   "fact": "Niamey is the capital of Niger.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-hn",
+   "theme": "capitals",
+   "answer": {
+    "en": "Tegucigalpa",
+    "es": "Tegucigalpa"
+   },
+   "country": "Honduras",
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 301,
+   "image": "/assets/capitals/hn.svg",
+   "fit": "contain",
+   "caption": "Tegucigalpa · Honduras",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3238"
+   },
+   "fact": "Tegucigalpa is the capital of Honduras.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-gm",
+   "theme": "capitals",
+   "answer": {
+    "en": "Banjul",
+    "es": "Banjul"
+   },
+   "country": "Gambia",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 301,
+   "image": "/assets/capitals/gm.svg",
+   "fit": "contain",
+   "caption": "Banjul · Gambia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3726"
+   },
+   "fact": "Banjul is the capital of Gambia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-dj",
+   "theme": "capitals",
+   "answer": {
+    "en": "Djibouti",
+    "es": "Djibouti"
+   },
+   "country": "Djibouti",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 300,
+   "image": "/assets/capitals/dj.svg",
+   "fit": "contain",
+   "caption": "Djibouti · Djibouti",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3604"
+   },
+   "fact": "Djibouti is the capital of Djibouti.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cg",
+   "theme": "capitals",
+   "answer": {
+    "en": "Brazzaville",
+    "es": "Brazzaville"
+   },
+   "country": "Congo",
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 300,
+   "image": "/assets/capitals/cg.svg",
+   "fit": "contain",
+   "caption": "Brazzaville · Congo",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3844"
+   },
+   "fact": "Brazzaville is the capital of Congo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-tm",
+   "theme": "capitals",
+   "answer": {
+    "en": "Ashgabat",
+    "es": "Ashgabat"
+   },
+   "country": "Turkmenistan",
+   "group": "Central Asia",
+   "region": "Asia",
+   "popularity": 299,
+   "image": "/assets/capitals/tm.svg",
+   "fit": "contain",
+   "caption": "Ashgabat · Turkmenistan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q23438"
+   },
+   "fact": "Ashgabat is the capital of Turkmenistan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-om",
+   "theme": "capitals",
+   "answer": {
+    "en": "Muscat",
+    "es": "Muscat"
+   },
+   "country": "Oman",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 298,
+   "image": "/assets/capitals/om.svg",
+   "fit": "contain",
+   "caption": "Muscat · Oman",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3826"
+   },
+   "fact": "Muscat is the capital of Oman.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mw",
+   "theme": "capitals",
+   "answer": {
+    "en": "Lilongwe",
+    "es": "Lilongwe"
+   },
+   "country": "Malawi",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 298,
+   "image": "/assets/capitals/mw.svg",
+   "fit": "contain",
+   "caption": "Lilongwe · Malawi",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3876"
+   },
+   "fact": "Lilongwe is the capital of Malawi.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bn",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bandar Seri Begawan",
+    "es": "Bandar Seri Begawan"
+   },
+   "country": "Brunei",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 298,
+   "image": "/assets/capitals/bn.svg",
+   "fit": "contain",
+   "caption": "Bandar Seri Begawan · Brunei",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q9279"
+   },
+   "fact": "Bandar Seri Begawan is the capital of Brunei.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ga",
+   "theme": "capitals",
+   "answer": {
+    "en": "Libreville",
+    "es": "Libreville"
+   },
+   "country": "Gabon",
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 296,
+   "image": "/assets/capitals/ga.svg",
+   "fit": "contain",
+   "caption": "Libreville · Gabon",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3825"
+   },
+   "fact": "Libreville is the capital of Gabon.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ht",
+   "theme": "capitals",
+   "answer": {
+    "en": "Port-au-Prince",
+    "es": "Port-au-Prince"
+   },
+   "country": "Haiti",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 294,
+   "image": "/assets/capitals/ht.svg",
+   "fit": "contain",
+   "caption": "Port-au-Prince · Haiti",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q34261"
+   },
+   "fact": "Port-au-Prince is the capital of Haiti.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-cv",
+   "theme": "capitals",
+   "answer": {
+    "en": "Praia",
+    "es": "Praia"
+   },
+   "country": "Cape Verde",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 294,
+   "image": "/assets/capitals/cv.svg",
+   "fit": "contain",
+   "caption": "Praia · Cape Verde",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3751"
+   },
+   "fact": "Praia is the capital of Cape Verde.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sl",
+   "theme": "capitals",
+   "answer": {
+    "en": "Freetown",
+    "es": "Freetown"
+   },
+   "country": "Sierra Leone",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 294,
+   "image": "/assets/capitals/sl.svg",
+   "fit": "contain",
+   "caption": "Freetown · Sierra Leone",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3780"
+   },
+   "fact": "Freetown is the capital of Sierra Leone.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-tl",
+   "theme": "capitals",
+   "answer": {
+    "en": "Dili",
+    "es": "Dili"
+   },
+   "country": "Timor-Leste",
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 293,
+   "image": "/assets/capitals/tl.svg",
+   "fit": "contain",
+   "caption": "Dili · Timor-Leste",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q9310"
+   },
+   "fact": "Dili is the capital of Timor-Leste.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-lr",
+   "theme": "capitals",
+   "answer": {
+    "en": "Monrovia",
+    "es": "Monrovia"
+   },
+   "country": "Liberia",
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 293,
+   "image": "/assets/capitals/lr.svg",
+   "fit": "contain",
+   "caption": "Monrovia · Liberia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3748"
+   },
+   "fact": "Monrovia is the capital of Liberia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-qa",
+   "theme": "capitals",
+   "answer": {
+    "en": "Doha",
+    "es": "Doha"
+   },
+   "country": "Qatar",
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 291,
+   "image": "/assets/capitals/qa.svg",
+   "fit": "contain",
+   "caption": "Doha · Qatar",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3861"
+   },
+   "fact": "Doha is the capital of Qatar.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mv",
+   "theme": "capitals",
+   "answer": {
+    "en": "Malé",
+    "es": "Malé"
+   },
+   "country": "Maldives",
+   "group": "Southern Asia",
+   "region": "Seven seas (open ocean)",
+   "popularity": 290,
+   "image": "/assets/capitals/mv.svg",
+   "fit": "contain",
+   "caption": "Malé · Maldives",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q9347"
+   },
+   "fact": "Malé is the capital of Maldives.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-pg",
+   "theme": "capitals",
+   "answer": {
+    "en": "Port Moresby",
+    "es": "Port Moresby"
+   },
+   "country": "Papua New Guinea",
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 289,
+   "image": "/assets/capitals/pg.svg",
+   "fit": "contain",
+   "caption": "Port Moresby · Papua New Guinea",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q36526"
+   },
+   "fact": "Port Moresby is the capital of Papua New Guinea.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sv",
+   "theme": "capitals",
+   "answer": {
+    "en": "San Salvador",
+    "es": "San Salvador"
+   },
+   "country": "El Salvador",
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 289,
+   "image": "/assets/capitals/sv.svg",
+   "fit": "contain",
+   "caption": "San Salvador · El Salvador",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3110"
+   },
+   "fact": "San Salvador is the capital of El Salvador.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sr",
+   "theme": "capitals",
+   "answer": {
+    "en": "Paramaribo",
+    "es": "Paramaribo"
+   },
+   "country": "Suriname",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 288,
+   "image": "/assets/capitals/sr.svg",
+   "fit": "contain",
+   "caption": "Paramaribo · Suriname",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3001"
+   },
+   "fact": "Paramaribo is the capital of Suriname.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-gy",
+   "theme": "capitals",
+   "answer": {
+    "en": "Georgetown",
+    "es": "Georgetown"
+   },
+   "country": "Guyana",
+   "group": "South America",
+   "region": "South America",
+   "popularity": 287,
+   "image": "/assets/capitals/gy.svg",
+   "fit": "contain",
+   "caption": "Georgetown · Guyana",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q10717"
+   },
+   "fact": "Georgetown is the capital of Guyana.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-gq",
+   "theme": "capitals",
+   "answer": {
+    "en": "Ciudad de la Paz",
+    "es": "Ciudad de la Paz"
+   },
+   "country": "Equatorial Guinea",
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 285,
+   "image": "/assets/capitals/gq.svg",
+   "fit": "contain",
+   "caption": "Ciudad de la Paz · Equatorial Guinea",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1140136"
+   },
+   "fact": "Ciudad de la Paz is the capital of Equatorial Guinea.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mu",
+   "theme": "capitals",
+   "answer": {
+    "en": "Port Louis",
+    "es": "Port Louis"
+   },
+   "country": "Mauritius",
+   "group": "Eastern Africa",
+   "region": "Seven seas (open ocean)",
+   "popularity": 285,
+   "image": "/assets/capitals/mu.svg",
+   "fit": "contain",
+   "caption": "Port Louis · Mauritius",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3929"
+   },
+   "fact": "Port Louis is the capital of Mauritius.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-xk",
+   "theme": "capitals",
+   "answer": {
+    "en": "Pristina",
+    "es": "Pristina"
+   },
+   "country": "Kosovo",
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 285,
+   "image": "/assets/capitals/xk.svg",
+   "fit": "contain",
+   "caption": "Pristina · Kosovo",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q25270"
+   },
+   "fact": "Pristina is the capital of Kosovo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-km",
+   "theme": "capitals",
+   "answer": {
+    "en": "Moroni",
+    "es": "Moroni"
+   },
+   "country": "Comoros",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 284,
+   "image": "/assets/capitals/km.svg",
+   "fit": "contain",
+   "caption": "Moroni · Comoros",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3901"
+   },
+   "fact": "Moroni is the capital of Comoros.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ni",
+   "theme": "capitals",
+   "answer": {
+    "en": "Managua",
+    "es": "Managua"
+   },
+   "country": "Nicaragua",
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 284,
+   "image": "/assets/capitals/ni.svg",
+   "fit": "contain",
+   "caption": "Managua · Nicaragua",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q131546626"
+   },
+   "fact": "Managua is the capital of Nicaragua.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-jm",
+   "theme": "capitals",
+   "answer": {
+    "en": "Kingston",
+    "es": "Kingston"
+   },
+   "country": "Jamaica",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 283,
+   "image": "/assets/capitals/jm.svg",
+   "fit": "contain",
+   "caption": "Kingston · Jamaica",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q34692"
+   },
+   "fact": "Kingston is the capital of Jamaica.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-gt",
+   "theme": "capitals",
+   "answer": {
+    "en": "Guatemala City",
+    "es": "Guatemala City"
+   },
+   "country": "Guatemala",
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 283,
+   "image": "/assets/capitals/gt.svg",
+   "fit": "contain",
+   "caption": "Guatemala City · Guatemala",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1555"
+   },
+   "fact": "Guatemala City is the capital of Guatemala.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ls",
+   "theme": "capitals",
+   "answer": {
+    "en": "Maseru",
+    "es": "Maseru"
+   },
+   "country": "Lesotho",
+   "group": "Southern Africa",
+   "region": "Africa",
+   "popularity": 283,
+   "image": "/assets/capitals/ls.svg",
+   "fit": "contain",
+   "caption": "Maseru · Lesotho",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3909"
+   },
+   "fact": "Maseru is the capital of Lesotho.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ss",
+   "theme": "capitals",
+   "answer": {
+    "en": "Juba",
+    "es": "Juba"
+   },
+   "country": "South Sudan",
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 283,
+   "image": "/assets/capitals/ss.svg",
+   "fit": "contain",
+   "caption": "Juba · South Sudan",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1947"
+   },
+   "fact": "Juba is the capital of South Sudan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-fj",
+   "theme": "capitals",
+   "answer": {
+    "en": "Suva",
+    "es": "Suva"
+   },
+   "country": "Fiji",
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 282,
+   "image": "/assets/capitals/fj.svg",
+   "fit": "contain",
+   "caption": "Suva · Fiji",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q38807"
+   },
+   "fact": "Suva is the capital of Fiji.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-do",
+   "theme": "capitals",
+   "answer": {
+    "en": "Santo Domingo",
+    "es": "Santo Domingo"
+   },
+   "country": "Dominican Republic",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 282,
+   "image": "/assets/capitals/do.svg",
+   "fit": "contain",
+   "caption": "Santo Domingo · Dominican Republic",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q34820"
+   },
+   "fact": "Santo Domingo is the capital of Dominican Republic.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bz",
+   "theme": "capitals",
+   "answer": {
+    "en": "Belmopan",
+    "es": "Belmopan"
+   },
+   "country": "Belize",
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 282,
+   "image": "/assets/capitals/bz.svg",
+   "fit": "contain",
+   "caption": "Belmopan · Belize",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3043"
+   },
+   "fact": "Belmopan is the capital of Belize.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bs",
+   "theme": "capitals",
+   "answer": {
+    "en": "Nassau",
+    "es": "Nassau"
+   },
+   "country": "Bahamas",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 281,
+   "image": "/assets/capitals/bs.svg",
+   "fit": "contain",
+   "caption": "Nassau · Bahamas",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2467"
+   },
+   "fact": "Nassau is the capital of Bahamas.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-bb",
+   "theme": "capitals",
+   "answer": {
+    "en": "Bridgetown",
+    "es": "Bridgetown"
+   },
+   "country": "Barbados",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 278,
+   "image": "/assets/capitals/bb.svg",
+   "fit": "contain",
+   "caption": "Bridgetown · Barbados",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q36168"
+   },
+   "fact": "Bridgetown is the capital of Barbados.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sc",
+   "theme": "capitals",
+   "answer": {
+    "en": "Victoria",
+    "es": "Victoria"
+   },
+   "country": "Seychelles",
+   "group": "Eastern Africa",
+   "region": "Seven seas (open ocean)",
+   "popularity": 278,
+   "image": "/assets/capitals/sc.svg",
+   "fit": "contain",
+   "caption": "Victoria · Seychelles",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3940"
+   },
+   "fact": "Victoria is the capital of Seychelles.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-st",
+   "theme": "capitals",
+   "answer": {
+    "en": "São Tomé",
+    "es": "São Tomé"
+   },
+   "country": "São Tomé and Príncipe",
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 275,
+   "image": "/assets/capitals/st.svg",
+   "fit": "contain",
+   "caption": "São Tomé · São Tomé and Príncipe",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q3932"
+   },
+   "fact": "São Tomé is the capital of São Tomé and Príncipe.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-dm",
+   "theme": "capitals",
+   "answer": {
+    "en": "Roseau",
+    "es": "Roseau"
+   },
+   "country": "Dominica",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 268,
+   "image": "/assets/capitals/dm.svg",
+   "fit": "contain",
+   "caption": "Roseau · Dominica",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q36281"
+   },
+   "fact": "Roseau is the capital of Dominica.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-vu",
+   "theme": "capitals",
+   "answer": {
+    "en": "Port Vila",
+    "es": "Port Vila"
+   },
+   "country": "Vanuatu",
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 266,
+   "image": "/assets/capitals/vu.svg",
+   "fit": "contain",
+   "caption": "Port Vila · Vanuatu",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q37806"
+   },
+   "fact": "Port Vila is the capital of Vanuatu.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-nr",
+   "theme": "capitals",
+   "answer": {
+    "en": "Yaren District",
+    "es": "Yaren District"
+   },
+   "country": "Nauru",
+   "group": "Micronesia",
+   "region": "Oceania",
+   "popularity": 266,
+   "image": "/assets/capitals/nr.svg",
+   "fit": "contain",
+   "caption": "Yaren District · Nauru",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q31026"
+   },
+   "fact": "Yaren District is the capital of Nauru.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ag",
+   "theme": "capitals",
+   "answer": {
+    "en": "St. John's",
+    "es": "St. John's"
+   },
+   "country": "Antigua and Barbuda",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 266,
+   "image": "/assets/capitals/ag.svg",
+   "fit": "contain",
+   "caption": "St. John's · Antigua and Barbuda",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q36262"
+   },
+   "fact": "St. John's is the capital of Antigua and Barbuda.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ws",
+   "theme": "capitals",
+   "answer": {
+    "en": "Apia",
+    "es": "Apia"
+   },
+   "country": "Samoa",
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 264,
+   "image": "/assets/capitals/ws.svg",
+   "fit": "contain",
+   "caption": "Apia · Samoa",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q36260"
+   },
+   "fact": "Apia is the capital of Samoa.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-to",
+   "theme": "capitals",
+   "answer": {
+    "en": "Nukuʻalofa",
+    "es": "Nukuʻalofa"
+   },
+   "country": "Tonga",
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 263,
+   "image": "/assets/capitals/to.svg",
+   "fit": "contain",
+   "caption": "Nukuʻalofa · Tonga",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q38834"
+   },
+   "fact": "Nukuʻalofa is the capital of Tonga.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-pw",
+   "theme": "capitals",
+   "answer": {
+    "en": "Ngerulmud",
+    "es": "Ngerulmud"
+   },
+   "country": "Palau",
+   "group": "Micronesia",
+   "region": "Oceania",
+   "popularity": 259,
+   "image": "/assets/capitals/pw.svg",
+   "fit": "contain",
+   "caption": "Ngerulmud · Palau",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q515229"
+   },
+   "fact": "Ngerulmud is the capital of Palau.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-tv",
+   "theme": "capitals",
+   "answer": {
+    "en": "Funafuti",
+    "es": "Funafuti"
+   },
+   "country": "Tuvalu",
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 255,
+   "image": "/assets/capitals/tv.svg",
+   "fit": "contain",
+   "caption": "Funafuti · Tuvalu",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q34126"
+   },
+   "fact": "Funafuti is the capital of Tuvalu.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-gd",
+   "theme": "capitals",
+   "answer": {
+    "en": "St. George's",
+    "es": "St. George's"
+   },
+   "country": "Grenada",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 253,
+   "image": "/assets/capitals/gd.svg",
+   "fit": "contain",
+   "caption": "St. George's · Grenada",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q41547"
+   },
+   "fact": "St. George's is the capital of Grenada.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-ki",
+   "theme": "capitals",
+   "answer": {
+    "en": "South Tarawa",
+    "es": "South Tarawa"
+   },
+   "country": "Kiribati",
+   "group": "Micronesia",
+   "region": "Oceania",
+   "popularity": 251,
+   "image": "/assets/capitals/ki.svg",
+   "fit": "contain",
+   "caption": "South Tarawa · Kiribati",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q131233"
+   },
+   "fact": "South Tarawa is the capital of Kiribati.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-tt",
+   "theme": "capitals",
+   "answer": {
+    "en": "Port of Spain",
+    "es": "Port of Spain"
+   },
+   "country": "Trinidad and Tobago",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 251,
+   "image": "/assets/capitals/tt.svg",
+   "fit": "contain",
+   "caption": "Port of Spain · Trinidad and Tobago",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q39178"
+   },
+   "fact": "Port of Spain is the capital of Trinidad and Tobago.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-sb",
+   "theme": "capitals",
+   "answer": {
+    "en": "Honiara",
+    "es": "Honiara"
+   },
+   "country": "Solomon Islands",
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 245,
+   "image": "/assets/capitals/sb.svg",
+   "fit": "contain",
+   "caption": "Honiara · Solomon Islands",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q40921"
+   },
+   "fact": "Honiara is the capital of Solomon Islands.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-kn",
+   "theme": "capitals",
+   "answer": {
+    "en": "Basseterre",
+    "es": "Basseterre"
+   },
+   "country": "Saint Kitts and Nevis",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 239,
+   "image": "/assets/capitals/kn.svg",
+   "fit": "contain",
+   "caption": "Basseterre · Saint Kitts and Nevis",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q41295"
+   },
+   "fact": "Basseterre is the capital of Saint Kitts and Nevis.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-mh",
+   "theme": "capitals",
+   "answer": {
+    "en": "Majuro",
+    "es": "Majuro"
+   },
+   "country": "Marshall Islands",
+   "group": "Micronesia",
+   "region": "Oceania",
+   "popularity": 238,
+   "image": "/assets/capitals/mh.svg",
+   "fit": "contain",
+   "caption": "Majuro · Marshall Islands",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q12919"
+   },
+   "fact": "Majuro is the capital of Marshall Islands.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-vc",
+   "theme": "capitals",
+   "answer": {
+    "en": "Kingstown",
+    "es": "Kingstown"
+   },
+   "country": "Saint Vincent and the Grenadines",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 238,
+   "image": "/assets/capitals/vc.svg",
+   "fit": "contain",
+   "caption": "Kingstown · Saint Vincent and the Grenadines",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q41474"
+   },
+   "fact": "Kingstown is the capital of Saint Vincent and the Grenadines.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-lc",
+   "theme": "capitals",
+   "answer": {
+    "en": "Castries",
+    "es": "Castries"
+   },
+   "country": "Saint Lucia",
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 237,
+   "image": "/assets/capitals/lc.svg",
+   "fit": "contain",
+   "caption": "Castries · Saint Lucia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q41699"
+   },
+   "fact": "Castries is the capital of Saint Lucia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-fm",
+   "theme": "capitals",
+   "answer": {
+    "en": "Palikir",
+    "es": "Palikir"
+   },
+   "country": "Micronesia",
+   "group": "Micronesia",
+   "region": "Oceania",
+   "popularity": 225,
+   "image": "/assets/capitals/fm.svg",
+   "fit": "contain",
+   "caption": "Palikir · Micronesia",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q42751"
+   },
+   "fact": "Palikir is the capital of Micronesia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  },
+  {
+   "id": "capital-nl",
+   "theme": "capitals",
+   "answer": {
+    "en": "Amsterdam",
+    "es": "Amsterdam"
+   },
+   "country": "Netherlands",
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 107,
+   "image": "/assets/capitals/nl.svg",
+   "fit": "contain",
+   "caption": "Amsterdam · Netherlands",
+   "credit": "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q727"
+   },
+   "fact": "Amsterdam is the capital of Netherlands.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated map"
+   }
+  }
+ ]
+}

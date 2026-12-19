@@ -90,11 +90,12 @@ const $ = id => document.getElementById(id);
 const clamp = x => Math.max(0, Math.min(1, x));
 const ease = x => 1 - Math.pow(1 - x, 3);
 const back = x => { const c = 1.7; x = clamp(x); return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
-const UNIT = { flags: 'Flags', countries: 'Countries', food: 'Dishes', celebs: 'Stars', brands: 'Logos' };
+const UNIT = { flags: 'Flags', countries: 'Countries', food: 'Dishes', celebs: 'Stars', brands: 'Logos', states: 'States', capitals: 'Capitals' };
 const RANKS = {
   flags: ['Tourist', 'Traveler', 'Diplomat', 'Ambassador'], countries: ['Tourist', 'Navigator', 'Cartographer', 'Geography genius'],
   food: ['Snacker', 'Foodie', 'Chef', 'Master chef'], celebs: ['Fan', 'Film buff', 'Critic', 'Hollywood legend'],
   brands: ['Shopper', 'Trend spotter', 'Marketer', 'Brand guru'],
+  states: ['Tourist', 'Road tripper', 'Local', 'All-American expert'], capitals: ['Tourist', 'Globetrotter', 'Diplomat', 'Capital master'],
 };
 window.CARD_DURATION = { intro: 4, outro: 10, thumb: 0 };
 let S = null;
@@ -130,7 +131,7 @@ window.initScene = async function (cfg) {
   if (cfg.kind === 'intro') {
     $('i-title').textContent = series; fontFix($('i-title'));
     if (th.seriesFont) $('i-title').style.fontSize = '190px';
-    $('i-sub').innerHTML = `${total} ${unit.toLowerCase()}<i>◆</i>5 seconds each<i>◆</i>easy → hard`;
+    $('i-sub').innerHTML = `${total} ${unit.toLowerCase()}<i>◆</i>5 seconds each<i>◆</i>${cfg.level ? `${cfg.level} level` : 'easy → hard'}`;
     $('i-wall').innerHTML = '';
     [0, 1, 2, 3, 4].forEach(i => $('i-wall').append(frame(null, i === 2 ? 300 : 240, i === 2 ? 300 : 240)));
   } else if (cfg.kind === 'outro') {
@@ -193,7 +194,7 @@ const P = new URLSearchParams(location.search);
 window.cardCfg = async function (kind, ep) {
   const pick = ep ? [0, 1, 2].map(i => ep.questions[Math.min(i, ep.questions.length - 1)]) : [];
   return { kind, theme: ep ? ep.theme : (P.get('theme') || 'flags'), series: ep ? ep.series : P.get('series'),
-           total: ep ? ep.questions.length : Number(P.get('total') || 50), images: pick };
+           total: ep ? ep.questions.length : Number(P.get('total') || 50), images: pick, level: ep ? ep.level : P.get('level') };
 };
 if (!P.get('render')) window.sceneReady = (async () => {
   const ep = P.get('episode') ? await (await fetch(P.get('episode'))).json() : null;

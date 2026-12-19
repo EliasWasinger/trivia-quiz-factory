@@ -1,16 +1,153 @@
 {
  "settings": {
   "long_per_run": 1,
-  "short_per_run": 1,
+  "short_per_run": 2,
   "long_questions": 40,
   "short_questions": 6,
-  "themes": [
-   "flags",
-   "countries"
+  "note": "Recipes rotate daily; difficulty climbs (easy → expert) and themes alternate. A recipe without enough approved items is skipped. Add food/celebs/brands recipes once their items are approved.",
+  "long_plan": [
+   {
+    "theme": "capitals",
+    "level": "easy"
+   },
+   {
+    "theme": "states"
+   },
+   {
+    "theme": "flags",
+    "level": "medium"
+   },
+   {
+    "theme": "countries",
+    "level": "easy"
+   },
+   {
+    "theme": "flags",
+    "region": "Europe"
+   },
+   {
+    "theme": "capitals",
+    "level": "medium"
+   },
+   {
+    "theme": "countries",
+    "level": "medium"
+   },
+   {
+    "theme": "flags",
+    "level": "hard"
+   },
+   {
+    "theme": "countries",
+    "region": "Africa"
+   },
+   {
+    "theme": "capitals",
+    "level": "hard"
+   },
+   {
+    "theme": "flags",
+    "region": "Asia"
+   },
+   {
+    "theme": "countries",
+    "level": "hard"
+   },
+   {
+    "theme": "states",
+    "level": "hard",
+    "questions": 13
+   },
+   {
+    "theme": "flags",
+    "level": "expert"
+   },
+   {
+    "theme": "capitals",
+    "region": "Europe"
+   },
+   {
+    "theme": "flags",
+    "region": "Africa"
+   },
+   {
+    "theme": "countries",
+    "level": "expert"
+   },
+   {
+    "theme": "capitals",
+    "level": "expert"
+   },
+   {
+    "theme": "flags",
+    "region": "South America"
+   },
+   {
+    "theme": "countries",
+    "region": "Asia"
+   }
   ],
-  "note": "Add food/celebs/brands to themes once their items are approved in renderer/review.html."
+  "short_plan": [
+   {
+    "theme": "states"
+   },
+   {
+    "theme": "flags"
+   },
+   {
+    "theme": "capitals"
+   },
+   {
+    "theme": "countries"
+   },
+   {
+    "theme": "flags",
+    "level": "hard"
+   },
+   {
+    "theme": "states",
+    "level": "hard"
+   },
+   {
+    "theme": "capitals",
+    "level": "hard"
+   },
+   {
+    "theme": "countries",
+    "level": "hard"
+   },
+   {
+    "theme": "flags",
+    "level": "expert"
+   },
+   {
+    "theme": "capitals",
+    "level": "expert"
+   }
+  ],
+  "long_plan_next": 1,
+  "short_plan_next": 2
  },
- "pending": [],
+ "pending": [
+  {
+   "episode": "data/episodes/capitals-easy-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/states-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/flags-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "auto": true
+  }
+ ],
  "uploaded": [
   {
    "episode": "data/episodes/flags-001.json",

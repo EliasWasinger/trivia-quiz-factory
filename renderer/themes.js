@@ -61,3 +61,7 @@ window.THEMES = {
       <g stroke='rgba(255,79,216,.35)' stroke-width='2'>${Array.from({length:9},(_,i)=>`<line x1='0' x2='1920' y1='${880+i*i*3+i*8}' y2='${880+i*i*3+i*8}'/>`).join('')}
       ${Array.from({length:25},(_,i)=>`<line x1='${960+(i-12)*40}' y1='880' x2='${960+(i-12)*260}' y2='1080'/>`).join('')}</g></svg>` },
 };
+
+// Themes that reuse a skin with their own series title.
+THEMES.states = { ...THEMES.countries, series: 'Guess the US State' };
+THEMES.capitals = { ...THEMES.countries, series: 'Guess the Capital', silhouette: false };

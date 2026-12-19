@@ -23,20 +23,25 @@ const load = () => fs.existsSync(QUEUE) ? JSON.parse(fs.readFileSync(QUEUE, "utf
 const save = (q) => fs.writeFileSync(QUEUE, JSON.stringify(q, null, 1) + "\n");
 const report = [];
 
-// Rotate themes so consecutive days differ; a theme is skipped when it has too few approved, unused items.
+// Walk the recipe plans in settings (long_plan / short_plan: {theme, level?, region?, era?}) so consecutive days
+// differ and difficulty climbs; a recipe without enough approved items is skipped. Falls back to settings.themes.
 function refill() {
   const q = load(), s = q.settings, made = [];
-  const themes = s.themes || ["flags", "countries"];
   for (const fmt of ["long", "short"]) {
     const want = s[`${fmt}_per_run`] ?? 1, n = fmt === "long" ? s.long_questions || 40 : s.short_questions || 6;
+    const plan = s[`${fmt}_plan`] || (s.themes || ["flags", "countries"]).map((theme) => ({ theme }));
+    const key = `${fmt}_plan_next`;
     let have = q.pending.filter((x) => x.format === fmt).length;
-    const last = [...q.uploaded, ...q.pending].filter((x) => x.format === fmt).map((x) => x.episode.split("/").pop().split("-")[0]).pop();
-    const order = [...themes.slice(themes.indexOf(last) + 1), ...themes.slice(0, themes.indexOf(last) + 1)];
-    for (let i = 0; have < want && i < order.length * want; i++) {
-      const theme = order[i % order.length];
-      const r = spawnSync("node", ["scripts/make_episodes.mjs", "--theme", theme, "--questions", String(n), ...(fmt === "short" ? ["--short"] : [])], { encoding: "utf8" });
-      const m = /\[episodes\] (\S+): /.exec(r.stdout || "");
-      if (r.status !== 0 || !m) { made.push(`- Not enough approved ${theme} items left for a ${fmt} episode.`); continue; }
+    for (let tries = 0; have < want && tries < plan.length; tries++) {
+      const rec = plan[(s[key] || 0) % plan.length];
+      s[key] = ((s[key] || 0) + 1) % plan.length;
+      const argv = ["scripts/make_episodes.mjs", "--theme", rec.theme, "--questions", String(rec.questions || n)];
+      for (const k of ["level", "region", "era"]) if (rec[k]) argv.push(`--${k}`, String(rec[k]));
+      if (fmt === "short") argv.push("--short");
+      const r = spawnSync("node", argv, { encoding: "utf8" });
+      const m = /\[episodes\] (\S+): \d+ questions/.exec(r.stdout || "");
+      const label = [rec.theme, rec.level, rec.region, rec.era].filter(Boolean).join(" ");
+      if (r.status !== 0 || !m) { made.push(`- Not enough approved items for "${label}" (${fmt}); skipped.`); continue; }
       q.pending.push({ episode: `data/episodes/${m[1]}.json`, format: fmt, added: new Date().toISOString().slice(0, 10), auto: true });
       made.push(`- Queued new episode ${m[1]} (${fmt}).`); have++;
     }

@@ -1,0 +1,130 @@
+{
+ "id": "flags-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "series": "Guess the Flag",
+ "title": "Guess the Flag Quiz | Can You Name All 6 Flags?",
+ "level": null,
+ "region": null,
+ "created": "2026-12-19",
+ "test_only": false,
+ "credits": [
+  "France: Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_France.svg)",
+  "Mexico: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg)",
+  "China: Flag: Zeng Liansong · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg)",
+  "Australia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg)",
+  "Canada: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg)",
+  "United Kingdom: Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-fr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/1920px-Flag_of_France.svg.png",
+   "fit": "contain",
+   "options": [
+    "Liechtenstein",
+    "France",
+    "Belgium",
+    "Austria"
+   ],
+   "correct": 1,
+   "answer": "France",
+   "fact": "Its capital is Paris.",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mx",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/1920px-Flag_of_Mexico.svg.png",
+   "fit": "contain",
+   "options": [
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Costa Rica"
+   ],
+   "correct": 1,
+   "answer": "Mexico",
+   "fact": "Its capital is Mexico City.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cn",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/1920px-Flag_of_the_People%27s_Republic_of_China.svg.png",
+   "fit": "contain",
+   "options": [
+    "China",
+    "Japan",
+    "Taiwan",
+    "Mongolia"
+   ],
+   "correct": 0,
+   "answer": "China",
+   "fact": "Its capital is Beijing.",
+   "credit": "Flag: Zeng Liansong · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-au",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/1920px-Flag_of_Australia_%28converted%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Samoa",
+    "Vanuatu",
+    "Australia",
+    "Solomon Islands"
+   ],
+   "correct": 2,
+   "answer": "Australia",
+   "fact": "Its capital is Canberra.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ca",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/1920px-Flag_of_Canada_%28Pantone%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Canada",
+    "Costa Rica",
+    "Jamaica",
+    "United States"
+   ],
+   "correct": 0,
+   "answer": "Canada",
+   "fact": "Its capital is Ottawa.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gb",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/1920px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sweden",
+    "United Kingdom",
+    "Estonia",
+    "Latvia"
+   ],
+   "correct": 1,
+   "answer": "United Kingdom",
+   "fact": "Its capital is London.",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 // Build the question catalog from Wikidata + Wikimedia Commons (licenses checked) and Natural Earth.
-// Usage: node scripts/build_catalog.mjs [flags,countries,food,celebs,brands | all]
+// Usage: node scripts/build_catalog.mjs [flags,countries,food,celebs,brands,states,capitals | all]
 // Writes data/questions/<theme>.json and assets/countries/*.svg. Existing QA decisions are kept.
 import fs from "node:fs";
 import path from "node:path";
@@ -87,7 +87,10 @@ const bboxOf = (rings) => { let b = [Infinity, Infinity, -Infinity, -Infinity]; 
 function mainland(f) {
   let polys = polysOf(f);
   const lons = polys.flat(2).map((p) => p[0]);
-  if (Math.max(...lons) - Math.min(...lons) > 180) polys = polys.map((pl) => pl.map((r) => r.map(([x, y]) => [x < 0 ? x + 360 : x, y])));
+  if (Math.max(...lons) - Math.min(...lons) > 180) {
+    const east = lons.filter((x) => x > 0).length >= lons.length / 2;
+    polys = polys.map((pl) => pl.map((r) => r.map(([x, y]) => [east ? (x < 0 ? x + 360 : x) : (x > 0 ? x - 360 : x), y])));
+  }
   const withA = polys.map((pl) => ({ pl, a: ringArea(pl[0]), b: bboxOf([pl[0]]) })).sort((a, b) => b.a - a.a);
   if (!withA.length) return [];
   const m = withA[0], mc = [(m.b[0] + m.b[2]) / 2, (m.b[1] + m.b[3]) / 2], reach = Math.hypot(m.b[2] - m.b[0], m.b[3] - m.b[1]) * 1.2 + 3;
@@ -113,7 +116,8 @@ function pathOf(polys, tx, clip = null, minStep = 0.7) {
   return d;
 }
 
-function countrySvgs(c, features) {
+// opt.dot = [lon, lat] draws a marked city (capitals theme); opt.target = fill of the highlighted area.
+function countrySvgs(c, features, opt = {}) {
   const polys = mainland(c.feature);
   if (!polys.length) return null;
   const b = bboxOf(polys.map((p) => p[0])), lat0 = ((b[1] + b[3]) / 2) * Math.PI / 180, k = Math.cos(lat0);
@@ -137,12 +141,72 @@ function countrySvgs(c, features) {
   const tb = bboxOf(polys.map((p) => p[0]).map((r) => r.map(tx)));
   const tiny = Math.max(tb[2] - tb[0], tb[3] - tb[1]) < 40;
   const map = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900"><g fill="#d9c49b" stroke="#9c8158" stroke-width="1" stroke-linejoin="round">${land}</g>` +
-    `<path fill="#8b2e1f" stroke="#5e1d12" stroke-width="1.2" fill-rule="evenodd" d="${pathOf(polys, tx, [1200, 900], 1.5)}"/>` +
-    (tiny ? `<circle cx="${((tb[0] + tb[2]) / 2).toFixed(1)}" cy="${((tb[1] + tb[3]) / 2).toFixed(1)}" r="44" fill="none" stroke="#8b2e1f" stroke-width="5"/>` : "") + "</svg>\n";
+    `<path fill="${opt.target || "#8b2e1f"}" stroke="#5e1d12" stroke-width="1.2" fill-rule="evenodd" d="${pathOf(polys, tx, [1200, 900], 1.5)}"/>` +
+    (opt.dot ? (([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="30" fill="none" stroke="#8b2e1f" stroke-width="5"/>` +
+      `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="11" fill="#8b2e1f" stroke="#fff6e0" stroke-width="3"/>`)(tx(opt.dot)) : "") +
+    (tiny && !opt.dot ? `<circle cx="${((tb[0] + tb[2]) / 2).toFixed(1)}" cy="${((tb[1] + tb[3]) / 2).toFixed(1)}" r="44" fill="none" stroke="#8b2e1f" stroke-width="5"/>` : "") + "</svg>\n";
   return { shape, map };
 }
 
 /* ---------------- Themes ---------------- */
+// US states by silhouette (Natural Earth admin-1, public domain) — no human review needed.
+async function buildStates() {
+  const rows = await sparql(`SELECT ?x ?code ?en ?capEn ?pop ?links WHERE {
+    ?x wdt:P31 wd:Q35657; wdt:P300 ?code; wikibase:sitelinks ?links.
+    OPTIONAL { ?x wdt:P36 ?cap. ?cap rdfs:label ?capEn FILTER(lang(?capEn)="en") } OPTIONAL { ?x wdt:P1082 ?pop }
+    ?x rdfs:label ?en FILTER(lang(?en)="en") }`);
+  const by = firstBy(rows, "x");
+  const ne1 = await (await fetch("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_1_states_provinces.geojson")).json();
+  const ne0 = await (await fetch("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson")).json();
+  const others = ne0.features.filter((f) => !["US", "CA"].includes(f.properties.ISO_A2_EH));
+  const features = [...ne1.features.filter((f) => ["US", "CA"].includes(f.properties.iso_a2)), ...others];
+  const REG = { Northeast: ["CT","ME","MA","NH","RI","VT","NJ","NY","PA"], Midwest: ["IL","IN","MI","OH","WI","IA","KS","MN","MO","NE","ND","SD"],
+                South: ["DE","FL","GA","MD","NC","SC","VA","WV","AL","KY","MS","TN","AR","LA","OK","TX"], West: ["AZ","CO","ID","MT","NV","NM","UT","WY","AK","CA","HI","OR","WA"] };
+  const regionOf = (c) => Object.keys(REG).find((k) => REG[k].includes(c)) || "USA";
+  fs.mkdirSync("assets/states", { recursive: true });
+  const items = [];
+  for (const r of by.values()) {
+    const code = r.code.replace("US-", ""), feat = ne1.features.find((f) => f.properties.iso_3166_2 === r.code);
+    if (!feat || code.length !== 2) continue;
+    const svgs = countrySvgs({ feature: feat }, features);
+    if (!svgs) continue;
+    const id = code.toLowerCase();
+    fs.writeFileSync(`assets/states/${id}-shape.svg`, svgs.shape);
+    fs.writeFileSync(`assets/states/${id}-map.svg`, svgs.map);
+    items.push({ id: `state-${id}`, theme: "states", answer: { en: r.en, es: r.en }, group: regionOf(code), region: "USA", popularity: Number(r.links),
+      image: `/assets/states/${id}-map.svg`, fit: "contain", sil: { src: `/assets/states/${id}-shape.svg`, mode: "alpha" },
+      credit: "Map data: Natural Earth · public domain", license: "Public domain", source: { wikidata: qid(r.x) },
+      fact: r.capEn ? `Its capital is ${r.capEn}${r.pop ? `, and about ${fmtNum(Number(r.pop))} people live in the state` : ""}.` : "",
+      qa: { status: "approved", by: "auto", notes: "generated from Natural Earth" } });
+  }
+  save("states", items);
+}
+
+// World capitals marked on a locator map — no human review needed.
+async function buildCapitals(C) {
+  const rows = await details(C.list.map((c) => c.qid), `?x wdt:P36 ?cap. ?cap wdt:P625 ?coord; wikibase:sitelinks ?clinks.
+    ?cap rdfs:label ?capEn FILTER(lang(?capEn)="en")`);
+  const per = new Map();
+  for (const r of rows) { const k = qid(r.x); (per.get(k) || per.set(k, new Map()).get(k)).set(r.cap, r); }
+  fs.mkdirSync("assets/capitals", { recursive: true });
+  const items = [];
+  for (const c of C.list) {
+    const caps = per.get(c.qid);
+    if (!caps || caps.size !== 1 || !c.feature) continue; // several capitals: ambiguous question
+    const r = [...caps.values()][0], m = /Point\(([-\d.]+) ([-\d.]+)\)/.exec(r.coord);
+    if (!m) continue;
+    const svgs = countrySvgs(c, C.features, { dot: [Number(m[1]), Number(m[2])], target: "#e8d3a6" });
+    if (!svgs) continue;
+    const iso = c.iso.toLowerCase();
+    fs.writeFileSync(`assets/capitals/${iso}.svg`, svgs.map);
+    items.push({ id: `capital-${iso}`, theme: "capitals", answer: { en: r.capEn, es: r.capEn }, country: c.en, group: c.group, region: c.region,
+      popularity: c.links, image: `/assets/capitals/${iso}.svg`, fit: "contain", caption: `${r.capEn} · ${c.en}`,
+      credit: "Map data: Natural Earth · public domain · coordinates: Wikidata (CC0)", license: "Public domain", source: { wikidata: qid(r.cap) },
+      fact: `${r.capEn} is the capital of ${c.en}.`, qa: { status: "approved", by: "auto", notes: "generated map" } });
+  }
+  save("capitals", items);
+}
+
 async function buildFlags(C) {
   const info = await commonsInfo(C.list.map((c) => fileTitle(c.flag)), 1600);
   const items = [];
@@ -261,9 +325,11 @@ async function buildBrands() {
   save("brands", items);
 }
 
-const C = run("flags") || run("countries") || run("food") ? await loadCountries() : null;
+const C = run("flags") || run("countries") || run("food") || run("capitals") ? await loadCountries() : null;
 if (run("flags")) await buildFlags(C);
 if (run("countries")) buildCountries(C);
 if (run("food")) await buildFood(C);
 if (run("celebs")) await buildCelebs();
 if (run("brands")) await buildBrands();
+if (run("states")) await buildStates();
+if (run("capitals")) await buildCapitals(C);

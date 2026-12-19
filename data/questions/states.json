@@ -1,0 +1,1406 @@
+{
+ "theme": "states",
+ "generated": "2026-12-19",
+ "items": [
+  {
+   "id": "state-ca",
+   "theme": "states",
+   "answer": {
+    "en": "California",
+    "es": "California"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 290,
+   "image": "/assets/states/ca-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ca-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q99"
+   },
+   "fact": "Its capital is Sacramento, and about 40 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-hi",
+   "theme": "states",
+   "answer": {
+    "en": "Hawaii",
+    "es": "Hawaii"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 269,
+   "image": "/assets/states/hi-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/hi-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q782"
+   },
+   "fact": "Its capital is Honolulu, and about 1 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ak",
+   "theme": "states",
+   "answer": {
+    "en": "Alaska",
+    "es": "Alaska"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 265,
+   "image": "/assets/states/ak-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ak-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q797"
+   },
+   "fact": "",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-fl",
+   "theme": "states",
+   "answer": {
+    "en": "Florida",
+    "es": "Florida"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 263,
+   "image": "/assets/states/fl-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/fl-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q812"
+   },
+   "fact": "Its capital is Tallahassee, and about 22 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-tx",
+   "theme": "states",
+   "answer": {
+    "en": "Texas",
+    "es": "Texas"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 262,
+   "image": "/assets/states/tx-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/tx-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1439"
+   },
+   "fact": "Its capital is Austin, and about 29 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ny",
+   "theme": "states",
+   "answer": {
+    "en": "New York",
+    "es": "New York"
+   },
+   "group": "Northeast",
+   "region": "USA",
+   "popularity": 249,
+   "image": "/assets/states/ny-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ny-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1384"
+   },
+   "fact": "Its capital is Albany, and about 20 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-az",
+   "theme": "states",
+   "answer": {
+    "en": "Arizona",
+    "es": "Arizona"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 245,
+   "image": "/assets/states/az-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/az-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q816"
+   },
+   "fact": "Its capital is Phoenix, and about 7 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-al",
+   "theme": "states",
+   "answer": {
+    "en": "Alabama",
+    "es": "Alabama"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 244,
+   "image": "/assets/states/al-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/al-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q173"
+   },
+   "fact": "Its capital is Montgomery, and about 5 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-il",
+   "theme": "states",
+   "answer": {
+    "en": "Illinois",
+    "es": "Illinois"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 238,
+   "image": "/assets/states/il-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/il-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1204"
+   },
+   "fact": "Its capital is Springfield, and about 13 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-oh",
+   "theme": "states",
+   "answer": {
+    "en": "Ohio",
+    "es": "Ohio"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 236,
+   "image": "/assets/states/oh-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/oh-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1397"
+   },
+   "fact": "Its capital is Columbus, and about 12 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-pa",
+   "theme": "states",
+   "answer": {
+    "en": "Pennsylvania",
+    "es": "Pennsylvania"
+   },
+   "group": "Northeast",
+   "region": "USA",
+   "popularity": 236,
+   "image": "/assets/states/pa-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/pa-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1400"
+   },
+   "fact": "Its capital is Harrisburg, and about 13 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-va",
+   "theme": "states",
+   "answer": {
+    "en": "Virginia",
+    "es": "Virginia"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 235,
+   "image": "/assets/states/va-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/va-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1370"
+   },
+   "fact": "Its capital is Richmond, and about 9 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ga",
+   "theme": "states",
+   "answer": {
+    "en": "Georgia",
+    "es": "Georgia"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 234,
+   "image": "/assets/states/ga-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ga-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1428"
+   },
+   "fact": "Its capital is Atlanta, and about 11 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-nv",
+   "theme": "states",
+   "answer": {
+    "en": "Nevada",
+    "es": "Nevada"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 233,
+   "image": "/assets/states/nv-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/nv-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1227"
+   },
+   "fact": "Its capital is Carson City, and about 3 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-co",
+   "theme": "states",
+   "answer": {
+    "en": "Colorado",
+    "es": "Colorado"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 232,
+   "image": "/assets/states/co-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/co-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1261"
+   },
+   "fact": "Its capital is Denver, and about 6 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-nj",
+   "theme": "states",
+   "answer": {
+    "en": "New Jersey",
+    "es": "New Jersey"
+   },
+   "group": "Northeast",
+   "region": "USA",
+   "popularity": 232,
+   "image": "/assets/states/nj-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/nj-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1408"
+   },
+   "fact": "Its capital is Trenton, and about 9 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ma",
+   "theme": "states",
+   "answer": {
+    "en": "Massachusetts",
+    "es": "Massachusetts"
+   },
+   "group": "Northeast",
+   "region": "USA",
+   "popularity": 231,
+   "image": "/assets/states/ma-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ma-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q771"
+   },
+   "fact": "Its capital is Boston, and about 7 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-md",
+   "theme": "states",
+   "answer": {
+    "en": "Maryland",
+    "es": "Maryland"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 231,
+   "image": "/assets/states/md-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/md-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1391"
+   },
+   "fact": "Its capital is Annapolis, and about 6 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ut",
+   "theme": "states",
+   "answer": {
+    "en": "Utah",
+    "es": "Utah"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 229,
+   "image": "/assets/states/ut-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ut-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q829"
+   },
+   "fact": "Its capital is Salt Lake City, and about 3 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-in",
+   "theme": "states",
+   "answer": {
+    "en": "Indiana",
+    "es": "Indiana"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 228,
+   "image": "/assets/states/in-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/in-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1415"
+   },
+   "fact": "Its capital is Indianapolis, and about 7 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-tn",
+   "theme": "states",
+   "answer": {
+    "en": "Tennessee",
+    "es": "Tennessee"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 228,
+   "image": "/assets/states/tn-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/tn-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1509"
+   },
+   "fact": "Its capital is Nashville, and about 7 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-or",
+   "theme": "states",
+   "answer": {
+    "en": "Oregon",
+    "es": "Oregon"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 228,
+   "image": "/assets/states/or-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/or-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q824"
+   },
+   "fact": "Its capital is Salem, and about 4 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-mi",
+   "theme": "states",
+   "answer": {
+    "en": "Michigan",
+    "es": "Michigan"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 227,
+   "image": "/assets/states/mi-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/mi-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1166"
+   },
+   "fact": "Its capital is Lansing, and about 10 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ks",
+   "theme": "states",
+   "answer": {
+    "en": "Kansas",
+    "es": "Kansas"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 227,
+   "image": "/assets/states/ks-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ks-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1558"
+   },
+   "fact": "Its capital is Topeka, and about 3 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-wi",
+   "theme": "states",
+   "answer": {
+    "en": "Wisconsin",
+    "es": "Wisconsin"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 227,
+   "image": "/assets/states/wi-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/wi-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1537"
+   },
+   "fact": "Its capital is Madison, and about 6 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-la",
+   "theme": "states",
+   "answer": {
+    "en": "Louisiana",
+    "es": "Louisiana"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 226,
+   "image": "/assets/states/la-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/la-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1588"
+   },
+   "fact": "Its capital is Baton Rouge, and about 5 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-mo",
+   "theme": "states",
+   "answer": {
+    "en": "Missouri",
+    "es": "Missouri"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 225,
+   "image": "/assets/states/mo-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/mo-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1581"
+   },
+   "fact": "Its capital is Jefferson City, and about 6 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-mn",
+   "theme": "states",
+   "answer": {
+    "en": "Minnesota",
+    "es": "Minnesota"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 225,
+   "image": "/assets/states/mn-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/mn-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1527"
+   },
+   "fact": "Its capital is Saint Paul, and about 6 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ct",
+   "theme": "states",
+   "answer": {
+    "en": "Connecticut",
+    "es": "Connecticut"
+   },
+   "group": "Northeast",
+   "region": "USA",
+   "popularity": 225,
+   "image": "/assets/states/ct-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ct-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q779"
+   },
+   "fact": "Its capital is Hartford, and about 4 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ia",
+   "theme": "states",
+   "answer": {
+    "en": "Iowa",
+    "es": "Iowa"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 225,
+   "image": "/assets/states/ia-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ia-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1546"
+   },
+   "fact": "Its capital is Des Moines, and about 3 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ky",
+   "theme": "states",
+   "answer": {
+    "en": "Kentucky",
+    "es": "Kentucky"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 224,
+   "image": "/assets/states/ky-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ky-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1603"
+   },
+   "fact": "Its capital is Frankfort, and about 5 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-id",
+   "theme": "states",
+   "answer": {
+    "en": "Idaho",
+    "es": "Idaho"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 224,
+   "image": "/assets/states/id-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/id-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1221"
+   },
+   "fact": "Its capital is Boise, and about 2 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-wa",
+   "theme": "states",
+   "answer": {
+    "en": "Washington",
+    "es": "Washington"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 224,
+   "image": "/assets/states/wa-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/wa-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1223"
+   },
+   "fact": "Its capital is Olympia, and about 8 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-nm",
+   "theme": "states",
+   "answer": {
+    "en": "New Mexico",
+    "es": "New Mexico"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 224,
+   "image": "/assets/states/nm-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/nm-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1522"
+   },
+   "fact": "Its capital is Santa Fe, and about 2 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ar",
+   "theme": "states",
+   "answer": {
+    "en": "Arkansas",
+    "es": "Arkansas"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 224,
+   "image": "/assets/states/ar-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ar-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1612"
+   },
+   "fact": "Its capital is Little Rock, and about 3 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ok",
+   "theme": "states",
+   "answer": {
+    "en": "Oklahoma",
+    "es": "Oklahoma"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 224,
+   "image": "/assets/states/ok-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ok-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1649"
+   },
+   "fact": "Its capital is Oklahoma City, and about 4 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-de",
+   "theme": "states",
+   "answer": {
+    "en": "Delaware",
+    "es": "Delaware"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 223,
+   "image": "/assets/states/de-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/de-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1393"
+   },
+   "fact": "Its capital is Dover, and about 989,948 people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-vt",
+   "theme": "states",
+   "answer": {
+    "en": "Vermont",
+    "es": "Vermont"
+   },
+   "group": "Northeast",
+   "region": "USA",
+   "popularity": 222,
+   "image": "/assets/states/vt-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/vt-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q16551"
+   },
+   "fact": "Its capital is Montpelier, and about 643,077 people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ms",
+   "theme": "states",
+   "answer": {
+    "en": "Mississippi",
+    "es": "Mississippi"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 222,
+   "image": "/assets/states/ms-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ms-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1494"
+   },
+   "fact": "Its capital is Jackson, and about 3 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ne",
+   "theme": "states",
+   "answer": {
+    "en": "Nebraska",
+    "es": "Nebraska"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 221,
+   "image": "/assets/states/ne-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ne-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1553"
+   },
+   "fact": "Its capital is Lincoln, and about 2 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-sc",
+   "theme": "states",
+   "answer": {
+    "en": "South Carolina",
+    "es": "South Carolina"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 219,
+   "image": "/assets/states/sc-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/sc-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1456"
+   },
+   "fact": "Its capital is Columbia, and about 5 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-wy",
+   "theme": "states",
+   "answer": {
+    "en": "Wyoming",
+    "es": "Wyoming"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 219,
+   "image": "/assets/states/wy-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/wy-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1214"
+   },
+   "fact": "Its capital is Cheyenne, and about 576,851 people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-me",
+   "theme": "states",
+   "answer": {
+    "en": "Maine",
+    "es": "Maine"
+   },
+   "group": "Northeast",
+   "region": "USA",
+   "popularity": 218,
+   "image": "/assets/states/me-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/me-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q724"
+   },
+   "fact": "Its capital is Augusta, and about 1 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-nc",
+   "theme": "states",
+   "answer": {
+    "en": "North Carolina",
+    "es": "North Carolina"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 218,
+   "image": "/assets/states/nc-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/nc-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1454"
+   },
+   "fact": "Its capital is Raleigh, and about 10 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-mt",
+   "theme": "states",
+   "answer": {
+    "en": "Montana",
+    "es": "Montana"
+   },
+   "group": "West",
+   "region": "USA",
+   "popularity": 218,
+   "image": "/assets/states/mt-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/mt-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1212"
+   },
+   "fact": "Its capital is Helena, and about 1 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-nh",
+   "theme": "states",
+   "answer": {
+    "en": "New Hampshire",
+    "es": "New Hampshire"
+   },
+   "group": "Northeast",
+   "region": "USA",
+   "popularity": 217,
+   "image": "/assets/states/nh-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/nh-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q759"
+   },
+   "fact": "Its capital is Concord, and about 1 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-wv",
+   "theme": "states",
+   "answer": {
+    "en": "West Virginia",
+    "es": "West Virginia"
+   },
+   "group": "South",
+   "region": "USA",
+   "popularity": 217,
+   "image": "/assets/states/wv-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/wv-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1371"
+   },
+   "fact": "Its capital is Charleston, and about 2 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-ri",
+   "theme": "states",
+   "answer": {
+    "en": "Rhode Island",
+    "es": "Rhode Island"
+   },
+   "group": "Northeast",
+   "region": "USA",
+   "popularity": 215,
+   "image": "/assets/states/ri-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/ri-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1387"
+   },
+   "fact": "Its capital is Providence, and about 1 million people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-sd",
+   "theme": "states",
+   "answer": {
+    "en": "South Dakota",
+    "es": "South Dakota"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 215,
+   "image": "/assets/states/sd-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/sd-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1211"
+   },
+   "fact": "Its capital is Pierre, and about 886,667 people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  },
+  {
+   "id": "state-nd",
+   "theme": "states",
+   "answer": {
+    "en": "North Dakota",
+    "es": "North Dakota"
+   },
+   "group": "Midwest",
+   "region": "USA",
+   "popularity": 212,
+   "image": "/assets/states/nd-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/states/nd-shape.svg",
+    "mode": "alpha"
+   },
+   "credit": "Map data: Natural Earth · public domain",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1207"
+   },
+   "fact": "Its capital is Bismarck, and about 779,094 people live in the state.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "generated from Natural Earth"
+   }
+  }
+ ]
+}
