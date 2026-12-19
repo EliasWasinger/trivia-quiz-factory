@@ -119,7 +119,7 @@ function localMetadata(ep) {
   const lines = [m.hook, ""];
   if (!short) {
     lines.push(`⏱ ${m.chapters}`, `0:00 ${m.intro}`);
-    for (let s = 0; s < n; s += 6) lines.push(`${ts(INTRO + s * Q)} ${ui.question} ${s + 1}–${Math.min(n, s + 6)}${m.blocks ? " · " + m.blocks[Math.min(s / 6, m.blocks.length - 1)] : ""}`);
+    for (let s = 0; s < n; s += 6) lines.push(`${ts(INTRO + s * Q)} ${ui.unit} ${s + 1}–${Math.min(n, s + 6)}${m.blocks ? " · " + m.blocks[Math.min(s / 6, m.blocks.length - 1)] : ""}`);
     lines.push(`${ts(INTRO + n * Q)} ${m.score}`);
     const cut = [0, Math.round(0.4 * n), Math.round(0.7 * n), n - 1];
     lines.push("", `🏆 ${ui.ranks.map((name, i) => `${i === 3 ? `${ui.all} ${n}` : `${cut[i] + (i ? 1 : 0)}–${cut[i + 1]}`} ${name}`).join(" · ")}`);
