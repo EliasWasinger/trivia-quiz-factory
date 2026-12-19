@@ -115,6 +115,6 @@ Not legal advice: the brand series should start small and be watched for claims.
 
 ## 9. Open decisions
 - [ ] Channel name / handle (EN), and ES strategy (2nd channel vs audio tracks).
-- [ ] Public repo (recommended) vs private (minutes conflict with Christmas).
+- [x] Public repo, decided 2026-12-18. Secrets live only in GitHub Secrets.
 - [ ] Narrator voice vs music-only (voice recommended for policy + retention).
 - [ ] Brands series: start now or after launch.
