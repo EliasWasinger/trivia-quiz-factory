@@ -1,0 +1,168 @@
+{
+ "id": "xmas-be-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "nl",
+ "series": "Kerstquiz",
+ "title": "Kerstquiz 🎄 | Lekkers, kerstliedjes en tradities | 6 vragen",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "nl",
+  "question": "Vraag",
+  "didYouKnow": "Wist je dat?",
+  "unit": "Vragen",
+  "seconds": "5 seconden per vraag",
+  "order": "lekkers · liedjes · tradities",
+  "all": "Alle",
+  "ranks": [
+   "Grinch",
+   "Elf",
+   "Rendier",
+   "Kerstman"
+  ],
+  "outroTitle": "Hoeveel had jij juist?",
+  "next": "Volgende quiz ▸",
+  "cta": "Zet je score in de reacties",
+  "thumbSmall": "Hoe goed ken jij Kerstmis?"
+ },
+ "meta": {
+  "series": "Kerstquiz",
+  "title": "Kerstquiz 🎄 | Lekkers, kerstliedjes en tradities | 6 vragen",
+  "shortTitle": "Kerstquiz in 5 seconden 🎄 #Shorts",
+  "playlist": "Kerstquiz",
+  "hashtags": "#kerstmis #kerstquiz #quiz",
+  "hook": "Hoe goed ken jij Kerstmis? Raad het lekkers, de kerstliedjes (in emoji!) en de tradities uit België en de rest van de wereld. Je hebt 5 seconden per vraag: zet op pauze als je meer tijd nodig hebt en laat je score achter!",
+  "tags": [
+   "kerstquiz",
+   "kerst quiz",
+   "quizvragen kerst",
+   "kerstliedjes",
+   "raad het liedje",
+   "kerstspelletjes",
+   "quiz voor de hele familie",
+   "kerstmis belgië"
+  ],
+  "chapters": "Hoofdstukken",
+  "intro": "Intro",
+  "score": "Jouw score",
+  "creditsHead": "Fotobronnen (echte foto's met vrije licentie; ook in beeld)",
+  "creditsAll": "Volledige lijst met links",
+  "channelLine": "The Guess Gallery: beeldquizzen voor de hele familie.",
+  "subscribe": "Abonneer je voor meer quizzen",
+  "lang": "nl"
+ },
+ "credits": [
+  "Vanillekipferl · Oostenrijk: Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg)",
+  "La Befana · Italië: Image: El Ágora · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Befana_Chipilo.JPG)",
+  "Papai Noel: Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg)",
+  "Struffoli · Italië: Photo: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Struffoli.JPG)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-vanillekipferl",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vanillekipferl_WMAT2017_02.jpg/1920px-Vanillekipferl_WMAT2017_02.jpg",
+   "fit": "contain",
+   "credit": "Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg",
+   "question": "Waar is dit een kerstklassieker?",
+   "options": [
+    "Portugal",
+    "Griekenland",
+    "Spanje",
+    "Oostenrijk"
+   ],
+   "correct": 3,
+   "answer": "Vanillekipferl · Oostenrijk",
+   "fact": "Oostenrijk: daar is „Vanillekipferl” een kerstklassieker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Er is een kindeke geboren op aard",
+   "image": null,
+   "clue": "👶🌍",
+   "question": "Welk kerstlied is dit?",
+   "options": [
+    "Komt allen tezamen",
+    "Er is een kindeke geboren op aard",
+    "Feliz Navidad",
+    "Last Christmas"
+   ],
+   "correct": 1,
+   "answer": "Er is een kindeke geboren op aard",
+   "fact": "Het is een oud volkskerstlied uit de Nederlanden.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-befana",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Befana_Chipilo.JPG/1920px-Befana_Chipilo.JPG",
+   "fit": "contain",
+   "credit": "Image: El Ágora · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Befana_Chipilo.JPG",
+   "question": "Uit welk land komt deze traditie?",
+   "options": [
+    "Italië",
+    "Zweden",
+    "Rusland",
+    "Mexico"
+   ],
+   "correct": 0,
+   "answer": "La Befana · Italië",
+   "fact": "Italië: daar komt deze traditie vandaan (La Befana).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-BR",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/1920px-Flag_of_Brazil.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
+   "question": "Wie brengt hier de cadeaus?",
+   "options": [
+    "Ježíšek",
+    "De Drie Koningen",
+    "Papai Noel",
+    "Ded Moroz"
+   ],
+   "correct": 2,
+   "answer": "Papai Noel",
+   "fact": "Brazilië: kinderen krijgen hun cadeaus op kerstavond.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-struffoli",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Struffoli.JPG/1920px-Struffoli.JPG",
+   "fit": "contain",
+   "credit": "Photo: CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Struffoli.JPG",
+   "question": "Waar is dit een kerstklassieker?",
+   "options": [
+    "Mexico",
+    "Italië",
+    "België",
+    "Tsjechië"
+   ],
+   "correct": 1,
+   "answer": "Struffoli · Italië",
+   "fact": "Italië: daar is „Struffoli” een kerstklassieker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Feliz Navidad",
+   "image": null,
+   "clue": "😄🎄🎶",
+   "question": "Welk kerstlied is dit?",
+   "options": [
+    "Last Christmas",
+    "Komt allen tezamen",
+    "De herdertjes lagen bij nachte",
+    "Feliz Navidad"
+   ],
+   "correct": 3,
+   "answer": "Feliz Navidad",
+   "fact": "José Feliciano schreef het in 1970.",
+   "theme": "xmas"
+  }
+ ]
+}

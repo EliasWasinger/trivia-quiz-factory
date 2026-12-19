@@ -1,0 +1,168 @@
+{
+ "id": "xmas-es-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "es",
+ "series": "Quiz de Navidad",
+ "title": "Quiz de Navidad 🎄 | Turrón, villancicos y tradiciones | 6 preguntas",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "Dato curioso",
+  "unit": "Preguntas",
+  "seconds": "5 segundos cada una",
+  "order": "comida · canciones · tradiciones",
+  "all": "Las",
+  "ranks": [
+   "Grinch",
+   "Elfo",
+   "Reno",
+   "Papá Noel"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Siguiente quiz ▸",
+  "cta": "Deja tu puntuación en los comentarios",
+  "thumbSmall": "¿Cuánto sabes de la Navidad?"
+ },
+ "meta": {
+  "series": "Quiz de Navidad",
+  "title": "Quiz de Navidad 🎄 | Turrón, villancicos y tradiciones | 6 preguntas",
+  "shortTitle": "Quiz de Navidad en 5 segundos 🎄 #Shorts",
+  "playlist": "Quiz de Navidad",
+  "hashtags": "#navidad #quiz #trivia #villancicos",
+  "hook": "¿Cuánto sabes de la Navidad? Adivina dulces, villancicos (¡con emojis!) y tradiciones de España y del mundo. Tienes 5 segundos para cada pregunta: pausa si necesitas más tiempo y cuéntanos tu puntuación.",
+  "tags": [
+   "quiz de navidad",
+   "trivial navidad",
+   "preguntas de navidad",
+   "villancicos",
+   "adivina el villancico",
+   "juegos de navidad",
+   "quiz en familia",
+   "navidad españa"
+  ],
+  "chapters": "Capítulos",
+  "intro": "Intro",
+  "score": "Tu puntuación",
+  "creditsHead": "Créditos de imágenes (fotos reales con licencia libre; también en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: quizzes con imágenes para toda la familia.",
+  "subscribe": "Suscríbete para más quizzes",
+  "lang": "es"
+ },
+ "credits": [
+  "Panettone · Italia: Photo: N i c o l a from Fiumicino (Rome), Italy · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg)",
+  "San Nicolás · Bélgica: Image: R.F. (Roel) Jorna · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Amerigo_with_Sinterklaas_2008.jpg)",
+  "Santa Claus: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg)",
+  "Vanillekipferl · Austria: Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-panettone",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Panettone_-_Nicolettone_2017_-_IMG_7085_%2831752542285%29.jpg/1920px-Panettone_-_Nicolettone_2017_-_IMG_7085_%2831752542285%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: N i c o l a from Fiumicino (Rome), Italy · CC BY 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Italia",
+    "Reino Unido",
+    "Alemania",
+    "Bélgica"
+   ],
+   "correct": 0,
+   "answer": "Panettone · Italia",
+   "fact": "Italia: «Panettone» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Ya vienen los Reyes Magos",
+   "image": null,
+   "clue": "👑👑👑🐪",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Noche de paz",
+    "Navidad, Navidad (Jingle Bells)",
+    "Ya vienen los Reyes Magos",
+    "El tamborilero"
+   ],
+   "correct": 2,
+   "answer": "Ya vienen los Reyes Magos",
+   "fact": "Los Reyes llegan la noche del 5 al 6 de enero.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-sinterklaas",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Amerigo_with_Sinterklaas_2008.jpg/1920px-Amerigo_with_Sinterklaas_2008.jpg",
+   "fit": "contain",
+   "credit": "Image: R.F. (Roel) Jorna · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Amerigo_with_Sinterklaas_2008.jpg",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Polonia",
+    "Bélgica",
+    "Suecia",
+    "Rusia"
+   ],
+   "correct": 1,
+   "answer": "San Nicolás · Bélgica",
+   "fact": "Bélgica: de allí viene esta tradición (San Nicolás).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-US",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/1920px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg",
+   "question": "¿Quién trae los regalos aquí?",
+   "options": [
+    "Ježíšek",
+    "Santa Claus",
+    "Père Noël",
+    "Jultomten"
+   ],
+   "correct": 1,
+   "answer": "Santa Claus",
+   "fact": "Estados Unidos: los niños reciben sus regalos en Navidad.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vanillekipferl",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vanillekipferl_WMAT2017_02.jpg/1920px-Vanillekipferl_WMAT2017_02.jpg",
+   "fit": "contain",
+   "credit": "Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Suecia",
+    "Portugal",
+    "Reino Unido",
+    "Austria"
+   ],
+   "correct": 3,
+   "answer": "Vanillekipferl · Austria",
+   "fact": "Austria: «Vanillekipferl» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Navidad, Navidad (Jingle Bells)",
+   "image": null,
+   "clue": "🔔🔔🛷❄️",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Hacia Belén va una burra",
+    "Feliz Navidad",
+    "El tamborilero",
+    "Navidad, Navidad (Jingle Bells)"
+   ],
+   "correct": 3,
+   "answer": "Navidad, Navidad (Jingle Bells)",
+   "fact": "Es la versión en español de «Jingle Bells» (1857).",
+   "theme": "xmas"
+  }
+ ]
+}

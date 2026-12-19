@@ -25,10 +25,15 @@ const report = [];
 
 // Walk the recipe plans in settings (long_plan / short_plan: {theme, level?, region?, era?}) so consecutive days
 // differ and difficulty climbs; a recipe without enough approved items is skipped. Falls back to settings.themes.
+// settings.boost = { until: "YYYY-MM-DD", long_per_run, short_per_run } raises the pace for a season (e.g. Christmas).
+function perRun(s, fmt) {
+  const b = s.boost, today = new Date().toISOString().slice(0, 10);
+  return b && today <= b.until && b[`${fmt}_per_run`] != null ? b[`${fmt}_per_run`] : s[`${fmt}_per_run`] ?? 1;
+}
 function refill() {
   const q = load(), s = q.settings, made = [];
   for (const fmt of ["long", "short"]) {
-    const want = s[`${fmt}_per_run`] ?? 1, n = fmt === "long" ? s.long_questions || 40 : s.short_questions || 6;
+    const want = perRun(s, fmt), n = fmt === "long" ? s.long_questions || 40 : s.short_questions || 6;
     const plan = s[`${fmt}_plan`] || (s.themes || ["flags", "countries"]).map((theme) => ({ theme }));
     const key = `${fmt}_plan_next`;
     let have = q.pending.filter((x) => x.format === fmt).length;
@@ -122,7 +127,7 @@ if (cmd === "refill") {
   if (!dry && process.env.AUTO_REFILL !== "false") report.push(...refill());
   const q = load(), privacy = process.env.YOUTUBE_PRIVACY || "private";
   const take = (fmt, n) => q.pending.filter((x) => x.format === fmt).slice(0, n);
-  const batch = [...take("long", q.settings.long_per_run ?? 1), ...take("short", q.settings.short_per_run ?? 1)];
+  const batch = [...take("long", perRun(q.settings, "long")), ...take("short", perRun(q.settings, "short"))];
   if (!batch.length) { report.push("- Queue is empty: nothing to publish. Add episodes with `node scripts/publish.mjs add`."); }
   for (const item of batch) {
     const ep = JSON.parse(fs.readFileSync(item.episode, "utf8"));

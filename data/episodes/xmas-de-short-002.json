@@ -1,0 +1,168 @@
+{
+ "id": "xmas-de-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "de",
+ "series": "Weihnachtsquiz",
+ "title": "Weihnachtsquiz 🎄 | Plätzchen, Lieder & Bräuche | 6 Fragen",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "de",
+  "question": "Frage",
+  "didYouKnow": "Schon gewusst?",
+  "unit": "Fragen",
+  "seconds": "je 5 Sekunden",
+  "order": "Plätzchen · Lieder · Bräuche",
+  "all": "Alle",
+  "ranks": [
+   "Grinch",
+   "Wichtel",
+   "Rentier",
+   "Weihnachtsmann"
+  ],
+  "outroTitle": "Wie viele hast du geschafft?",
+  "next": "Nächstes Quiz ▸",
+  "cta": "Schreib deine Punkte in die Kommentare",
+  "thumbSmall": "Wie gut kennst du Weihnachten?"
+ },
+ "meta": {
+  "series": "Weihnachtsquiz",
+  "title": "Weihnachtsquiz 🎄 | Plätzchen, Lieder & Bräuche | 6 Fragen",
+  "shortTitle": "Weihnachtsquiz in 5 Sekunden 🎄 #Shorts",
+  "playlist": "Weihnachtsquiz",
+  "hashtags": "#weihnachten #quiz #weihnachtsquiz",
+  "hook": "Wie gut kennst du Weihnachten? Errate Leckereien, Lieder (als Emojis!) und Bräuche aus Deutschland und der Welt. Du hast 5 Sekunden pro Frage – drück auf Pause, wenn du mehr Zeit brauchst, und schreib uns dein Ergebnis!",
+  "tags": [
+   "weihnachtsquiz",
+   "quiz weihnachten",
+   "weihnachtsfragen",
+   "weihnachtslieder",
+   "lieder raten",
+   "emoji quiz",
+   "familienquiz",
+   "weihnachtsspiele"
+  ],
+  "chapters": "Kapitel",
+  "intro": "Intro",
+  "score": "Dein Ergebnis",
+  "creditsHead": "Bildnachweise (echte, frei lizenzierte Fotos; auch im Video eingeblendet)",
+  "creditsAll": "Vollständige Liste mit Links",
+  "channelLine": "The Guess Gallery: Bilderquiz für die ganze Familie.",
+  "subscribe": "Abonniere für mehr Quiz",
+  "lang": "de"
+ },
+ "credits": [
+  "Eierpunsch · USA: Photo: Konstantin Ryabitsev from Montréal, Canada · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Eggnog.jpg)",
+  "Rockefeller-Center-Baum · USA: Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg)",
+  "Santa Claus: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg)",
+  "Christmas Cake · Großbritannien: Photo: Martin Belam · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Iced_christmas_cake.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-eggnog",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Eggnog.jpg",
+   "fit": "contain",
+   "credit": "Photo: Konstantin Ryabitsev from Montréal, Canada · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Eggnog.jpg",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Finnland",
+    "Spanien",
+    "USA",
+    "Belgien"
+   ],
+   "correct": 2,
+   "answer": "Eierpunsch · USA",
+   "fact": "USA: Dort ist „Eierpunsch“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Schneeflöckchen, Weißröckchen",
+   "image": null,
+   "clue": "❄️👗⬜",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Schneeflöckchen, Weißröckchen",
+    "O Tannenbaum",
+    "Morgen, Kinder, wird's was geben",
+    "Kling, Glöckchen, klingelingeling"
+   ],
+   "correct": 0,
+   "answer": "Schneeflöckchen, Weißröckchen",
+   "fact": "Es ist eines der bekanntesten Winter-Kinderlieder.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-rockefeller",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rockefeller_Christmas_Tree.jpg/1920px-Rockefeller_Christmas_Tree.jpg",
+   "fit": "contain",
+   "credit": "Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg",
+   "question": "Aus welchem Land stammt dieser Brauch?",
+   "options": [
+    "Frankreich",
+    "Deutschland",
+    "Russland",
+    "USA"
+   ],
+   "correct": 3,
+   "answer": "Rockefeller-Center-Baum · USA",
+   "fact": "USA: Von dort stammt dieser Brauch (Rockefeller-Center-Baum).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-US",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/1920px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg",
+   "question": "Wer bringt hier die Geschenke?",
+   "options": [
+    "Jultomten",
+    "Das Christkind",
+    "Santa Claus",
+    "Väterchen Frost"
+   ],
+   "correct": 2,
+   "answer": "Santa Claus",
+   "fact": "USA: Die Kinder bekommen ihre Geschenke an Weihnachten.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-xmascake",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Iced_christmas_cake.jpg",
+   "fit": "contain",
+   "credit": "Photo: Martin Belam · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Iced_christmas_cake.jpg",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Argentinien",
+    "Österreich",
+    "USA",
+    "Großbritannien"
+   ],
+   "correct": 3,
+   "answer": "Christmas Cake · Großbritannien",
+   "fact": "Großbritannien: Dort ist „Christmas Cake“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Kling, Glöckchen, klingelingeling",
+   "image": null,
+   "clue": "🔔🔔🔔",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Last Christmas",
+    "Morgen, Kinder, wird's was geben",
+    "Kling, Glöckchen, klingelingeling",
+    "Jingle Bells"
+   ],
+   "correct": 2,
+   "answer": "Kling, Glöckchen, klingelingeling",
+   "fact": "Den Text schrieb Karl Enslin im 19. Jahrhundert.",
+   "theme": "xmas"
+  }
+ ]
+}

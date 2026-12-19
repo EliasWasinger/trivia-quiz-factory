@@ -1,0 +1,169 @@
+{
+ "id": "xmas-us-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "en",
+ "series": "Christmas Quiz",
+ "title": "Christmas Quiz 🎄 | Guess the Treats, Songs & Traditions | 6 Questions",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "en",
+  "question": "Question",
+  "didYouKnow": "Did you know?",
+  "unit": "Questions",
+  "seconds": "5 seconds each",
+  "order": "food · songs · traditions",
+  "all": "All",
+  "ranks": [
+   "Grinch",
+   "Elf",
+   "Reindeer",
+   "Santa"
+  ],
+  "outroTitle": "How many did you get?",
+  "next": "Play the next quiz ▸",
+  "cta": "Comment your score below",
+  "thumbSmall": "How Christmassy are you?"
+ },
+ "meta": {
+  "chapters": "Chapters",
+  "intro": "Intro",
+  "score": "Your score",
+  "creditsHead": "Image credits (real, freely licensed photos; also shown on screen)",
+  "creditsAll": "Full list with links",
+  "channelLine": "The Guess Gallery: picture quizzes for the whole family.",
+  "subscribe": "Subscribe for more quizzes",
+  "series": "Christmas Quiz",
+  "title": "Christmas Quiz 🎄 | Guess the Treats, Songs & Traditions | 6 Questions",
+  "shortTitle": "Christmas Quiz in 5 Seconds 🎄 #Shorts",
+  "playlist": "Christmas Quiz",
+  "hashtags": "#christmasquiz #christmas #quiz #trivia",
+  "hook": "How well do you know Christmas? Guess the holiday treats, the songs (from emoji!) and traditions from around the world. You have 5 seconds for each one — pause if you need more time and tell us your score!",
+  "tags": [
+   "christmas quiz",
+   "christmas trivia",
+   "holiday quiz",
+   "christmas songs quiz",
+   "emoji quiz",
+   "christmas food quiz",
+   "family quiz",
+   "xmas quiz",
+   "christmas games"
+  ],
+  "lang": "en"
+ },
+ "credits": [
+  "Pandoro · Italy: Photo: Wittylama · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pandoro_with_slice.jpg)",
+  "Caganer · Spain: Image: Roeland P. · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Caganer-2012-Barcelona_-_01.JPG)",
+  "Father Christmas: Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg)",
+  "Foie gras · France: Photo: Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Foie_gras_IMGP2349.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-pandoro",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Pandoro_with_slice.jpg/1920px-Pandoro_with_slice.jpg",
+   "fit": "contain",
+   "credit": "Photo: Wittylama · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Pandoro_with_slice.jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "France",
+    "Belgium",
+    "Austria",
+    "Italy"
+   ],
+   "correct": 3,
+   "answer": "Pandoro · Italy",
+   "fact": "Italy: Pandoro is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Rudolph the Red-Nosed Reindeer",
+   "image": null,
+   "clue": "🔴👃🦌",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Deck the Halls",
+    "Rudolph the Red-Nosed Reindeer",
+    "The Little Drummer Boy",
+    "Joy to the World"
+   ],
+   "correct": 1,
+   "answer": "Rudolph the Red-Nosed Reindeer",
+   "fact": "Rudolph first appeared in a 1939 store booklet.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-caganer",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Caganer-2012-Barcelona_-_01.JPG/1920px-Caganer-2012-Barcelona_-_01.JPG",
+   "fit": "contain",
+   "credit": "Image: Roeland P. · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Caganer-2012-Barcelona_-_01.JPG",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Finland",
+    "Sweden",
+    "USA",
+    "Spain"
+   ],
+   "correct": 3,
+   "answer": "Caganer · Spain",
+   "fact": "Spain: home of this tradition (Caganer).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-GB",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/1920px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg",
+   "question": "Who brings the presents here?",
+   "options": [
+    "Joulupukki",
+    "Agios Vasilis (St Basil)",
+    "Father Christmas",
+    "Santa Claus"
+   ],
+   "correct": 2,
+   "answer": "Father Christmas",
+   "fact": "United Kingdom: children get their presents at Christmas.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-foiegras",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Foie_gras_IMGP2349.jpg/1920px-Foie_gras_IMGP2349.jpg",
+   "fit": "contain",
+   "credit": "Photo: Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Foie_gras_IMGP2349.jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Sweden",
+    "France",
+    "Greece",
+    "Italy"
+   ],
+   "correct": 1,
+   "answer": "Foie gras · France",
+   "fact": "France: Foie gras is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Jingle Bells",
+   "image": null,
+   "clue": "🔔🔔🛷❄️",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Joy to the World",
+    "Santa Claus Is Comin' to Town",
+    "All I Want for Christmas Is You",
+    "Jingle Bells"
+   ],
+   "correct": 3,
+   "answer": "Jingle Bells",
+   "fact": "James Lord Pierpont published it in 1857.",
+   "theme": "xmas"
+  }
+ ]
+}

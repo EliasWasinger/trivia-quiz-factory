@@ -65,3 +65,20 @@ window.THEMES = {
 // Themes that reuse a skin with their own series title.
 THEMES.states = { ...THEMES.countries, series: 'Guess the US State' };
 THEMES.capitals = { ...THEMES.countries, series: 'Guess the Capital', silhouette: false };
+
+// Christmas skin: pine green, cranberry and gold, falling snow. EB Garamond covers Greek; Noto Color Emoji draws emoji clues.
+THEMES.xmas = { series: 'Christmas Quiz', silhouette: false, vars: {
+    '--bg': 'radial-gradient(1300px 900px at 35% 40%, #1d4a35, #0d2a1e 70%, #08190f)', '--ink': '#fbf3e4', '--accent': '#e3b448',
+    '--onaccent': '#13281c', '--display': "'Playfair Display', 'EB Garamond', 'Noto Color Emoji', serif", '--qfont': "'Playfair Display', 'EB Garamond', serif",
+    '--numfont': "'Playfair Display', 'EB Garamond', serif", '--pill': 'rgba(255,255,255,.07)', '--pillborder': 'rgba(227,180,72,.5)',
+    '--track': 'rgba(227,180,72,.2)', '--timerbg': '#13281c', '--radius': '14px', '--lradius': '50%', '--factbg': 'rgba(176,32,44,.28)',
+    '--glow': 'none', '--sil': '#000', '--silfx': 'none', '--clueink': '#5e1119', '--capink': '#8f1d2a' },
+  frameCss: 'border:3px solid #e3b448; outline:2px dashed rgba(176,32,44,.9); outline-offset:-14px; border-radius:16px; background:linear-gradient(160deg,#fbf3e4,#efe2c6); box-shadow:0 26px 60px rgba(0,0,0,.45);',
+  imgCss: 'filter: drop-shadow(0 16px 24px rgba(40,20,10,.35));',
+  seriesFont: "'Mountains of Christmas', 'EB Garamond', serif", seriesSize: '60px', seriesCase: 'none',
+  decor: `<svg width='1920' height='1080'><g fill='#fff'>${Array.from({ length: 70 }, (_, i) => {
+      const x = (i * 277) % 1920, y = (i * 151) % 1080, r = 1.5 + (i % 4);
+      return `<circle cx='${x}' cy='${y}' r='${r}' opacity='${(0.15 + (i % 5) * 0.08).toFixed(2)}'/>`; }).join('')}</g>
+    <g transform='translate(1760 130)' fill='none' stroke='#e3b448' stroke-width='4' opacity='.7'>${[0, 60, 120].map((a) =>
+      `<g transform='rotate(${a})'><line x1='0' y1='-64' x2='0' y2='64'/><path d='M-14 -46 L0 -32 L14 -46 M-14 46 L0 32 L14 46'/></g>`).join('')}</g>
+    <path d='M0 1040 Q480 1000 960 1040 T1920 1040 V1080 H0Z' fill='rgba(255,255,255,.18)'/></svg>` };

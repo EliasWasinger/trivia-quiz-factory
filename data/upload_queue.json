@@ -126,9 +126,196 @@
    }
   ],
   "long_plan_next": 1,
-  "short_plan_next": 2
+  "short_plan_next": 2,
+  "boost": {
+   "until": "2026-12-24",
+   "long_per_run": 3,
+   "short_per_run": 4,
+   "note": "Christmas quizzes (10 locales) go first; normal pace again from 2026-12-25."
+  }
  },
- "pending": [],
+ "pending": [
+  {
+   "episode": "data/episodes/xmas-us-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-uk-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-de-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-es-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-ar-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-fr-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-it-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-at-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-be-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-gr-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-us-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-uk-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-de-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-es-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-ar-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-fr-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-it-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-at-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-be-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-gr-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-us-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-uk-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-de-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-es-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-ar-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-fr-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-it-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-at-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-be-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-gr-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  }
+ ],
  "uploaded": [
   {
    "episode": "data/episodes/flags-001.json",

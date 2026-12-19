@@ -1,0 +1,489 @@
+{
+ "id": "xmas-at-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "long",
+ "lang": "de",
+ "series": "Weihnachtsquiz Österreich",
+ "title": "Weihnachtsquiz Österreich 🎄 | Kekse, Lieder & Bräuche | 24 Fragen",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "de",
+  "question": "Frage",
+  "didYouKnow": "Schon gewusst?",
+  "unit": "Fragen",
+  "seconds": "je 5 Sekunden",
+  "order": "Kekse · Lieder · Bräuche",
+  "all": "Alle",
+  "ranks": [
+   "Grinch",
+   "Wichtel",
+   "Rentier",
+   "Christkind"
+  ],
+  "outroTitle": "Wie viele hast du geschafft?",
+  "next": "Nächstes Quiz ▸",
+  "cta": "Schreib deine Punkte in die Kommentare",
+  "thumbSmall": "Wie gut kennst du Weihnachten?"
+ },
+ "meta": {
+  "series": "Weihnachtsquiz Österreich",
+  "title": "Weihnachtsquiz Österreich 🎄 | Kekse, Lieder & Bräuche | 24 Fragen",
+  "shortTitle": "Österreich-Weihnachtsquiz in 5 Sekunden 🎄 #Shorts",
+  "playlist": "Weihnachtsquiz Österreich",
+  "hashtags": "#weihnachten #österreich #quiz",
+  "hook": "Wie gut kennst du Weihnachten in Österreich? Errate Kekse, Lieder (als Emojis!) und Bräuche – vom Krampus bis zum Christkind. Du hast 5 Sekunden pro Frage – drück auf Pause, wenn du mehr Zeit brauchst, und schreib uns dein Ergebnis!",
+  "tags": [
+   "weihnachtsquiz",
+   "weihnachten österreich",
+   "quiz weihnachten",
+   "krampus",
+   "christkind",
+   "weihnachtslieder",
+   "familienquiz",
+   "weihnachtskekse"
+  ],
+  "chapters": "Kapitel",
+  "intro": "Intro",
+  "score": "Dein Ergebnis",
+  "creditsHead": "Bildnachweise (echte, frei lizenzierte Fotos; auch im Video eingeblendet)",
+  "creditsAll": "Vollständige Liste mit Links",
+  "channelLine": "The Guess Gallery: Bilderquiz für die ganze Familie.",
+  "subscribe": "Abonniere für mehr Quiz",
+  "lang": "de"
+ },
+ "credits": [
+  "Linzer Torte: Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Linzer_Torte,_2023.jpg)",
+  "Krampus: Image: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Krampus_1900s_4.jpg)",
+  "Das Christkind: Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg)",
+  "Vanillekipferl: Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg)",
+  "Tió de Nadal · Spanien: Image: ElleAnónime · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ti%C3%B3_de_Nadal_Granollers_2024.jpg)",
+  "Lebkuchen: Photo: CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lebkuchenscan.jpg)",
+  "Olentzero · Spanien: Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG)",
+  "Die Heiligen Drei Könige: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg)",
+  "Turrón · Spanien: Photo: Tamorlan · CC BY 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Turr%C3%B3n_de_Alicante_(Casa_Mira).jpg)",
+  "Weihnachtsmarkt · Deutschland: Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg)",
+  "Polvorón · Spanien: Photo: Marianne Perdomo · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Polvor%C3%B3n_de_Estepa.jpg)",
+  "Weihnachtsschiff · Griechenland: Image: Templar52 · Attribution · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG)",
+  "Sankt Nikolaus: Flag: Dbenbenn and others · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg)",
+  "Panforte · Italien: Photo: Ellen Forsyth · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panforte,_Firenze.jpg)",
+  "Adventskalender · Deutschland: Image: Andrea Schaufler · CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Adventkalender_andrea.JPG)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-linzer",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Linzer_Torte%2C_2023.jpg/1920px-Linzer_Torte%2C_2023.jpg",
+   "fit": "contain",
+   "credit": "Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Linzer_Torte,_2023.jpg",
+   "question": "Welche Weihnachtsspezialität ist das?",
+   "options": [
+    "Panforte",
+    "Melomakarona",
+    "Eierpunsch",
+    "Linzer Torte"
+   ],
+   "correct": 3,
+   "answer": "Linzer Torte",
+   "fact": "Österreich: Dort ist „Linzer Torte“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-O Tannenbaum",
+   "image": null,
+   "clue": "🌲🌲😍",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Es wird scho glei dumpa",
+    "Stille Nacht, heilige Nacht",
+    "O Tannenbaum",
+    "Leise rieselt der Schnee"
+   ],
+   "correct": 2,
+   "answer": "O Tannenbaum",
+   "fact": "Die bekannte Fassung schrieb Ernst Anschütz 1824.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-krampus",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Krampus_1900s_4.jpg",
+   "fit": "contain",
+   "credit": "Image: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Krampus_1900s_4.jpg",
+   "question": "Welcher Weihnachtsbrauch ist das?",
+   "options": [
+    "Krampus",
+    "Weihnachtsstrumpf",
+    "Luciafest",
+    "Befana"
+   ],
+   "correct": 0,
+   "answer": "Krampus",
+   "fact": "Österreich: Von dort stammt dieser Brauch (Krampus).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-AT",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/1920px-Flag_of_Austria.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg",
+   "question": "Wer bringt hier die Geschenke?",
+   "options": [
+    "Santa Claus",
+    "Das Christkind",
+    "Père Noël",
+    "Jultomten"
+   ],
+   "correct": 1,
+   "answer": "Das Christkind",
+   "fact": "Österreich: Die Kinder bekommen ihre Geschenke an Heiligabend.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vanillekipferl",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vanillekipferl_WMAT2017_02.jpg/1920px-Vanillekipferl_WMAT2017_02.jpg",
+   "fit": "contain",
+   "credit": "Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg",
+   "question": "Welche Weihnachtsspezialität ist das?",
+   "options": [
+    "Vanillekipferl",
+    "Bûche de Noël",
+    "Turrón",
+    "Vitello tonnato"
+   ],
+   "correct": 0,
+   "answer": "Vanillekipferl",
+   "fact": "Österreich: Dort ist „Vanillekipferl“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Last Christmas",
+   "image": null,
+   "clue": "⏪🎄❤️",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Last Christmas",
+    "Leise rieselt der Schnee",
+    "Kling, Glöckchen, klingelingeling",
+    "O du fröhliche"
+   ],
+   "correct": 0,
+   "answer": "Last Christmas",
+   "fact": "Wham! veröffentlichten es 1984.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-fi",
+   "image": null,
+   "clue": "Hyvää joulua",
+   "question": "Welche Sprache ist das?",
+   "options": [
+    "Türkisch",
+    "Schwedisch",
+    "Finnisch",
+    "Dänisch"
+   ],
+   "correct": 2,
+   "answer": "Finnisch",
+   "fact": "„Hyvää joulua“ heißt „Frohe Weihnachten“ auf Finnisch.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cagatio",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ti%C3%B3_de_Nadal_Granollers_2024.jpg",
+   "fit": "contain",
+   "credit": "Image: ElleAnónime · CC0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Ti%C3%B3_de_Nadal_Granollers_2024.jpg",
+   "question": "Aus welchem Land stammt dieser Brauch?",
+   "options": [
+    "Portugal",
+    "Finnland",
+    "Deutschland",
+    "Spanien"
+   ],
+   "correct": 3,
+   "answer": "Tió de Nadal · Spanien",
+   "fact": "Spanien: Von dort stammt dieser Brauch (Tió de Nadal).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-lebkuchen",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lebkuchenscan.jpg",
+   "fit": "contain",
+   "credit": "Photo: CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Lebkuchenscan.jpg",
+   "question": "Welche Weihnachtsspezialität ist das?",
+   "options": [
+    "Panettone",
+    "Bûche de Noël",
+    "Kerststol",
+    "Lebkuchen"
+   ],
+   "correct": 3,
+   "answer": "Lebkuchen",
+   "fact": "Österreich: Dort ist „Lebkuchen“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Stille Nacht, heilige Nacht",
+   "image": null,
+   "clue": "🤫🌙⭐",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Stille Nacht, heilige Nacht",
+    "Es wird scho glei dumpa",
+    "Leise rieselt der Schnee",
+    "Ihr Kinderlein, kommet"
+   ],
+   "correct": 0,
+   "answer": "Stille Nacht, heilige Nacht",
+   "fact": "Es wurde 1818 in Oberndorf bei Salzburg uraufgeführt.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-olentzero",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Olentzero_Hendaia_2006.JPG",
+   "fit": "contain",
+   "credit": "Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG",
+   "question": "Aus welchem Land stammt dieser Brauch?",
+   "options": [
+    "Spanien",
+    "Russland",
+    "Finnland",
+    "Polen"
+   ],
+   "correct": 0,
+   "answer": "Olentzero · Spanien",
+   "fact": "Spanien: Von dort stammt dieser Brauch (Olentzero).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-ES",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+   "question": "Wer bringt hier die Geschenke?",
+   "options": [
+    "Père Noël",
+    "Die Heiligen Drei Könige",
+    "Papai Noel",
+    "Sankt Nikolaus"
+   ],
+   "correct": 1,
+   "answer": "Die Heiligen Drei Könige",
+   "fact": "Spanien: Die Kinder bekommen ihre Geschenke am 6. Januar.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-turron",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg/1920px-Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: Tamorlan · CC BY 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Turr%C3%B3n_de_Alicante_(Casa_Mira).jpg",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Spanien",
+    "Griechenland",
+    "Finnland",
+    "Belgien"
+   ],
+   "correct": 0,
+   "answer": "Turrón · Spanien",
+   "fact": "Spanien: Dort ist „Turrón“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-O du fröhliche",
+   "image": null,
+   "clue": "😃😃⛪",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Es wird scho glei dumpa",
+    "Last Christmas",
+    "Kling, Glöckchen, klingelingeling",
+    "O du fröhliche"
+   ],
+   "correct": 3,
+   "answer": "O du fröhliche",
+   "fact": "Johannes Daniel Falk dichtete es 1816.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-cy",
+   "image": null,
+   "clue": "Nadolig Llawen",
+   "question": "Welche Sprache ist das?",
+   "options": [
+    "Baskisch",
+    "Walisisch",
+    "Schwedisch",
+    "Deutsch"
+   ],
+   "correct": 1,
+   "answer": "Walisisch",
+   "fact": "„Nadolig Llawen“ heißt „Frohe Weihnachten“ auf Walisisch.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-market",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg/1920px-M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg",
+   "fit": "contain",
+   "credit": "Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg",
+   "question": "Aus welchem Land stammt dieser Brauch?",
+   "options": [
+    "Italien",
+    "Mexiko",
+    "Polen",
+    "Deutschland"
+   ],
+   "correct": 3,
+   "answer": "Weihnachtsmarkt · Deutschland",
+   "fact": "Deutschland: Von dort stammt dieser Brauch (Weihnachtsmarkt).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-polvoron",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Polvor%C3%B3n_de_Estepa.jpg/1920px-Polvor%C3%B3n_de_Estepa.jpg",
+   "fit": "contain",
+   "credit": "Photo: Marianne Perdomo · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Polvor%C3%B3n_de_Estepa.jpg",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Tschechien",
+    "Schweden",
+    "Österreich",
+    "Spanien"
+   ],
+   "correct": 3,
+   "answer": "Polvorón · Spanien",
+   "fact": "Spanien: Dort ist „Polvorón“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Ihr Kinderlein, kommet",
+   "image": null,
+   "clue": "👧👦➡️⭐",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "O Tannenbaum",
+    "Schneeflöckchen, Weißröckchen",
+    "O du fröhliche",
+    "Ihr Kinderlein, kommet"
+   ],
+   "correct": 3,
+   "answer": "Ihr Kinderlein, kommet",
+   "fact": "Christoph von Schmid schrieb den Text um 1800.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-karavaki",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Xmas_ship1.JPG",
+   "fit": "contain",
+   "credit": "Image: Templar52 · Attribution · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG",
+   "question": "Aus welchem Land stammt dieser Brauch?",
+   "options": [
+    "Griechenland",
+    "Deutschland",
+    "Polen",
+    "Italien"
+   ],
+   "correct": 0,
+   "answer": "Weihnachtsschiff · Griechenland",
+   "fact": "Griechenland: Von dort stammt dieser Brauch (Weihnachtsschiff).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-BE",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/1920px-Flag_of_Belgium.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Dbenbenn and others · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg",
+   "question": "Wer bringt hier die Geschenke?",
+   "options": [
+    "Sankt Nikolaus",
+    "Jultomten",
+    "Papai Noel",
+    "Das Christkind"
+   ],
+   "correct": 0,
+   "answer": "Sankt Nikolaus",
+   "fact": "Belgien: Die Kinder bekommen ihre Geschenke am 6. Dezember.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-panforte",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Panforte%2C_Firenze.jpg/1920px-Panforte%2C_Firenze.jpg",
+   "fit": "contain",
+   "credit": "Photo: Ellen Forsyth · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Panforte,_Firenze.jpg",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Frankreich",
+    "Schweden",
+    "Russland",
+    "Italien"
+   ],
+   "correct": 3,
+   "answer": "Panforte · Italien",
+   "fact": "Italien: Dort ist „Panforte“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Jingle Bells",
+   "image": null,
+   "clue": "🔔🔔🛷",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Alle Jahre wieder",
+    "Last Christmas",
+    "O du fröhliche",
+    "Jingle Bells"
+   ],
+   "correct": 3,
+   "answer": "Jingle Bells",
+   "fact": "James Lord Pierpont veröffentlichte es 1857 in den USA.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-nl",
+   "image": null,
+   "clue": "Vrolijk kerstfeest",
+   "question": "Welche Sprache ist das?",
+   "options": [
+    "Katalanisch",
+    "Niederländisch",
+    "Portugiesisch",
+    "Isländisch"
+   ],
+   "correct": 1,
+   "answer": "Niederländisch",
+   "fact": "„Vrolijk kerstfeest“ heißt „Frohe Weihnachten“ auf Niederländisch.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-adventcalendar",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Adventkalender_andrea.JPG",
+   "fit": "contain",
+   "credit": "Image: Andrea Schaufler · CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Adventkalender_andrea.JPG",
+   "question": "Aus welchem Land stammt dieser Brauch?",
+   "options": [
+    "USA",
+    "Deutschland",
+    "Finnland",
+    "Polen"
+   ],
+   "correct": 1,
+   "answer": "Adventskalender · Deutschland",
+   "fact": "Deutschland: Von dort stammt dieser Brauch (Adventskalender).",
+   "theme": "xmas"
+  }
+ ]
+}

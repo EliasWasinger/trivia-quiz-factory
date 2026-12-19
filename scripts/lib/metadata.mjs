@@ -47,18 +47,19 @@ export function credits(ep) {
     const it = cat[q.id] || {};
     const free = /public domain|cc0|^pd/i.test(it.license || q.credit || "");
     return { n: i + 1, answer: (it.answer && it.answer.en) || q.answer, credit: q.credit, license: it.license || "",
-             link: (it.source && it.source.commons) || "", attribution: !free };
+             link: (it.source && it.source.commons) || q.link || "", attribution: !free && !!q.credit };
   });
 }
 
 export function creditsMarkdown(ep) {
-  const rows = credits(ep).map((c) => `| ${c.n} | ${c.answer} | ${c.credit.replace(/\|/g, "/")} | ${c.link ? `[source](${c.link})` : ""} |`);
+  const rows = credits(ep).filter((c) => c.credit).map((c) => `| ${c.n} | ${c.answer} | ${c.credit.replace(/\|/g, "/")} | ${c.link ? `[source](${c.link})` : ""} |`);
   return `# Image credits: ${ep.title}\n\nVideo by ${CHANNEL}. Every image is real and freely licensed; the credit is also shown on screen.\n` +
     (ep.theme === "brands" ? "\nLogos are trademarks of their owners, shown only to identify them in a quiz. No affiliation or endorsement.\n" : "") +
     `\n| # | Answer | Credit · licence | Source |\n|---|---|---|---|\n${rows.join("\n")}\n`;
 }
 
 export function buildMetadata(ep) {
+  if (ep.meta) return localMetadata(ep);
   const n = ep.questions.length, theme = ep.theme, short = ep.format === "short";
   const era = ep.level || ep.region ? "" : (ep.series.split(" · ")[1] || "").trim();
   const tag = (ep.series.split(" · ").slice(1).join(" · ") || "").trim(); // level / region / era label
@@ -110,4 +111,30 @@ export function buildMetadata(ep) {
     if (!tags.includes(t) && len + cost <= 490) { tags.push(t); len += cost; }
   }
   return { title, description, tags, categoryId: "24", defaultLanguage: "en", playlist: `${base}${era ? " · " + era : ""}${short ? " · Shorts" : ""}` };
+}
+
+// Episodes that carry their own localized strings (ep.meta, ep.ui), e.g. the Christmas quizzes.
+function localMetadata(ep) {
+  const m = ep.meta, ui = ep.ui || {}, n = ep.questions.length, short = ep.format === "short";
+  const lines = [m.hook, ""];
+  if (!short) {
+    lines.push(`⏱ ${m.chapters}`, `0:00 ${m.intro}`);
+    for (let s = 0; s < n; s += 6) lines.push(`${ts(INTRO + s * Q)} ${ui.question} ${s + 1}–${Math.min(n, s + 6)}${m.blocks ? " · " + m.blocks[Math.min(s / 6, m.blocks.length - 1)] : ""}`);
+    lines.push(`${ts(INTRO + n * Q)} ${m.score}`);
+    const cut = [0, Math.round(0.4 * n), Math.round(0.7 * n), n - 1];
+    lines.push("", `🏆 ${ui.ranks.map((name, i) => `${i === 3 ? `${ui.all} ${n}` : `${cut[i] + (i ? 1 : 0)}–${cut[i + 1]}`} ${name}`).join(" · ")}`);
+  }
+  const cr = credits(ep).filter((c) => c.credit), file = `${REPO}/blob/main/credits/${ep.id}.md`;
+  const head = ["", `📸 ${m.creditsHead}`], tail = [`${m.creditsAll}: ${file}`];
+  const outro = ["", m.channelLine, `${m.subscribe}: https://www.youtube.com/${HANDLE}?sub_confirmation=1`, "", m.hashtags];
+  let attr = cr.filter((c) => c.attribution).map((c) => `• ${c.answer}: ${c.credit.replace(/ · Wikimedia Commons$/, "")}`);
+  const size = (a) => [...lines, ...head, ...a, ...tail, ...outro].join("\n").length;
+  while (attr.length && size(attr) > 4900) attr = attr.slice(0, -1);
+  const tags = []; let len = 0;
+  for (const t of [...m.tags, CHANNEL.toLowerCase()]) {
+    const cost = t.length + (t.includes(" ") ? 2 : 0) + 1;
+    if (!tags.includes(t) && len + cost <= 490) { tags.push(t); len += cost; }
+  }
+  return { title: (short ? m.shortTitle : m.title).slice(0, 100), description: [...lines, ...head, ...attr, ...tail, ...outro].join("\n"),
+           tags, categoryId: "24", defaultLanguage: m.lang, playlist: m.playlist + (short ? " · Shorts" : "") };
 }

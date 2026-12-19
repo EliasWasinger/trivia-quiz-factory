@@ -1,0 +1,168 @@
+{
+ "id": "xmas-it-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "it",
+ "series": "Quiz di Natale",
+ "title": "Quiz di Natale 🎄 | Dolci, canzoni e tradizioni | 6 domande",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "it",
+  "question": "Domanda",
+  "didYouKnow": "Lo sapevi?",
+  "unit": "Domande",
+  "seconds": "5 secondi ciascuna",
+  "order": "dolci · canzoni · tradizioni",
+  "all": "Tutte e",
+  "ranks": [
+   "Grinch",
+   "Elfo",
+   "Renna",
+   "Babbo Natale"
+  ],
+  "outroTitle": "Quante ne hai indovinate?",
+  "next": "Prossimo quiz ▸",
+  "cta": "Scrivi il tuo punteggio nei commenti",
+  "thumbSmall": "Quanto ne sai del Natale?"
+ },
+ "meta": {
+  "series": "Quiz di Natale",
+  "title": "Quiz di Natale 🎄 | Dolci, canzoni e tradizioni | 6 domande",
+  "shortTitle": "Quiz di Natale in 5 secondi 🎄 #Shorts",
+  "playlist": "Quiz di Natale",
+  "hashtags": "#natale #quiz #quizdinatale",
+  "hook": "Quanto ne sai del Natale? Indovina dolci, canzoni (in emoji!) e tradizioni dall'Italia e dal mondo. Hai 5 secondi per ogni domanda: metti in pausa se ti serve più tempo e scrivici il tuo punteggio!",
+  "tags": [
+   "quiz di natale",
+   "quiz natale",
+   "domande sul natale",
+   "canzoni di natale",
+   "indovina la canzone",
+   "giochi di natale",
+   "quiz in famiglia",
+   "natale in italia"
+  ],
+  "chapters": "Capitoli",
+  "intro": "Intro",
+  "score": "Il tuo punteggio",
+  "creditsHead": "Crediti delle immagini (foto reali con licenza libera; anche a schermo)",
+  "creditsAll": "Elenco completo con link",
+  "channelLine": "The Guess Gallery: quiz illustrati per tutta la famiglia.",
+  "subscribe": "Iscriviti per altri quiz",
+  "lang": "it"
+ },
+ "credits": [
+  "Cougnou · Belgio: Photo: CC BY-SA 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Queniole.jpg)",
+  "Tió de Nadal · Spagna: Image: ElleAnónime · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ti%C3%B3_de_Nadal_Granollers_2024.jpg)",
+  "Gesù Bambino (Christkind): Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg)",
+  "Kourabiedes · Grecia: Photo: Jastrow · CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kourabiedes_platter_2008_01_08.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-cougnou",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Queniole.jpg",
+   "fit": "contain",
+   "credit": "Photo: CC BY-SA 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Queniole.jpg",
+   "question": "Dove è un classico di Natale?",
+   "options": [
+    "Belgio",
+    "Finlandia",
+    "Repubblica Ceca",
+    "Germania"
+   ],
+   "correct": 0,
+   "answer": "Cougnou · Belgio",
+   "fact": "Belgio: lì «Cougnou» è un classico di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Tu scendi dalle stelle",
+   "image": null,
+   "clue": "⬇️⭐⭐",
+   "question": "Quale canzone di Natale è questa?",
+   "options": [
+    "All I Want for Christmas Is You",
+    "Bianco Natale",
+    "Jingle Bells",
+    "Tu scendi dalle stelle"
+   ],
+   "correct": 3,
+   "answer": "Tu scendi dalle stelle",
+   "fact": "La scrisse sant'Alfonso Maria de' Liguori nel 1754.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cagatio",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ti%C3%B3_de_Nadal_Granollers_2024.jpg",
+   "fit": "contain",
+   "credit": "Image: ElleAnónime · CC0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Ti%C3%B3_de_Nadal_Granollers_2024.jpg",
+   "question": "Da quale Paese viene questa tradizione?",
+   "options": [
+    "Paesi Bassi",
+    "Grecia",
+    "Messico",
+    "Spagna"
+   ],
+   "correct": 3,
+   "answer": "Tió de Nadal · Spagna",
+   "fact": "Spagna: da lì viene questa tradizione (Tió de Nadal).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-AT",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/1920px-Flag_of_Austria.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg",
+   "question": "Chi porta i regali qui?",
+   "options": [
+    "Joulupukki",
+    "San Nicola",
+    "Père Noël",
+    "Gesù Bambino (Christkind)"
+   ],
+   "correct": 3,
+   "answer": "Gesù Bambino (Christkind)",
+   "fact": "Austria: i bambini ricevono i regali la Vigilia di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-kourabiedes",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Kourabiedes_platter_2008_01_08.jpg/1920px-Kourabiedes_platter_2008_01_08.jpg",
+   "fit": "contain",
+   "credit": "Photo: Jastrow · CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Kourabiedes_platter_2008_01_08.jpg",
+   "question": "Dove è un classico di Natale?",
+   "options": [
+    "Francia",
+    "Argentina",
+    "Portogallo",
+    "Grecia"
+   ],
+   "correct": 3,
+   "answer": "Kourabiedes · Grecia",
+   "fact": "Grecia: lì «Kourabiedes» è un classico di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-hu",
+   "image": null,
+   "clue": "Boldog karácsonyt",
+   "question": "Che lingua è questa?",
+   "options": [
+    "Turco",
+    "Francese",
+    "Portoghese",
+    "Ungherese"
+   ],
+   "correct": 3,
+   "answer": "Ungherese",
+   "fact": "«Boldog karácsonyt» significa «Buon Natale» in ungherese.",
+   "theme": "xmas"
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "id": "xmas-us-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "long",
+ "lang": "en",
+ "series": "Christmas Quiz",
+ "title": "Christmas Quiz 🎄 | Guess the Treats, Songs & Traditions | 24 Questions",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "en",
+  "question": "Question",
+  "didYouKnow": "Did you know?",
+  "unit": "Questions",
+  "seconds": "5 seconds each",
+  "order": "food · songs · traditions",
+  "all": "All",
+  "ranks": [
+   "Grinch",
+   "Elf",
+   "Reindeer",
+   "Santa"
+  ],
+  "outroTitle": "How many did you get?",
+  "next": "Play the next quiz ▸",
+  "cta": "Comment your score below",
+  "thumbSmall": "How Christmassy are you?"
+ },
+ "meta": {
+  "chapters": "Chapters",
+  "intro": "Intro",
+  "score": "Your score",
+  "creditsHead": "Image credits (real, freely licensed photos; also shown on screen)",
+  "creditsAll": "Full list with links",
+  "channelLine": "The Guess Gallery: picture quizzes for the whole family.",
+  "subscribe": "Subscribe for more quizzes",
+  "series": "Christmas Quiz",
+  "title": "Christmas Quiz 🎄 | Guess the Treats, Songs & Traditions | 24 Questions",
+  "shortTitle": "Christmas Quiz in 5 Seconds 🎄 #Shorts",
+  "playlist": "Christmas Quiz",
+  "hashtags": "#christmasquiz #christmas #quiz #trivia",
+  "hook": "How well do you know Christmas? Guess the holiday treats, the songs (from emoji!) and traditions from around the world. You have 5 seconds for each one — pause if you need more time and tell us your score!",
+  "tags": [
+   "christmas quiz",
+   "christmas trivia",
+   "holiday quiz",
+   "christmas songs quiz",
+   "emoji quiz",
+   "christmas food quiz",
+   "family quiz",
+   "xmas quiz",
+   "christmas games"
+  ],
+  "lang": "en"
+ },
+ "credits": [
+  "Candy cane: Photo: Evan-Amos · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Candy-Cane-Classic.jpg)",
+  "Rockefeller Center Christmas Tree: Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg)",
+  "Santa Claus: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg)",
+  "Eggnog: Photo: Konstantin Ryabitsev from Montréal, Canada · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Eggnog.jpg)",
+  "Christmas stocking: Image: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:ChristmasStockingsHung_wb.jpg)",
+  "Speculoos · Belgium: Photo: Zerohund · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg)",
+  "Saint Lucy's Day · Sweden: Image: Fredrik Magnusson · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lucia_procession.jpg)",
+  "Père Noël: Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_France.svg)",
+  "Vanillekipferl · Austria: Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg)",
+  "Olentzero · Spain: Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG)",
+  "Vitello tonnato · Argentina: Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg)",
+  "Christmas market · Germany: Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg)",
+  "The Three Kings: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg)",
+  "Polvorón · Spain: Photo: Marianne Perdomo · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Polvor%C3%B3n_de_Estepa.jpg)",
+  "Christmas boat · Greece: Image: Templar52 · Attribution · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-candycane",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Candy-Cane-Classic.jpg",
+   "fit": "contain",
+   "credit": "Photo: Evan-Amos · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Candy-Cane-Classic.jpg",
+   "question": "Which Christmas treat is this?",
+   "options": [
+    "Candy cane",
+    "Cougnou",
+    "Vasilopita",
+    "Gingerbread house"
+   ],
+   "correct": 0,
+   "answer": "Candy cane",
+   "fact": "USA: Candy cane is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Silent Night",
+   "image": null,
+   "clue": "🤫🌙⭐",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "The Twelve Days of Christmas",
+    "Silent Night",
+    "Jingle Bell Rock",
+    "Joy to the World"
+   ],
+   "correct": 1,
+   "answer": "Silent Night",
+   "fact": "It was first sung in Austria in 1818.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-rockefeller",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rockefeller_Christmas_Tree.jpg/1920px-Rockefeller_Christmas_Tree.jpg",
+   "fit": "contain",
+   "credit": "Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg",
+   "question": "What is this Christmas tradition?",
+   "options": [
+    "Mistletoe",
+    "Rockefeller Center Christmas Tree",
+    "Three Kings Parade",
+    "Gävle Goat"
+   ],
+   "correct": 1,
+   "answer": "Rockefeller Center Christmas Tree",
+   "fact": "USA: home of this tradition (Rockefeller Center Christmas Tree).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-US",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/1920px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg",
+   "question": "Who brings the presents here?",
+   "options": [
+    "Agios Vasilis (St Basil)",
+    "Ded Moroz",
+    "Babbo Natale",
+    "Santa Claus"
+   ],
+   "correct": 3,
+   "answer": "Santa Claus",
+   "fact": "USA: children get their presents at Christmas.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-eggnog",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Eggnog.jpg",
+   "fit": "contain",
+   "credit": "Photo: Konstantin Ryabitsev from Montréal, Canada · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Eggnog.jpg",
+   "question": "Which Christmas treat is this?",
+   "options": [
+    "Vanillekipferl",
+    "Eggnog",
+    "Vasilopita",
+    "Kourabiedes"
+   ],
+   "correct": 1,
+   "answer": "Eggnog",
+   "fact": "USA: Eggnog is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Frosty the Snowman",
+   "image": null,
+   "clue": "⛄🎩✨",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Frosty the Snowman",
+    "Santa Claus Is Comin' to Town",
+    "The Twelve Days of Christmas",
+    "Deck the Halls"
+   ],
+   "correct": 0,
+   "answer": "Frosty the Snowman",
+   "fact": "Gene Autry recorded it in 1950.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-nl",
+   "image": null,
+   "clue": "Vrolijk kerstfeest",
+   "question": "Which language is this?",
+   "options": [
+    "Romanian",
+    "Russian",
+    "Irish",
+    "Dutch"
+   ],
+   "correct": 3,
+   "answer": "Dutch",
+   "fact": "“Vrolijk kerstfeest” means “Merry Christmas” in Dutch.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-stocking",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/ChristmasStockingsHung_wb.jpg",
+   "fit": "contain",
+   "credit": "Image: CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:ChristmasStockingsHung_wb.jpg",
+   "question": "What is this Christmas tradition?",
+   "options": [
+    "La Befana",
+    "Rockefeller Center Christmas Tree",
+    "Christmas stocking",
+    "Nativity scene"
+   ],
+   "correct": 2,
+   "answer": "Christmas stocking",
+   "fact": "USA: home of this tradition (Christmas stocking).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-speculoos",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Spekulatius_four_pieces_of.jpg",
+   "fit": "contain",
+   "credit": "Photo: Zerohund · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Belgium",
+    "Poland",
+    "Argentina",
+    "Russia"
+   ],
+   "correct": 0,
+   "answer": "Speculoos · Belgium",
+   "fact": "Belgium: Speculoos is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Joy to the World",
+   "image": null,
+   "clue": "😃🌍",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Joy to the World",
+    "Santa Claus Is Comin' to Town",
+    "All I Want for Christmas Is You",
+    "The Little Drummer Boy"
+   ],
+   "correct": 0,
+   "answer": "Joy to the World",
+   "fact": "Isaac Watts wrote the words in 1719.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-santalucia",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Lucia_procession.jpg",
+   "fit": "contain",
+   "credit": "Image: Fredrik Magnusson · CC BY 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Lucia_procession.jpg",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Argentina",
+    "USA",
+    "Sweden",
+    "United Kingdom"
+   ],
+   "correct": 2,
+   "answer": "Saint Lucy's Day · Sweden",
+   "fact": "Sweden: home of this tradition (Saint Lucy's Day).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-FR",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/1920px-Flag_of_France.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg",
+   "question": "Who brings the presents here?",
+   "options": [
+    "Agios Vasilis (St Basil)",
+    "Joulupukki",
+    "Père Noël",
+    "Father Christmas"
+   ],
+   "correct": 2,
+   "answer": "Père Noël",
+   "fact": "France: children get their presents at Christmas.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vanillekipferl",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vanillekipferl_WMAT2017_02.jpg/1920px-Vanillekipferl_WMAT2017_02.jpg",
+   "fit": "contain",
+   "credit": "Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Sweden",
+    "Austria",
+    "Mexico",
+    "USA"
+   ],
+   "correct": 1,
+   "answer": "Vanillekipferl · Austria",
+   "fact": "Austria: Vanillekipferl is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-The Twelve Days of Christmas",
+   "image": null,
+   "clue": "1️⃣2️⃣📅🐦",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "The Little Drummer Boy",
+    "Deck the Halls",
+    "The Twelve Days of Christmas",
+    "Santa Claus Is Comin' to Town"
+   ],
+   "correct": 2,
+   "answer": "The Twelve Days of Christmas",
+   "fact": "The gifts end with twelve drummers drumming.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-cs",
+   "image": null,
+   "clue": "Veselé Vánoce",
+   "question": "Which language is this?",
+   "options": [
+    "Danish",
+    "Czech",
+    "Greek",
+    "Swedish"
+   ],
+   "correct": 1,
+   "answer": "Czech",
+   "fact": "“Veselé Vánoce” means “Merry Christmas” in Czech.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-olentzero",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Olentzero_Hendaia_2006.JPG",
+   "fit": "contain",
+   "credit": "Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Sweden",
+    "Brazil",
+    "Greece",
+    "Spain"
+   ],
+   "correct": 3,
+   "answer": "Olentzero · Spain",
+   "fact": "Spain: home of this tradition (Olentzero).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vitello",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Vitello_tonnato_%286977537544%29.jpg/1920px-Vitello_tonnato_%286977537544%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Argentina",
+    "France",
+    "USA",
+    "Russia"
+   ],
+   "correct": 0,
+   "answer": "Vitello tonnato · Argentina",
+   "fact": "Argentina: Vitello tonnato is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Santa Claus Is Comin' to Town",
+   "image": null,
+   "clue": "🎅➡️🏙️",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Frosty the Snowman",
+    "Rockin' Around the Christmas Tree",
+    "Santa Claus Is Comin' to Town",
+    "The Little Drummer Boy"
+   ],
+   "correct": 2,
+   "answer": "Santa Claus Is Comin' to Town",
+   "fact": "It was first sung on the radio in 1934.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-market",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg/1920px-M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg",
+   "fit": "contain",
+   "credit": "Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Germany",
+    "Greece",
+    "Russia",
+    "Poland"
+   ],
+   "correct": 0,
+   "answer": "Christmas market · Germany",
+   "fact": "Germany: home of this tradition (Christmas market).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-ES",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+   "question": "Who brings the presents here?",
+   "options": [
+    "Babbo Natale",
+    "The Three Kings",
+    "Agios Vasilis (St Basil)",
+    "Joulupukki"
+   ],
+   "correct": 1,
+   "answer": "The Three Kings",
+   "fact": "Spain: children get their presents on January 6.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-polvoron",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Polvor%C3%B3n_de_Estepa.jpg/1920px-Polvor%C3%B3n_de_Estepa.jpg",
+   "fit": "contain",
+   "credit": "Photo: Marianne Perdomo · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Polvor%C3%B3n_de_Estepa.jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Portugal",
+    "Finland",
+    "Spain",
+    "Netherlands"
+   ],
+   "correct": 2,
+   "answer": "Polvorón · Spain",
+   "fact": "Spain: Polvorón is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-All I Want for Christmas Is You",
+   "image": null,
+   "clue": "🎁🫵❤️",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "The Little Drummer Boy",
+    "Frosty the Snowman",
+    "All I Want for Christmas Is You",
+    "White Christmas"
+   ],
+   "correct": 2,
+   "answer": "All I Want for Christmas Is You",
+   "fact": "Mariah Carey released it in 1994.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-it",
+   "image": null,
+   "clue": "Buon Natale",
+   "question": "Which language is this?",
+   "options": [
+    "Finnish",
+    "Czech",
+    "Basque",
+    "Italian"
+   ],
+   "correct": 3,
+   "answer": "Italian",
+   "fact": "“Buon Natale” means “Merry Christmas” in Italian.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-karavaki",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Xmas_ship1.JPG",
+   "fit": "contain",
+   "credit": "Image: Templar52 · Attribution · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Brazil",
+    "Finland",
+    "Italy",
+    "Greece"
+   ],
+   "correct": 3,
+   "answer": "Christmas boat · Greece",
+   "fact": "Greece: home of this tradition (Christmas boat).",
+   "theme": "xmas"
+  }
+ ]
+}

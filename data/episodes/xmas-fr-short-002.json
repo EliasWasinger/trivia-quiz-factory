@@ -1,0 +1,168 @@
+{
+ "id": "xmas-fr-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "fr",
+ "series": "Quiz de Noël",
+ "title": "Quiz de Noël 🎄 | Bûche, chants et traditions | 6 questions",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "fr",
+  "question": "Question",
+  "didYouKnow": "Le saviez-vous ?",
+  "unit": "Questions",
+  "seconds": "5 secondes chacune",
+  "order": "desserts · chants · traditions",
+  "all": "Les",
+  "ranks": [
+   "Grinch",
+   "Lutin",
+   "Renne",
+   "Père Noël"
+  ],
+  "outroTitle": "Combien en avez-vous trouvé ?",
+  "next": "Quiz suivant ▸",
+  "cta": "Donnez votre score en commentaire",
+  "thumbSmall": "Êtes-vous incollable sur Noël ?"
+ },
+ "meta": {
+  "series": "Quiz de Noël",
+  "title": "Quiz de Noël 🎄 | Bûche, chants et traditions | 6 questions",
+  "shortTitle": "Quiz de Noël en 5 secondes 🎄 #Shorts",
+  "playlist": "Quiz de Noël",
+  "hashtags": "#noël #quiz #culturegénérale",
+  "hook": "Êtes-vous incollable sur Noël ? Devinez les spécialités, les chants (en emojis !) et les traditions de France et du monde. Vous avez 5 secondes par question : faites pause si besoin et donnez-nous votre score !",
+  "tags": [
+   "quiz de noël",
+   "quiz noel",
+   "questions de noël",
+   "chants de noël",
+   "devine la chanson",
+   "jeux de noël",
+   "quiz en famille",
+   "noël en france"
+  ],
+  "chapters": "Chapitres",
+  "intro": "Intro",
+  "score": "Votre score",
+  "creditsHead": "Crédits photos (images réelles sous licence libre ; aussi à l'écran)",
+  "creditsAll": "Liste complète avec liens",
+  "channelLine": "The Guess Gallery : des quiz en images pour toute la famille.",
+  "subscribe": "Abonnez-vous pour plus de quiz",
+  "lang": "fr"
+ },
+ "credits": [
+  "Lebkuchen · Allemagne: Photo: CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lebkuchenscan.jpg)",
+  "Marché de Noël · Allemagne: Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg)",
+  "Joulupukki: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg)",
+  "Pandoro · Italie: Photo: Wittylama · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pandoro_with_slice.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-lebkuchen",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lebkuchenscan.jpg",
+   "fit": "contain",
+   "credit": "Photo: CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Lebkuchenscan.jpg",
+   "question": "Où est-ce un classique de Noël ?",
+   "options": [
+    "Pays-Bas",
+    "Allemagne",
+    "Finlande",
+    "Espagne"
+   ],
+   "correct": 1,
+   "answer": "Lebkuchen · Allemagne",
+   "fact": "Allemagne : « Lebkuchen » y est un classique de Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Minuit, chrétiens",
+   "image": null,
+   "clue": "🕛⛪",
+   "question": "Quelle chanson de Noël est-ce ?",
+   "options": [
+    "Il est né le divin enfant",
+    "Les anges dans nos campagnes",
+    "Feliz Navidad",
+    "Minuit, chrétiens"
+   ],
+   "correct": 3,
+   "answer": "Minuit, chrétiens",
+   "fact": "Adolphe Adam en a composé la musique en 1847.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-market",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg/1920px-M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg",
+   "fit": "contain",
+   "credit": "Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg",
+   "question": "De quel pays vient cette tradition ?",
+   "options": [
+    "Espagne",
+    "Allemagne",
+    "Mexique",
+    "Pologne"
+   ],
+   "correct": 1,
+   "answer": "Marché de Noël · Allemagne",
+   "fact": "Allemagne : c'est de là que vient cette tradition (Marché de Noël).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-FI",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/1920px-Flag_of_Finland.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg",
+   "question": "Qui apporte les cadeaux ici ?",
+   "options": [
+    "Les Rois mages",
+    "Ježíšek",
+    "Papai Noel",
+    "Joulupukki"
+   ],
+   "correct": 3,
+   "answer": "Joulupukki",
+   "fact": "Finlande : les enfants reçoivent leurs cadeaux le soir du réveillon.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-pandoro",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Pandoro_with_slice.jpg/1920px-Pandoro_with_slice.jpg",
+   "fit": "contain",
+   "credit": "Photo: Wittylama · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Pandoro_with_slice.jpg",
+   "question": "Où est-ce un classique de Noël ?",
+   "options": [
+    "France",
+    "Autriche",
+    "Royaume-Uni",
+    "Italie"
+   ],
+   "correct": 3,
+   "answer": "Pandoro · Italie",
+   "fact": "Italie : « Pandoro » y est un classique de Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Le petit renne au nez rouge",
+   "image": null,
+   "clue": "🦌🔴👃",
+   "question": "Quelle chanson de Noël est-ce ?",
+   "options": [
+    "Douce nuit",
+    "Vive le vent",
+    "Entre le bœuf et l'âne gris",
+    "Le petit renne au nez rouge"
+   ],
+   "correct": 3,
+   "answer": "Le petit renne au nez rouge",
+   "fact": "C'est la version française de « Rudolph ».",
+   "theme": "xmas"
+  }
+ ]
+}

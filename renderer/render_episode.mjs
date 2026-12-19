@@ -98,7 +98,7 @@ async function renderThumb(browser, file) {
 
 function renderQuestion(browser, format, i, outFile) {
   const q = episode.questions[i];
-  const cfg = { theme: q.theme || episode.theme, format, series: q.series || episode.series, q: { ...q, n: i + 1, total: N } };
+  const cfg = { theme: q.theme || episode.theme, format, series: q.series || episode.series, ui: episode.ui || {}, q: { ...q, n: i + 1, total: N } };
   return renderClip(browser, format, templateUrl, { fn: (c) => window.initScene(c), arg: cfg }, outFile, `q${i + 1}`, "window.SCENE_DURATION");
 }
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Trivia template prototype</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;600;800&family=Great+Vibes&family=Orbitron:wght@600;800&family=Poiret+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;600;800&family=Great+Vibes&family=Orbitron:wght@600;800&family=Poiret+One&family=EB+Garamond:wght@500;700&family=Mountains+of+Christmas:wght@700&family=Noto+Color+Emoji&display=swap" rel="stylesheet">
 <style>
   html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
   #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden;
@@ -27,8 +27,12 @@
   .full, .sil { position: absolute; inset: 0; background-position: center; background-size: contain; background-repeat: no-repeat; }
   .sil { background: var(--sil); -webkit-mask: var(--src) center / contain no-repeat; mask: var(--src) center / contain no-repeat;
          filter: var(--silfx); }
+  .clue { position: absolute; inset: 0; display: none; place-items: center; text-align: center; font-family: var(--display);
+          color: var(--clueink, var(--ink)); line-height: 1.15; letter-spacing: .02em; padding: 0 20px; }
+  .textclue .clue { display: grid; }
+  .textclue .full, .textclue .sil { display: none; }
   .caption { position: absolute; left: 0; right: 0; bottom: 26px; text-align: center; font-family: var(--display);
-             font-size: 46px; color: var(--accent); text-shadow: var(--glow); }
+             font-size: 46px; color: var(--capink, var(--accent)); text-shadow: var(--glow); }
 
   .timer { position: absolute; left: 990px; top: 170px; width: 170px; height: 170px; }
   .timer svg { width: 100%; height: 100%; transform: rotate(-90deg); }
@@ -64,7 +68,9 @@
   .short .imgwrap { inset: 40px 50px 86px; }
   .short .timer { left: 820px; top: 320px; width: 150px; height: 150px; }
   .short .timer .num { font-size: 60px; }
-  .short .options { left: 60px; top: 1070px; width: 880px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .short .options { left: 60px; top: 1070px; width: 880px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+  .short .opt span:nth-child(2) { white-space: normal; line-height: 1.05; max-height: 2.15em; }
+  .opt span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; }
   .short .opt { height: 120px; font-size: 36px; padding: 0 22px; }
   .short .opt .letter { width: 56px; height: 56px; margin-right: 18px; font-size: 30px; }
   .short .opt .check { right: 18px; }
@@ -83,7 +89,7 @@
     <div class="progress"><span id="counter"></span><div class="bar"><i id="barfill"></i></div></div></div>
   <div class="question" id="question"></div>
   <div class="frame" id="frame">
-    <div class="imgwrap" id="imgwrap"><div class="full" id="full"></div><div class="sil" id="sil"></div></div>
+    <div class="imgwrap" id="imgwrap"><div class="full" id="full"></div><div class="sil" id="sil"></div><div class="clue" id="clue"></div></div>
     <div class="caption" id="caption"></div>
     <div class="tag" id="tag"></div>
     <div class="credit" id="credit"></div>
@@ -165,9 +171,15 @@ window.initScene = async function (cfg) {
   if (th.seriesFont) $('series').style.fontFamily = th.seriesFont;
   if (th.seriesSize) $('series').style.fontSize = th.seriesSize;
   if (th.seriesCase) $('series').style.textTransform = th.seriesCase;
-  $('counter').textContent = `Question ${q.n} / ${q.total}`;
+  const ui = cfg.ui || {};
+  if (ui.lang) document.documentElement.lang = ui.lang;
+  $('counter').textContent = `${ui.question || 'Question'} ${q.n} / ${q.total}`;
   $('barfill').style.width = (100 * q.n / q.total) + '%';
   $('question').textContent = q.question;
+  // Text-only clues (emoji carols, phrases) are drawn as a big card instead of a picture.
+  $('frame').classList.toggle('textclue', !!q.clue);
+  $('clue').textContent = q.clue || '';
+  if (q.clue) $('clue').style.fontSize = (q.clueSize || (q.clue.length > 40 ? 64 : q.clue.length > 18 ? 88 : 130)) + 'px';
   $('frame').style.cssText = th.frameCss;
   if (th.frameDecor) {
     $('frame').insertAdjacentHTML('beforeend', th.frameDecor);
@@ -183,10 +195,16 @@ window.initScene = async function (cfg) {
   $('ring').setAttribute('stroke-dasharray', RING);
   $('options').innerHTML = q.options.map((o, i) =>
     `<div class="opt" id="opt${i}"><span class="letter">${'ABCD'[i]}</span><span>${o}</span><span class="check"></span></div>`).join('');
-  $('fact').innerHTML = `<b>Did you know?</b><span>${q.fact}</span>`;
-  const waits = [loadImg(q.image), document.fonts.ready];
+  $('fact').innerHTML = `<b>${ui.didYouKnow || 'Did you know?'}</b><span>${q.fact}</span>`;
+  const waits = [q.image ? loadImg(q.image) : null, document.fonts.ready].filter(Boolean);
   if (q.sil) waits.push(makeSilhouette(q.sil.src, q.sil).then(url => st.style.setProperty('--src', `url("${url}")`)));
   await Promise.all(waits);
+  // Long questions (other languages) shrink to fit their line in 16:9.
+  const qe = $('question');
+  qe.style.fontSize = '';
+  if (cfg.format !== 'short') { let fs = parseFloat(getComputedStyle(qe).fontSize); while (qe.scrollWidth > qe.clientWidth + 2 && fs > 28) { fs -= 2; qe.style.fontSize = fs + 'px'; } }
+  const opts = [...document.querySelectorAll('.opt span:nth-child(2)')];
+  for (const o of opts) { o.style.fontSize = ''; let fs = parseFloat(getComputedStyle(o).fontSize); while ((o.scrollWidth > o.clientWidth + 2 || o.scrollHeight > o.clientHeight + 2) && fs > 22) { fs -= 2; o.style.fontSize = fs + 'px'; } }
 };
 
 window.renderAtTime = function (t) {
@@ -231,7 +249,7 @@ async function previewCfg() {
   if (!P.get('episode')) return { theme, format: short ? 'short' : 'long', showSafeZone: !!P.get('safe'),
     q: Object.assign(short ? { n: 3, total: 6 } : { n: 12, total: 100 }, DEMO[theme]) };
   const ep = await (await fetch(P.get('episode'))).json(), i = Number(P.get('q') || 1) - 1, q = ep.questions[i];
-  return { theme: q.theme || ep.theme, format: P.get('format') || ep.format, series: ep.series, showSafeZone: !!P.get('safe'),
+  return { theme: q.theme || ep.theme, format: P.get('format') || ep.format, series: ep.series, showSafeZone: !!P.get('safe'), ui: ep.ui || {},
            q: { ...q, n: i + 1, total: ep.questions.length } };
 }
 // The renderer loads this page with ?render=1 and calls initScene()/renderAtTime() itself.

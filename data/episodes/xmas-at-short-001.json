@@ -1,0 +1,168 @@
+{
+ "id": "xmas-at-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "de",
+ "series": "Weihnachtsquiz Österreich",
+ "title": "Weihnachtsquiz Österreich 🎄 | Kekse, Lieder & Bräuche | 6 Fragen",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "de",
+  "question": "Frage",
+  "didYouKnow": "Schon gewusst?",
+  "unit": "Fragen",
+  "seconds": "je 5 Sekunden",
+  "order": "Kekse · Lieder · Bräuche",
+  "all": "Alle",
+  "ranks": [
+   "Grinch",
+   "Wichtel",
+   "Rentier",
+   "Christkind"
+  ],
+  "outroTitle": "Wie viele hast du geschafft?",
+  "next": "Nächstes Quiz ▸",
+  "cta": "Schreib deine Punkte in die Kommentare",
+  "thumbSmall": "Wie gut kennst du Weihnachten?"
+ },
+ "meta": {
+  "series": "Weihnachtsquiz Österreich",
+  "title": "Weihnachtsquiz Österreich 🎄 | Kekse, Lieder & Bräuche | 6 Fragen",
+  "shortTitle": "Österreich-Weihnachtsquiz in 5 Sekunden 🎄 #Shorts",
+  "playlist": "Weihnachtsquiz Österreich",
+  "hashtags": "#weihnachten #österreich #quiz",
+  "hook": "Wie gut kennst du Weihnachten in Österreich? Errate Kekse, Lieder (als Emojis!) und Bräuche – vom Krampus bis zum Christkind. Du hast 5 Sekunden pro Frage – drück auf Pause, wenn du mehr Zeit brauchst, und schreib uns dein Ergebnis!",
+  "tags": [
+   "weihnachtsquiz",
+   "weihnachten österreich",
+   "quiz weihnachten",
+   "krampus",
+   "christkind",
+   "weihnachtslieder",
+   "familienquiz",
+   "weihnachtskekse"
+  ],
+  "chapters": "Kapitel",
+  "intro": "Intro",
+  "score": "Dein Ergebnis",
+  "creditsHead": "Bildnachweise (echte, frei lizenzierte Fotos; auch im Video eingeblendet)",
+  "creditsAll": "Vollständige Liste mit Links",
+  "channelLine": "The Guess Gallery: Bilderquiz für die ganze Familie.",
+  "subscribe": "Abonniere für mehr Quiz",
+  "lang": "de"
+ },
+ "credits": [
+  "Christmas pudding · Großbritannien: Photo: User Musical Linguist on en.wikipedia · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Christmas_pudding.JPG)",
+  "Befana · Italien: Image: El Ágora · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Befana_Chipilo.JPG)",
+  "Joulupukki: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg)",
+  "Christmas Cake · Großbritannien: Photo: Martin Belam · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Iced_christmas_cake.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-pudding",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Christmas_pudding.JPG",
+   "fit": "contain",
+   "credit": "Photo: User Musical Linguist on en.wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Christmas_pudding.JPG",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Belgien",
+    "Frankreich",
+    "Großbritannien",
+    "Argentinien"
+   ],
+   "correct": 2,
+   "answer": "Christmas pudding · Großbritannien",
+   "fact": "Großbritannien: Dort ist „Christmas pudding“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Morgen, Kinder, wird's was geben",
+   "image": null,
+   "clue": "🌅👧🎁",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Alle Jahre wieder",
+    "Ihr Kinderlein, kommet",
+    "Stille Nacht, heilige Nacht",
+    "Morgen, Kinder, wird's was geben"
+   ],
+   "correct": 3,
+   "answer": "Morgen, Kinder, wird's was geben",
+   "fact": "Das Lied ist über 200 Jahre alt.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-befana",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Befana_Chipilo.JPG/1920px-Befana_Chipilo.JPG",
+   "fit": "contain",
+   "credit": "Image: El Ágora · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Befana_Chipilo.JPG",
+   "question": "Aus welchem Land stammt dieser Brauch?",
+   "options": [
+    "Tschechien",
+    "Italien",
+    "Deutschland",
+    "Polen"
+   ],
+   "correct": 1,
+   "answer": "Befana · Italien",
+   "fact": "Italien: Von dort stammt dieser Brauch (Befana).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-FI",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/1920px-Flag_of_Finland.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg",
+   "question": "Wer bringt hier die Geschenke?",
+   "options": [
+    "Jultomten",
+    "Joulupukki",
+    "Sankt Nikolaus",
+    "Die Heiligen Drei Könige"
+   ],
+   "correct": 1,
+   "answer": "Joulupukki",
+   "fact": "Finnland: Die Kinder bekommen ihre Geschenke an Heiligabend.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-xmascake",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Iced_christmas_cake.jpg",
+   "fit": "contain",
+   "credit": "Photo: Martin Belam · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Iced_christmas_cake.jpg",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Frankreich",
+    "Großbritannien",
+    "Mexiko",
+    "Österreich"
+   ],
+   "correct": 1,
+   "answer": "Christmas Cake · Großbritannien",
+   "fact": "Großbritannien: Dort ist „Christmas Cake“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Es wird scho glei dumpa",
+   "image": null,
+   "clue": "🌆🌙👶",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Es wird scho glei dumpa",
+    "O Tannenbaum",
+    "Morgen, Kinder, wird's was geben",
+    "Jingle Bells"
+   ],
+   "correct": 0,
+   "answer": "Es wird scho glei dumpa",
+   "fact": "Den Text schrieb Anton Reidinger 1884, die Melodie stammt aus Tirol.",
+   "theme": "xmas"
+  }
+ ]
+}

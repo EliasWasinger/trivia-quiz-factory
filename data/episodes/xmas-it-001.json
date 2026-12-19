@@ -1,0 +1,489 @@
+{
+ "id": "xmas-it-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "long",
+ "lang": "it",
+ "series": "Quiz di Natale",
+ "title": "Quiz di Natale 🎄 | Dolci, canzoni e tradizioni | 24 domande",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "it",
+  "question": "Domanda",
+  "didYouKnow": "Lo sapevi?",
+  "unit": "Domande",
+  "seconds": "5 secondi ciascuna",
+  "order": "dolci · canzoni · tradizioni",
+  "all": "Tutte e",
+  "ranks": [
+   "Grinch",
+   "Elfo",
+   "Renna",
+   "Babbo Natale"
+  ],
+  "outroTitle": "Quante ne hai indovinate?",
+  "next": "Prossimo quiz ▸",
+  "cta": "Scrivi il tuo punteggio nei commenti",
+  "thumbSmall": "Quanto ne sai del Natale?"
+ },
+ "meta": {
+  "series": "Quiz di Natale",
+  "title": "Quiz di Natale 🎄 | Dolci, canzoni e tradizioni | 24 domande",
+  "shortTitle": "Quiz di Natale in 5 secondi 🎄 #Shorts",
+  "playlist": "Quiz di Natale",
+  "hashtags": "#natale #quiz #quizdinatale",
+  "hook": "Quanto ne sai del Natale? Indovina dolci, canzoni (in emoji!) e tradizioni dall'Italia e dal mondo. Hai 5 secondi per ogni domanda: metti in pausa se ti serve più tempo e scrivici il tuo punteggio!",
+  "tags": [
+   "quiz di natale",
+   "quiz natale",
+   "domande sul natale",
+   "canzoni di natale",
+   "indovina la canzone",
+   "giochi di natale",
+   "quiz in famiglia",
+   "natale in italia"
+  ],
+  "chapters": "Capitoli",
+  "intro": "Intro",
+  "score": "Il tuo punteggio",
+  "creditsHead": "Crediti delle immagini (foto reali con licenza libera; anche a schermo)",
+  "creditsAll": "Elenco completo con link",
+  "channelLine": "The Guess Gallery: quiz illustrati per tutta la famiglia.",
+  "subscribe": "Iscriviti per altri quiz",
+  "lang": "it"
+ },
+ "credits": [
+  "Panettone: Photo: N i c o l a from Fiumicino (Rome), Italy · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg)",
+  "Presepe: Image: Yvonne Bentele · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:2005-12_Weihnachtskrippe.jpg)",
+  "Babbo Natale: Flag: See below. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg)",
+  "Struffoli: Photo: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Struffoli.JPG)",
+  "La Befana: Image: El Ágora · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Befana_Chipilo.JPG)",
+  "Panforte: Photo: Ellen Forsyth · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panforte,_Firenze.jpg)",
+  "Christmas cracker · Regno Unito: Image: en:User:Cgros841 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:ChristmasCrackers_2.jpg)",
+  "Ježíšek: Flag: Jaroslav Kursa · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg)",
+  "Pandoro: Photo: Wittylama · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pandoro_with_slice.jpg)",
+  "Olentzero · Spagna: Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG)",
+  "Lebkuchen · Germania: Photo: CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lebkuchenscan.jpg)",
+  "Corteo dei Re Magi · Spagna: Image: Diario de Madrid · CC BY 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg)",
+  "San Nicola: Flag: Dbenbenn and others · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg)",
+  "Christmas pudding · Regno Unito: Photo: User Musical Linguist on en.wikipedia · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Christmas_pudding.JPG)",
+  "Capra di Gävle · Svezia: Image: Sinikka Halme · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gavle_goat_2019.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-panettone",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Panettone_-_Nicolettone_2017_-_IMG_7085_%2831752542285%29.jpg/1920px-Panettone_-_Nicolettone_2017_-_IMG_7085_%2831752542285%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: N i c o l a from Fiumicino (Rome), Italy · CC BY 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg",
+   "question": "Quale specialità natalizia è questa?",
+   "options": [
+    "Pandoro",
+    "Vasilopita",
+    "Lebkuchen",
+    "Panettone"
+   ],
+   "correct": 3,
+   "answer": "Panettone",
+   "fact": "Italia: lì «Panettone» è un classico di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Bianco Natale",
+   "image": null,
+   "clue": "⬜🎄",
+   "question": "Quale canzone di Natale è questa?",
+   "options": [
+    "Last Christmas",
+    "Adeste fideles",
+    "Bianco Natale",
+    "Il piccolo tamburino"
+   ],
+   "correct": 2,
+   "answer": "Bianco Natale",
+   "fact": "È la versione italiana di « White Christmas ».",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-presepe",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/2005-12_Weihnachtskrippe.jpg",
+   "fit": "contain",
+   "credit": "Image: Yvonne Bentele · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:2005-12_Weihnachtskrippe.jpg",
+   "question": "Quale tradizione natalizia è questa?",
+   "options": [
+    "Vischio",
+    "Presepe",
+    "Krampus",
+    "Pignatta"
+   ],
+   "correct": 1,
+   "answer": "Presepe",
+   "fact": "Italia: da lì viene questa tradizione (Presepe).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-IT",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/1920px-Flag_of_Italy.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg",
+   "question": "Chi porta i regali qui?",
+   "options": [
+    "San Basilio",
+    "Papai Noel",
+    "Babbo Natale",
+    "Gesù Bambino (Christkind)"
+   ],
+   "correct": 2,
+   "answer": "Babbo Natale",
+   "fact": "Italia: i bambini ricevono i regali a Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-struffoli",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Struffoli.JPG/1920px-Struffoli.JPG",
+   "fit": "contain",
+   "credit": "Photo: CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Struffoli.JPG",
+   "question": "Quale specialità natalizia è questa?",
+   "options": [
+    "Christmas pudding",
+    "Eggnog",
+    "Struffoli",
+    "Torrone"
+   ],
+   "correct": 2,
+   "answer": "Struffoli",
+   "fact": "Italia: lì «Struffoli» è un classico di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Adeste fideles",
+   "image": null,
+   "clue": "🙌⛪✨",
+   "question": "Quale canzone di Natale è questa?",
+   "options": [
+    "All I Want for Christmas Is You",
+    "Tu scendi dalle stelle",
+    "Adeste fideles",
+    "Feliz Navidad"
+   ],
+   "correct": 2,
+   "answer": "Adeste fideles",
+   "fact": "È un canto natalizio in latino del Settecento.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-da",
+   "image": null,
+   "clue": "Glædelig jul",
+   "question": "Che lingua è questa?",
+   "options": [
+    "Islandese",
+    "Danese",
+    "Greco",
+    "Olandese"
+   ],
+   "correct": 1,
+   "answer": "Danese",
+   "fact": "«Glædelig jul» significa «Buon Natale» in danese.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-befana",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Befana_Chipilo.JPG/1920px-Befana_Chipilo.JPG",
+   "fit": "contain",
+   "credit": "Image: El Ágora · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Befana_Chipilo.JPG",
+   "question": "Quale tradizione natalizia è questa?",
+   "options": [
+    "Krampus",
+    "Corona dell'Avvento",
+    "Capra di Gävle",
+    "La Befana"
+   ],
+   "correct": 3,
+   "answer": "La Befana",
+   "fact": "Italia: da lì viene questa tradizione (La Befana).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-panforte",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Panforte%2C_Firenze.jpg/1920px-Panforte%2C_Firenze.jpg",
+   "fit": "contain",
+   "credit": "Photo: Ellen Forsyth · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Panforte,_Firenze.jpg",
+   "question": "Quale specialità natalizia è questa?",
+   "options": [
+    "Struffoli",
+    "Kerststol",
+    "Vanillekipferl",
+    "Panforte"
+   ],
+   "correct": 3,
+   "answer": "Panforte",
+   "fact": "Italia: lì «Panforte» è un classico di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Il piccolo tamburino",
+   "image": null,
+   "clue": "👦🥁",
+   "question": "Quale canzone di Natale è questa?",
+   "options": [
+    "Il piccolo tamburino",
+    "Tu scendi dalle stelle",
+    "Bianco Natale",
+    "All I Want for Christmas Is You"
+   ],
+   "correct": 0,
+   "answer": "Il piccolo tamburino",
+   "fact": "È la versione italiana di « The Little Drummer Boy ».",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cracker",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/ChristmasCrackers_2.jpg",
+   "fit": "contain",
+   "credit": "Image: en:User:Cgros841 · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:ChristmasCrackers_2.jpg",
+   "question": "Da quale Paese viene questa tradizione?",
+   "options": [
+    "Germania",
+    "Regno Unito",
+    "Austria",
+    "Argentina"
+   ],
+   "correct": 1,
+   "answer": "Christmas cracker · Regno Unito",
+   "fact": "Regno Unito: da lì viene questa tradizione (Christmas cracker).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-CZ",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/1920px-Flag_of_the_Czech_Republic.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Jaroslav Kursa · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg",
+   "question": "Chi porta i regali qui?",
+   "options": [
+    "Papai Noel",
+    "Babbo Natale",
+    "Ježíšek",
+    "Santa Claus"
+   ],
+   "correct": 2,
+   "answer": "Ježíšek",
+   "fact": "Repubblica Ceca: i bambini ricevono i regali la Vigilia di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-pandoro",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Pandoro_with_slice.jpg/1920px-Pandoro_with_slice.jpg",
+   "fit": "contain",
+   "credit": "Photo: Wittylama · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Pandoro_with_slice.jpg",
+   "question": "Quale specialità natalizia è questa?",
+   "options": [
+    "Casetta di pan di zenzero",
+    "Pandoro",
+    "Torta Linzer",
+    "Tronchetto di Natale"
+   ],
+   "correct": 1,
+   "answer": "Pandoro",
+   "fact": "Italia: lì «Pandoro» è un classico di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Feliz Navidad",
+   "image": null,
+   "clue": "😄🎄🎶",
+   "question": "Quale canzone di Natale è questa?",
+   "options": [
+    "Astro del ciel",
+    "Feliz Navidad",
+    "Bianco Natale",
+    "Adeste fideles"
+   ],
+   "correct": 1,
+   "answer": "Feliz Navidad",
+   "fact": "La compose José Feliciano nel 1970.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-sv",
+   "image": null,
+   "clue": "God jul",
+   "question": "Che lingua è questa?",
+   "options": [
+    "Svedese",
+    "Giapponese",
+    "Greco",
+    "Portoghese"
+   ],
+   "correct": 0,
+   "answer": "Svedese",
+   "fact": "«God jul» significa «Buon Natale» in svedese.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-olentzero",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Olentzero_Hendaia_2006.JPG",
+   "fit": "contain",
+   "credit": "Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG",
+   "question": "Da quale Paese viene questa tradizione?",
+   "options": [
+    "Messico",
+    "Spagna",
+    "Paesi Bassi",
+    "Germania"
+   ],
+   "correct": 1,
+   "answer": "Olentzero · Spagna",
+   "fact": "Spagna: da lì viene questa tradizione (Olentzero).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-lebkuchen",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lebkuchenscan.jpg",
+   "fit": "contain",
+   "credit": "Photo: CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Lebkuchenscan.jpg",
+   "question": "Dove è un classico di Natale?",
+   "options": [
+    "Italia",
+    "Svezia",
+    "Germania",
+    "Regno Unito"
+   ],
+   "correct": 2,
+   "answer": "Lebkuchen · Germania",
+   "fact": "Germania: lì «Lebkuchen» è un classico di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Jingle Bells",
+   "image": null,
+   "clue": "🔔🔔🛷",
+   "question": "Quale canzone di Natale è questa?",
+   "options": [
+    "Adeste fideles",
+    "Bianco Natale",
+    "Jingle Bells",
+    "Last Christmas"
+   ],
+   "correct": 2,
+   "answer": "Jingle Bells",
+   "fact": "Fu pubblicata negli Stati Uniti nel 1857.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cabalgata",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg/1920px-18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+   "fit": "contain",
+   "credit": "Image: Diario de Madrid · CC BY 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+   "question": "Da quale Paese viene questa tradizione?",
+   "options": [
+    "Belgio",
+    "Spagna",
+    "Germania",
+    "Francia"
+   ],
+   "correct": 1,
+   "answer": "Corteo dei Re Magi · Spagna",
+   "fact": "Spagna: da lì viene questa tradizione (Corteo dei Re Magi).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-BE",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/1920px-Flag_of_Belgium.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Dbenbenn and others · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg",
+   "question": "Chi porta i regali qui?",
+   "options": [
+    "San Nicola",
+    "I Re Magi",
+    "Jultomten",
+    "Santa Claus"
+   ],
+   "correct": 0,
+   "answer": "San Nicola",
+   "fact": "Belgio: i bambini ricevono i regali il 6 dicembre.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-pudding",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Christmas_pudding.JPG",
+   "fit": "contain",
+   "credit": "Photo: User Musical Linguist on en.wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Christmas_pudding.JPG",
+   "question": "Dove è un classico di Natale?",
+   "options": [
+    "Spagna",
+    "Regno Unito",
+    "Germania",
+    "Grecia"
+   ],
+   "correct": 1,
+   "answer": "Christmas pudding · Regno Unito",
+   "fact": "Regno Unito: lì «Christmas pudding» è un classico di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Astro del ciel",
+   "image": null,
+   "clue": "⭐🌌🤫",
+   "question": "Quale canzone di Natale è questa?",
+   "options": [
+    "Last Christmas",
+    "All I Want for Christmas Is You",
+    "Tu scendi dalle stelle",
+    "Astro del ciel"
+   ],
+   "correct": 3,
+   "answer": "Astro del ciel",
+   "fact": "È la versione italiana di « Stille Nacht » (1818).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-pt",
+   "image": null,
+   "clue": "Feliz Natal",
+   "question": "Che lingua è questa?",
+   "options": [
+    "Olandese",
+    "Portoghese",
+    "Greco",
+    "Danese"
+   ],
+   "correct": 1,
+   "answer": "Portoghese",
+   "fact": "«Feliz Natal» significa «Buon Natale» in portoghese.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-yulegoat",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Gavle_goat_2019.jpg/1920px-Gavle_goat_2019.jpg",
+   "fit": "contain",
+   "credit": "Image: Sinikka Halme · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Gavle_goat_2019.jpg",
+   "question": "Da quale Paese viene questa tradizione?",
+   "options": [
+    "Regno Unito",
+    "Svezia",
+    "Finlandia",
+    "Messico"
+   ],
+   "correct": 1,
+   "answer": "Capra di Gävle · Svezia",
+   "fact": "Svezia: da lì viene questa tradizione (Capra di Gävle).",
+   "theme": "xmas"
+  }
+ ]
+}

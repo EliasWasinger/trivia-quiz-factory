@@ -1,0 +1,171 @@
+{
+ "id": "xmas-be-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "nl",
+ "series": "Kerstquiz",
+ "title": "Kerstquiz 🎄 | Lekkers, kerstliedjes en tradities | 6 vragen",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "nl",
+  "question": "Vraag",
+  "didYouKnow": "Wist je dat?",
+  "unit": "Vragen",
+  "seconds": "5 seconden per vraag",
+  "order": "lekkers · liedjes · tradities",
+  "all": "Alle",
+  "ranks": [
+   "Grinch",
+   "Elf",
+   "Rendier",
+   "Kerstman"
+  ],
+  "outroTitle": "Hoeveel had jij juist?",
+  "next": "Volgende quiz ▸",
+  "cta": "Zet je score in de reacties",
+  "thumbSmall": "Hoe goed ken jij Kerstmis?"
+ },
+ "meta": {
+  "series": "Kerstquiz",
+  "title": "Kerstquiz 🎄 | Lekkers, kerstliedjes en tradities | 6 vragen",
+  "shortTitle": "Kerstquiz in 5 seconden 🎄 #Shorts",
+  "playlist": "Kerstquiz",
+  "hashtags": "#kerstmis #kerstquiz #quiz",
+  "hook": "Hoe goed ken jij Kerstmis? Raad het lekkers, de kerstliedjes (in emoji!) en de tradities uit België en de rest van de wereld. Je hebt 5 seconden per vraag: zet op pauze als je meer tijd nodig hebt en laat je score achter!",
+  "tags": [
+   "kerstquiz",
+   "kerst quiz",
+   "quizvragen kerst",
+   "kerstliedjes",
+   "raad het liedje",
+   "kerstspelletjes",
+   "quiz voor de hele familie",
+   "kerstmis belgië"
+  ],
+  "chapters": "Hoofdstukken",
+  "intro": "Intro",
+  "score": "Jouw score",
+  "creditsHead": "Fotobronnen (echte foto's met vrije licentie; ook in beeld)",
+  "creditsAll": "Volledige lijst met links",
+  "channelLine": "The Guess Gallery: beeldquizzen voor de hele familie.",
+  "subscribe": "Abonneer je voor meer quizzen",
+  "lang": "nl"
+ },
+ "credits": [
+  "Kourabiedes · Griekenland: Photo: Jastrow · CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kourabiedes_platter_2008_01_08.jpg)",
+  "Kerstmarkt · Duitsland: Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg)",
+  "Ježíšek: Flag: Jaroslav Kursa · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg)",
+  "Vitello tonnato · Argentinië: Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg)",
+  "Driekoningenstoet · Spanje: Image: Diario de Madrid · CC BY 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-kourabiedes",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Kourabiedes_platter_2008_01_08.jpg/1920px-Kourabiedes_platter_2008_01_08.jpg",
+   "fit": "contain",
+   "credit": "Photo: Jastrow · CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Kourabiedes_platter_2008_01_08.jpg",
+   "question": "Waar is dit een kerstklassieker?",
+   "options": [
+    "Griekenland",
+    "Verenigde Staten",
+    "Argentinië",
+    "Portugal"
+   ],
+   "correct": 0,
+   "answer": "Kourabiedes · Griekenland",
+   "fact": "Griekenland: daar is „Kourabiedes” een kerstklassieker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-market",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg/1920px-M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg",
+   "fit": "contain",
+   "credit": "Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg",
+   "question": "Uit welk land komt deze traditie?",
+   "options": [
+    "Rusland",
+    "Duitsland",
+    "Spanje",
+    "Brazilië"
+   ],
+   "correct": 1,
+   "answer": "Kerstmarkt · Duitsland",
+   "fact": "Duitsland: daar komt deze traditie vandaan (Kerstmarkt).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-CZ",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/1920px-Flag_of_the_Czech_Republic.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Jaroslav Kursa · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg",
+   "question": "Wie brengt hier de cadeaus?",
+   "options": [
+    "Santa Claus",
+    "Ježíšek",
+    "Father Christmas",
+    "De Drie Koningen"
+   ],
+   "correct": 1,
+   "answer": "Ježíšek",
+   "fact": "Tsjechië: kinderen krijgen hun cadeaus op kerstavond.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vitello",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Vitello_tonnato_%286977537544%29.jpg/1920px-Vitello_tonnato_%286977537544%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg",
+   "question": "Waar is dit een kerstklassieker?",
+   "options": [
+    "Duitsland",
+    "Verenigd Koninkrijk",
+    "Finland",
+    "Argentinië"
+   ],
+   "correct": 3,
+   "answer": "Vitello tonnato · Argentinië",
+   "fact": "Argentinië: daar is „Vitello tonnato” een kerstklassieker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-ru",
+   "image": null,
+   "clue": "С Рождеством",
+   "question": "Welke taal is dit?",
+   "options": [
+    "Grieks",
+    "Portugees",
+    "Deens",
+    "Russisch"
+   ],
+   "correct": 3,
+   "answer": "Russisch",
+   "fact": "„С Рождеством” betekent „Vrolijk kerstfeest” in het Russisch.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cabalgata",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg/1920px-18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+   "fit": "contain",
+   "credit": "Image: Diario de Madrid · CC BY 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+   "question": "Uit welk land komt deze traditie?",
+   "options": [
+    "Zweden",
+    "Verenigd Koninkrijk",
+    "België",
+    "Spanje"
+   ],
+   "correct": 3,
+   "answer": "Driekoningenstoet · Spanje",
+   "fact": "Spanje: daar komt deze traditie vandaan (Driekoningenstoet).",
+   "theme": "xmas"
+  }
+ ]
+}

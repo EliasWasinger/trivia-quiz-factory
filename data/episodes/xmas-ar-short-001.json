@@ -1,0 +1,168 @@
+{
+ "id": "xmas-ar-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "es",
+ "series": "Trivia de Navidad",
+ "title": "Trivia de Navidad 🎄 | Vitel toné, villancicos y tradiciones | 6 preguntas",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "Dato curioso",
+  "unit": "Preguntas",
+  "seconds": "5 segundos cada una",
+  "order": "comida · canciones · tradiciones",
+  "all": "Las",
+  "ranks": [
+   "Grinch",
+   "Elfo",
+   "Reno",
+   "Papá Noel"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Siguiente quiz ▸",
+  "cta": "Dejá tu puntaje en los comentarios",
+  "thumbSmall": "¿Cuánto sabés de la Navidad?"
+ },
+ "meta": {
+  "series": "Trivia de Navidad",
+  "title": "Trivia de Navidad 🎄 | Vitel toné, villancicos y tradiciones | 6 preguntas",
+  "shortTitle": "Trivia de Navidad en 5 segundos 🎄 #Shorts",
+  "playlist": "Trivia de Navidad",
+  "hashtags": "#navidad #trivia #argentina",
+  "hook": "¿Cuánto sabés de la Navidad? Adiviná comidas, villancicos (¡con emojis!) y tradiciones de Argentina y del mundo. Tenés 5 segundos para cada pregunta: pausá si necesitás más tiempo y contanos tu puntaje.",
+  "tags": [
+   "trivia de navidad",
+   "preguntas de navidad",
+   "juegos para navidad",
+   "villancicos",
+   "adivina la cancion",
+   "navidad argentina",
+   "trivia en familia",
+   "juegos nochebuena"
+  ],
+  "chapters": "Capítulos",
+  "intro": "Intro",
+  "score": "Tu puntaje",
+  "creditsHead": "Créditos de las imágenes (fotos reales con licencia libre; también en pantalla)",
+  "creditsAll": "Lista completa con links",
+  "channelLine": "The Guess Gallery: trivias con imágenes para toda la familia.",
+  "subscribe": "Suscribite para más trivias",
+  "lang": "es"
+ },
+ "credits": [
+  "Speculoos · Bélgica: Photo: Zerohund · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg)",
+  "Mercado navideño · Alemania: Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg)",
+  "San Nicolás: Flag: Dbenbenn and others · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg)",
+  "Kerststol · Países Bajos: Photo: Rasbak · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kerststol_met_amandelspijs.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-speculoos",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Spekulatius_four_pieces_of.jpg",
+   "fit": "contain",
+   "credit": "Photo: Zerohund · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Finlandia",
+    "Italia",
+    "México",
+    "Bélgica"
+   ],
+   "correct": 3,
+   "answer": "Speculoos · Bélgica",
+   "fact": "Bélgica: «Speculoos» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Feliz Navidad",
+   "image": null,
+   "clue": "😄🎄🎶",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Los peces en el río",
+    "Campana sobre campana",
+    "Navidad, Navidad (Jingle Bells)",
+    "Feliz Navidad"
+   ],
+   "correct": 3,
+   "answer": "Feliz Navidad",
+   "fact": "José Feliciano la compuso en 1970.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-market",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg/1920px-M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg",
+   "fit": "contain",
+   "credit": "Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Países Bajos",
+    "Alemania",
+    "Argentina",
+    "Finlandia"
+   ],
+   "correct": 1,
+   "answer": "Mercado navideño · Alemania",
+   "fact": "Alemania: de allí viene esta tradición (Mercado navideño).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-BE",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/1920px-Flag_of_Belgium.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Dbenbenn and others · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg",
+   "question": "¿Quién trae los regalos acá?",
+   "options": [
+    "San Basilio",
+    "Père Noël",
+    "San Nicolás",
+    "Ded Moroz"
+   ],
+   "correct": 2,
+   "answer": "San Nicolás",
+   "fact": "Bélgica: los niños reciben sus regalos el 6 de diciembre.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-kerststol",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kerststol_met_amandelspijs.jpg/1920px-Kerststol_met_amandelspijs.jpg",
+   "fit": "contain",
+   "credit": "Photo: Rasbak · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Kerststol_met_amandelspijs.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Países Bajos",
+    "Brasil",
+    "Austria",
+    "Francia"
+   ],
+   "correct": 0,
+   "answer": "Kerststol · Países Bajos",
+   "fact": "Países Bajos: «Kerststol» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Noche de paz",
+   "image": null,
+   "clue": "🤫🌙⭐",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Mi burrito sabanero",
+    "Navidad, Navidad (Jingle Bells)",
+    "Feliz Navidad",
+    "Noche de paz"
+   ],
+   "correct": 3,
+   "answer": "Noche de paz",
+   "fact": "Se cantó por primera vez en Austria en 1818.",
+   "theme": "xmas"
+  }
+ ]
+}

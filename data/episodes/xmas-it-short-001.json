@@ -1,0 +1,168 @@
+{
+ "id": "xmas-it-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "it",
+ "series": "Quiz di Natale",
+ "title": "Quiz di Natale 🎄 | Dolci, canzoni e tradizioni | 6 domande",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "it",
+  "question": "Domanda",
+  "didYouKnow": "Lo sapevi?",
+  "unit": "Domande",
+  "seconds": "5 secondi ciascuna",
+  "order": "dolci · canzoni · tradizioni",
+  "all": "Tutte e",
+  "ranks": [
+   "Grinch",
+   "Elfo",
+   "Renna",
+   "Babbo Natale"
+  ],
+  "outroTitle": "Quante ne hai indovinate?",
+  "next": "Prossimo quiz ▸",
+  "cta": "Scrivi il tuo punteggio nei commenti",
+  "thumbSmall": "Quanto ne sai del Natale?"
+ },
+ "meta": {
+  "series": "Quiz di Natale",
+  "title": "Quiz di Natale 🎄 | Dolci, canzoni e tradizioni | 6 domande",
+  "shortTitle": "Quiz di Natale in 5 secondi 🎄 #Shorts",
+  "playlist": "Quiz di Natale",
+  "hashtags": "#natale #quiz #quizdinatale",
+  "hook": "Quanto ne sai del Natale? Indovina dolci, canzoni (in emoji!) e tradizioni dall'Italia e dal mondo. Hai 5 secondi per ogni domanda: metti in pausa se ti serve più tempo e scrivici il tuo punteggio!",
+  "tags": [
+   "quiz di natale",
+   "quiz natale",
+   "domande sul natale",
+   "canzoni di natale",
+   "indovina la canzone",
+   "giochi di natale",
+   "quiz in famiglia",
+   "natale in italia"
+  ],
+  "chapters": "Capitoli",
+  "intro": "Intro",
+  "score": "Il tuo punteggio",
+  "creditsHead": "Crediti delle immagini (foto reali con licenza libera; anche a schermo)",
+  "creditsAll": "Elenco completo con link",
+  "channelLine": "The Guess Gallery: quiz illustrati per tutta la famiglia.",
+  "subscribe": "Iscriviti per altri quiz",
+  "lang": "it"
+ },
+ "credits": [
+  "Polvorón · Spagna: Photo: Marianne Perdomo · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Polvor%C3%B3n_de_Estepa.jpg)",
+  "Stella di Natale · Messico: Image: Frank Vincentz · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_(Barlovento)_04.jpg)",
+  "San Basilio: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg)",
+  "Tronchetto di Natale · Francia: Photo: Jebulon · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-polvoron",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Polvor%C3%B3n_de_Estepa.jpg/1920px-Polvor%C3%B3n_de_Estepa.jpg",
+   "fit": "contain",
+   "credit": "Photo: Marianne Perdomo · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Polvor%C3%B3n_de_Estepa.jpg",
+   "question": "Dove è un classico di Natale?",
+   "options": [
+    "Stati Uniti",
+    "Spagna",
+    "Italia",
+    "Messico"
+   ],
+   "correct": 1,
+   "answer": "Polvorón · Spagna",
+   "fact": "Spagna: lì «Polvorón» è un classico di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-All I Want for Christmas Is You",
+   "image": null,
+   "clue": "🎁🫵❤️",
+   "question": "Quale canzone di Natale è questa?",
+   "options": [
+    "All I Want for Christmas Is You",
+    "Feliz Navidad",
+    "Last Christmas",
+    "Tu scendi dalle stelle"
+   ],
+   "correct": 0,
+   "answer": "All I Want for Christmas Is You",
+   "fact": "Mariah Carey la pubblicò nel 1994.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-poinsettia",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Euphorbia_pulcherrima_%28Barlovento%29_04.jpg/1920px-Euphorbia_pulcherrima_%28Barlovento%29_04.jpg",
+   "fit": "contain",
+   "credit": "Image: Frank Vincentz · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_(Barlovento)_04.jpg",
+   "question": "Da quale Paese viene questa tradizione?",
+   "options": [
+    "Argentina",
+    "Germania",
+    "Russia",
+    "Messico"
+   ],
+   "correct": 3,
+   "answer": "Stella di Natale · Messico",
+   "fact": "Messico: da lì viene questa tradizione (Stella di Natale).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-GR",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/1920px-Flag_of_Greece.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg",
+   "question": "Chi porta i regali qui?",
+   "options": [
+    "Joulupukki",
+    "San Basilio",
+    "Santa Claus",
+    "Gesù Bambino (Christkind)"
+   ],
+   "correct": 1,
+   "answer": "San Basilio",
+   "fact": "Grecia: i bambini ricevono i regali a Capodanno.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-buche",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg/1920px-B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+   "fit": "contain",
+   "credit": "Photo: Jebulon · CC0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+   "question": "Dove è un classico di Natale?",
+   "options": [
+    "Argentina",
+    "Repubblica Ceca",
+    "Francia",
+    "Brasile"
+   ],
+   "correct": 2,
+   "answer": "Tronchetto di Natale · Francia",
+   "fact": "Francia: lì «Tronchetto di Natale» è un classico di Natale.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Last Christmas",
+   "image": null,
+   "clue": "⏪🎄❤️",
+   "question": "Quale canzone di Natale è questa?",
+   "options": [
+    "Adeste fideles",
+    "Last Christmas",
+    "Jingle Bells",
+    "Tu scendi dalle stelle"
+   ],
+   "correct": 1,
+   "answer": "Last Christmas",
+   "fact": "Gli Wham! la pubblicarono nel 1984.",
+   "theme": "xmas"
+  }
+ ]
+}

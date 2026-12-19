@@ -1,0 +1,168 @@
+{
+ "id": "xmas-uk-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "en",
+ "series": "Christmas Quiz UK",
+ "title": "Christmas Quiz UK 🎄 | Mince Pies, Carols & Crackers | 6 Questions",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "en",
+  "question": "Question",
+  "didYouKnow": "Did you know?",
+  "unit": "Questions",
+  "seconds": "5 seconds each",
+  "order": "food · songs · traditions",
+  "all": "All",
+  "ranks": [
+   "Grinch",
+   "Elf",
+   "Reindeer",
+   "Father Christmas"
+  ],
+  "outroTitle": "How many did you get?",
+  "next": "Play the next quiz ▸",
+  "cta": "Comment your score below",
+  "thumbSmall": "How Christmassy are you?"
+ },
+ "meta": {
+  "chapters": "Chapters",
+  "intro": "Intro",
+  "score": "Your score",
+  "creditsHead": "Image credits (real, freely licensed photos; also shown on screen)",
+  "creditsAll": "Full list with links",
+  "channelLine": "The Guess Gallery: picture quizzes for the whole family.",
+  "subscribe": "Subscribe for more quizzes",
+  "series": "Christmas Quiz UK",
+  "title": "Christmas Quiz UK 🎄 | Mince Pies, Carols & Crackers | 6 Questions",
+  "shortTitle": "UK Christmas Quiz in 5 Seconds 🎄 #Shorts",
+  "playlist": "Christmas Quiz UK",
+  "hashtags": "#christmasquiz #christmas #quiz #uk",
+  "hook": "How British is your Christmas? Guess the festive food, the carols (from emoji!) and the traditions from the UK and the world. You have 5 seconds for each one — pause if you need more time and tell us your score!",
+  "tags": [
+   "christmas quiz uk",
+   "christmas quiz",
+   "british christmas",
+   "carols quiz",
+   "christmas trivia",
+   "family quiz",
+   "emoji quiz",
+   "xmas quiz"
+  ],
+  "lang": "en"
+ },
+ "credits": [
+  "Vitello tonnato · Argentina: Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg)",
+  "Saint Lucy's Day · Sweden: Image: Fredrik Magnusson · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lucia_procession.jpg)",
+  "Ded Moroz: Flag: Peter the Great · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg)",
+  "Kerststol · Netherlands: Photo: Rasbak · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kerststol_met_amandelspijs.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-vitello",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Vitello_tonnato_%286977537544%29.jpg/1920px-Vitello_tonnato_%286977537544%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Portugal",
+    "Brazil",
+    "Argentina",
+    "Finland"
+   ],
+   "correct": 2,
+   "answer": "Vitello tonnato · Argentina",
+   "fact": "Argentina: Vitello tonnato is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Deck the Halls",
+   "image": null,
+   "clue": "🏠🌿🎶",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Deck the Halls",
+    "Last Christmas",
+    "Good King Wenceslas",
+    "Frosty the Snowman"
+   ],
+   "correct": 0,
+   "answer": "Deck the Halls",
+   "fact": "Its melody is an old Welsh tune.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-santalucia",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Lucia_procession.jpg",
+   "fit": "contain",
+   "credit": "Image: Fredrik Magnusson · CC BY 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Lucia_procession.jpg",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Sweden",
+    "Russia",
+    "Poland",
+    "Austria"
+   ],
+   "correct": 0,
+   "answer": "Saint Lucy's Day · Sweden",
+   "fact": "Sweden: home of this tradition (Saint Lucy's Day).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-RU",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/1920px-Flag_of_Russia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Peter the Great · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg",
+   "question": "Who brings the presents here?",
+   "options": [
+    "Agios Vasilis (St Basil)",
+    "Joulupukki",
+    "Ded Moroz",
+    "Jultomten"
+   ],
+   "correct": 2,
+   "answer": "Ded Moroz",
+   "fact": "Russia: children get their presents on New Year's Day.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-kerststol",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kerststol_met_amandelspijs.jpg/1920px-Kerststol_met_amandelspijs.jpg",
+   "fit": "contain",
+   "credit": "Photo: Rasbak · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Kerststol_met_amandelspijs.jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Sweden",
+    "Portugal",
+    "Poland",
+    "Netherlands"
+   ],
+   "correct": 3,
+   "answer": "Kerststol · Netherlands",
+   "fact": "Netherlands: Kerststol is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Silent Night",
+   "image": null,
+   "clue": "🤫🌙⭐",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Silent Night",
+    "The Little Drummer Boy",
+    "Jingle Bells",
+    "White Christmas"
+   ],
+   "correct": 0,
+   "answer": "Silent Night",
+   "fact": "It was first sung in Austria in 1818.",
+   "theme": "xmas"
+  }
+ ]
+}

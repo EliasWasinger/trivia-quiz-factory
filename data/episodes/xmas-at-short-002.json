@@ -1,0 +1,168 @@
+{
+ "id": "xmas-at-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "de",
+ "series": "Weihnachtsquiz Österreich",
+ "title": "Weihnachtsquiz Österreich 🎄 | Kekse, Lieder & Bräuche | 6 Fragen",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "de",
+  "question": "Frage",
+  "didYouKnow": "Schon gewusst?",
+  "unit": "Fragen",
+  "seconds": "je 5 Sekunden",
+  "order": "Kekse · Lieder · Bräuche",
+  "all": "Alle",
+  "ranks": [
+   "Grinch",
+   "Wichtel",
+   "Rentier",
+   "Christkind"
+  ],
+  "outroTitle": "Wie viele hast du geschafft?",
+  "next": "Nächstes Quiz ▸",
+  "cta": "Schreib deine Punkte in die Kommentare",
+  "thumbSmall": "Wie gut kennst du Weihnachten?"
+ },
+ "meta": {
+  "series": "Weihnachtsquiz Österreich",
+  "title": "Weihnachtsquiz Österreich 🎄 | Kekse, Lieder & Bräuche | 6 Fragen",
+  "shortTitle": "Österreich-Weihnachtsquiz in 5 Sekunden 🎄 #Shorts",
+  "playlist": "Weihnachtsquiz Österreich",
+  "hashtags": "#weihnachten #österreich #quiz",
+  "hook": "Wie gut kennst du Weihnachten in Österreich? Errate Kekse, Lieder (als Emojis!) und Bräuche – vom Krampus bis zum Christkind. Du hast 5 Sekunden pro Frage – drück auf Pause, wenn du mehr Zeit brauchst, und schreib uns dein Ergebnis!",
+  "tags": [
+   "weihnachtsquiz",
+   "weihnachten österreich",
+   "quiz weihnachten",
+   "krampus",
+   "christkind",
+   "weihnachtslieder",
+   "familienquiz",
+   "weihnachtskekse"
+  ],
+  "chapters": "Kapitel",
+  "intro": "Intro",
+  "score": "Dein Ergebnis",
+  "creditsHead": "Bildnachweise (echte, frei lizenzierte Fotos; auch im Video eingeblendet)",
+  "creditsAll": "Vollständige Liste mit Links",
+  "channelLine": "The Guess Gallery: Bilderquiz für die ganze Familie.",
+  "subscribe": "Abonniere für mehr Quiz",
+  "lang": "de"
+ },
+ "credits": [
+  "Mince pie · Großbritannien: Photo: Alcinoe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:MincePieAlc1.jpg)",
+  "Weihnachtsstern · Mexiko: Image: Frank Vincentz · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_(Barlovento)_04.jpg)",
+  "Väterchen Frost: Flag: Peter the Great · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg)",
+  "Struffoli · Italien: Photo: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Struffoli.JPG)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-mincepie",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/MincePieAlc1.jpg",
+   "fit": "contain",
+   "credit": "Photo: Alcinoe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:MincePieAlc1.jpg",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Griechenland",
+    "Italien",
+    "Großbritannien",
+    "Deutschland"
+   ],
+   "correct": 2,
+   "answer": "Mince pie · Großbritannien",
+   "fact": "Großbritannien: Dort ist „Mince pie“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Schneeflöckchen, Weißröckchen",
+   "image": null,
+   "clue": "❄️👗⬜",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Stille Nacht, heilige Nacht",
+    "Ihr Kinderlein, kommet",
+    "Schneeflöckchen, Weißröckchen",
+    "Last Christmas"
+   ],
+   "correct": 2,
+   "answer": "Schneeflöckchen, Weißröckchen",
+   "fact": "Es ist eines der bekanntesten Winter-Kinderlieder.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-poinsettia",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Euphorbia_pulcherrima_%28Barlovento%29_04.jpg/1920px-Euphorbia_pulcherrima_%28Barlovento%29_04.jpg",
+   "fit": "contain",
+   "credit": "Image: Frank Vincentz · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_(Barlovento)_04.jpg",
+   "question": "Aus welchem Land stammt dieser Brauch?",
+   "options": [
+    "Mexiko",
+    "Tschechien",
+    "Niederlande",
+    "Schweden"
+   ],
+   "correct": 0,
+   "answer": "Weihnachtsstern · Mexiko",
+   "fact": "Mexiko: Von dort stammt dieser Brauch (Weihnachtsstern).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-RU",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/1920px-Flag_of_Russia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Peter the Great · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg",
+   "question": "Wer bringt hier die Geschenke?",
+   "options": [
+    "Ježíšek",
+    "Jultomten",
+    "Babbo Natale",
+    "Väterchen Frost"
+   ],
+   "correct": 3,
+   "answer": "Väterchen Frost",
+   "fact": "Russland: Die Kinder bekommen ihre Geschenke an Neujahr.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-struffoli",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Struffoli.JPG/1920px-Struffoli.JPG",
+   "fit": "contain",
+   "credit": "Photo: CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Struffoli.JPG",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Belgien",
+    "Argentinien",
+    "Italien",
+    "Tschechien"
+   ],
+   "correct": 2,
+   "answer": "Struffoli · Italien",
+   "fact": "Italien: Dort ist „Struffoli“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Leise rieselt der Schnee",
+   "image": null,
+   "clue": "🤫❄️⬇️",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Last Christmas",
+    "O du fröhliche",
+    "Alle Jahre wieder",
+    "Leise rieselt der Schnee"
+   ],
+   "correct": 3,
+   "answer": "Leise rieselt der Schnee",
+   "fact": "Eduard Ebel schrieb es 1895.",
+   "theme": "xmas"
+  }
+ ]
+}

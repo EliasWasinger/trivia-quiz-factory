@@ -1,0 +1,171 @@
+{
+ "id": "xmas-gr-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "el",
+ "series": "Κουίζ Χριστουγέννων",
+ "title": "Κουίζ Χριστουγέννων 🎄 | Γλυκά, κάλαντα και έθιμα | 6 ερωτήσεις",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "el",
+  "question": "Ερώτηση",
+  "didYouKnow": "Το ήξερες;",
+  "unit": "Ερωτήσεις",
+  "seconds": "5 δευτερόλεπτα η καθεμία",
+  "order": "γλυκά · τραγούδια · έθιμα",
+  "all": "Όλες οι",
+  "ranks": [
+   "Γκριντς",
+   "Ξωτικό",
+   "Τάρανδος",
+   "Άγιος Βασίλης"
+  ],
+  "outroTitle": "Πόσες βρήκες;",
+  "next": "Επόμενο κουίζ ▸",
+  "cta": "Γράψε το σκορ σου στα σχόλια",
+  "thumbSmall": "Πόσο καλά ξέρεις τα Χριστούγεννα;"
+ },
+ "meta": {
+  "series": "Κουίζ Χριστουγέννων",
+  "title": "Κουίζ Χριστουγέννων 🎄 | Γλυκά, κάλαντα και έθιμα | 6 ερωτήσεις",
+  "shortTitle": "Κουίζ Χριστουγέννων σε 5 δευτερόλεπτα 🎄 #Shorts",
+  "playlist": "Κουίζ Χριστουγέννων",
+  "hashtags": "#χριστούγεννα #κουίζ #quiz",
+  "hook": "Πόσο καλά ξέρεις τα Χριστούγεννα; Μάντεψε γλυκά, τραγούδια (με emoji!) και έθιμα από την Ελλάδα και όλο τον κόσμο. Έχεις 5 δευτερόλεπτα για κάθε ερώτηση: κάνε παύση αν χρειάζεσαι χρόνο και γράψε μας το σκορ σου!",
+  "tags": [
+   "κουίζ χριστουγέννων",
+   "χριστούγεννα",
+   "κουίζ",
+   "κάλαντα",
+   "ερωτήσεις γνώσεων",
+   "παιχνίδια χριστουγέννων",
+   "κουίζ για όλη την οικογένεια",
+   "christmas quiz"
+  ],
+  "chapters": "Κεφάλαια",
+  "intro": "Εισαγωγή",
+  "score": "Το σκορ σου",
+  "creditsHead": "Πηγές εικόνων (πραγματικές φωτογραφίες με ελεύθερη άδεια· και στην οθόνη)",
+  "creditsAll": "Πλήρης λίστα με συνδέσμους",
+  "channelLine": "The Guess Gallery: κουίζ με εικόνες για όλη την οικογένεια.",
+  "subscribe": "Κάνε εγγραφή για περισσότερα κουίζ",
+  "lang": "el"
+ },
+ "credits": [
+  "Στρούφολι · Ιταλία: Photo: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Struffoli.JPG)",
+  "Ημερολόγιο του Advent · Γερμανία: Image: Andrea Schaufler · CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Adventkalender_andrea.JPG)",
+  "Père Noël: Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_France.svg)",
+  "Μινς πάι · Ηνωμένο Βασίλειο: Photo: Alcinoe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:MincePieAlc1.jpg)",
+  "Καγανέρ · Ισπανία: Image: Roeland P. · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Caganer-2012-Barcelona_-_01.JPG)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-struffoli",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Struffoli.JPG/1920px-Struffoli.JPG",
+   "fit": "contain",
+   "credit": "Photo: CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Struffoli.JPG",
+   "question": "Πού είναι κλασική γεύση των Χριστουγέννων;",
+   "options": [
+    "Αυστρία",
+    "Ιταλία",
+    "Φινλανδία",
+    "Σουηδία"
+   ],
+   "correct": 1,
+   "answer": "Στρούφολι · Ιταλία",
+   "fact": "Ιταλία: κλασική γεύση των Χριστουγέννων (Στρούφολι).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-adventcalendar",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Adventkalender_andrea.JPG",
+   "fit": "contain",
+   "credit": "Image: Andrea Schaufler · CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Adventkalender_andrea.JPG",
+   "question": "Από ποια χώρα είναι αυτό το έθιμο;",
+   "options": [
+    "Γερμανία",
+    "Πολωνία",
+    "Αργεντινή",
+    "Φινλανδία"
+   ],
+   "correct": 0,
+   "answer": "Ημερολόγιο του Advent · Γερμανία",
+   "fact": "Γερμανία: από εκεί προέρχεται αυτό το έθιμο (Ημερολόγιο του Advent).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-FR",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/1920px-Flag_of_France.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg",
+   "question": "Ποιος φέρνει τα δώρα εδώ;",
+   "options": [
+    "Άγιος Νικόλαος",
+    "Ded Moroz",
+    "Papai Noel",
+    "Père Noël"
+   ],
+   "correct": 3,
+   "answer": "Père Noël",
+   "fact": "Γαλλία: τα παιδιά παίρνουν τα δώρα τους τα Χριστούγεννα.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-mincepie",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/MincePieAlc1.jpg",
+   "fit": "contain",
+   "credit": "Photo: Alcinoe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:MincePieAlc1.jpg",
+   "question": "Πού είναι κλασική γεύση των Χριστουγέννων;",
+   "options": [
+    "Βέλγιο",
+    "Ηνωμένο Βασίλειο",
+    "Ιταλία",
+    "Γερμανία"
+   ],
+   "correct": 1,
+   "answer": "Μινς πάι · Ηνωμένο Βασίλειο",
+   "fact": "Ηνωμένο Βασίλειο: κλασική γεύση των Χριστουγέννων (Μινς πάι).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-da",
+   "image": null,
+   "clue": "Glædelig jul",
+   "question": "Ποια γλώσσα είναι αυτή;",
+   "options": [
+    "Ρουμανικά",
+    "Σουηδικά",
+    "Δανικά",
+    "Ουαλικά"
+   ],
+   "correct": 2,
+   "answer": "Δανικά",
+   "fact": "«Glædelig jul» σημαίνει «Καλά Χριστούγεννα» στα δανικά.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-caganer",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Caganer-2012-Barcelona_-_01.JPG/1920px-Caganer-2012-Barcelona_-_01.JPG",
+   "fit": "contain",
+   "credit": "Image: Roeland P. · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Caganer-2012-Barcelona_-_01.JPG",
+   "question": "Από ποια χώρα είναι αυτό το έθιμο;",
+   "options": [
+    "Βέλγιο",
+    "Σουηδία",
+    "Ισπανία",
+    "Ιταλία"
+   ],
+   "correct": 2,
+   "answer": "Καγανέρ · Ισπανία",
+   "fact": "Ισπανία: από εκεί προέρχεται αυτό το έθιμο (Καγανέρ).",
+   "theme": "xmas"
+  }
+ ]
+}

@@ -1,0 +1,489 @@
+{
+ "id": "xmas-fr-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "long",
+ "lang": "fr",
+ "series": "Quiz de Noël",
+ "title": "Quiz de Noël 🎄 | Bûche, chants et traditions | 24 questions",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "fr",
+  "question": "Question",
+  "didYouKnow": "Le saviez-vous ?",
+  "unit": "Questions",
+  "seconds": "5 secondes chacune",
+  "order": "desserts · chants · traditions",
+  "all": "Les",
+  "ranks": [
+   "Grinch",
+   "Lutin",
+   "Renne",
+   "Père Noël"
+  ],
+  "outroTitle": "Combien en avez-vous trouvé ?",
+  "next": "Quiz suivant ▸",
+  "cta": "Donnez votre score en commentaire",
+  "thumbSmall": "Êtes-vous incollable sur Noël ?"
+ },
+ "meta": {
+  "series": "Quiz de Noël",
+  "title": "Quiz de Noël 🎄 | Bûche, chants et traditions | 24 questions",
+  "shortTitle": "Quiz de Noël en 5 secondes 🎄 #Shorts",
+  "playlist": "Quiz de Noël",
+  "hashtags": "#noël #quiz #culturegénérale",
+  "hook": "Êtes-vous incollable sur Noël ? Devinez les spécialités, les chants (en emojis !) et les traditions de France et du monde. Vous avez 5 secondes par question : faites pause si besoin et donnez-nous votre score !",
+  "tags": [
+   "quiz de noël",
+   "quiz noel",
+   "questions de noël",
+   "chants de noël",
+   "devine la chanson",
+   "jeux de noël",
+   "quiz en famille",
+   "noël en france"
+  ],
+  "chapters": "Chapitres",
+  "intro": "Intro",
+  "score": "Votre score",
+  "creditsHead": "Crédits photos (images réelles sous licence libre ; aussi à l'écran)",
+  "creditsAll": "Liste complète avec liens",
+  "channelLine": "The Guess Gallery : des quiz en images pour toute la famille.",
+  "subscribe": "Abonnez-vous pour plus de quiz",
+  "lang": "fr"
+ },
+ "credits": [
+  "Bûche de Noël: Photo: Jebulon · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg)",
+  "La Befana · Italie: Image: El Ágora · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Befana_Chipilo.JPG)",
+  "Le Père Noël: Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_France.svg)",
+  "Foie gras: Photo: Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Foie_gras_IMGP2349.jpg)",
+  "Krampus · Autriche: Image: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Krampus_1900s_4.jpg)",
+  "Panettone · Italie: Photo: N i c o l a from Fiumicino (Rome), Italy · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg)",
+  "Sapin du Rockefeller Center · États-Unis: Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg)",
+  "Les Rois mages: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg)",
+  "Vanillekipferl · Autriche: Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg)",
+  "Olentzero · Espagne: Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG)",
+  "Mince pie · Royaume-Uni: Photo: Alcinoe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:MincePieAlc1.jpg)",
+  "Sainte-Lucie · Suède: Image: Fredrik Magnusson · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lucia_procession.jpg)",
+  "Saint Basile: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg)",
+  "Vasilopita · Grèce: Photo: Μυρμηγκάκι · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Greek_vasilopita.JPG)",
+  "Tió de Nadal · Espagne: Image: ElleAnónime · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ti%C3%B3_de_Nadal_Granollers_2024.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-buche",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg/1920px-B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+   "fit": "contain",
+   "credit": "Photo: Jebulon · CC0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+   "question": "Quelle spécialité de Noël est-ce ?",
+   "options": [
+    "Panettone",
+    "Christmas cake",
+    "Bûche de Noël",
+    "Struffoli"
+   ],
+   "correct": 2,
+   "answer": "Bûche de Noël",
+   "fact": "France : « Bûche de Noël » y est un classique de Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Entre le bœuf et l'âne gris",
+   "image": null,
+   "clue": "🐂🫏👶",
+   "question": "Quelle chanson de Noël est-ce ?",
+   "options": [
+    "Les anges dans nos campagnes",
+    "Feliz Navidad",
+    "Mon beau sapin",
+    "Entre le bœuf et l'âne gris"
+   ],
+   "correct": 3,
+   "answer": "Entre le bœuf et l'âne gris",
+   "fact": "C'est un noël traditionnel français.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-befana",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Befana_Chipilo.JPG/1920px-Befana_Chipilo.JPG",
+   "fit": "contain",
+   "credit": "Image: El Ágora · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Befana_Chipilo.JPG",
+   "question": "De quel pays vient cette tradition ?",
+   "options": [
+    "Belgique",
+    "Finlande",
+    "Italie",
+    "Grèce"
+   ],
+   "correct": 2,
+   "answer": "La Befana · Italie",
+   "fact": "Italie : c'est de là que vient cette tradition (La Befana).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-FR",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/1920px-Flag_of_France.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg",
+   "question": "Qui apporte les cadeaux ici ?",
+   "options": [
+    "Les Rois mages",
+    "Ježíšek",
+    "Babbo Natale",
+    "Le Père Noël"
+   ],
+   "correct": 3,
+   "answer": "Le Père Noël",
+   "fact": "France : les enfants reçoivent leurs cadeaux à Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-foiegras",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Foie_gras_IMGP2349.jpg/1920px-Foie_gras_IMGP2349.jpg",
+   "fit": "contain",
+   "credit": "Photo: Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Foie_gras_IMGP2349.jpg",
+   "question": "Quelle spécialité de Noël est-ce ?",
+   "options": [
+    "Kourabiedes",
+    "Christmas cake",
+    "Foie gras",
+    "Bûche de Noël"
+   ],
+   "correct": 2,
+   "answer": "Foie gras",
+   "fact": "France : « Foie gras » y est un classique de Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Les anges dans nos campagnes",
+   "image": null,
+   "clue": "😇🌾🎶",
+   "question": "Quelle chanson de Noël est-ce ?",
+   "options": [
+    "Minuit, chrétiens",
+    "Entre le bœuf et l'âne gris",
+    "Les anges dans nos campagnes",
+    "Douce nuit"
+   ],
+   "correct": 2,
+   "answer": "Les anges dans nos campagnes",
+   "fact": "Son refrain « Gloria in excelsis Deo » est en latin.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-eu",
+   "image": null,
+   "clue": "Eguberri on",
+   "question": "Quelle est cette langue ?",
+   "options": [
+    "Irlandais",
+    "Basque",
+    "Polonais",
+    "Tchèque"
+   ],
+   "correct": 1,
+   "answer": "Basque",
+   "fact": "« Eguberri on » veut dire « Joyeux Noël » en basque.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-krampus",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Krampus_1900s_4.jpg",
+   "fit": "contain",
+   "credit": "Image: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Krampus_1900s_4.jpg",
+   "question": "De quel pays vient cette tradition ?",
+   "options": [
+    "Autriche",
+    "Brésil",
+    "Espagne",
+    "Finlande"
+   ],
+   "correct": 0,
+   "answer": "Krampus · Autriche",
+   "fact": "Autriche : c'est de là que vient cette tradition (Krampus).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-panettone",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Panettone_-_Nicolettone_2017_-_IMG_7085_%2831752542285%29.jpg/1920px-Panettone_-_Nicolettone_2017_-_IMG_7085_%2831752542285%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: N i c o l a from Fiumicino (Rome), Italy · CC BY 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg",
+   "question": "Où est-ce un classique de Noël ?",
+   "options": [
+    "Belgique",
+    "Italie",
+    "États-Unis",
+    "France"
+   ],
+   "correct": 1,
+   "answer": "Panettone · Italie",
+   "fact": "Italie : « Panettone » y est un classique de Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Mon beau sapin",
+   "image": null,
+   "clue": "😍🌲",
+   "question": "Quelle chanson de Noël est-ce ?",
+   "options": [
+    "Mon beau sapin",
+    "Il est né le divin enfant",
+    "Douce nuit",
+    "Vive le vent"
+   ],
+   "correct": 0,
+   "answer": "Mon beau sapin",
+   "fact": "C'est la version française de « O Tannenbaum ».",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-rockefeller",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rockefeller_Christmas_Tree.jpg/1920px-Rockefeller_Christmas_Tree.jpg",
+   "fit": "contain",
+   "credit": "Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg",
+   "question": "De quel pays vient cette tradition ?",
+   "options": [
+    "Argentine",
+    "États-Unis",
+    "Portugal",
+    "Espagne"
+   ],
+   "correct": 1,
+   "answer": "Sapin du Rockefeller Center · États-Unis",
+   "fact": "États-Unis : c'est de là que vient cette tradition (Sapin du Rockefeller Center).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-ES",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+   "question": "Qui apporte les cadeaux ici ?",
+   "options": [
+    "Les Rois mages",
+    "Ded Moroz",
+    "Saint Basile",
+    "Papai Noel"
+   ],
+   "correct": 0,
+   "answer": "Les Rois mages",
+   "fact": "Espagne : les enfants reçoivent leurs cadeaux le 6 janvier.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vanillekipferl",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vanillekipferl_WMAT2017_02.jpg/1920px-Vanillekipferl_WMAT2017_02.jpg",
+   "fit": "contain",
+   "credit": "Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg",
+   "question": "Où est-ce un classique de Noël ?",
+   "options": [
+    "États-Unis",
+    "Russie",
+    "Royaume-Uni",
+    "Autriche"
+   ],
+   "correct": 3,
+   "answer": "Vanillekipferl · Autriche",
+   "fact": "Autriche : « Vanillekipferl » y est un classique de Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Vive le vent",
+   "image": null,
+   "clue": "💨❄️🎉",
+   "question": "Quelle chanson de Noël est-ce ?",
+   "options": [
+    "Vive le vent",
+    "Feliz Navidad",
+    "Petit Papa Noël",
+    "Les anges dans nos campagnes"
+   ],
+   "correct": 0,
+   "answer": "Vive le vent",
+   "fact": "C'est la version française de « Jingle Bells ».",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-pl",
+   "image": null,
+   "clue": "Wesołych Świąt",
+   "question": "Quelle est cette langue ?",
+   "options": [
+    "Finnois",
+    "Basque",
+    "Polonais",
+    "Roumain"
+   ],
+   "correct": 2,
+   "answer": "Polonais",
+   "fact": "« Wesołych Świąt » veut dire « Joyeux Noël » en polonais.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-olentzero",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Olentzero_Hendaia_2006.JPG",
+   "fit": "contain",
+   "credit": "Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG",
+   "question": "De quel pays vient cette tradition ?",
+   "options": [
+    "Royaume-Uni",
+    "Espagne",
+    "Tchéquie",
+    "Allemagne"
+   ],
+   "correct": 1,
+   "answer": "Olentzero · Espagne",
+   "fact": "Espagne : c'est de là que vient cette tradition (Olentzero).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-mincepie",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/MincePieAlc1.jpg",
+   "fit": "contain",
+   "credit": "Photo: Alcinoe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:MincePieAlc1.jpg",
+   "question": "Où est-ce un classique de Noël ?",
+   "options": [
+    "États-Unis",
+    "Argentine",
+    "Autriche",
+    "Royaume-Uni"
+   ],
+   "correct": 3,
+   "answer": "Mince pie · Royaume-Uni",
+   "fact": "Royaume-Uni : « Mince pie » y est un classique de Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Il est né le divin enfant",
+   "image": null,
+   "clue": "👶⭐🎺",
+   "question": "Quelle chanson de Noël est-ce ?",
+   "options": [
+    "Entre le bœuf et l'âne gris",
+    "Mon beau sapin",
+    "Vive le vent",
+    "Il est né le divin enfant"
+   ],
+   "correct": 3,
+   "answer": "Il est né le divin enfant",
+   "fact": "C'est un noël traditionnel français.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-santalucia",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Lucia_procession.jpg",
+   "fit": "contain",
+   "credit": "Image: Fredrik Magnusson · CC BY 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Lucia_procession.jpg",
+   "question": "De quel pays vient cette tradition ?",
+   "options": [
+    "France",
+    "Portugal",
+    "Espagne",
+    "Suède"
+   ],
+   "correct": 3,
+   "answer": "Sainte-Lucie · Suède",
+   "fact": "Suède : c'est de là que vient cette tradition (Sainte-Lucie).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-GR",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/1920px-Flag_of_Greece.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg",
+   "question": "Qui apporte les cadeaux ici ?",
+   "options": [
+    "Ježíšek",
+    "Les Rois mages",
+    "Santa Claus",
+    "Saint Basile"
+   ],
+   "correct": 3,
+   "answer": "Saint Basile",
+   "fact": "Grèce : les enfants reçoivent leurs cadeaux le jour de l'An.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vasilopita",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Greek_vasilopita.JPG",
+   "fit": "contain",
+   "credit": "Photo: Μυρμηγκάκι · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Greek_vasilopita.JPG",
+   "question": "Où est-ce un classique de Noël ?",
+   "options": [
+    "Espagne",
+    "Suède",
+    "Grèce",
+    "Allemagne"
+   ],
+   "correct": 2,
+   "answer": "Vasilopita · Grèce",
+   "fact": "Grèce : « Vasilopita » y est un classique de Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Douce nuit",
+   "image": null,
+   "clue": "🤫🌙⭐",
+   "question": "Quelle chanson de Noël est-ce ?",
+   "options": [
+    "Feliz Navidad",
+    "Petit Papa Noël",
+    "Douce nuit",
+    "Les anges dans nos campagnes"
+   ],
+   "correct": 2,
+   "answer": "Douce nuit",
+   "fact": "Elle a été chantée pour la première fois en Autriche en 1818.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-cs",
+   "image": null,
+   "clue": "Veselé Vánoce",
+   "question": "Quelle est cette langue ?",
+   "options": [
+    "Tchèque",
+    "Espagnol",
+    "Hongrois",
+    "Hawaïen"
+   ],
+   "correct": 0,
+   "answer": "Tchèque",
+   "fact": "« Veselé Vánoce » veut dire « Joyeux Noël » en tchèque.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cagatio",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ti%C3%B3_de_Nadal_Granollers_2024.jpg",
+   "fit": "contain",
+   "credit": "Image: ElleAnónime · CC0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Ti%C3%B3_de_Nadal_Granollers_2024.jpg",
+   "question": "De quel pays vient cette tradition ?",
+   "options": [
+    "Suède",
+    "Mexique",
+    "Espagne",
+    "Portugal"
+   ],
+   "correct": 2,
+   "answer": "Tió de Nadal · Espagne",
+   "fact": "Espagne : c'est de là que vient cette tradition (Tió de Nadal).",
+   "theme": "xmas"
+  }
+ ]
+}

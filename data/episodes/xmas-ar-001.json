@@ -1,0 +1,489 @@
+{
+ "id": "xmas-ar-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "long",
+ "lang": "es",
+ "series": "Trivia de Navidad",
+ "title": "Trivia de Navidad 🎄 | Vitel toné, villancicos y tradiciones | 24 preguntas",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "Dato curioso",
+  "unit": "Preguntas",
+  "seconds": "5 segundos cada una",
+  "order": "comida · canciones · tradiciones",
+  "all": "Las",
+  "ranks": [
+   "Grinch",
+   "Elfo",
+   "Reno",
+   "Papá Noel"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Siguiente quiz ▸",
+  "cta": "Dejá tu puntaje en los comentarios",
+  "thumbSmall": "¿Cuánto sabés de la Navidad?"
+ },
+ "meta": {
+  "series": "Trivia de Navidad",
+  "title": "Trivia de Navidad 🎄 | Vitel toné, villancicos y tradiciones | 24 preguntas",
+  "shortTitle": "Trivia de Navidad en 5 segundos 🎄 #Shorts",
+  "playlist": "Trivia de Navidad",
+  "hashtags": "#navidad #trivia #argentina",
+  "hook": "¿Cuánto sabés de la Navidad? Adiviná comidas, villancicos (¡con emojis!) y tradiciones de Argentina y del mundo. Tenés 5 segundos para cada pregunta: pausá si necesitás más tiempo y contanos tu puntaje.",
+  "tags": [
+   "trivia de navidad",
+   "preguntas de navidad",
+   "juegos para navidad",
+   "villancicos",
+   "adivina la cancion",
+   "navidad argentina",
+   "trivia en familia",
+   "juegos nochebuena"
+  ],
+  "chapters": "Capítulos",
+  "intro": "Intro",
+  "score": "Tu puntaje",
+  "creditsHead": "Créditos de las imágenes (fotos reales con licencia libre; también en pantalla)",
+  "creditsAll": "Lista completa con links",
+  "channelLine": "The Guess Gallery: trivias con imágenes para toda la familia.",
+  "subscribe": "Suscribite para más trivias",
+  "lang": "es"
+ },
+ "credits": [
+  "Vitel toné: Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg)",
+  "Barco de Navidad · Grecia: Image: Templar52 · Attribution · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG)",
+  "Ded Moroz: Flag: Peter the Great · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg)",
+  "Turrón: Photo: Tamorlan · CC BY 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Turr%C3%B3n_de_Alicante_(Casa_Mira).jpg)",
+  "Santa Lucía · Suecia: Image: Fredrik Magnusson · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lucia_procession.jpg)",
+  "Pan dulce: Photo: N i c o l a from Fiumicino (Rome), Italy · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg)",
+  "Cabalgata de Reyes · España: Image: Diario de Madrid · CC BY 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg)",
+  "Father Christmas: Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg)",
+  "Casita de jengibre · Alemania: Photo: Roopesh Sheth · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Neela%27s_Gingerbread_House_12-05-2009-4.jpg)",
+  "Árbol del Rockefeller Center · Estados Unidos: Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg)",
+  "Tronco de Navidad · Francia: Photo: Jebulon · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg)",
+  "Cabra de Gävle · Suecia: Image: Sinikka Halme · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gavle_goat_2019.jpg)",
+  "Jultomten: Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg)",
+  "Pastel de Navidad inglés · Reino Unido: Photo: Martin Belam · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Iced_christmas_cake.jpg)",
+  "Piñata · México: Image: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:PI%C3%91ATA.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-vitello",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Vitello_tonnato_%286977537544%29.jpg/1920px-Vitello_tonnato_%286977537544%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg",
+   "question": "¿Qué plato navideño es este?",
+   "options": [
+    "Struffoli",
+    "Panforte",
+    "Vitel toné",
+    "Foie gras"
+   ],
+   "correct": 2,
+   "answer": "Vitel toné",
+   "fact": "Argentina: «Vitel toné» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Blanca Navidad",
+   "image": null,
+   "clue": "⬜🎄",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Blanca Navidad",
+    "Campana sobre campana",
+    "Rodolfo, el reno",
+    "Mi burrito sabanero"
+   ],
+   "correct": 0,
+   "answer": "Blanca Navidad",
+   "fact": "Es la versión en español de «White Christmas».",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-karavaki",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Xmas_ship1.JPG",
+   "fit": "contain",
+   "credit": "Image: Templar52 · Attribution · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Suecia",
+    "Italia",
+    "Grecia",
+    "México"
+   ],
+   "correct": 2,
+   "answer": "Barco de Navidad · Grecia",
+   "fact": "Grecia: de allí viene esta tradición (Barco de Navidad).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-RU",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/1920px-Flag_of_Russia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Peter the Great · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg",
+   "question": "¿Quién trae los regalos acá?",
+   "options": [
+    "Santa Claus",
+    "Father Christmas",
+    "Ded Moroz",
+    "Ježíšek"
+   ],
+   "correct": 2,
+   "answer": "Ded Moroz",
+   "fact": "Rusia: los niños reciben sus regalos el día de Año Nuevo.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-turron",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg/1920px-Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: Tamorlan · CC BY 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Turr%C3%B3n_de_Alicante_(Casa_Mira).jpg",
+   "question": "¿Qué plato navideño es este?",
+   "options": [
+    "Turrón",
+    "Kerststol",
+    "Foie gras",
+    "Pandoro"
+   ],
+   "correct": 0,
+   "answer": "Turrón",
+   "fact": "Argentina: «Turrón» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Navidad, Navidad (Jingle Bells)",
+   "image": null,
+   "clue": "🔔🔔🛷❄️",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Navidad, Navidad (Jingle Bells)",
+    "Blanca Navidad",
+    "Rodolfo, el reno",
+    "Los peces en el río"
+   ],
+   "correct": 0,
+   "answer": "Navidad, Navidad (Jingle Bells)",
+   "fact": "Es la versión en español de «Jingle Bells» (1857).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-ja",
+   "image": null,
+   "clue": "メリークリスマス",
+   "question": "¿Qué idioma es este?",
+   "options": [
+    "Turco",
+    "Japonés",
+    "Ruso",
+    "Checo"
+   ],
+   "correct": 1,
+   "answer": "Japonés",
+   "fact": "«メリークリスマス» significa «Feliz Navidad» en japonés.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-santalucia",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Lucia_procession.jpg",
+   "fit": "contain",
+   "credit": "Image: Fredrik Magnusson · CC BY 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Lucia_procession.jpg",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Estados Unidos",
+    "Suecia",
+    "Brasil",
+    "España"
+   ],
+   "correct": 1,
+   "answer": "Santa Lucía · Suecia",
+   "fact": "Suecia: de allí viene esta tradición (Santa Lucía).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-panettone",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Panettone_-_Nicolettone_2017_-_IMG_7085_%2831752542285%29.jpg/1920px-Panettone_-_Nicolettone_2017_-_IMG_7085_%2831752542285%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: N i c o l a from Fiumicino (Rome), Italy · CC BY 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg",
+   "question": "¿Qué plato navideño es este?",
+   "options": [
+    "Foie gras",
+    "Pan dulce",
+    "Panforte",
+    "Lebkuchen"
+   ],
+   "correct": 1,
+   "answer": "Pan dulce",
+   "fact": "Argentina: «Pan dulce» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Rodolfo, el reno",
+   "image": null,
+   "clue": "🔴👃🦌",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Rodolfo, el reno",
+    "Feliz Navidad",
+    "Campana sobre campana",
+    "Noche de paz"
+   ],
+   "correct": 0,
+   "answer": "Rodolfo, el reno",
+   "fact": "Es la versión en español de «Rudolph» (1949).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cabalgata",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg/1920px-18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+   "fit": "contain",
+   "credit": "Image: Diario de Madrid · CC BY 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Brasil",
+    "España",
+    "Austria",
+    "Argentina"
+   ],
+   "correct": 1,
+   "answer": "Cabalgata de Reyes · España",
+   "fact": "España: de allí viene esta tradición (Cabalgata de Reyes).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-GB",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/1920px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg",
+   "question": "¿Quién trae los regalos acá?",
+   "options": [
+    "Santa Claus",
+    "San Nicolás",
+    "Los Reyes Magos",
+    "Father Christmas"
+   ],
+   "correct": 3,
+   "answer": "Father Christmas",
+   "fact": "Reino Unido: los niños reciben sus regalos en Navidad.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gingerbreadhouse",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Neela%27s_Gingerbread_House_12-05-2009-4.jpg/1920px-Neela%27s_Gingerbread_House_12-05-2009-4.jpg",
+   "fit": "contain",
+   "credit": "Photo: Roopesh Sheth · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Neela%27s_Gingerbread_House_12-05-2009-4.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Reino Unido",
+    "Grecia",
+    "Alemania",
+    "Italia"
+   ],
+   "correct": 2,
+   "answer": "Casita de jengibre · Alemania",
+   "fact": "Alemania: «Casita de jengibre» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Campana sobre campana",
+   "image": null,
+   "clue": "🔔🔔🔔",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Blanca Navidad",
+    "Campana sobre campana",
+    "Feliz Navidad",
+    "Noche de paz"
+   ],
+   "correct": 1,
+   "answer": "Campana sobre campana",
+   "fact": "Es un villancico tradicional andaluz.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-el",
+   "image": null,
+   "clue": "Καλά Χριστούγεννα",
+   "question": "¿Qué idioma es este?",
+   "options": [
+    "Euskera",
+    "Griego",
+    "Islandés",
+    "Japonés"
+   ],
+   "correct": 1,
+   "answer": "Griego",
+   "fact": "«Καλά Χριστούγεννα» significa «Feliz Navidad» en griego.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-rockefeller",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rockefeller_Christmas_Tree.jpg/1920px-Rockefeller_Christmas_Tree.jpg",
+   "fit": "contain",
+   "credit": "Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Polonia",
+    "Países Bajos",
+    "Finlandia",
+    "Estados Unidos"
+   ],
+   "correct": 3,
+   "answer": "Árbol del Rockefeller Center · Estados Unidos",
+   "fact": "Estados Unidos: de allí viene esta tradición (Árbol del Rockefeller Center).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-buche",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg/1920px-B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+   "fit": "contain",
+   "credit": "Photo: Jebulon · CC0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Rusia",
+    "Francia",
+    "Reino Unido",
+    "Finlandia"
+   ],
+   "correct": 1,
+   "answer": "Tronco de Navidad · Francia",
+   "fact": "Francia: «Tronco de Navidad» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-El tamborilero",
+   "image": null,
+   "clue": "👦🥁",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Noche de paz",
+    "El tamborilero",
+    "Navidad, Navidad (Jingle Bells)",
+    "Los peces en el río"
+   ],
+   "correct": 1,
+   "answer": "El tamborilero",
+   "fact": "Raphael lo popularizó en español en los años 60.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-yulegoat",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Gavle_goat_2019.jpg/1920px-Gavle_goat_2019.jpg",
+   "fit": "contain",
+   "credit": "Image: Sinikka Halme · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Gavle_goat_2019.jpg",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Austria",
+    "Suecia",
+    "Portugal",
+    "Bélgica"
+   ],
+   "correct": 1,
+   "answer": "Cabra de Gävle · Suecia",
+   "fact": "Suecia: de allí viene esta tradición (Cabra de Gävle).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-SE",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/1920px-Flag_of_Sweden.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg",
+   "question": "¿Quién trae los regalos acá?",
+   "options": [
+    "Ježíšek",
+    "Jultomten",
+    "Los Reyes Magos",
+    "San Basilio"
+   ],
+   "correct": 1,
+   "answer": "Jultomten",
+   "fact": "Suecia: los niños reciben sus regalos en Nochebuena.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-xmascake",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Iced_christmas_cake.jpg",
+   "fit": "contain",
+   "credit": "Photo: Martin Belam · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Iced_christmas_cake.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Finlandia",
+    "Brasil",
+    "Alemania",
+    "Reino Unido"
+   ],
+   "correct": 3,
+   "answer": "Pastel de Navidad inglés · Reino Unido",
+   "fact": "Reino Unido: «Pastel de Navidad inglés» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Mi burrito sabanero",
+   "image": null,
+   "clue": "🫏🌾🎶",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Blanca Navidad",
+    "Feliz Navidad",
+    "Campana sobre campana",
+    "Mi burrito sabanero"
+   ],
+   "correct": 3,
+   "answer": "Mi burrito sabanero",
+   "fact": "La compuso el venezolano Hugo Blanco.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-ga",
+   "image": null,
+   "clue": "Nollaig Shona",
+   "question": "¿Qué idioma es este?",
+   "options": [
+    "Irlandés",
+    "Húngaro",
+    "Finlandés",
+    "Polaco"
+   ],
+   "correct": 0,
+   "answer": "Irlandés",
+   "fact": "«Nollaig Shona» significa «Feliz Navidad» en irlandés.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-pinata",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/PI%C3%91ATA.jpg",
+   "fit": "contain",
+   "credit": "Image: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:PI%C3%91ATA.jpg",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "México",
+    "Portugal",
+    "Francia",
+    "Brasil"
+   ],
+   "correct": 0,
+   "answer": "Piñata · México",
+   "fact": "México: de allí viene esta tradición (Piñata).",
+   "theme": "xmas"
+  }
+ ]
+}

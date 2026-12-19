@@ -1,0 +1,168 @@
+{
+ "id": "xmas-fr-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "fr",
+ "series": "Quiz de Noël",
+ "title": "Quiz de Noël 🎄 | Bûche, chants et traditions | 6 questions",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "fr",
+  "question": "Question",
+  "didYouKnow": "Le saviez-vous ?",
+  "unit": "Questions",
+  "seconds": "5 secondes chacune",
+  "order": "desserts · chants · traditions",
+  "all": "Les",
+  "ranks": [
+   "Grinch",
+   "Lutin",
+   "Renne",
+   "Père Noël"
+  ],
+  "outroTitle": "Combien en avez-vous trouvé ?",
+  "next": "Quiz suivant ▸",
+  "cta": "Donnez votre score en commentaire",
+  "thumbSmall": "Êtes-vous incollable sur Noël ?"
+ },
+ "meta": {
+  "series": "Quiz de Noël",
+  "title": "Quiz de Noël 🎄 | Bûche, chants et traditions | 6 questions",
+  "shortTitle": "Quiz de Noël en 5 secondes 🎄 #Shorts",
+  "playlist": "Quiz de Noël",
+  "hashtags": "#noël #quiz #culturegénérale",
+  "hook": "Êtes-vous incollable sur Noël ? Devinez les spécialités, les chants (en emojis !) et les traditions de France et du monde. Vous avez 5 secondes par question : faites pause si besoin et donnez-nous votre score !",
+  "tags": [
+   "quiz de noël",
+   "quiz noel",
+   "questions de noël",
+   "chants de noël",
+   "devine la chanson",
+   "jeux de noël",
+   "quiz en famille",
+   "noël en france"
+  ],
+  "chapters": "Chapitres",
+  "intro": "Intro",
+  "score": "Votre score",
+  "creditsHead": "Crédits photos (images réelles sous licence libre ; aussi à l'écran)",
+  "creditsAll": "Liste complète avec liens",
+  "channelLine": "The Guess Gallery : des quiz en images pour toute la famille.",
+  "subscribe": "Abonnez-vous pour plus de quiz",
+  "lang": "fr"
+ },
+ "credits": [
+  "Sucre d'orge · États-Unis: Photo: Evan-Amos · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Candy-Cane-Classic.jpg)",
+  "Poinsettia · Mexique: Image: Frank Vincentz · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_(Barlovento)_04.jpg)",
+  "Jultomten: Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg)",
+  "Maison en pain d'épices · Allemagne: Photo: Roopesh Sheth · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Neela%27s_Gingerbread_House_12-05-2009-4.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-candycane",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Candy-Cane-Classic.jpg",
+   "fit": "contain",
+   "credit": "Photo: Evan-Amos · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Candy-Cane-Classic.jpg",
+   "question": "Où est-ce un classique de Noël ?",
+   "options": [
+    "Suède",
+    "Mexique",
+    "États-Unis",
+    "Espagne"
+   ],
+   "correct": 2,
+   "answer": "Sucre d'orge · États-Unis",
+   "fact": "États-Unis : « Sucre d'orge » y est un classique de Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Feliz Navidad",
+   "image": null,
+   "clue": "😄🎄🎶",
+   "question": "Quelle chanson de Noël est-ce ?",
+   "options": [
+    "Feliz Navidad",
+    "Mon beau sapin",
+    "Il est né le divin enfant",
+    "Les anges dans nos campagnes"
+   ],
+   "correct": 0,
+   "answer": "Feliz Navidad",
+   "fact": "José Feliciano l'a composée en 1970.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-poinsettia",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Euphorbia_pulcherrima_%28Barlovento%29_04.jpg/1920px-Euphorbia_pulcherrima_%28Barlovento%29_04.jpg",
+   "fit": "contain",
+   "credit": "Image: Frank Vincentz · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_(Barlovento)_04.jpg",
+   "question": "De quel pays vient cette tradition ?",
+   "options": [
+    "Suède",
+    "Russie",
+    "Mexique",
+    "Grèce"
+   ],
+   "correct": 2,
+   "answer": "Poinsettia · Mexique",
+   "fact": "Mexique : c'est de là que vient cette tradition (Poinsettia).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-SE",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/1920px-Flag_of_Sweden.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg",
+   "question": "Qui apporte les cadeaux ici ?",
+   "options": [
+    "Santa Claus",
+    "Les Rois mages",
+    "Jultomten",
+    "Saint Basile"
+   ],
+   "correct": 2,
+   "answer": "Jultomten",
+   "fact": "Suède : les enfants reçoivent leurs cadeaux le soir du réveillon.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gingerbreadhouse",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Neela%27s_Gingerbread_House_12-05-2009-4.jpg/1920px-Neela%27s_Gingerbread_House_12-05-2009-4.jpg",
+   "fit": "contain",
+   "credit": "Photo: Roopesh Sheth · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Neela%27s_Gingerbread_House_12-05-2009-4.jpg",
+   "question": "Où est-ce un classique de Noël ?",
+   "options": [
+    "Allemagne",
+    "Pays-Bas",
+    "Brésil",
+    "Italie"
+   ],
+   "correct": 0,
+   "answer": "Maison en pain d'épices · Allemagne",
+   "fact": "Allemagne : « Maison en pain d'épices » y est un classique de Noël.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Petit Papa Noël",
+   "image": null,
+   "clue": "👶🎅",
+   "question": "Quelle chanson de Noël est-ce ?",
+   "options": [
+    "Petit Papa Noël",
+    "Mon beau sapin",
+    "Le petit renne au nez rouge",
+    "Les anges dans nos campagnes"
+   ],
+   "correct": 0,
+   "answer": "Petit Papa Noël",
+   "fact": "Tino Rossi l'a rendue célèbre en 1946.",
+   "theme": "xmas"
+  }
+ ]
+}

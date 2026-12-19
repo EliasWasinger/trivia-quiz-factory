@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>The Guess Gallery — cards</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;600;800&family=Great+Vibes&family=Orbitron:wght@600;800&family=Poiret+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;600;800&family=Great+Vibes&family=Orbitron:wght@600;800&family=Poiret+One&family=EB+Garamond:wght@500;700&family=Mountains+of+Christmas:wght@700&family=Noto+Color+Emoji&display=swap" rel="stylesheet">
 <style>
   /* Intro (4 s), outro (10 s) and thumbnail cards. Designed on a 1920×1080 canvas, same skins as template.html. */
   html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
@@ -119,7 +119,12 @@ window.initScene = async function (cfg) {
   $('decor').innerHTML = th.decor || '';
   $('decor').querySelectorAll('svg').forEach(s => { s.setAttribute('viewBox', '0 0 1920 1080'); s.setAttribute('width', '100%');
     s.setAttribute('height', '100%'); s.setAttribute('preserveAspectRatio', 'xMidYMax slice'); });
-  const series = cfg.series || th.series, total = cfg.total || 50, unit = UNIT[cfg.theme];
+  const ui = cfg.ui || {};
+  if (ui.lang) document.documentElement.lang = ui.lang;
+  const series = cfg.series || th.series, total = cfg.total || 50, unit = ui.unit || UNIT[cfg.theme];
+  $('o-title').textContent = ui.outroTitle || 'How many did you get?';
+  $('o-end').textContent = ui.next || 'Play the next gallery ▸';
+  $('o-cta').innerHTML = `${ui.cta || 'Comment your score below'} <span>▾</span>`;
   const base = series.split(' · ')[0], era = series.split(' · ')[1] || '';
   const fontFix = (el) => { if (th.seriesFont) { el.style.fontFamily = th.seriesFont; el.style.textTransform = 'none'; } };
   const waits = [document.fonts.ready];
@@ -131,19 +136,19 @@ window.initScene = async function (cfg) {
   if (cfg.kind === 'intro') {
     $('i-title').textContent = series; fontFix($('i-title'));
     if (th.seriesFont) $('i-title').style.fontSize = '190px';
-    $('i-sub').innerHTML = `${total} ${unit.toLowerCase()}<i>◆</i>5 seconds each<i>◆</i>${cfg.level ? `${cfg.level} level` : 'easy → hard'}`;
+    $('i-sub').innerHTML = `${total} ${unit.toLowerCase()}<i>◆</i>${ui.seconds || '5 seconds each'}<i>◆</i>${ui.order || (cfg.level ? `${cfg.level} level` : 'easy → hard')}`;
     $('i-wall').innerHTML = '';
     [0, 1, 2, 3, 4].forEach(i => $('i-wall').append(frame(null, i === 2 ? 300 : 240, i === 2 ? 300 : 240)));
   } else if (cfg.kind === 'outro') {
-    const r = RANKS[cfg.theme], cut = [0, .4, .7].map(f => Math.round(f * total)).concat(total - 1);
-    $('o-ladder').innerHTML = r.map((name, i) => `<div class="rung"><b>${i === 3 ? `All ${total}` : (lo => lo >= cut[i + 1] ? `${cut[i + 1]}` : `${lo}–${cut[i + 1]}`)(cut[i] + (i ? 1 : 0))}</b>${name}</div>`).join('');
+    const r = ui.ranks || RANKS[cfg.theme], cut = [0, .4, .7].map(f => Math.round(f * total)).concat(total - 1);
+    $('o-ladder').innerHTML = r.map((name, i) => `<div class="rung"><b>${i === 3 ? `${ui.all || 'All'} ${total}` : (lo => lo >= cut[i + 1] ? `${cut[i + 1]}` : `${lo}–${cut[i + 1]}`)(cut[i] + (i ? 1 : 0))}</b>${name}</div>`).join('');
   } else {
     $('t-l1').textContent = base.replace(/\s+\S+$/, ''); $('t-l2').textContent = base.split(' ').pop();
     fontFix($('t-l1')); fontFix($('t-l2'));
     if (th.seriesFont) { $('t-l1').style.fontSize = '130px'; $('t-l2').style.fontSize = '230px'; }
     if (cfg.theme === 'brands') { $('t-l1').style.fontSize = '96px'; $('t-l2').style.fontSize = '170px'; }
     $('t-n').textContent = total;
-    $('t-u').innerHTML = `${unit}${era ? `<small>${era}</small>` : '<small>Can you name them all?</small>'}`;
+    $('t-u').innerHTML = `${unit}${era ? `<small>${era}</small>` : `<small>${ui.thumbSmall || 'Can you name them all?'}</small>`}`;
     const box = $('t-frames'); box.innerHTML = '';
     const spots = [[40, 40, 520, 430, -5], [430, 380, 450, 380, 4], [60, 560, 400, 340, -2]];
     spots.forEach(([x, y, w, h, rot], i) => {
@@ -192,9 +197,10 @@ window.renderAtTime = function (t) {
 /* Standalone preview: ?kind=intro|outro|thumb&theme=flags&t=2 [&play=1] [&episode=/data/episodes/x.json] */
 const P = new URLSearchParams(location.search);
 window.cardCfg = async function (kind, ep) {
-  const pick = ep ? [0, 1, 2].map(i => ep.questions[Math.min(i, ep.questions.length - 1)]) : [];
+  const withImg = ep ? ep.questions.filter((q) => q.image && !q.clue && !/gift/.test(q.id)) : [];
+  const pick = withImg.length ? [0, 1, 2].map(i => withImg[(ep.thumbPick || [0, 1, 2])[i] % withImg.length]) : [];
   return { kind, theme: ep ? ep.theme : (P.get('theme') || 'flags'), series: ep ? ep.series : P.get('series'),
-           total: ep ? ep.questions.length : Number(P.get('total') || 50), images: pick, level: ep ? ep.level : P.get('level') };
+           total: ep ? ep.questions.length : Number(P.get('total') || 50), images: pick, level: ep ? ep.level : P.get('level'), ui: ep ? ep.ui || {} : {} };
 };
 if (!P.get('render')) window.sceneReady = (async () => {
   const ep = P.get('episode') ? await (await fetch(P.get('episode'))).json() : null;

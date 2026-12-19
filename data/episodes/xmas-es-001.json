@@ -1,0 +1,489 @@
+{
+ "id": "xmas-es-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "long",
+ "lang": "es",
+ "series": "Quiz de Navidad",
+ "title": "Quiz de Navidad 🎄 | Turrón, villancicos y tradiciones | 24 preguntas",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "Dato curioso",
+  "unit": "Preguntas",
+  "seconds": "5 segundos cada una",
+  "order": "comida · canciones · tradiciones",
+  "all": "Las",
+  "ranks": [
+   "Grinch",
+   "Elfo",
+   "Reno",
+   "Papá Noel"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Siguiente quiz ▸",
+  "cta": "Deja tu puntuación en los comentarios",
+  "thumbSmall": "¿Cuánto sabes de la Navidad?"
+ },
+ "meta": {
+  "series": "Quiz de Navidad",
+  "title": "Quiz de Navidad 🎄 | Turrón, villancicos y tradiciones | 24 preguntas",
+  "shortTitle": "Quiz de Navidad en 5 segundos 🎄 #Shorts",
+  "playlist": "Quiz de Navidad",
+  "hashtags": "#navidad #quiz #trivia #villancicos",
+  "hook": "¿Cuánto sabes de la Navidad? Adivina dulces, villancicos (¡con emojis!) y tradiciones de España y del mundo. Tienes 5 segundos para cada pregunta: pausa si necesitas más tiempo y cuéntanos tu puntuación.",
+  "tags": [
+   "quiz de navidad",
+   "trivial navidad",
+   "preguntas de navidad",
+   "villancicos",
+   "adivina el villancico",
+   "juegos de navidad",
+   "quiz en familia",
+   "navidad españa"
+  ],
+  "chapters": "Capítulos",
+  "intro": "Intro",
+  "score": "Tu puntuación",
+  "creditsHead": "Créditos de imágenes (fotos reales con licencia libre; también en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: quizzes con imágenes para toda la familia.",
+  "subscribe": "Suscríbete para más quizzes",
+  "lang": "es"
+ },
+ "credits": [
+  "Polvorón: Photo: Marianne Perdomo · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Polvor%C3%B3n_de_Estepa.jpg)",
+  "Tió de Nadal: Image: ElleAnónime · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ti%C3%B3_de_Nadal_Granollers_2024.jpg)",
+  "Los Reyes Magos: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg)",
+  "Turrón: Photo: Tamorlan · CC BY 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Turr%C3%B3n_de_Alicante_(Casa_Mira).jpg)",
+  "Cabalgata de Reyes: Image: Diario de Madrid · CC BY 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg)",
+  "Struffoli · Italia: Photo: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Struffoli.JPG)",
+  "Olentzero: Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG)",
+  "Papai Noel: Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg)",
+  "Casita de jengibre · Alemania: Photo: Roopesh Sheth · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Neela%27s_Gingerbread_House_12-05-2009-4.jpg)",
+  "Caganer: Image: Roeland P. · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Caganer-2012-Barcelona_-_01.JPG)",
+  "Kerststol · Países Bajos: Photo: Rasbak · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kerststol_met_amandelspijs.jpg)",
+  "Árbol del Rockefeller Center · Estados Unidos: Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg)",
+  "Father Christmas: Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg)",
+  "Speculoos · Bélgica: Photo: Zerohund · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg)",
+  "Corona de Adviento · Alemania: Image: Burkhard Mücke · CC BY 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:2023_Adventskranz_5.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-polvoron",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Polvor%C3%B3n_de_Estepa.jpg/1920px-Polvor%C3%B3n_de_Estepa.jpg",
+   "fit": "contain",
+   "credit": "Photo: Marianne Perdomo · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Polvor%C3%B3n_de_Estepa.jpg",
+   "question": "¿Qué plato navideño es este?",
+   "options": [
+    "Polvorón",
+    "Casita de jengibre",
+    "Pudin de Navidad",
+    "Tronco de Navidad"
+   ],
+   "correct": 0,
+   "answer": "Polvorón",
+   "fact": "España: «Polvorón» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Hacia Belén va una burra",
+   "image": null,
+   "clue": "🫏➡️⭐",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Campana sobre campana",
+    "Blanca Navidad",
+    "Mi burrito sabanero",
+    "Hacia Belén va una burra"
+   ],
+   "correct": 3,
+   "answer": "Hacia Belén va una burra",
+   "fact": "Es un villancico tradicional español.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cagatio",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ti%C3%B3_de_Nadal_Granollers_2024.jpg",
+   "fit": "contain",
+   "credit": "Image: ElleAnónime · CC0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Ti%C3%B3_de_Nadal_Granollers_2024.jpg",
+   "question": "¿Qué tradición navideña es esta?",
+   "options": [
+    "Muérdago",
+    "Calcetín navideño",
+    "Tió de Nadal",
+    "Barco de Navidad"
+   ],
+   "correct": 2,
+   "answer": "Tió de Nadal",
+   "fact": "España: de allí viene esta tradición (Tió de Nadal).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-ES",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+   "question": "¿Quién trae los regalos aquí?",
+   "options": [
+    "Los Reyes Magos",
+    "Papai Noel",
+    "Père Noël",
+    "San Basilio"
+   ],
+   "correct": 0,
+   "answer": "Los Reyes Magos",
+   "fact": "España: los niños reciben sus regalos el 6 de enero.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-turron",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg/1920px-Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: Tamorlan · CC BY 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Turr%C3%B3n_de_Alicante_(Casa_Mira).jpg",
+   "question": "¿Qué plato navideño es este?",
+   "options": [
+    "Ponche de huevo",
+    "Lebkuchen",
+    "Bastón de caramelo",
+    "Turrón"
+   ],
+   "correct": 3,
+   "answer": "Turrón",
+   "fact": "España: «Turrón» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Los peces en el río",
+   "image": null,
+   "clue": "🐟🐟🌊",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Mi burrito sabanero",
+    "Los peces en el río",
+    "Rodolfo, el reno",
+    "Navidad, Navidad (Jingle Bells)"
+   ],
+   "correct": 1,
+   "answer": "Los peces en el río",
+   "fact": "Es un villancico popular español.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-nl",
+   "image": null,
+   "clue": "Vrolijk kerstfeest",
+   "question": "¿Qué idioma es este?",
+   "options": [
+    "Italiano",
+    "Ruso",
+    "Neerlandés",
+    "Galés"
+   ],
+   "correct": 2,
+   "answer": "Neerlandés",
+   "fact": "«Vrolijk kerstfeest» significa «Feliz Navidad» en neerlandés.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cabalgata",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg/1920px-18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+   "fit": "contain",
+   "credit": "Image: Diario de Madrid · CC BY 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+   "question": "¿Qué tradición navideña es esta?",
+   "options": [
+    "Cabalgata de Reyes",
+    "Piñata",
+    "Caganer",
+    "San Nicolás"
+   ],
+   "correct": 0,
+   "answer": "Cabalgata de Reyes",
+   "fact": "España: de allí viene esta tradición (Cabalgata de Reyes).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-struffoli",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Struffoli.JPG/1920px-Struffoli.JPG",
+   "fit": "contain",
+   "credit": "Photo: CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Struffoli.JPG",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "España",
+    "México",
+    "Italia",
+    "Reino Unido"
+   ],
+   "correct": 2,
+   "answer": "Struffoli · Italia",
+   "fact": "Italia: «Struffoli» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-El tamborilero",
+   "image": null,
+   "clue": "👦🥁",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Blanca Navidad",
+    "Noche de paz",
+    "Feliz Navidad",
+    "El tamborilero"
+   ],
+   "correct": 3,
+   "answer": "El tamborilero",
+   "fact": "Raphael lo popularizó en español en los años 60.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-olentzero",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Olentzero_Hendaia_2006.JPG",
+   "fit": "contain",
+   "credit": "Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG",
+   "question": "¿Qué tradición navideña es esta?",
+   "options": [
+    "Caganer",
+    "Piñata",
+    "Olentzero",
+    "Belén"
+   ],
+   "correct": 2,
+   "answer": "Olentzero",
+   "fact": "España: de allí viene esta tradición (Olentzero).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-BR",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/1920px-Flag_of_Brazil.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
+   "question": "¿Quién trae los regalos aquí?",
+   "options": [
+    "Los Reyes Magos",
+    "Papai Noel",
+    "Joulupukki",
+    "Père Noël"
+   ],
+   "correct": 1,
+   "answer": "Papai Noel",
+   "fact": "Brasil: los niños reciben sus regalos en Nochebuena.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gingerbreadhouse",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Neela%27s_Gingerbread_House_12-05-2009-4.jpg/1920px-Neela%27s_Gingerbread_House_12-05-2009-4.jpg",
+   "fit": "contain",
+   "credit": "Photo: Roopesh Sheth · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Neela%27s_Gingerbread_House_12-05-2009-4.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Italia",
+    "Finlandia",
+    "Rusia",
+    "Alemania"
+   ],
+   "correct": 3,
+   "answer": "Casita de jengibre · Alemania",
+   "fact": "Alemania: «Casita de jengibre» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Rodolfo, el reno",
+   "image": null,
+   "clue": "🔴👃🦌",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Rodolfo, el reno",
+    "Navidad, Navidad (Jingle Bells)",
+    "Noche de paz",
+    "Los peces en el río"
+   ],
+   "correct": 0,
+   "answer": "Rodolfo, el reno",
+   "fact": "Es la versión en español de «Rudolph» (1949).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-eu",
+   "image": null,
+   "clue": "Eguberri on",
+   "question": "¿Qué idioma es este?",
+   "options": [
+    "Italiano",
+    "Euskera",
+    "Rumano",
+    "Griego"
+   ],
+   "correct": 1,
+   "answer": "Euskera",
+   "fact": "«Eguberri on» significa «Feliz Navidad» en euskera.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-caganer",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Caganer-2012-Barcelona_-_01.JPG/1920px-Caganer-2012-Barcelona_-_01.JPG",
+   "fit": "contain",
+   "credit": "Image: Roeland P. · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Caganer-2012-Barcelona_-_01.JPG",
+   "question": "¿Qué tradición navideña es esta?",
+   "options": [
+    "Mercado navideño",
+    "Caganer",
+    "Muérdago",
+    "Árbol del Rockefeller Center"
+   ],
+   "correct": 1,
+   "answer": "Caganer",
+   "fact": "España: de allí viene esta tradición (Caganer).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-kerststol",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kerststol_met_amandelspijs.jpg/1920px-Kerststol_met_amandelspijs.jpg",
+   "fit": "contain",
+   "credit": "Photo: Rasbak · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Kerststol_met_amandelspijs.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "México",
+    "Suecia",
+    "Grecia",
+    "Países Bajos"
+   ],
+   "correct": 3,
+   "answer": "Kerststol · Países Bajos",
+   "fact": "Países Bajos: «Kerststol» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Campana sobre campana",
+   "image": null,
+   "clue": "🔔🔔🔔",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Campana sobre campana",
+    "Mi burrito sabanero",
+    "Ya vienen los Reyes Magos",
+    "Los peces en el río"
+   ],
+   "correct": 0,
+   "answer": "Campana sobre campana",
+   "fact": "Es un villancico tradicional andaluz.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-rockefeller",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rockefeller_Christmas_Tree.jpg/1920px-Rockefeller_Christmas_Tree.jpg",
+   "fit": "contain",
+   "credit": "Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Austria",
+    "Rusia",
+    "Reino Unido",
+    "Estados Unidos"
+   ],
+   "correct": 3,
+   "answer": "Árbol del Rockefeller Center · Estados Unidos",
+   "fact": "Estados Unidos: de allí viene esta tradición (Árbol del Rockefeller Center).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-GB",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/1920px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg",
+   "question": "¿Quién trae los regalos aquí?",
+   "options": [
+    "Papai Noel",
+    "Father Christmas",
+    "Joulupukki",
+    "Ded Moroz"
+   ],
+   "correct": 1,
+   "answer": "Father Christmas",
+   "fact": "Reino Unido: los niños reciben sus regalos en Navidad.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-speculoos",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Spekulatius_four_pieces_of.jpg",
+   "fit": "contain",
+   "credit": "Photo: Zerohund · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Bélgica",
+    "Rusia",
+    "México",
+    "Grecia"
+   ],
+   "correct": 0,
+   "answer": "Speculoos · Bélgica",
+   "fact": "Bélgica: «Speculoos» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Mi burrito sabanero",
+   "image": null,
+   "clue": "🫏🌾🎶",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Ya vienen los Reyes Magos",
+    "Campana sobre campana",
+    "Mi burrito sabanero",
+    "Noche de paz"
+   ],
+   "correct": 2,
+   "answer": "Mi burrito sabanero",
+   "fact": "La compuso el venezolano Hugo Blanco.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-ca",
+   "image": null,
+   "clue": "Bon Nadal",
+   "question": "¿Qué idioma es este?",
+   "options": [
+    "Finlandés",
+    "Catalán",
+    "Danés",
+    "Griego"
+   ],
+   "correct": 1,
+   "answer": "Catalán",
+   "fact": "«Bon Nadal» significa «Feliz Navidad» en catalán.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-adventwreath",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2023_Adventskranz_5.jpg/1920px-2023_Adventskranz_5.jpg",
+   "fit": "contain",
+   "credit": "Image: Burkhard Mücke · CC BY 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:2023_Adventskranz_5.jpg",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Francia",
+    "Reino Unido",
+    "Grecia",
+    "Alemania"
+   ],
+   "correct": 3,
+   "answer": "Corona de Adviento · Alemania",
+   "fact": "Alemania: de allí viene esta tradición (Corona de Adviento).",
+   "theme": "xmas"
+  }
+ ]
+}

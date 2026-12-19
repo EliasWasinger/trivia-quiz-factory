@@ -1,0 +1,168 @@
+{
+ "id": "xmas-uk-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "en",
+ "series": "Christmas Quiz UK",
+ "title": "Christmas Quiz UK 🎄 | Mince Pies, Carols & Crackers | 6 Questions",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "en",
+  "question": "Question",
+  "didYouKnow": "Did you know?",
+  "unit": "Questions",
+  "seconds": "5 seconds each",
+  "order": "food · songs · traditions",
+  "all": "All",
+  "ranks": [
+   "Grinch",
+   "Elf",
+   "Reindeer",
+   "Father Christmas"
+  ],
+  "outroTitle": "How many did you get?",
+  "next": "Play the next quiz ▸",
+  "cta": "Comment your score below",
+  "thumbSmall": "How Christmassy are you?"
+ },
+ "meta": {
+  "chapters": "Chapters",
+  "intro": "Intro",
+  "score": "Your score",
+  "creditsHead": "Image credits (real, freely licensed photos; also shown on screen)",
+  "creditsAll": "Full list with links",
+  "channelLine": "The Guess Gallery: picture quizzes for the whole family.",
+  "subscribe": "Subscribe for more quizzes",
+  "series": "Christmas Quiz UK",
+  "title": "Christmas Quiz UK 🎄 | Mince Pies, Carols & Crackers | 6 Questions",
+  "shortTitle": "UK Christmas Quiz in 5 Seconds 🎄 #Shorts",
+  "playlist": "Christmas Quiz UK",
+  "hashtags": "#christmasquiz #christmas #quiz #uk",
+  "hook": "How British is your Christmas? Guess the festive food, the carols (from emoji!) and the traditions from the UK and the world. You have 5 seconds for each one — pause if you need more time and tell us your score!",
+  "tags": [
+   "christmas quiz uk",
+   "christmas quiz",
+   "british christmas",
+   "carols quiz",
+   "christmas trivia",
+   "family quiz",
+   "emoji quiz",
+   "xmas quiz"
+  ],
+  "lang": "en"
+ },
+ "credits": [
+  "Gingerbread house · Germany: Photo: Roopesh Sheth · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Neela%27s_Gingerbread_House_12-05-2009-4.jpg)",
+  "Three Kings Parade · Spain: Image: Diario de Madrid · CC BY 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg)",
+  "Agios Vasilis (St Basil): Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg)",
+  "Lebkuchen · Germany: Photo: CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lebkuchenscan.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-gingerbreadhouse",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Neela%27s_Gingerbread_House_12-05-2009-4.jpg/1920px-Neela%27s_Gingerbread_House_12-05-2009-4.jpg",
+   "fit": "contain",
+   "credit": "Photo: Roopesh Sheth · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Neela%27s_Gingerbread_House_12-05-2009-4.jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Brazil",
+    "Germany",
+    "Portugal",
+    "Greece"
+   ],
+   "correct": 1,
+   "answer": "Gingerbread house · Germany",
+   "fact": "Germany: Gingerbread house is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Last Christmas",
+   "image": null,
+   "clue": "⏪🎄❤️",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Rudolph the Red-Nosed Reindeer",
+    "Last Christmas",
+    "Deck the Halls",
+    "Merry Xmas Everybody"
+   ],
+   "correct": 1,
+   "answer": "Last Christmas",
+   "fact": "Wham! released it in 1984.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cabalgata",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg/1920px-18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+   "fit": "contain",
+   "credit": "Image: Diario de Madrid · CC BY 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Brazil",
+    "USA",
+    "Belgium",
+    "Spain"
+   ],
+   "correct": 3,
+   "answer": "Three Kings Parade · Spain",
+   "fact": "Spain: home of this tradition (Three Kings Parade).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-GR",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/1920px-Flag_of_Greece.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg",
+   "question": "Who brings the presents here?",
+   "options": [
+    "The Christkind",
+    "Agios Vasilis (St Basil)",
+    "Ded Moroz",
+    "Father Christmas"
+   ],
+   "correct": 1,
+   "answer": "Agios Vasilis (St Basil)",
+   "fact": "Greece: children get their presents on New Year's Day.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-lebkuchen",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lebkuchenscan.jpg",
+   "fit": "contain",
+   "credit": "Photo: CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Lebkuchenscan.jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Mexico",
+    "Germany",
+    "Netherlands",
+    "Spain"
+   ],
+   "correct": 1,
+   "answer": "Lebkuchen · Germany",
+   "fact": "Germany: Lebkuchen is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Do They Know It's Christmas?",
+   "image": null,
+   "clue": "❓🌍🎄",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Jingle Bells",
+    "Jingle Bell Rock",
+    "Do They Know It's Christmas?",
+    "Hark! The Herald Angels Sing"
+   ],
+   "correct": 2,
+   "answer": "Do They Know It's Christmas?",
+   "fact": "Band Aid recorded it in 1984.",
+   "theme": "xmas"
+  }
+ ]
+}

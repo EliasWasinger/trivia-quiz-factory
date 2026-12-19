@@ -1,0 +1,168 @@
+{
+ "id": "xmas-ar-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "es",
+ "series": "Trivia de Navidad",
+ "title": "Trivia de Navidad 🎄 | Vitel toné, villancicos y tradiciones | 6 preguntas",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "Dato curioso",
+  "unit": "Preguntas",
+  "seconds": "5 segundos cada una",
+  "order": "comida · canciones · tradiciones",
+  "all": "Las",
+  "ranks": [
+   "Grinch",
+   "Elfo",
+   "Reno",
+   "Papá Noel"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Siguiente quiz ▸",
+  "cta": "Dejá tu puntaje en los comentarios",
+  "thumbSmall": "¿Cuánto sabés de la Navidad?"
+ },
+ "meta": {
+  "series": "Trivia de Navidad",
+  "title": "Trivia de Navidad 🎄 | Vitel toné, villancicos y tradiciones | 6 preguntas",
+  "shortTitle": "Trivia de Navidad en 5 segundos 🎄 #Shorts",
+  "playlist": "Trivia de Navidad",
+  "hashtags": "#navidad #trivia #argentina",
+  "hook": "¿Cuánto sabés de la Navidad? Adiviná comidas, villancicos (¡con emojis!) y tradiciones de Argentina y del mundo. Tenés 5 segundos para cada pregunta: pausá si necesitás más tiempo y contanos tu puntaje.",
+  "tags": [
+   "trivia de navidad",
+   "preguntas de navidad",
+   "juegos para navidad",
+   "villancicos",
+   "adivina la cancion",
+   "navidad argentina",
+   "trivia en familia",
+   "juegos nochebuena"
+  ],
+  "chapters": "Capítulos",
+  "intro": "Intro",
+  "score": "Tu puntaje",
+  "creditsHead": "Créditos de las imágenes (fotos reales con licencia libre; también en pantalla)",
+  "creditsAll": "Lista completa con links",
+  "channelLine": "The Guess Gallery: trivias con imágenes para toda la familia.",
+  "subscribe": "Suscribite para más trivias",
+  "lang": "es"
+ },
+ "credits": [
+  "Panforte · Italia: Photo: Ellen Forsyth · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panforte,_Firenze.jpg)",
+  "Olentzero · España: Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG)",
+  "Los Reyes Magos: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg)",
+  "Kourabiedes · Grecia: Photo: Jastrow · CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kourabiedes_platter_2008_01_08.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-panforte",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Panforte%2C_Firenze.jpg/1920px-Panforte%2C_Firenze.jpg",
+   "fit": "contain",
+   "credit": "Photo: Ellen Forsyth · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Panforte,_Firenze.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Brasil",
+    "Estados Unidos",
+    "Italia",
+    "Reino Unido"
+   ],
+   "correct": 2,
+   "answer": "Panforte · Italia",
+   "fact": "Italia: «Panforte» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Los peces en el río",
+   "image": null,
+   "clue": "🐟🐟🌊",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "El tamborilero",
+    "Los peces en el río",
+    "Noche de paz",
+    "Navidad, Navidad (Jingle Bells)"
+   ],
+   "correct": 1,
+   "answer": "Los peces en el río",
+   "fact": "Es un villancico popular español.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-olentzero",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Olentzero_Hendaia_2006.JPG",
+   "fit": "contain",
+   "credit": "Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Austria",
+    "Grecia",
+    "España",
+    "Argentina"
+   ],
+   "correct": 2,
+   "answer": "Olentzero · España",
+   "fact": "España: de allí viene esta tradición (Olentzero).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-ES",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+   "question": "¿Quién trae los regalos acá?",
+   "options": [
+    "Los Reyes Magos",
+    "San Nicolás",
+    "El Niño Jesús (Christkind)",
+    "San Basilio"
+   ],
+   "correct": 0,
+   "answer": "Los Reyes Magos",
+   "fact": "España: los niños reciben sus regalos el 6 de enero.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-kourabiedes",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Kourabiedes_platter_2008_01_08.jpg/1920px-Kourabiedes_platter_2008_01_08.jpg",
+   "fit": "contain",
+   "credit": "Photo: Jastrow · CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Kourabiedes_platter_2008_01_08.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Alemania",
+    "Polonia",
+    "Grecia",
+    "España"
+   ],
+   "correct": 2,
+   "answer": "Kourabiedes · Grecia",
+   "fact": "Grecia: «Kourabiedes» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-pl",
+   "image": null,
+   "clue": "Wesołych Świąt",
+   "question": "¿Qué idioma es este?",
+   "options": [
+    "Portugués",
+    "Hawaiano",
+    "Polaco",
+    "Ruso"
+   ],
+   "correct": 2,
+   "answer": "Polaco",
+   "fact": "«Wesołych Świąt» significa «Feliz Navidad» en polaco.",
+   "theme": "xmas"
+  }
+ ]
+}

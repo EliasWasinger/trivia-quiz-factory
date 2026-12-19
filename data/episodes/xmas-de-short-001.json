@@ -1,0 +1,168 @@
+{
+ "id": "xmas-de-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "de",
+ "series": "Weihnachtsquiz",
+ "title": "Weihnachtsquiz 🎄 | Plätzchen, Lieder & Bräuche | 6 Fragen",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "de",
+  "question": "Frage",
+  "didYouKnow": "Schon gewusst?",
+  "unit": "Fragen",
+  "seconds": "je 5 Sekunden",
+  "order": "Plätzchen · Lieder · Bräuche",
+  "all": "Alle",
+  "ranks": [
+   "Grinch",
+   "Wichtel",
+   "Rentier",
+   "Weihnachtsmann"
+  ],
+  "outroTitle": "Wie viele hast du geschafft?",
+  "next": "Nächstes Quiz ▸",
+  "cta": "Schreib deine Punkte in die Kommentare",
+  "thumbSmall": "Wie gut kennst du Weihnachten?"
+ },
+ "meta": {
+  "series": "Weihnachtsquiz",
+  "title": "Weihnachtsquiz 🎄 | Plätzchen, Lieder & Bräuche | 6 Fragen",
+  "shortTitle": "Weihnachtsquiz in 5 Sekunden 🎄 #Shorts",
+  "playlist": "Weihnachtsquiz",
+  "hashtags": "#weihnachten #quiz #weihnachtsquiz",
+  "hook": "Wie gut kennst du Weihnachten? Errate Leckereien, Lieder (als Emojis!) und Bräuche aus Deutschland und der Welt. Du hast 5 Sekunden pro Frage – drück auf Pause, wenn du mehr Zeit brauchst, und schreib uns dein Ergebnis!",
+  "tags": [
+   "weihnachtsquiz",
+   "quiz weihnachten",
+   "weihnachtsfragen",
+   "weihnachtslieder",
+   "lieder raten",
+   "emoji quiz",
+   "familienquiz",
+   "weihnachtsspiele"
+  ],
+  "chapters": "Kapitel",
+  "intro": "Intro",
+  "score": "Dein Ergebnis",
+  "creditsHead": "Bildnachweise (echte, frei lizenzierte Fotos; auch im Video eingeblendet)",
+  "creditsAll": "Vollständige Liste mit Links",
+  "channelLine": "The Guess Gallery: Bilderquiz für die ganze Familie.",
+  "subscribe": "Abonniere für mehr Quiz",
+  "lang": "de"
+ },
+ "credits": [
+  "Melomakarona · Griechenland: Photo: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Melomakarona.jpg)",
+  "Weihnachtsschiff · Griechenland: Image: Templar52 · Attribution · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG)",
+  "Das Christkind: Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg)",
+  "Linzer Torte · Österreich: Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Linzer_Torte,_2023.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-melomakarona",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Melomakarona.jpg/1920px-Melomakarona.jpg",
+   "fit": "contain",
+   "credit": "Photo: CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Melomakarona.jpg",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Schweden",
+    "Griechenland",
+    "Finnland",
+    "Spanien"
+   ],
+   "correct": 1,
+   "answer": "Melomakarona · Griechenland",
+   "fact": "Griechenland: Dort ist „Melomakarona“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Morgen, Kinder, wird's was geben",
+   "image": null,
+   "clue": "🌅👧🎁",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Last Christmas",
+    "Ihr Kinderlein, kommet",
+    "Kling, Glöckchen, klingelingeling",
+    "Morgen, Kinder, wird's was geben"
+   ],
+   "correct": 3,
+   "answer": "Morgen, Kinder, wird's was geben",
+   "fact": "Das Lied ist über 200 Jahre alt.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-karavaki",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Xmas_ship1.JPG",
+   "fit": "contain",
+   "credit": "Image: Templar52 · Attribution · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG",
+   "question": "Aus welchem Land stammt dieser Brauch?",
+   "options": [
+    "Niederlande",
+    "Spanien",
+    "Griechenland",
+    "Frankreich"
+   ],
+   "correct": 2,
+   "answer": "Weihnachtsschiff · Griechenland",
+   "fact": "Griechenland: Von dort stammt dieser Brauch (Weihnachtsschiff).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-AT",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/1920px-Flag_of_Austria.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg",
+   "question": "Wer bringt hier die Geschenke?",
+   "options": [
+    "Das Christkind",
+    "Agios Vasilis (Basilius)",
+    "Die Heiligen Drei Könige",
+    "Père Noël"
+   ],
+   "correct": 0,
+   "answer": "Das Christkind",
+   "fact": "Österreich: Die Kinder bekommen ihre Geschenke an Heiligabend.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-linzer",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Linzer_Torte%2C_2023.jpg/1920px-Linzer_Torte%2C_2023.jpg",
+   "fit": "contain",
+   "credit": "Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Linzer_Torte,_2023.jpg",
+   "question": "Wo ist das ein Weihnachtsklassiker?",
+   "options": [
+    "Griechenland",
+    "Österreich",
+    "USA",
+    "Russland"
+   ],
+   "correct": 1,
+   "answer": "Linzer Torte · Österreich",
+   "fact": "Österreich: Dort ist „Linzer Torte“ ein Weihnachtsklassiker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-O du fröhliche",
+   "image": null,
+   "clue": "😃😃⛪",
+   "question": "Welches Weihnachtslied ist das?",
+   "options": [
+    "Alle Jahre wieder",
+    "Stille Nacht, heilige Nacht",
+    "O Tannenbaum",
+    "O du fröhliche"
+   ],
+   "correct": 3,
+   "answer": "O du fröhliche",
+   "fact": "Johannes Daniel Falk dichtete es 1816.",
+   "theme": "xmas"
+  }
+ ]
+}

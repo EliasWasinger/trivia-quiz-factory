@@ -1,0 +1,168 @@
+{
+ "id": "xmas-es-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "es",
+ "series": "Quiz de Navidad",
+ "title": "Quiz de Navidad 🎄 | Turrón, villancicos y tradiciones | 6 preguntas",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "Dato curioso",
+  "unit": "Preguntas",
+  "seconds": "5 segundos cada una",
+  "order": "comida · canciones · tradiciones",
+  "all": "Las",
+  "ranks": [
+   "Grinch",
+   "Elfo",
+   "Reno",
+   "Papá Noel"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Siguiente quiz ▸",
+  "cta": "Deja tu puntuación en los comentarios",
+  "thumbSmall": "¿Cuánto sabes de la Navidad?"
+ },
+ "meta": {
+  "series": "Quiz de Navidad",
+  "title": "Quiz de Navidad 🎄 | Turrón, villancicos y tradiciones | 6 preguntas",
+  "shortTitle": "Quiz de Navidad en 5 segundos 🎄 #Shorts",
+  "playlist": "Quiz de Navidad",
+  "hashtags": "#navidad #quiz #trivia #villancicos",
+  "hook": "¿Cuánto sabes de la Navidad? Adivina dulces, villancicos (¡con emojis!) y tradiciones de España y del mundo. Tienes 5 segundos para cada pregunta: pausa si necesitas más tiempo y cuéntanos tu puntuación.",
+  "tags": [
+   "quiz de navidad",
+   "trivial navidad",
+   "preguntas de navidad",
+   "villancicos",
+   "adivina el villancico",
+   "juegos de navidad",
+   "quiz en familia",
+   "navidad españa"
+  ],
+  "chapters": "Capítulos",
+  "intro": "Intro",
+  "score": "Tu puntuación",
+  "creditsHead": "Créditos de imágenes (fotos reales con licencia libre; también en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: quizzes con imágenes para toda la familia.",
+  "subscribe": "Suscríbete para más quizzes",
+  "lang": "es"
+ },
+ "credits": [
+  "Tarta Linzer · Austria: Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Linzer_Torte,_2023.jpg)",
+  "Barco de Navidad · Grecia: Image: Templar52 · Attribution · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG)",
+  "Ježíšek: Flag: Jaroslav Kursa · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg)",
+  "Foie gras · Francia: Photo: Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Foie_gras_IMGP2349.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-linzer",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Linzer_Torte%2C_2023.jpg/1920px-Linzer_Torte%2C_2023.jpg",
+   "fit": "contain",
+   "credit": "Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Linzer_Torte,_2023.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Países Bajos",
+    "Portugal",
+    "Austria",
+    "Estados Unidos"
+   ],
+   "correct": 2,
+   "answer": "Tarta Linzer · Austria",
+   "fact": "Austria: «Tarta Linzer» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Blanca Navidad",
+   "image": null,
+   "clue": "⬜🎄",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Blanca Navidad",
+    "Ya vienen los Reyes Magos",
+    "Hacia Belén va una burra",
+    "Navidad, Navidad (Jingle Bells)"
+   ],
+   "correct": 0,
+   "answer": "Blanca Navidad",
+   "fact": "Es la versión en español de «White Christmas».",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-karavaki",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Xmas_ship1.JPG",
+   "fit": "contain",
+   "credit": "Image: Templar52 · Attribution · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG",
+   "question": "¿De qué país es esta tradición?",
+   "options": [
+    "Grecia",
+    "Rusia",
+    "Italia",
+    "Argentina"
+   ],
+   "correct": 0,
+   "answer": "Barco de Navidad · Grecia",
+   "fact": "Grecia: de allí viene esta tradición (Barco de Navidad).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-CZ",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/1920px-Flag_of_the_Czech_Republic.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Jaroslav Kursa · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg",
+   "question": "¿Quién trae los regalos aquí?",
+   "options": [
+    "San Nicolás",
+    "Joulupukki",
+    "Ježíšek",
+    "Babbo Natale"
+   ],
+   "correct": 2,
+   "answer": "Ježíšek",
+   "fact": "Chequia: los niños reciben sus regalos en Nochebuena.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-foiegras",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Foie_gras_IMGP2349.jpg/1920px-Foie_gras_IMGP2349.jpg",
+   "fit": "contain",
+   "credit": "Photo: Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Foie_gras_IMGP2349.jpg",
+   "question": "¿En qué país es un clásico navideño?",
+   "options": [
+    "Países Bajos",
+    "Estados Unidos",
+    "Francia",
+    "Grecia"
+   ],
+   "correct": 2,
+   "answer": "Foie gras · Francia",
+   "fact": "Francia: «Foie gras» es un clásico navideño allí.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Feliz Navidad",
+   "image": null,
+   "clue": "😄🎄🎶",
+   "question": "¿Qué canción navideña es esta?",
+   "options": [
+    "Navidad, Navidad (Jingle Bells)",
+    "Campana sobre campana",
+    "El tamborilero",
+    "Feliz Navidad"
+   ],
+   "correct": 3,
+   "answer": "Feliz Navidad",
+   "fact": "José Feliciano la compuso en 1970.",
+   "theme": "xmas"
+  }
+ ]
+}

@@ -1,0 +1,489 @@
+{
+ "id": "xmas-gr-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "long",
+ "lang": "el",
+ "series": "Κουίζ Χριστουγέννων",
+ "title": "Κουίζ Χριστουγέννων 🎄 | Γλυκά, κάλαντα και έθιμα | 24 ερωτήσεις",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "el",
+  "question": "Ερώτηση",
+  "didYouKnow": "Το ήξερες;",
+  "unit": "Ερωτήσεις",
+  "seconds": "5 δευτερόλεπτα η καθεμία",
+  "order": "γλυκά · τραγούδια · έθιμα",
+  "all": "Όλες οι",
+  "ranks": [
+   "Γκριντς",
+   "Ξωτικό",
+   "Τάρανδος",
+   "Άγιος Βασίλης"
+  ],
+  "outroTitle": "Πόσες βρήκες;",
+  "next": "Επόμενο κουίζ ▸",
+  "cta": "Γράψε το σκορ σου στα σχόλια",
+  "thumbSmall": "Πόσο καλά ξέρεις τα Χριστούγεννα;"
+ },
+ "meta": {
+  "series": "Κουίζ Χριστουγέννων",
+  "title": "Κουίζ Χριστουγέννων 🎄 | Γλυκά, κάλαντα και έθιμα | 24 ερωτήσεις",
+  "shortTitle": "Κουίζ Χριστουγέννων σε 5 δευτερόλεπτα 🎄 #Shorts",
+  "playlist": "Κουίζ Χριστουγέννων",
+  "hashtags": "#χριστούγεννα #κουίζ #quiz",
+  "hook": "Πόσο καλά ξέρεις τα Χριστούγεννα; Μάντεψε γλυκά, τραγούδια (με emoji!) και έθιμα από την Ελλάδα και όλο τον κόσμο. Έχεις 5 δευτερόλεπτα για κάθε ερώτηση: κάνε παύση αν χρειάζεσαι χρόνο και γράψε μας το σκορ σου!",
+  "tags": [
+   "κουίζ χριστουγέννων",
+   "χριστούγεννα",
+   "κουίζ",
+   "κάλαντα",
+   "ερωτήσεις γνώσεων",
+   "παιχνίδια χριστουγέννων",
+   "κουίζ για όλη την οικογένεια",
+   "christmas quiz"
+  ],
+  "chapters": "Κεφάλαια",
+  "intro": "Εισαγωγή",
+  "score": "Το σκορ σου",
+  "creditsHead": "Πηγές εικόνων (πραγματικές φωτογραφίες με ελεύθερη άδεια· και στην οθόνη)",
+  "creditsAll": "Πλήρης λίστα με συνδέσμους",
+  "channelLine": "The Guess Gallery: κουίζ με εικόνες για όλη την οικογένεια.",
+  "subscribe": "Κάνε εγγραφή για περισσότερα κουίζ",
+  "lang": "el"
+ },
+ "credits": [
+  "Μελομακάρονα: Photo: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Melomakarona.jpg)",
+  "Καραβάκι: Image: Templar52 · Attribution · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG)",
+  "Ο Άγιος Βασίλης: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg)",
+  "Κουραμπιέδες: Photo: Jastrow · CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kourabiedes_platter_2008_01_08.jpg)",
+  "Κράκερ Χριστουγέννων · Ηνωμένο Βασίλειο: Image: en:User:Cgros841 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:ChristmasCrackers_2.jpg)",
+  "Βασιλόπιτα: Photo: Μυρμηγκάκι · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Greek_vasilopita.JPG)",
+  "Τράγος του Γιέβλε · Σουηδία: Image: Sinikka Halme · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gavle_goat_2019.jpg)",
+  "Άγιος Νικόλαος: Flag: Dbenbenn and others · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg)",
+  "Vanillekipferl · Αυστρία: Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg)",
+  "Στεφάνι του Advent · Γερμανία: Image: Burkhard Mücke · CC BY 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:2023_Adventskranz_5.jpg)",
+  "Σπεκουλός · Βέλγιο: Photo: Zerohund · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg)",
+  "Πινιάτα · Μεξικό: Image: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:PI%C3%91ATA.jpg)",
+  "Christkind (Θείο Βρέφος): Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg)",
+  "Τάρτα Λίντσερ · Αυστρία: Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Linzer_Torte,_2023.jpg)",
+  "Αλεξανδρινό · Μεξικό: Image: Frank Vincentz · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_(Barlovento)_04.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-melomakarona",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Melomakarona.jpg/1920px-Melomakarona.jpg",
+   "fit": "contain",
+   "credit": "Photo: CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Melomakarona.jpg",
+   "question": "Ποια χριστουγεννιάτικη λιχουδιά είναι αυτή;",
+   "options": [
+    "Στρούφολι",
+    "Vanillekipferl",
+    "Μελομακάρονα",
+    "Λέμπκουχεν"
+   ],
+   "correct": 2,
+   "answer": "Μελομακάρονα",
+   "fact": "Ελλάδα: κλασική γεύση των Χριστουγέννων (Μελομακάρονα).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-All I Want for Christmas Is You",
+   "image": null,
+   "clue": "🎁🫵❤️",
+   "question": "Ποιο χριστουγεννιάτικο τραγούδι είναι αυτό;",
+   "options": [
+    "Άγια Νύχτα",
+    "Κάλαντα Πρωτοχρονιάς",
+    "All I Want for Christmas Is You",
+    "Feliz Navidad"
+   ],
+   "correct": 2,
+   "answer": "All I Want for Christmas Is You",
+   "fact": "Η Mariah Carey το κυκλοφόρησε το 1994.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-karavaki",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Xmas_ship1.JPG",
+   "fit": "contain",
+   "credit": "Image: Templar52 · Attribution · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Xmas_ship1.JPG",
+   "question": "Ποιο χριστουγεννιάτικο έθιμο είναι αυτό;",
+   "options": [
+    "Άγιος Νικόλαος",
+    "Χριστουγεννιάτικη αγορά",
+    "Ημερολόγιο του Advent",
+    "Καραβάκι"
+   ],
+   "correct": 3,
+   "answer": "Καραβάκι",
+   "fact": "Ελλάδα: από εκεί προέρχεται αυτό το έθιμο (Καραβάκι).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-GR",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/1920px-Flag_of_Greece.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg",
+   "question": "Ποιος φέρνει τα δώρα εδώ;",
+   "options": [
+    "Ježíšek",
+    "Joulupukki",
+    "Οι Τρεις Μάγοι",
+    "Ο Άγιος Βασίλης"
+   ],
+   "correct": 3,
+   "answer": "Ο Άγιος Βασίλης",
+   "fact": "Ελλάδα: τα παιδιά παίρνουν τα δώρα τους την Πρωτοχρονιά.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-kourabiedes",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Kourabiedes_platter_2008_01_08.jpg/1920px-Kourabiedes_platter_2008_01_08.jpg",
+   "fit": "contain",
+   "credit": "Photo: Jastrow · CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Kourabiedes_platter_2008_01_08.jpg",
+   "question": "Ποια χριστουγεννιάτικη λιχουδιά είναι αυτή;",
+   "options": [
+    "Τάρτα Λίντσερ",
+    "Κουραμπιέδες",
+    "Βιτέλο τονάτο",
+    "Ζαχαρωτό μπαστουνάκι"
+   ],
+   "correct": 1,
+   "answer": "Κουραμπιέδες",
+   "fact": "Ελλάδα: κλασική γεύση των Χριστουγέννων (Κουραμπιέδες).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Άγια Νύχτα",
+   "image": null,
+   "clue": "🤫🌙⭐",
+   "question": "Ποιο χριστουγεννιάτικο τραγούδι είναι αυτό;",
+   "options": [
+    "Άγια Νύχτα",
+    "Jingle Bells",
+    "Κάλαντα Πρωτοχρονιάς",
+    "Κάλαντα Χριστουγέννων"
+   ],
+   "correct": 0,
+   "answer": "Άγια Νύχτα",
+   "fact": "Πρωτοτραγουδήθηκε στην Αυστρία το 1818.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-pl",
+   "image": null,
+   "clue": "Wesołych Świąt",
+   "question": "Ποια γλώσσα είναι αυτή;",
+   "options": [
+    "Τσεχικά",
+    "Πολωνικά",
+    "Γαλλικά",
+    "Σουηδικά"
+   ],
+   "correct": 1,
+   "answer": "Πολωνικά",
+   "fact": "«Wesołych Świąt» σημαίνει «Καλά Χριστούγεννα» στα πολωνικά.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cracker",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/ChristmasCrackers_2.jpg",
+   "fit": "contain",
+   "credit": "Image: en:User:Cgros841 · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:ChristmasCrackers_2.jpg",
+   "question": "Από ποια χώρα είναι αυτό το έθιμο;",
+   "options": [
+    "Ηνωμένο Βασίλειο",
+    "Μεξικό",
+    "Ιταλία",
+    "Σουηδία"
+   ],
+   "correct": 0,
+   "answer": "Κράκερ Χριστουγέννων · Ηνωμένο Βασίλειο",
+   "fact": "Ηνωμένο Βασίλειο: από εκεί προέρχεται αυτό το έθιμο (Κράκερ Χριστουγέννων).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vasilopita",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Greek_vasilopita.JPG",
+   "fit": "contain",
+   "credit": "Photo: Μυρμηγκάκι · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Greek_vasilopita.JPG",
+   "question": "Ποια χριστουγεννιάτικη λιχουδιά είναι αυτή;",
+   "options": [
+    "Βασιλόπιτα",
+    "Πανετόνε",
+    "Σπεκουλός",
+    "Τουρόν"
+   ],
+   "correct": 0,
+   "answer": "Βασιλόπιτα",
+   "fact": "Ελλάδα: κλασική γεύση των Χριστουγέννων (Βασιλόπιτα).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Κάλαντα Πρωτοχρονιάς",
+   "image": null,
+   "clue": "🗓️1️⃣🎶",
+   "question": "Ποιο χριστουγεννιάτικο τραγούδι είναι αυτό;",
+   "options": [
+    "Κάλαντα Χριστουγέννων",
+    "Last Christmas",
+    "All I Want for Christmas Is You",
+    "Κάλαντα Πρωτοχρονιάς"
+   ],
+   "correct": 3,
+   "answer": "Κάλαντα Πρωτοχρονιάς",
+   "fact": "Τραγουδιούνται την παραμονή της Πρωτοχρονιάς.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-yulegoat",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Gavle_goat_2019.jpg/1920px-Gavle_goat_2019.jpg",
+   "fit": "contain",
+   "credit": "Image: Sinikka Halme · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Gavle_goat_2019.jpg",
+   "question": "Από ποια χώρα είναι αυτό το έθιμο;",
+   "options": [
+    "ΗΠΑ",
+    "Σουηδία",
+    "Ρωσία",
+    "Πορτογαλία"
+   ],
+   "correct": 1,
+   "answer": "Τράγος του Γιέβλε · Σουηδία",
+   "fact": "Σουηδία: από εκεί προέρχεται αυτό το έθιμο (Τράγος του Γιέβλε).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-BE",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/1920px-Flag_of_Belgium.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Dbenbenn and others · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg",
+   "question": "Ποιος φέρνει τα δώρα εδώ;",
+   "options": [
+    "Father Christmas",
+    "Père Noël",
+    "Άγιος Νικόλαος",
+    "Σάντα Κλος"
+   ],
+   "correct": 2,
+   "answer": "Άγιος Νικόλαος",
+   "fact": "Βέλγιο: τα παιδιά παίρνουν τα δώρα τους στις 6 Δεκεμβρίου.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vanillekipferl",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vanillekipferl_WMAT2017_02.jpg/1920px-Vanillekipferl_WMAT2017_02.jpg",
+   "fit": "contain",
+   "credit": "Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg",
+   "question": "Πού είναι κλασική γεύση των Χριστουγέννων;",
+   "options": [
+    "Αυστρία",
+    "Σουηδία",
+    "Γαλλία",
+    "Ιταλία"
+   ],
+   "correct": 0,
+   "answer": "Vanillekipferl · Αυστρία",
+   "fact": "Αυστρία: κλασική γεύση των Χριστουγέννων (Vanillekipferl).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Jingle Bells",
+   "image": null,
+   "clue": "🔔🔔🛷",
+   "question": "Ποιο χριστουγεννιάτικο τραγούδι είναι αυτό;",
+   "options": [
+    "Άγια Νύχτα",
+    "Κάλαντα Χριστουγέννων",
+    "Jingle Bells",
+    "Feliz Navidad"
+   ],
+   "correct": 2,
+   "answer": "Jingle Bells",
+   "fact": "Γράφτηκε στις ΗΠΑ το 1857.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-tr",
+   "image": null,
+   "clue": "Mutlu Noeller",
+   "question": "Ποια γλώσσα είναι αυτή;",
+   "options": [
+    "Πορτογαλικά",
+    "Τουρκικά",
+    "Ισλανδικά",
+    "Ιαπωνικά"
+   ],
+   "correct": 1,
+   "answer": "Τουρκικά",
+   "fact": "«Mutlu Noeller» σημαίνει «Καλά Χριστούγεννα» στα τουρκικά.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-adventwreath",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2023_Adventskranz_5.jpg/1920px-2023_Adventskranz_5.jpg",
+   "fit": "contain",
+   "credit": "Image: Burkhard Mücke · CC BY 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:2023_Adventskranz_5.jpg",
+   "question": "Από ποια χώρα είναι αυτό το έθιμο;",
+   "options": [
+    "Γερμανία",
+    "Βραζιλία",
+    "Ιταλία",
+    "Ισπανία"
+   ],
+   "correct": 0,
+   "answer": "Στεφάνι του Advent · Γερμανία",
+   "fact": "Γερμανία: από εκεί προέρχεται αυτό το έθιμο (Στεφάνι του Advent).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-speculoos",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Spekulatius_four_pieces_of.jpg",
+   "fit": "contain",
+   "credit": "Photo: Zerohund · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg",
+   "question": "Πού είναι κλασική γεύση των Χριστουγέννων;",
+   "options": [
+    "Ελλάδα",
+    "Αργεντινή",
+    "Βέλγιο",
+    "Ισπανία"
+   ],
+   "correct": 2,
+   "answer": "Σπεκουλός · Βέλγιο",
+   "fact": "Βέλγιο: κλασική γεύση των Χριστουγέννων (Σπεκουλός).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Last Christmas",
+   "image": null,
+   "clue": "⏪🎄❤️",
+   "question": "Ποιο χριστουγεννιάτικο τραγούδι είναι αυτό;",
+   "options": [
+    "All I Want for Christmas Is You",
+    "Κάλαντα Χριστουγέννων",
+    "Feliz Navidad",
+    "Last Christmas"
+   ],
+   "correct": 3,
+   "answer": "Last Christmas",
+   "fact": "Οι Wham! το κυκλοφόρησαν το 1984.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-pinata",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/PI%C3%91ATA.jpg",
+   "fit": "contain",
+   "credit": "Image: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:PI%C3%91ATA.jpg",
+   "question": "Από ποια χώρα είναι αυτό το έθιμο;",
+   "options": [
+    "Μεξικό",
+    "Βραζιλία",
+    "Αργεντινή",
+    "Ελλάδα"
+   ],
+   "correct": 0,
+   "answer": "Πινιάτα · Μεξικό",
+   "fact": "Μεξικό: από εκεί προέρχεται αυτό το έθιμο (Πινιάτα).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-AT",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/1920px-Flag_of_Austria.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg",
+   "question": "Ποιος φέρνει τα δώρα εδώ;",
+   "options": [
+    "Ο Άγιος Βασίλης",
+    "Ded Moroz",
+    "Christkind (Θείο Βρέφος)",
+    "Άγιος Νικόλαος"
+   ],
+   "correct": 2,
+   "answer": "Christkind (Θείο Βρέφος)",
+   "fact": "Αυστρία: τα παιδιά παίρνουν τα δώρα τους την παραμονή των Χριστουγέννων.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-linzer",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Linzer_Torte%2C_2023.jpg/1920px-Linzer_Torte%2C_2023.jpg",
+   "fit": "contain",
+   "credit": "Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Linzer_Torte,_2023.jpg",
+   "question": "Πού είναι κλασική γεύση των Χριστουγέννων;",
+   "options": [
+    "Πορτογαλία",
+    "Αργεντινή",
+    "Ελλάδα",
+    "Αυστρία"
+   ],
+   "correct": 3,
+   "answer": "Τάρτα Λίντσερ · Αυστρία",
+   "fact": "Αυστρία: κλασική γεύση των Χριστουγέννων (Τάρτα Λίντσερ).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Feliz Navidad",
+   "image": null,
+   "clue": "😄🎄🎶",
+   "question": "Ποιο χριστουγεννιάτικο τραγούδι είναι αυτό;",
+   "options": [
+    "Feliz Navidad",
+    "Last Christmas",
+    "Jingle Bells",
+    "Κάλαντα Πρωτοχρονιάς"
+   ],
+   "correct": 0,
+   "answer": "Feliz Navidad",
+   "fact": "Το έγραψε ο José Feliciano το 1970.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-ja",
+   "image": null,
+   "clue": "メリークリスマス",
+   "question": "Ποια γλώσσα είναι αυτή;",
+   "options": [
+    "Ιαπωνικά",
+    "Ουαλικά",
+    "Δανικά",
+    "Σουηδικά"
+   ],
+   "correct": 0,
+   "answer": "Ιαπωνικά",
+   "fact": "«メリークリスマス» σημαίνει «Καλά Χριστούγεννα» στα ιαπωνικά.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-poinsettia",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Euphorbia_pulcherrima_%28Barlovento%29_04.jpg/1920px-Euphorbia_pulcherrima_%28Barlovento%29_04.jpg",
+   "fit": "contain",
+   "credit": "Image: Frank Vincentz · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_(Barlovento)_04.jpg",
+   "question": "Από ποια χώρα είναι αυτό το έθιμο;",
+   "options": [
+    "Μεξικό",
+    "Βέλγιο",
+    "Αυστρία",
+    "Τσεχία"
+   ],
+   "correct": 0,
+   "answer": "Αλεξανδρινό · Μεξικό",
+   "fact": "Μεξικό: από εκεί προέρχεται αυτό το έθιμο (Αλεξανδρινό).",
+   "theme": "xmas"
+  }
+ ]
+}

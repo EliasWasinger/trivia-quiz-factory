@@ -1,0 +1,489 @@
+{
+ "id": "xmas-be-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "long",
+ "lang": "nl",
+ "series": "Kerstquiz",
+ "title": "Kerstquiz 🎄 | Lekkers, kerstliedjes en tradities | 24 vragen",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "nl",
+  "question": "Vraag",
+  "didYouKnow": "Wist je dat?",
+  "unit": "Vragen",
+  "seconds": "5 seconden per vraag",
+  "order": "lekkers · liedjes · tradities",
+  "all": "Alle",
+  "ranks": [
+   "Grinch",
+   "Elf",
+   "Rendier",
+   "Kerstman"
+  ],
+  "outroTitle": "Hoeveel had jij juist?",
+  "next": "Volgende quiz ▸",
+  "cta": "Zet je score in de reacties",
+  "thumbSmall": "Hoe goed ken jij Kerstmis?"
+ },
+ "meta": {
+  "series": "Kerstquiz",
+  "title": "Kerstquiz 🎄 | Lekkers, kerstliedjes en tradities | 24 vragen",
+  "shortTitle": "Kerstquiz in 5 seconden 🎄 #Shorts",
+  "playlist": "Kerstquiz",
+  "hashtags": "#kerstmis #kerstquiz #quiz",
+  "hook": "Hoe goed ken jij Kerstmis? Raad het lekkers, de kerstliedjes (in emoji!) en de tradities uit België en de rest van de wereld. Je hebt 5 seconden per vraag: zet op pauze als je meer tijd nodig hebt en laat je score achter!",
+  "tags": [
+   "kerstquiz",
+   "kerst quiz",
+   "quizvragen kerst",
+   "kerstliedjes",
+   "raad het liedje",
+   "kerstspelletjes",
+   "quiz voor de hele familie",
+   "kerstmis belgië"
+  ],
+  "chapters": "Hoofdstukken",
+  "intro": "Intro",
+  "score": "Jouw score",
+  "creditsHead": "Fotobronnen (echte foto's met vrije licentie; ook in beeld)",
+  "creditsAll": "Volledige lijst met links",
+  "channelLine": "The Guess Gallery: beeldquizzen voor de hele familie.",
+  "subscribe": "Abonneer je voor meer quizzen",
+  "lang": "nl"
+ },
+ "credits": [
+  "Cougnou (kerstbrood): Photo: CC BY-SA 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Queniole.jpg)",
+  "Sinterklaas: Image: R.F. (Roel) Jorna · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Amerigo_with_Sinterklaas_2008.jpg)",
+  "Sinterklaas: Flag: Dbenbenn and others · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg)",
+  "Kerststronk: Photo: Jebulon · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg)",
+  "Krampus · Oostenrijk: Image: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Krampus_1900s_4.jpg)",
+  "Speculaas: Photo: Zerohund · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg)",
+  "Caganer · Spanje: Image: Roeland P. · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Caganer-2012-Barcelona_-_01.JPG)",
+  "Babbo Natale: Flag: See below. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg)",
+  "Panettone · Italië: Photo: N i c o l a from Fiumicino (Rome), Italy · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg)",
+  "Olentzero · Spanje: Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG)",
+  "Eggnog · Verenigde Staten: Photo: Konstantin Ryabitsev from Montréal, Canada · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Eggnog.jpg)",
+  "Tió de Nadal · Spanje: Image: ElleAnónime · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ti%C3%B3_de_Nadal_Granollers_2024.jpg)",
+  "Father Christmas: Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg)",
+  "Kerststol · Nederland: Photo: Rasbak · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kerststol_met_amandelspijs.jpg)",
+  "Kerstboom van Rockefeller Center · Verenigde Staten: Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-cougnou",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Queniole.jpg",
+   "fit": "contain",
+   "credit": "Photo: CC BY-SA 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Queniole.jpg",
+   "question": "Welke kersttraktatie is dit?",
+   "options": [
+    "Vitello tonnato",
+    "Cougnou (kerstbrood)",
+    "Pandoro",
+    "Panforte"
+   ],
+   "correct": 1,
+   "answer": "Cougnou (kerstbrood)",
+   "fact": "België: daar is „Cougnou (kerstbrood)” een kerstklassieker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Komt allen tezamen",
+   "image": null,
+   "clue": "🙌⛪",
+   "question": "Welk kerstlied is dit?",
+   "options": [
+    "De herdertjes lagen bij nachte",
+    "Komt allen tezamen",
+    "Er is een kindeke geboren op aard",
+    "Feliz Navidad"
+   ],
+   "correct": 1,
+   "answer": "Komt allen tezamen",
+   "fact": "Het is de Nederlandse versie van « Adeste fideles ».",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-sinterklaas",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Amerigo_with_Sinterklaas_2008.jpg/1920px-Amerigo_with_Sinterklaas_2008.jpg",
+   "fit": "contain",
+   "credit": "Image: R.F. (Roel) Jorna · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Amerigo_with_Sinterklaas_2008.jpg",
+   "question": "Welke kersttraditie is dit?",
+   "options": [
+    "Gävlebok",
+    "Sinterklaas",
+    "Adventskalender",
+    "La Befana"
+   ],
+   "correct": 1,
+   "answer": "Sinterklaas",
+   "fact": "België: daar komt deze traditie vandaan (Sinterklaas).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-BE",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/1920px-Flag_of_Belgium.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Dbenbenn and others · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg",
+   "question": "Wie brengt hier de cadeaus?",
+   "options": [
+    "Sinterklaas",
+    "Père Noël",
+    "Ježíšek",
+    "Father Christmas"
+   ],
+   "correct": 0,
+   "answer": "Sinterklaas",
+   "fact": "België: kinderen krijgen hun cadeaus op 6 december.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-buche",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg/1920px-B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+   "fit": "contain",
+   "credit": "Photo: Jebulon · CC0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+   "question": "Welke kersttraktatie is dit?",
+   "options": [
+    "Cougnou (kerstbrood)",
+    "Kerststronk",
+    "Pandoro",
+    "Struffoli"
+   ],
+   "correct": 1,
+   "answer": "Kerststronk",
+   "fact": "België: daar is „Kerststronk” een kerstklassieker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Stille nacht",
+   "image": null,
+   "clue": "🤫🌙⭐",
+   "question": "Welk kerstlied is dit?",
+   "options": [
+    "Jingle Bells",
+    "De herdertjes lagen bij nachte",
+    "Last Christmas",
+    "Stille nacht"
+   ],
+   "correct": 3,
+   "answer": "Stille nacht",
+   "fact": "Het werd in 1818 voor het eerst gezongen in Oostenrijk.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-eu",
+   "image": null,
+   "clue": "Eguberri on",
+   "question": "Welke taal is dit?",
+   "options": [
+    "Deens",
+    "Baskisch",
+    "Roemeens",
+    "Hongaars"
+   ],
+   "correct": 1,
+   "answer": "Baskisch",
+   "fact": "„Eguberri on” betekent „Vrolijk kerstfeest” in het Baskisch.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-krampus",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Krampus_1900s_4.jpg",
+   "fit": "contain",
+   "credit": "Image: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Krampus_1900s_4.jpg",
+   "question": "Uit welk land komt deze traditie?",
+   "options": [
+    "Oostenrijk",
+    "Frankrijk",
+    "Rusland",
+    "Polen"
+   ],
+   "correct": 0,
+   "answer": "Krampus · Oostenrijk",
+   "fact": "Oostenrijk: daar komt deze traditie vandaan (Krampus).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-speculoos",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Spekulatius_four_pieces_of.jpg",
+   "fit": "contain",
+   "credit": "Photo: Zerohund · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Spekulatius_four_pieces_of.jpg",
+   "question": "Welke kersttraktatie is dit?",
+   "options": [
+    "Speculaas",
+    "Lebkuchen",
+    "Struffoli",
+    "Panforte"
+   ],
+   "correct": 0,
+   "answer": "Speculaas",
+   "fact": "België: daar is „Speculaas” een kerstklassieker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Midden in de winternacht",
+   "image": null,
+   "clue": "❄️🌙🐑",
+   "question": "Welk kerstlied is dit?",
+   "options": [
+    "Midden in de winternacht",
+    "Er is een kindeke geboren op aard",
+    "Feliz Navidad",
+    "Last Christmas"
+   ],
+   "correct": 0,
+   "answer": "Midden in de winternacht",
+   "fact": "Het is een traditioneel kerstlied.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-caganer",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Caganer-2012-Barcelona_-_01.JPG/1920px-Caganer-2012-Barcelona_-_01.JPG",
+   "fit": "contain",
+   "credit": "Image: Roeland P. · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Caganer-2012-Barcelona_-_01.JPG",
+   "question": "Uit welk land komt deze traditie?",
+   "options": [
+    "Finland",
+    "Brazilië",
+    "Spanje",
+    "Griekenland"
+   ],
+   "correct": 2,
+   "answer": "Caganer · Spanje",
+   "fact": "Spanje: daar komt deze traditie vandaan (Caganer).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-IT",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/1920px-Flag_of_Italy.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg",
+   "question": "Wie brengt hier de cadeaus?",
+   "options": [
+    "Babbo Natale",
+    "De Drie Koningen",
+    "Papai Noel",
+    "Ježíšek"
+   ],
+   "correct": 0,
+   "answer": "Babbo Natale",
+   "fact": "Italië: kinderen krijgen hun cadeaus met Kerstmis.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-panettone",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Panettone_-_Nicolettone_2017_-_IMG_7085_%2831752542285%29.jpg/1920px-Panettone_-_Nicolettone_2017_-_IMG_7085_%2831752542285%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: N i c o l a from Fiumicino (Rome), Italy · CC BY 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg",
+   "question": "Waar is dit een kerstklassieker?",
+   "options": [
+    "Duitsland",
+    "Polen",
+    "Nederland",
+    "Italië"
+   ],
+   "correct": 3,
+   "answer": "Panettone · Italië",
+   "fact": "Italië: daar is „Panettone” een kerstklassieker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Last Christmas",
+   "image": null,
+   "clue": "⏪🎄❤️",
+   "question": "Welk kerstlied is dit?",
+   "options": [
+    "Komt allen tezamen",
+    "Feliz Navidad",
+    "Last Christmas",
+    "Jingle Bells"
+   ],
+   "correct": 2,
+   "answer": "Last Christmas",
+   "fact": "Wham! bracht het uit in 1984.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-haw",
+   "image": null,
+   "clue": "Mele Kalikimaka",
+   "question": "Welke taal is dit?",
+   "options": [
+    "Baskisch",
+    "Hawaïaans",
+    "Deens",
+    "Frans"
+   ],
+   "correct": 1,
+   "answer": "Hawaïaans",
+   "fact": "„Mele Kalikimaka” betekent „Vrolijk kerstfeest” in het Hawaïaans.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-olentzero",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Olentzero_Hendaia_2006.JPG",
+   "fit": "contain",
+   "credit": "Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG",
+   "question": "Uit welk land komt deze traditie?",
+   "options": [
+    "Tsjechië",
+    "Portugal",
+    "Griekenland",
+    "Spanje"
+   ],
+   "correct": 3,
+   "answer": "Olentzero · Spanje",
+   "fact": "Spanje: daar komt deze traditie vandaan (Olentzero).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-eggnog",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Eggnog.jpg",
+   "fit": "contain",
+   "credit": "Photo: Konstantin Ryabitsev from Montréal, Canada · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Eggnog.jpg",
+   "question": "Waar is dit een kerstklassieker?",
+   "options": [
+    "Frankrijk",
+    "Griekenland",
+    "Zweden",
+    "Verenigde Staten"
+   ],
+   "correct": 3,
+   "answer": "Eggnog · Verenigde Staten",
+   "fact": "Verenigde Staten: daar is „Eggnog” een kerstklassieker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-De herdertjes lagen bij nachte",
+   "image": null,
+   "clue": "🐑🌙😴",
+   "question": "Welk kerstlied is dit?",
+   "options": [
+    "Midden in de winternacht",
+    "Er is een kindeke geboren op aard",
+    "Feliz Navidad",
+    "De herdertjes lagen bij nachte"
+   ],
+   "correct": 3,
+   "answer": "De herdertjes lagen bij nachte",
+   "fact": "Het is een traditioneel Nederlandstalig kerstlied.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cagatio",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ti%C3%B3_de_Nadal_Granollers_2024.jpg",
+   "fit": "contain",
+   "credit": "Image: ElleAnónime · CC0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Ti%C3%B3_de_Nadal_Granollers_2024.jpg",
+   "question": "Uit welk land komt deze traditie?",
+   "options": [
+    "België",
+    "Rusland",
+    "Nederland",
+    "Spanje"
+   ],
+   "correct": 3,
+   "answer": "Tió de Nadal · Spanje",
+   "fact": "Spanje: daar komt deze traditie vandaan (Tió de Nadal).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-GB",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/1920px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg",
+   "question": "Wie brengt hier de cadeaus?",
+   "options": [
+    "Father Christmas",
+    "Het Christkind",
+    "Jultomten",
+    "Papai Noel"
+   ],
+   "correct": 0,
+   "answer": "Father Christmas",
+   "fact": "Verenigd Koninkrijk: kinderen krijgen hun cadeaus met Kerstmis.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-kerststol",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kerststol_met_amandelspijs.jpg/1920px-Kerststol_met_amandelspijs.jpg",
+   "fit": "contain",
+   "credit": "Photo: Rasbak · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Kerststol_met_amandelspijs.jpg",
+   "question": "Waar is dit een kerstklassieker?",
+   "options": [
+    "Nederland",
+    "Zweden",
+    "Verenigd Koninkrijk",
+    "Oostenrijk"
+   ],
+   "correct": 0,
+   "answer": "Kerststol · Nederland",
+   "fact": "Nederland: daar is „Kerststol” een kerstklassieker.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Jingle Bells",
+   "image": null,
+   "clue": "🔔🔔🛷",
+   "question": "Welk kerstlied is dit?",
+   "options": [
+    "Jingle Bells",
+    "Stille nacht",
+    "Er is een kindeke geboren op aard",
+    "De herdertjes lagen bij nachte"
+   ],
+   "correct": 0,
+   "answer": "Jingle Bells",
+   "fact": "Het werd in 1857 in de Verenigde Staten uitgegeven.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-it",
+   "image": null,
+   "clue": "Buon Natale",
+   "question": "Welke taal is dit?",
+   "options": [
+    "Grieks",
+    "Zweeds",
+    "Iers",
+    "Italiaans"
+   ],
+   "correct": 3,
+   "answer": "Italiaans",
+   "fact": "„Buon Natale” betekent „Vrolijk kerstfeest” in het Italiaans.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-rockefeller",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rockefeller_Christmas_Tree.jpg/1920px-Rockefeller_Christmas_Tree.jpg",
+   "fit": "contain",
+   "credit": "Image: Praneeth Thalla · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg",
+   "question": "Uit welk land komt deze traditie?",
+   "options": [
+    "Mexico",
+    "Argentinië",
+    "Verenigde Staten",
+    "Portugal"
+   ],
+   "correct": 2,
+   "answer": "Kerstboom van Rockefeller Center · Verenigde Staten",
+   "fact": "Verenigde Staten: daar komt deze traditie vandaan (Kerstboom van Rockefeller Center).",
+   "theme": "xmas"
+  }
+ ]
+}

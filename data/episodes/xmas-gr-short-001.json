@@ -1,0 +1,168 @@
+{
+ "id": "xmas-gr-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "short",
+ "lang": "el",
+ "series": "Κουίζ Χριστουγέννων",
+ "title": "Κουίζ Χριστουγέννων 🎄 | Γλυκά, κάλαντα και έθιμα | 6 ερωτήσεις",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "el",
+  "question": "Ερώτηση",
+  "didYouKnow": "Το ήξερες;",
+  "unit": "Ερωτήσεις",
+  "seconds": "5 δευτερόλεπτα η καθεμία",
+  "order": "γλυκά · τραγούδια · έθιμα",
+  "all": "Όλες οι",
+  "ranks": [
+   "Γκριντς",
+   "Ξωτικό",
+   "Τάρανδος",
+   "Άγιος Βασίλης"
+  ],
+  "outroTitle": "Πόσες βρήκες;",
+  "next": "Επόμενο κουίζ ▸",
+  "cta": "Γράψε το σκορ σου στα σχόλια",
+  "thumbSmall": "Πόσο καλά ξέρεις τα Χριστούγεννα;"
+ },
+ "meta": {
+  "series": "Κουίζ Χριστουγέννων",
+  "title": "Κουίζ Χριστουγέννων 🎄 | Γλυκά, κάλαντα και έθιμα | 6 ερωτήσεις",
+  "shortTitle": "Κουίζ Χριστουγέννων σε 5 δευτερόλεπτα 🎄 #Shorts",
+  "playlist": "Κουίζ Χριστουγέννων",
+  "hashtags": "#χριστούγεννα #κουίζ #quiz",
+  "hook": "Πόσο καλά ξέρεις τα Χριστούγεννα; Μάντεψε γλυκά, τραγούδια (με emoji!) και έθιμα από την Ελλάδα και όλο τον κόσμο. Έχεις 5 δευτερόλεπτα για κάθε ερώτηση: κάνε παύση αν χρειάζεσαι χρόνο και γράψε μας το σκορ σου!",
+  "tags": [
+   "κουίζ χριστουγέννων",
+   "χριστούγεννα",
+   "κουίζ",
+   "κάλαντα",
+   "ερωτήσεις γνώσεων",
+   "παιχνίδια χριστουγέννων",
+   "κουίζ για όλη την οικογένεια",
+   "christmas quiz"
+  ],
+  "chapters": "Κεφάλαια",
+  "intro": "Εισαγωγή",
+  "score": "Το σκορ σου",
+  "creditsHead": "Πηγές εικόνων (πραγματικές φωτογραφίες με ελεύθερη άδεια· και στην οθόνη)",
+  "creditsAll": "Πλήρης λίστα με συνδέσμους",
+  "channelLine": "The Guess Gallery: κουίζ με εικόνες για όλη την οικογένεια.",
+  "subscribe": "Κάνε εγγραφή για περισσότερα κουίζ",
+  "lang": "el"
+ },
+ "credits": [
+  "Πανφόρτε · Ιταλία: Photo: Ellen Forsyth · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panforte,_Firenze.jpg)",
+  "Κράμπους · Αυστρία: Image: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Krampus_1900s_4.jpg)",
+  "Οι Τρεις Μάγοι: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg)",
+  "Βιτέλο τονάτο · Αργεντινή: Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-panforte",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Panforte%2C_Firenze.jpg/1920px-Panforte%2C_Firenze.jpg",
+   "fit": "contain",
+   "credit": "Photo: Ellen Forsyth · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Panforte,_Firenze.jpg",
+   "question": "Πού είναι κλασική γεύση των Χριστουγέννων;",
+   "options": [
+    "Αυστρία",
+    "Ιταλία",
+    "Ελλάδα",
+    "Γαλλία"
+   ],
+   "correct": 1,
+   "answer": "Πανφόρτε · Ιταλία",
+   "fact": "Ιταλία: κλασική γεύση των Χριστουγέννων (Πανφόρτε).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Κάλαντα Χριστουγέννων",
+   "image": null,
+   "clue": "🔺🎶🚪",
+   "question": "Ποιο χριστουγεννιάτικο τραγούδι είναι αυτό;",
+   "options": [
+    "Κάλαντα Πρωτοχρονιάς",
+    "All I Want for Christmas Is You",
+    "Κάλαντα Χριστουγέννων",
+    "Jingle Bells"
+   ],
+   "correct": 2,
+   "answer": "Κάλαντα Χριστουγέννων",
+   "fact": "Τα παιδιά τα τραγουδούν πόρτα πόρτα με τρίγωνα την παραμονή.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-krampus",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Krampus_1900s_4.jpg",
+   "fit": "contain",
+   "credit": "Image: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Krampus_1900s_4.jpg",
+   "question": "Από ποια χώρα είναι αυτό το έθιμο;",
+   "options": [
+    "Αυστρία",
+    "Βραζιλία",
+    "Ολλανδία",
+    "Πολωνία"
+   ],
+   "correct": 0,
+   "answer": "Κράμπους · Αυστρία",
+   "fact": "Αυστρία: από εκεί προέρχεται αυτό το έθιμο (Κράμπους).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-ES",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+   "question": "Ποιος φέρνει τα δώρα εδώ;",
+   "options": [
+    "Père Noël",
+    "Joulupukki",
+    "Οι Τρεις Μάγοι",
+    "Ο Άγιος Βασίλης"
+   ],
+   "correct": 2,
+   "answer": "Οι Τρεις Μάγοι",
+   "fact": "Ισπανία: τα παιδιά παίρνουν τα δώρα τους στις 6 Ιανουαρίου.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vitello",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Vitello_tonnato_%286977537544%29.jpg/1920px-Vitello_tonnato_%286977537544%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg",
+   "question": "Πού είναι κλασική γεύση των Χριστουγέννων;",
+   "options": [
+    "Τσεχία",
+    "Αυστρία",
+    "Αργεντινή",
+    "Βέλγιο"
+   ],
+   "correct": 2,
+   "answer": "Βιτέλο τονάτο · Αργεντινή",
+   "fact": "Αργεντινή: κλασική γεύση των Χριστουγέννων (Βιτέλο τονάτο).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-ga",
+   "image": null,
+   "clue": "Nollaig Shona",
+   "question": "Ποια γλώσσα είναι αυτή;",
+   "options": [
+    "Ισπανικά",
+    "Ολλανδικά",
+    "Ιρλανδικά",
+    "Πολωνικά"
+   ],
+   "correct": 2,
+   "answer": "Ιρλανδικά",
+   "fact": "«Nollaig Shona» σημαίνει «Καλά Χριστούγεννα» στα ιρλανδικά.",
+   "theme": "xmas"
+  }
+ ]
+}

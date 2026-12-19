@@ -1,0 +1,489 @@
+{
+ "id": "xmas-uk-001",
+ "channel": "The Guess Gallery",
+ "theme": "xmas",
+ "format": "long",
+ "lang": "en",
+ "series": "Christmas Quiz UK",
+ "title": "Christmas Quiz UK 🎄 | Mince Pies, Carols & Crackers | 24 Questions",
+ "created": "2026-12-19",
+ "test_only": false,
+ "ui": {
+  "lang": "en",
+  "question": "Question",
+  "didYouKnow": "Did you know?",
+  "unit": "Questions",
+  "seconds": "5 seconds each",
+  "order": "food · songs · traditions",
+  "all": "All",
+  "ranks": [
+   "Grinch",
+   "Elf",
+   "Reindeer",
+   "Father Christmas"
+  ],
+  "outroTitle": "How many did you get?",
+  "next": "Play the next quiz ▸",
+  "cta": "Comment your score below",
+  "thumbSmall": "How Christmassy are you?"
+ },
+ "meta": {
+  "chapters": "Chapters",
+  "intro": "Intro",
+  "score": "Your score",
+  "creditsHead": "Image credits (real, freely licensed photos; also shown on screen)",
+  "creditsAll": "Full list with links",
+  "channelLine": "The Guess Gallery: picture quizzes for the whole family.",
+  "subscribe": "Subscribe for more quizzes",
+  "series": "Christmas Quiz UK",
+  "title": "Christmas Quiz UK 🎄 | Mince Pies, Carols & Crackers | 24 Questions",
+  "shortTitle": "UK Christmas Quiz in 5 Seconds 🎄 #Shorts",
+  "playlist": "Christmas Quiz UK",
+  "hashtags": "#christmasquiz #christmas #quiz #uk",
+  "hook": "How British is your Christmas? Guess the festive food, the carols (from emoji!) and the traditions from the UK and the world. You have 5 seconds for each one — pause if you need more time and tell us your score!",
+  "tags": [
+   "christmas quiz uk",
+   "christmas quiz",
+   "british christmas",
+   "carols quiz",
+   "christmas trivia",
+   "family quiz",
+   "emoji quiz",
+   "xmas quiz"
+  ],
+  "lang": "en"
+ },
+ "credits": [
+  "Mince pie: Photo: Alcinoe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:MincePieAlc1.jpg)",
+  "Mistletoe: Image: George Chernilevsky · CC BY 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Viscum_album_2026_G1.jpg)",
+  "Father Christmas: Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg)",
+  "Christmas pudding: Photo: User Musical Linguist on en.wikipedia · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Christmas_pudding.JPG)",
+  "Christmas cracker: Image: en:User:Cgros841 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:ChristmasCrackers_2.jpg)",
+  "Christmas cake: Photo: Martin Belam · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Iced_christmas_cake.jpg)",
+  "Olentzero · Spain: Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG)",
+  "The Christkind: Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg)",
+  "Turrón · Spain: Photo: Tamorlan · CC BY 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Turr%C3%B3n_de_Alicante_(Casa_Mira).jpg)",
+  "Poinsettia · Mexico: Image: Frank Vincentz · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_(Barlovento)_04.jpg)",
+  "Candy cane · USA: Photo: Evan-Amos · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Candy-Cane-Classic.jpg)",
+  "Christmas market · Germany: Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg)",
+  "The Three Kings: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg)",
+  "Vanillekipferl · Austria: Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg)",
+  "Advent calendar · Germany: Image: Andrea Schaufler · CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Adventkalender_andrea.JPG)"
+ ],
+ "questions": [
+  {
+   "id": "xmas-mincepie",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/MincePieAlc1.jpg",
+   "fit": "contain",
+   "credit": "Photo: Alcinoe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:MincePieAlc1.jpg",
+   "question": "Which Christmas treat is this?",
+   "options": [
+    "Cougnou",
+    "Mince pie",
+    "Struffoli",
+    "Linzer torte"
+   ],
+   "correct": 1,
+   "answer": "Mince pie",
+   "fact": "United Kingdom: Mince pie is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Joy to the World",
+   "image": null,
+   "clue": "😃🌍",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "The Little Drummer Boy",
+    "Away in a Manger",
+    "White Christmas",
+    "Joy to the World"
+   ],
+   "correct": 3,
+   "answer": "Joy to the World",
+   "fact": "Isaac Watts wrote the words in 1719.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-mistletoe",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Viscum_album_2026_G1.jpg/1920px-Viscum_album_2026_G1.jpg",
+   "fit": "contain",
+   "credit": "Image: George Chernilevsky · CC BY 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Viscum_album_2026_G1.jpg",
+   "question": "What is this Christmas tradition?",
+   "options": [
+    "Advent wreath",
+    "La Befana",
+    "Gävle Goat",
+    "Mistletoe"
+   ],
+   "correct": 3,
+   "answer": "Mistletoe",
+   "fact": "United Kingdom: home of this tradition (Mistletoe).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-GB",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/1920px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg",
+   "question": "Who brings the presents here?",
+   "options": [
+    "Jultomten",
+    "Papai Noel",
+    "The Christkind",
+    "Father Christmas"
+   ],
+   "correct": 3,
+   "answer": "Father Christmas",
+   "fact": "United Kingdom: children get their presents at Christmas.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-pudding",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Christmas_pudding.JPG",
+   "fit": "contain",
+   "credit": "Photo: User Musical Linguist on en.wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Christmas_pudding.JPG",
+   "question": "Which Christmas treat is this?",
+   "options": [
+    "Panettone",
+    "Struffoli",
+    "Christmas pudding",
+    "Lebkuchen"
+   ],
+   "correct": 2,
+   "answer": "Christmas pudding",
+   "fact": "United Kingdom: Christmas pudding is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Rudolph the Red-Nosed Reindeer",
+   "image": null,
+   "clue": "🔴👃🦌",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "The Little Drummer Boy",
+    "Frosty the Snowman",
+    "Rudolph the Red-Nosed Reindeer",
+    "Rockin' Around the Christmas Tree"
+   ],
+   "correct": 2,
+   "answer": "Rudolph the Red-Nosed Reindeer",
+   "fact": "Rudolph first appeared in a 1939 store booklet.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-cy",
+   "image": null,
+   "clue": "Nadolig Llawen",
+   "question": "Which language is this?",
+   "options": [
+    "Romanian",
+    "Welsh",
+    "Catalan",
+    "Finnish"
+   ],
+   "correct": 1,
+   "answer": "Welsh",
+   "fact": "“Nadolig Llawen” means “Merry Christmas” in Welsh.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-cracker",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/ChristmasCrackers_2.jpg",
+   "fit": "contain",
+   "credit": "Image: en:User:Cgros841 · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:ChristmasCrackers_2.jpg",
+   "question": "What is this Christmas tradition?",
+   "options": [
+    "Christmas cracker",
+    "Christmas market",
+    "Rockefeller Center Christmas Tree",
+    "Piñata"
+   ],
+   "correct": 0,
+   "answer": "Christmas cracker",
+   "fact": "United Kingdom: home of this tradition (Christmas cracker).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-xmascake",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Iced_christmas_cake.jpg",
+   "fit": "contain",
+   "credit": "Photo: Martin Belam · CC BY-SA 2.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Iced_christmas_cake.jpg",
+   "question": "Which Christmas treat is this?",
+   "options": [
+    "Vitello tonnato",
+    "Speculoos",
+    "Christmas cake",
+    "Christmas pudding"
+   ],
+   "correct": 2,
+   "answer": "Christmas cake",
+   "fact": "United Kingdom: Christmas cake is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-The Little Drummer Boy",
+   "image": null,
+   "clue": "👦🥁",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Deck the Halls",
+    "Away in a Manger",
+    "The Twelve Days of Christmas",
+    "The Little Drummer Boy"
+   ],
+   "correct": 3,
+   "answer": "The Little Drummer Boy",
+   "fact": "It was written in 1941 as 'Carol of the Drum'.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-olentzero",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Olentzero_Hendaia_2006.JPG",
+   "fit": "contain",
+   "credit": "Image: Josu Goñi Etxabe · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Argentina",
+    "Spain",
+    "Finland",
+    "Portugal"
+   ],
+   "correct": 1,
+   "answer": "Olentzero · Spain",
+   "fact": "Spain: home of this tradition (Olentzero).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-AT",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/1920px-Flag_of_Austria.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg",
+   "question": "Who brings the presents here?",
+   "options": [
+    "Père Noël",
+    "The Christkind",
+    "Agios Vasilis (St Basil)",
+    "Ded Moroz"
+   ],
+   "correct": 1,
+   "answer": "The Christkind",
+   "fact": "Austria: children get their presents on Christmas Eve.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-turron",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg/1920px-Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg",
+   "fit": "contain",
+   "credit": "Photo: Tamorlan · CC BY 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Turr%C3%B3n_de_Alicante_(Casa_Mira).jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Belgium",
+    "Spain",
+    "Greece",
+    "Austria"
+   ],
+   "correct": 1,
+   "answer": "Turrón · Spain",
+   "fact": "Spain: Turrón is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-All I Want for Christmas Is You",
+   "image": null,
+   "clue": "🎁🫵❤️",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Jingle Bell Rock",
+    "Good King Wenceslas",
+    "The Twelve Days of Christmas",
+    "All I Want for Christmas Is You"
+   ],
+   "correct": 3,
+   "answer": "All I Want for Christmas Is You",
+   "fact": "Mariah Carey released it in 1994.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-is",
+   "image": null,
+   "clue": "Gleðileg jól",
+   "question": "Which language is this?",
+   "options": [
+    "Czech",
+    "Welsh",
+    "Catalan",
+    "Icelandic"
+   ],
+   "correct": 3,
+   "answer": "Icelandic",
+   "fact": "“Gleðileg jól” means “Merry Christmas” in Icelandic.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-poinsettia",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Euphorbia_pulcherrima_%28Barlovento%29_04.jpg/1920px-Euphorbia_pulcherrima_%28Barlovento%29_04.jpg",
+   "fit": "contain",
+   "credit": "Image: Frank Vincentz · CC BY-SA 3.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_(Barlovento)_04.jpg",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Russia",
+    "Czechia",
+    "Mexico",
+    "Finland"
+   ],
+   "correct": 2,
+   "answer": "Poinsettia · Mexico",
+   "fact": "Mexico: home of this tradition (Poinsettia).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-candycane",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Candy-Cane-Classic.jpg",
+   "fit": "contain",
+   "credit": "Photo: Evan-Amos · Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Candy-Cane-Classic.jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Netherlands",
+    "USA",
+    "Italy",
+    "Finland"
+   ],
+   "correct": 1,
+   "answer": "Candy cane · USA",
+   "fact": "USA: Candy cane is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Jingle Bells",
+   "image": null,
+   "clue": "🔔🔔🛷❄️",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Deck the Halls",
+    "Jingle Bells",
+    "Santa Claus Is Comin' to Town",
+    "Rockin' Around the Christmas Tree"
+   ],
+   "correct": 1,
+   "answer": "Jingle Bells",
+   "fact": "James Lord Pierpont published it in 1857.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-market",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg/1920px-M%C3%BCnster%2C_Lichtermarkt_--_2018_--_2442.jpg",
+   "fit": "contain",
+   "credit": "Image: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lichtermarkt_--_2018_--_2442.jpg",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Germany",
+    "Brazil",
+    "Greece",
+    "Poland"
+   ],
+   "correct": 0,
+   "answer": "Christmas market · Germany",
+   "fact": "Germany: home of this tradition (Christmas market).",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-gift-ES",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+   "question": "Who brings the presents here?",
+   "options": [
+    "Père Noël",
+    "Ded Moroz",
+    "The Three Kings",
+    "The Christkind"
+   ],
+   "correct": 2,
+   "answer": "The Three Kings",
+   "fact": "Spain: children get their presents on 6 January.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-vanillekipferl",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vanillekipferl_WMAT2017_02.jpg/1920px-Vanillekipferl_WMAT2017_02.jpg",
+   "fit": "contain",
+   "credit": "Photo: Weihnachtskekserl · CC BY-SA 4.0 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg",
+   "question": "Where is this a Christmas classic?",
+   "options": [
+    "Greece",
+    "Finland",
+    "Sweden",
+    "Austria"
+   ],
+   "correct": 3,
+   "answer": "Vanillekipferl · Austria",
+   "fact": "Austria: Vanillekipferl is a Christmas classic there.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-carol-Jingle Bell Rock",
+   "image": null,
+   "clue": "🔔🎸",
+   "question": "Which Christmas song is this?",
+   "options": [
+    "Rudolph the Red-Nosed Reindeer",
+    "Jingle Bell Rock",
+    "Merry Xmas Everybody",
+    "White Christmas"
+   ],
+   "correct": 1,
+   "answer": "Jingle Bell Rock",
+   "fact": "Bobby Helms released it in 1957.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-phrase-tr",
+   "image": null,
+   "clue": "Mutlu Noeller",
+   "question": "Which language is this?",
+   "options": [
+    "Spanish",
+    "Japanese",
+    "Turkish",
+    "Russian"
+   ],
+   "correct": 2,
+   "answer": "Turkish",
+   "fact": "“Mutlu Noeller” means “Merry Christmas” in Turkish.",
+   "theme": "xmas"
+  },
+  {
+   "id": "xmas-adventcalendar",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Adventkalender_andrea.JPG",
+   "fit": "contain",
+   "credit": "Image: Andrea Schaufler · CC BY 2.5 · Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Adventkalender_andrea.JPG",
+   "question": "Which country is this tradition from?",
+   "options": [
+    "Germany",
+    "Portugal",
+    "Sweden",
+    "Greece"
+   ],
+   "correct": 0,
+   "answer": "Advent calendar · Germany",
+   "fact": "Germany: home of this tradition (Advent calendar).",
+   "theme": "xmas"
+  }
+ ]
+}
