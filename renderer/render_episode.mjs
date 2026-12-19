@@ -5,7 +5,7 @@
 // Long videos get a branded intro (4 s) and outro (10 s, room for YouTube end-screen elements) from cards.html,
 // plus thumb.jpg (1280×720). Shorts start straight on question 1 (no intro: the first second must hook).
 //
-// Usage: node renderer/render_episode.mjs <episode.json> [--format long|short|both] [--out out/<id>] [--no-cards]
+// Usage: node renderer/render_episode.mjs <episode.json> [--format long|short|both] [--out out/<id>] [--no-cards] [--thumb-only]
 import fs from "node:fs";
 import path from "node:path";
 import http from "node:http";
@@ -116,6 +116,11 @@ const outroSfx = (file) => synth("0.16*(" + [[784, 0.2], [988, 0.45], [1175, 0.7
 
 fs.mkdirSync(outDir, { recursive: true });
 const browser = await chromium.launch({ headless: true });
+if (args.includes("--thumb-only")) { // just thumb.jpg, e.g. to set it later on an uploaded video
+  try { await renderThumb(browser, path.join(outDir, "thumb.jpg")); console.log(`[render] thumb -> ${outDir}/thumb.jpg`); }
+  finally { await browser.close(); server.close(); }
+  process.exit(0);
+}
 try {
   for (const format of wanted) {
     const t0 = Date.now();

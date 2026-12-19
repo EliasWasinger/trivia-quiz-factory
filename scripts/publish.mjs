@@ -2,6 +2,7 @@
 //   node scripts/publish.mjs add <data/episodes/x.json> [long|short]   queue an episode
 //   node scripts/publish.mjs next [--dry-run] [--render]               publish the next items (pace in settings)
 //   node scripts/publish.mjs status                                     print the queue
+//   node scripts/publish.mjs thumbs                                     set thumbnails that failed earlier
 // "next" renders the episode (with --render), writes credits/<id>.md, builds the metadata and uploads the video,
 // its thumbnail and playlist entry. Uploads are PRIVATE unless YOUTUBE_PRIVACY says otherwise. A video id is
 // saved right after upload, so a re-run finishes that video instead of uploading a duplicate.
@@ -31,6 +32,20 @@ if (cmd === "add") {
   const q = load();
   console.log(`pending ${q.pending.length}:`); q.pending.forEach((x) => console.log(`  ${x.format.padEnd(5)} ${x.episode}${x.video_id ? " (uploaded, finishing)" : ""}`));
   console.log(`uploaded ${q.uploaded.length}:`); q.uploaded.slice(-10).forEach((x) => console.log(`  ${x.format.padEnd(5)} ${x.episode} -> https://youtu.be/${x.video_id} (${x.privacy})`));
+} else if (cmd === "thumbs") {
+  if (!hasCredentials()) { console.error("YouTube secrets are missing."); process.exit(1); }
+  const q = load(), todo = q.uploaded.filter((x) => x.thumb_pending);
+  for (const item of todo) {
+    const ep = JSON.parse(fs.readFileSync(item.episode, "utf8")), outDir = `out/${ep.id}`, thumb = path.join(outDir, "thumb.jpg");
+    if (!fs.existsSync(thumb)) spawnSync("node", ["renderer/render_episode.mjs", item.episode, "--thumb-only", "--out", outDir], { stdio: "inherit" });
+    try { await setThumbnail(item.video_id, thumb); delete item.thumb_pending; report.push(`- Thumbnail set: ${item.title}`); }
+    catch (e) { report.push(`- Thumbnail still failing for ${item.title}: ${e.message.slice(0, 160)}`); }
+  }
+  save(q);
+  if (!todo.length) report.push("- No pending thumbnails.");
+  fs.mkdirSync("out", { recursive: true });
+  fs.writeFileSync("out/report.md", `## Thumbnails\n${report.join("\n")}\n`);
+  console.log(report.join("\n"));
 } else if (cmd === "next") {
   if (!dry && !hasCredentials()) { console.error("YouTube secrets are missing: run scripts/get_youtube_token.mjs in your own terminal first (see docs/publishing.md)."); process.exit(1); }
   const q = load(), privacy = process.env.YOUTUBE_PRIVACY || "private";
@@ -66,7 +81,8 @@ if (cmd === "add") {
         console.log(`[youtube] uploaded ${ep.id} -> ${item.video_id}`);
       }
       const thumb = path.join(outDir, "thumb.jpg");
-      if (item.format === "long" && fs.existsSync(thumb)) await bestEffort(() => setThumbnail(item.video_id, thumb), "thumbnail");
+      if (item.format === "long" && fs.existsSync(thumb))
+        item.thumb_pending = (await bestEffort(() => setThumbnail(item.video_id, thumb).then(() => true), "thumbnail")) ? undefined : true;
       await bestEffort(() => addToPlaylist(item.video_id, m.playlist, privacy), `playlist ${m.playlist}`);
       q.pending.splice(q.pending.indexOf(item), 1);
       q.uploaded.push({ ...item, title: m.title, date: new Date().toISOString().slice(0, 10) });
@@ -83,5 +99,5 @@ if (cmd === "add") {
   console.log(report.join("\n"));
   if (report.some((l) => l.startsWith("- Error") || l.startsWith("- Render failed"))) process.exitCode = 1;
 } else {
-  console.log("Usage: node scripts/publish.mjs add <episode.json> [long|short] | next [--dry-run] [--render] | status");
+  console.log("Usage: node scripts/publish.mjs add <episode.json> [long|short] | next [--dry-run] [--render] | status | thumbs");
 }
