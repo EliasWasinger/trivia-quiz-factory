@@ -29,6 +29,7 @@
 <header>
   <select id="theme"><option>food</option><option>celebs</option><option>brands</option><option>flags</option><option>countries</option></select>
   <button data-s="pending">Pending</button><button data-s="approved">Approved</button><button data-s="rejected">Rejected</button><button data-s="all">All</button>
+  <button id="export">⬇ Export decisions</button>
   <span class="stats" id="stats"></span>
 </header>
 <div class="grid" id="grid"></div>
@@ -40,7 +41,12 @@ const Q = new URLSearchParams(location.search);
 const theme = Q.get('theme') || 'food', show = Q.get('status') || 'pending';
 document.getElementById('theme').value = theme;
 document.getElementById('theme').onchange = (e) => { Q.set('theme', e.target.value); location.search = Q; };
-document.querySelectorAll('header button').forEach(b => { b.classList.toggle('on', b.dataset.s === show); b.onclick = () => { Q.set('status', b.dataset.s); location.search = Q; }; });
+document.getElementById('export').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(decisions, null, 1)], { type: 'application/json' }));
+  a.download = `review-${theme}.json`; a.click();
+};
+document.querySelectorAll('header button[data-s]').forEach(b => { b.classList.toggle('on', b.dataset.s === show); b.onclick = () => { Q.set('status', b.dataset.s); location.search = Q; }; });
 const key = 'review:' + theme;
 const decisions = JSON.parse(localStorage.getItem(key) || '{}');
 const save = () => localStorage.setItem(key, JSON.stringify(decisions));
