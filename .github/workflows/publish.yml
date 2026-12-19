@@ -25,11 +25,10 @@ on:
         type: choice
         options: [private, unlisted, public]
   schedule:
-    - cron: "0 12 * * *" # daily; only runs on the default branch
+    - cron: "0 11 * * *" # daily, before the shared daily report (13:00 UTC); only runs on the default branch
 
 permissions:
   contents: write # commit the queue and credits/<id>.md back
-  issues: write # run report as an issue, emailed to the owner
 
 concurrency:
   group: publish
@@ -80,16 +79,3 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: publish queue and credits [skip ci]"
           git push
-      - name: Report issue (manual runs, or scheduled runs that failed; daily summary is in the shared report)
-        if: ${{ always() && ((github.event_name == 'workflow_dispatch' && !inputs.dry_run) || (github.event_name == 'schedule' && steps.publish.outcome != 'success')) }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          OUTCOME: ${{ steps.publish.outcome }}
-        run: |
-          DAY=$(date -u +%Y-%m-%d)
-          [ -f out/report.md ] || printf '## Errors\n- The publish step did not finish (%s).\n' "$OUTCOME" > out/report.md
-          STATE=$([ "$OUTCOME" = "success" ] && echo "OK" || echo "needs attention")
-          { echo "@EliasWasinger publish report for The Guess Gallery."; echo; cat out/report.md; echo; echo "[Workflow run]($RUN_URL)"; } > out/issue.md
-          gh label create publish-report --color D9B45B --description "Publish report" --force >/dev/null
-          gh issue create --label publish-report --title "Publish $DAY · $STATE" --body-file out/issue.md
