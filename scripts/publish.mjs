@@ -1,0 +1,87 @@
+// Publishing queue for The Guess Gallery (data/upload_queue.json).
+//   node scripts/publish.mjs add <data/episodes/x.json> [long|short]   queue an episode
+//   node scripts/publish.mjs next [--dry-run] [--render]               publish the next items (pace in settings)
+//   node scripts/publish.mjs status                                     print the queue
+// "next" renders the episode (with --render), writes credits/<id>.md, builds the metadata and uploads the video,
+// its thumbnail and playlist entry. Uploads are PRIVATE unless YOUTUBE_PRIVACY says otherwise. A video id is
+// saved right after upload, so a re-run finishes that video instead of uploading a duplicate.
+import fs from "node:fs";
+import path from "node:path";
+import { spawnSync } from "node:child_process";
+import { buildMetadata, creditsMarkdown } from "./lib/metadata.mjs";
+import { hasCredentials, uploadVideo, setThumbnail, addToPlaylist, bestEffort } from "./lib/youtube.mjs";
+
+const QUEUE = "data/upload_queue.json";
+const [cmd, ...rest] = process.argv.slice(2);
+const dry = rest.includes("--dry-run") || process.env.DRY_RUN === "true";
+const load = () => fs.existsSync(QUEUE) ? JSON.parse(fs.readFileSync(QUEUE, "utf8"))
+  : { settings: { long_per_run: 1, short_per_run: 1 }, pending: [], uploaded: [] };
+const save = (q) => fs.writeFileSync(QUEUE, JSON.stringify(q, null, 1) + "\n");
+const report = [];
+
+if (cmd === "add") {
+  const [file, format] = rest.filter((a) => !a.startsWith("--"));
+  const ep = JSON.parse(fs.readFileSync(file, "utf8"));
+  if (ep.test_only) { console.error(`${file} uses items not approved yet (test_only): not queued`); process.exit(1); }
+  const q = load(), fmt = format || ep.format || "long";
+  if ([...q.pending, ...q.uploaded].some((x) => x.episode === file && x.format === fmt)) { console.log(`already queued: ${file} ${fmt}`); process.exit(0); }
+  q.pending.push({ episode: file.replace(/\\/g, "/"), format: fmt, added: new Date().toISOString().slice(0, 10) });
+  save(q); console.log(`[queue] added ${file} (${fmt}); ${q.pending.length} pending`);
+} else if (cmd === "status") {
+  const q = load();
+  console.log(`pending ${q.pending.length}:`); q.pending.forEach((x) => console.log(`  ${x.format.padEnd(5)} ${x.episode}${x.video_id ? " (uploaded, finishing)" : ""}`));
+  console.log(`uploaded ${q.uploaded.length}:`); q.uploaded.slice(-10).forEach((x) => console.log(`  ${x.format.padEnd(5)} ${x.episode} -> https://youtu.be/${x.video_id} (${x.privacy})`));
+} else if (cmd === "next") {
+  if (!dry && !hasCredentials()) { console.error("YouTube secrets are missing: run scripts/get_youtube_token.mjs in your own terminal first (see docs/publishing.md)."); process.exit(1); }
+  const q = load(), privacy = process.env.YOUTUBE_PRIVACY || "private";
+  const take = (fmt, n) => q.pending.filter((x) => x.format === fmt).slice(0, n);
+  const batch = [...take("long", q.settings.long_per_run ?? 1), ...take("short", q.settings.short_per_run ?? 1)];
+  if (!batch.length) { report.push("- Queue is empty: nothing to publish. Add episodes with `node scripts/publish.mjs add`."); }
+  for (const item of batch) {
+    const ep = JSON.parse(fs.readFileSync(item.episode, "utf8"));
+    if (ep.test_only) { report.push(`- Skipped ${ep.id}: it uses items that are not approved.`); continue; }
+    const outDir = `out/${ep.id}`, video = path.join(outDir, `${ep.id}-${item.format}.mp4`);
+    if (rest.includes("--render") && !item.video_id && !fs.existsSync(video)) {
+      const r = spawnSync("node", ["renderer/render_episode.mjs", item.episode, "--format", item.format, "--out", outDir], { stdio: "inherit" });
+      if (r.status !== 0) { report.push(`- Render failed for ${ep.id} (${item.format}).`); continue; }
+    }
+    fs.mkdirSync("credits", { recursive: true });
+    fs.writeFileSync(`credits/${ep.id}.md`, creditsMarkdown(ep));
+    const m = buildMetadata({ ...ep, format: item.format });
+    const status = { privacyStatus: privacy, selfDeclaredMadeForKids: false, containsSyntheticMedia: false,
+                     license: "youtube", embeddable: true, publicStatsViewable: true };
+    const snippet = { title: m.title, description: m.description, tags: m.tags, categoryId: m.categoryId,
+                      defaultLanguage: m.defaultLanguage, defaultAudioLanguage: m.defaultLanguage };
+    if (dry) {
+      console.log(`\n[DRY RUN] ${item.format} ${ep.id} | privacy ${privacy} | playlist "${m.playlist}" | ${m.tags.length} tags | video ${fs.existsSync(video) ? video : "(not rendered)"}`);
+      console.log(`Title: ${m.title}\n${m.description}\nTags: ${m.tags.join(", ")}`);
+      report.push(`- Dry run: ${m.title}`);
+      continue;
+    }
+    if (!fs.existsSync(video) && !item.video_id) { report.push(`- Missing ${video}: render it first (--render).`); continue; }
+    try {
+      if (!item.video_id) {
+        item.video_id = await uploadVideo(video, snippet, status);
+        item.privacy = privacy; save(q); // never upload the same video twice
+        console.log(`[youtube] uploaded ${ep.id} -> ${item.video_id}`);
+      }
+      const thumb = path.join(outDir, "thumb.jpg");
+      if (item.format === "long" && fs.existsSync(thumb)) await bestEffort(() => setThumbnail(item.video_id, thumb), "thumbnail");
+      await bestEffort(() => addToPlaylist(item.video_id, m.playlist, privacy), `playlist ${m.playlist}`);
+      q.pending.splice(q.pending.indexOf(item), 1);
+      q.uploaded.push({ ...item, title: m.title, date: new Date().toISOString().slice(0, 10) });
+      save(q);
+      report.push(`- **${m.title}** → https://youtu.be/${item.video_id} (${privacy})`);
+    } catch (e) {
+      report.push(`- Error on ${ep.id} (${item.format}): ${e.message}`);
+      console.error(e.message);
+      if (/uploadLimitExceeded|quotaExceeded/.test(e.message)) break;
+    }
+  }
+  fs.mkdirSync("out", { recursive: true });
+  fs.writeFileSync("out/report.md", `## Published\n${report.join("\n")}\n\n${load().pending.length} items still in the queue.\n`);
+  console.log(report.join("\n"));
+  if (report.some((l) => l.startsWith("- Error") || l.startsWith("- Render failed"))) process.exitCode = 1;
+} else {
+  console.log("Usage: node scripts/publish.mjs add <episode.json> [long|short] | next [--dry-run] [--render] | status");
+}

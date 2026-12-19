@@ -1,0 +1,24 @@
+{
+ "settings": {
+  "long_per_run": 1,
+  "short_per_run": 1
+ },
+ "pending": [
+  {
+   "episode": "data/episodes/flags-001.json",
+   "format": "long",
+   "added": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/countries-short-001.json",
+   "format": "short",
+   "added": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/countries-001.json",
+   "format": "long",
+   "added": "2026-12-19"
+  }
+ ],
+ "uploaded": []
+}

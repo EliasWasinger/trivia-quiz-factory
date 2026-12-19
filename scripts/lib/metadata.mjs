@@ -1,0 +1,102 @@
+// YouTube metadata for an episode: title, description (chapters, score ladder, image credits), tags.
+// Full credits (with a link per image) are written to credits/<id>.md in the repo and linked from the
+// description, because 50 attributions do not fit in YouTube's 5,000-character limit.
+import fs from "node:fs";
+
+export const CHANNEL = "The Guess Gallery";
+export const HANDLE = "@TheGuessGallery";
+const REPO = "https://github.com/EliasWasinger/trivia-quiz-factory";
+const INTRO = 4, Q = 9; // seconds; must match cards.html / template.html
+
+const UNIT = { flags: "flags", countries: "countries", food: "dishes", celebs: "stars", brands: "logos" };
+const RANKS = {
+  flags: ["Tourist", "Traveler", "Diplomat", "Ambassador"], countries: ["Tourist", "Navigator", "Cartographer", "Geography genius"],
+  food: ["Snacker", "Foodie", "Chef", "Master chef"], celebs: ["Fan", "Film buff", "Critic", "Hollywood legend"],
+  brands: ["Shopper", "Trend spotter", "Marketer", "Brand guru"],
+};
+const HOOK = {
+  flags: (n) => `Can you name all ${n} flags of the world?`,
+  countries: (n) => `Can you recognise ${n} countries from their shape alone?`,
+  food: (n) => `Can you guess which country ${n} famous dishes come from?`,
+  celebs: (n, era) => `Can you name ${n} ${era ? era + " " : ""}stars from their silhouette?`,
+  brands: (n, era) => `Can you name ${n} ${era ? era + " " : ""}brands from their logo alone?`,
+};
+const TAGS = {
+  flags: ["guess the flag", "flag quiz", "flags of the world", "world flags quiz", "geography quiz", "country flags"],
+  countries: ["guess the country", "country shape quiz", "geography quiz", "map quiz", "countries of the world"],
+  food: ["guess the food", "food quiz", "guess the country by food", "world cuisine quiz", "national dishes"],
+  celebs: ["guess the celebrity", "celebrity quiz", "guess the star", "silhouette quiz", "old hollywood quiz"],
+  brands: ["guess the logo", "logo quiz", "brand quiz", "guess the brand", "retro logos"],
+};
+const HASH = { flags: "#guesstheflag", countries: "#geographyquiz", food: "#foodquiz", celebs: "#celebrityquiz", brands: "#logoquiz" };
+
+const ts = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
+const loadCatalog = (theme) => {
+  const f = `data/questions/${theme}.json`;
+  return fs.existsSync(f) ? Object.fromEntries(JSON.parse(fs.readFileSync(f, "utf8")).items.map((i) => [i.id, i])) : {};
+};
+
+export function credits(ep) {
+  const cat = loadCatalog(ep.theme);
+  return ep.questions.map((q, i) => {
+    const it = cat[q.id] || {};
+    const free = /public domain|cc0|^pd/i.test(it.license || q.credit || "");
+    return { n: i + 1, answer: (it.answer && it.answer.en) || q.answer, credit: q.credit, license: it.license || "",
+             link: (it.source && it.source.commons) || "", attribution: !free };
+  });
+}
+
+export function creditsMarkdown(ep) {
+  const rows = credits(ep).map((c) => `| ${c.n} | ${c.answer} | ${c.credit.replace(/\|/g, "/")} | ${c.link ? `[source](${c.link})` : ""} |`);
+  return `# Image credits: ${ep.title}\n\nVideo by ${CHANNEL}. Every image is real and freely licensed; the credit is also shown on screen.\n` +
+    (ep.theme === "brands" ? "\nLogos are trademarks of their owners, shown only to identify them in a quiz. No affiliation or endorsement.\n" : "") +
+    `\n| # | Answer | Credit · licence | Source |\n|---|---|---|---|\n${rows.join("\n")}\n`;
+}
+
+export function buildMetadata(ep) {
+  const n = ep.questions.length, theme = ep.theme, short = ep.format === "short";
+  const era = (ep.series.split(" · ")[1] || "").trim();
+  const base = ep.series.split(" · ")[0];
+  const title = (short ? `${base} in 5 Seconds · ${n} ${UNIT[theme]}${era ? " · " + era : ""} #Shorts` : ep.title).slice(0, 100);
+
+  const lines = [];
+  lines.push(`${HOOK[theme](n, era)} You have 5 seconds for each one${short ? "" : ", and the questions go from easy to hard"}. ` +
+             `Pause if you need more time, and tell us your score in the comments!`);
+  if (!short) {
+    const blocks = n >= 20 ? 10 : n;
+    const levels = ["Easy", "Medium", "Hard", "Expert", "Legend"];
+    lines.push("", "⏱ Chapters", "0:00 Intro");
+    for (let s = 0, b = 0; s < n; s += blocks, b++) {
+      const e = Math.min(n, s + blocks);
+      lines.push(`${ts(INTRO + s * Q)} Questions ${s + 1}–${e}${blocks < n ? ` · ${levels[Math.min(b, levels.length - 1)]}` : ""}`);
+    }
+    lines.push(`${ts(INTRO + n * Q)} Your score`);
+    const cut = [0, Math.round(0.4 * n), Math.round(0.7 * n), n - 1], r = RANKS[theme];
+    lines.push("", `🏆 ${r.map((name, i) => `${i === 3 ? `All ${n}` : `${cut[i] + (i ? 1 : 0)}–${cut[i + 1]}`} ${name}`).join(" · ")}`);
+  }
+
+  // Credits: name the ones that need attribution, summarise public-domain ones, link the full list.
+  const cr = credits(ep), file = `${REPO}/blob/main/credits/${ep.id}.md`;
+  const head = ["", "📸 Image credits (real, freely licensed images; also shown on screen)"];
+  const tail = [];
+  const pd = cr.filter((c) => !c.attribution).length;
+  if (pd) tail.push(`${pd === n ? "All" : "Other"} images: public domain (Wikimedia Commons${theme === "countries" ? ", Natural Earth" : ""}).`);
+  tail.push(`Full list with links: ${file}`);
+  if (theme === "brands") tail.push("Logos are trademarks of their owners, shown only to identify them in a quiz. No affiliation or endorsement.");
+  const outro = ["", `${CHANNEL}: picture quizzes about flags, countries, food, stars and logos.`,
+                 `Subscribe for a new gallery: https://www.youtube.com/${HANDLE}?sub_confirmation=1`, "",
+                 `#quiz #trivia ${HASH[theme]}`];
+  let attr = cr.filter((c) => c.attribution).map((c) => `• ${c.answer}: ${c.credit.replace(/ · Wikimedia Commons$/, "")}`);
+  const size = (a) => [...lines, ...head, ...a, ...tail, ...outro].join("\n").length;
+  while (attr.length && size(attr) > 4900) attr = attr.slice(0, -1); // the full list is always in the linked file
+  const description = [...lines, ...head, ...attr, ...tail, ...outro].join("\n");
+
+  const tags = [];
+  let len = 0;
+  for (const t of [...TAGS[theme], ...(era ? [`${era} quiz`, `${base.toLowerCase()} ${era}`] : []), "quiz", "trivia", "picture quiz",
+                   "guessing game", "5 second quiz", short ? "quiz shorts" : "trivia quiz", CHANNEL.toLowerCase()]) {
+    const cost = t.length + (t.includes(" ") ? 2 : 0) + 1;
+    if (!tags.includes(t) && len + cost <= 490) { tags.push(t); len += cost; }
+  }
+  return { title, description, tags, categoryId: "24", defaultLanguage: "en", playlist: `${base}${era ? " · " + era : ""}${short ? " · Shorts" : ""}` };
+}

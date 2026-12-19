@@ -1,0 +1,87 @@
+name: Publish
+
+# Renders and uploads the next episodes from data/upload_queue.json (pace in its "settings").
+# Safe by default: manual only, dry run on, privacy private. The daily schedule stays commented out
+# until the owner approves it; going public needs the owner's explicit OK.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: render and print metadata, upload nothing"
+        required: false
+        default: true
+        type: boolean
+      privacy:
+        description: "YouTube privacy for new uploads"
+        required: false
+        default: "private"
+        type: choice
+        options: [private, unlisted, public]
+  # schedule:
+  #   - cron: "0 14 * * *" # daily; enable only after the owner's OK
+
+permissions:
+  contents: write # commit the queue and credits/<id>.md back
+  issues: write # run report as an issue, emailed to the owner
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Render and publish next items
+        id: publish
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PRIVACY: ${{ inputs.privacy || 'private' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
+        run: node scripts/publish.mjs next --render
+      - name: Upload rendered files (dry run check)
+        if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: publish-${{ github.run_id }}
+          path: |
+            out/*/*.mp4
+            out/*/thumb.jpg
+          retention-days: 7
+      - name: Save queue and credits
+        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: |
+          git pull --rebase --autostash || true
+          git add data/upload_queue.json credits
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: publish queue and credits [skip ci]"
+          git push
+      - name: Report (GitHub issue, emailed to the owner)
+        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OUTCOME: ${{ steps.publish.outcome }}
+        run: |
+          DAY=$(date -u +%Y-%m-%d)
+          [ -f out/report.md ] || printf '## Errors\n- The publish step did not finish (%s).\n' "$OUTCOME" > out/report.md
+          STATE=$([ "$OUTCOME" = "success" ] && echo "OK" || echo "needs attention")
+          { echo "@EliasWasinger publish report for The Guess Gallery."; echo; cat out/report.md; echo; echo "[Workflow run]($RUN_URL)"; } > out/issue.md
+          gh label create publish-report --color D9B45B --description "Publish report" --force >/dev/null
+          gh issue create --label publish-report --title "Publish $DAY · $STATE" --body-file out/issue.md
