@@ -89,9 +89,13 @@ export async function addToPlaylist(videoId, title, privacyStatus) {
   if (!playlists.has(title)) {
     let page = "", found = null;
     do {
-      const j = await call("GET", `${API}/playlists?part=snippet&mine=true&maxResults=50${page ? "&pageToken=" + page : ""}`, null, "playlists.list");
+      const j = await call("GET", `${API}/playlists?part=snippet,status&mine=true&maxResults=50${page ? "&pageToken=" + page : ""}`, null, "playlists.list");
       found = j.items.find((p) => p.snippet.title === title) || found; page = j.nextPageToken || "";
     } while (!found && page);
+    // A public video in a private playlist stays hidden there: make the series playlist public with it.
+    if (found && privacyStatus === "public" && found.status?.privacyStatus !== "public")
+      await call("PUT", `${API}/playlists?part=snippet,status`, { id: found.id, snippet: { title: found.snippet.title,
+        description: found.snippet.description || "" }, status: { privacyStatus: "public" } }, "playlists.update");
     const id = found ? found.id : (await call("POST", `${API}/playlists?part=snippet,status`,
       { snippet: { title: title.slice(0, 150), description: `${title} quizzes by The Guess Gallery.` }, status: { privacyStatus } }, "playlists.insert")).id;
     playlists.set(title, id);
