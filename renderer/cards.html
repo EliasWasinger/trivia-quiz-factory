@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Guess Gallery — cards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;600;800&family=Great+Vibes&family=Orbitron:wght@600;800&family=Poiret+One&display=swap" rel="stylesheet">
+<style>
+  /* Intro (4 s), outro (10 s) and thumbnail cards. Designed on a 1920×1080 canvas, same skins as template.html. */
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: Inter, sans-serif;
+           color: var(--ink); background: var(--bg); }
+  #decor { position: absolute; inset: 0; pointer-events: none; }
+  .layer { position: absolute; inset: 0; display: none; }
+  .kind-intro #intro, .kind-outro #outro, .kind-thumb #thumb { display: block; }
+
+  .mark { position: absolute; left: 0; right: 0; text-align: center; font-family: var(--display); color: var(--accent);
+          letter-spacing: .34em; text-transform: uppercase; text-shadow: var(--glow); }
+  .mark::before, .mark::after { content: '◆'; font-size: .5em; vertical-align: middle; margin: 0 .9em; opacity: .8; }
+  .title { position: absolute; left: 0; right: 0; text-align: center; font-family: var(--display); color: var(--accent);
+           text-transform: uppercase; letter-spacing: .06em; line-height: 1; text-shadow: var(--glow); }
+  .sub { position: absolute; left: 0; right: 0; text-align: center; font-size: 40px; font-weight: 600; opacity: .9; }
+  .sub i { font-style: normal; color: var(--accent); margin: 0 .6em; }
+
+  /* Gallery wall: picture frames */
+  .wall { position: absolute; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 46px; }
+  .pf { position: relative; box-sizing: border-box; border: 10px solid var(--accent); background: var(--pill);
+        box-shadow: 0 18px 40px rgba(0,0,0,.45), inset 0 0 0 3px rgba(0,0,0,.25); display: grid; place-items: center; overflow: hidden; }
+  .pf .q { font-family: var(--display); font-weight: 800; color: var(--accent); text-shadow: var(--glow); }
+  .pf .img, .pf .sil { position: absolute; inset: 18px; background-position: center; background-repeat: no-repeat; background-size: contain; }
+  .pf .sil { background: var(--sil); filter: var(--silfx); -webkit-mask-position: center; -webkit-mask-size: contain;
+             -webkit-mask-repeat: no-repeat; mask-position: center; mask-size: contain; mask-repeat: no-repeat; }
+  .pf .tagq { position: absolute; right: 10px; bottom: 0; font-family: var(--display); font-size: 120px; font-weight: 800;
+              color: var(--accent); text-shadow: 0 6px 20px rgba(0,0,0,.6), var(--glow); line-height: 1; }
+
+  /* Outro score ladder */
+  .ladder { position: absolute; left: 140px; top: 330px; width: 900px; display: flex; flex-direction: column; gap: 22px; }
+  .rung { display: flex; align-items: center; height: 104px; padding: 0 34px; box-sizing: border-box; border-radius: var(--radius);
+          background: var(--pill); border: 2px solid var(--pillborder); font-size: 40px; font-weight: 600; }
+  .rung b { width: 230px; font-family: var(--numfont); color: var(--accent); font-size: 42px; }
+  .rung:last-child { background: color-mix(in srgb, var(--accent) 85%, transparent); color: var(--onaccent); }
+  .rung:last-child b { color: var(--onaccent); }
+  .endzone { position: absolute; left: 1160px; top: 300px; width: 640px; height: 560px; box-sizing: border-box;
+             border: 2px dashed var(--pillborder); border-radius: var(--radius); display: grid; place-items: end center;
+             padding-bottom: 26px; font-size: 32px; font-weight: 600; opacity: .75; }
+  .cta { position: absolute; left: 140px; top: 900px; font-size: 40px; font-weight: 600; }
+  .cta span { color: var(--accent); }
+
+  /* Thumbnail */
+  .tt { position: absolute; left: 90px; top: 120px; width: 900px; font-family: var(--display); color: var(--accent);
+        text-transform: uppercase; line-height: .95; text-shadow: var(--glow), 0 8px 30px rgba(0,0,0,.45); }
+  .tt .l1 { font-size: 120px; color: var(--ink); } .tt .l2 { font-size: 210px; }
+  .badge { position: absolute; left: 96px; top: 640px; display: flex; align-items: center; gap: 30px; }
+  .badge .n { width: 250px; height: 250px; border-radius: 50%; display: grid; place-items: center; background: var(--accent);
+              color: var(--onaccent); font-family: var(--numfont); font-size: 130px; font-weight: 800;
+              box-shadow: 0 0 0 10px color-mix(in srgb, var(--accent) 30%, transparent), 0 16px 40px rgba(0,0,0,.45); }
+  .badge .u { font-size: 96px; font-weight: 800; line-height: 1.05; }
+  .badge .u small { display: block; font-size: 46px; font-weight: 600; opacity: .85; }
+  .tframes { position: absolute; left: 1000px; top: 70px; width: 880px; height: 940px; }
+  .tframes .pf { position: absolute; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="decor"></div>
+  <div class="layer" id="intro">
+    <div class="mark" id="i-mark" style="top:150px;font-size:40px">The Guess Gallery</div>
+    <div class="title" id="i-title" style="top:250px;font-size:150px"></div>
+    <div class="wall" id="i-wall" style="top:520px;height:300px"></div>
+    <div class="sub" id="i-sub" style="top:900px"></div>
+  </div>
+  <div class="layer" id="outro">
+    <div class="mark" style="top:70px;font-size:32px">The Guess Gallery</div>
+    <div class="title" id="o-title" style="top:150px;font-size:110px">How many did you get?</div>
+    <div class="ladder" id="o-ladder"></div>
+    <div class="endzone" id="o-end">Play the next gallery ▸</div>
+    <div class="cta" id="o-cta">Comment your score below <span>▾</span></div>
+  </div>
+  <div class="layer" id="thumb">
+    <div class="tt"><div class="l1" id="t-l1"></div><div class="l2" id="t-l2"></div></div>
+    <div class="badge"><div class="n" id="t-n"></div><div class="u" id="t-u"></div></div>
+    <div class="tframes" id="t-frames"></div>
+    <div class="mark" style="top:1010px;left:0;right:auto;width:1000px;font-size:30px">The Guess Gallery</div>
+  </div>
+</div>
+<script src="silhouette.js"></script>
+<script src="themes.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const clamp = x => Math.max(0, Math.min(1, x));
+const ease = x => 1 - Math.pow(1 - x, 3);
+const back = x => { const c = 1.7; x = clamp(x); return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const UNIT = { flags: 'Flags', countries: 'Countries', food: 'Dishes', celebs: 'Stars', brands: 'Logos' };
+const RANKS = {
+  flags: ['Tourist', 'Traveler', 'Diplomat', 'Ambassador'], countries: ['Tourist', 'Navigator', 'Cartographer', 'Geography genius'],
+  food: ['Snacker', 'Foodie', 'Chef', 'Master chef'], celebs: ['Fan', 'Film buff', 'Critic', 'Hollywood legend'],
+  brands: ['Shopper', 'Trend spotter', 'Marketer', 'Brand guru'],
+};
+window.CARD_DURATION = { intro: 4, outro: 10, thumb: 0 };
+let S = null;
+
+function frame(item, w, h, opts = {}) {
+  const el = document.createElement('div');
+  el.className = 'pf'; el.style.width = w + 'px'; el.style.height = h + 'px';
+  if (!item) { el.innerHTML = `<span class="q" style="font-size:${Math.round(h * .55)}px">?</span>`; return el; }
+  const showSil = item.sil && !opts.full;
+  el.innerHTML = showSil ? `<div class="sil"></div>` : `<div class="img" style="background-image:url('${item.image}');background-size:${item.fit === 'cover' ? 'cover' : 'contain'}"></div>`;
+  if (item.fit === 'cover' && !showSil) el.querySelector('.img').style.inset = '0';
+  if (opts.q) el.insertAdjacentHTML('beforeend', '<span class="tagq">?</span>');
+  return el;
+}
+
+window.initScene = async function (cfg) {
+  const th = THEMES[cfg.theme], st = $('stage');
+  S = { cfg, th };
+  st.className = 'kind-' + cfg.kind;
+  for (const [k, v] of Object.entries(th.vars)) st.style.setProperty(k, v);
+  $('decor').innerHTML = th.decor || '';
+  $('decor').querySelectorAll('svg').forEach(s => { s.setAttribute('viewBox', '0 0 1920 1080'); s.setAttribute('width', '100%');
+    s.setAttribute('height', '100%'); s.setAttribute('preserveAspectRatio', 'xMidYMax slice'); });
+  const series = cfg.series || th.series, total = cfg.total || 50, unit = UNIT[cfg.theme];
+  const base = series.split(' · ')[0], era = series.split(' · ')[1] || '';
+  const fontFix = (el) => { if (th.seriesFont) { el.style.fontFamily = th.seriesFont; el.style.textTransform = 'none'; } };
+  const waits = [document.fonts.ready];
+  const sil = (el, item) => { if (item && item.sil && el.querySelector('.sil'))
+    waits.push(makeSilhouette(item.sil.src, item.sil).then(u => { const s = el.querySelector('.sil'); s.style.webkitMaskImage = s.style.maskImage = `url("${u}")`; })); };
+  const imgs = (cfg.images || []).filter(Boolean);
+  imgs.forEach(it => waits.push(loadImg(it.image).catch(() => {})));
+
+  if (cfg.kind === 'intro') {
+    $('i-title').textContent = series; fontFix($('i-title'));
+    if (th.seriesFont) $('i-title').style.fontSize = '190px';
+    $('i-sub').innerHTML = `${total} ${unit.toLowerCase()}<i>◆</i>5 seconds each<i>◆</i>easy → hard`;
+    $('i-wall').innerHTML = '';
+    [0, 1, 2, 3, 4].forEach(i => $('i-wall').append(frame(null, i === 2 ? 300 : 240, i === 2 ? 300 : 240)));
+  } else if (cfg.kind === 'outro') {
+    const r = RANKS[cfg.theme], cut = [0, .4, .7].map(f => Math.round(f * total)).concat(total - 1);
+    $('o-ladder').innerHTML = r.map((name, i) => `<div class="rung"><b>${i === 3 ? `All ${total}` : `${cut[i] + (i ? 1 : 0)}–${cut[i + 1]}`}</b>${name}</div>`).join('');
+  } else {
+    $('t-l1').textContent = base.replace(/\s+\S+$/, ''); $('t-l2').textContent = base.split(' ').pop();
+    fontFix($('t-l1')); fontFix($('t-l2'));
+    if (th.seriesFont) { $('t-l1').style.fontSize = '130px'; $('t-l2').style.fontSize = '230px'; }
+    if (cfg.theme === 'brands') { $('t-l1').style.fontSize = '96px'; $('t-l2').style.fontSize = '170px'; }
+    $('t-n').textContent = total;
+    $('t-u').innerHTML = `${unit}${era ? `<small>${era}</small>` : '<small>Can you name them all?</small>'}`;
+    const box = $('t-frames'); box.innerHTML = '';
+    const spots = [[40, 40, 520, 430, -5], [430, 380, 450, 380, 4], [60, 560, 400, 340, -2]];
+    spots.forEach(([x, y, w, h, rot], i) => {
+      const el = frame(imgs[i], w, h, { q: i === 0 && !!(imgs[i] && imgs[i].sil) });
+      el.style.left = x + 'px'; el.style.top = y + 'px'; el.style.transform = `rotate(${rot}deg)`; el.style.zIndex = i === 0 ? 3 : 2 - i;
+      box.append(el); sil(el, imgs[i]);
+    });
+  }
+  await Promise.all(waits);
+  // Shrink long titles so they never run into the picture frames.
+  for (const id of ['t-l1', 't-l2', 'i-title']) {
+    const el = $(id), max = id === 'i-title' ? 1760 : 880;
+    el.style.whiteSpace = 'nowrap';
+    const r = document.createRange(), width = () => { r.selectNodeContents(el); return r.getBoundingClientRect().width; };
+    let fs = parseFloat(getComputedStyle(el).fontSize);
+    while (width() > max && fs > 40) { fs -= 4; el.style.fontSize = fs + 'px'; }
+  }
+};
+
+window.renderAtTime = function (t) {
+  const { cfg } = S;
+  if (cfg.kind === 'intro') {
+    const out = 1 - ease(clamp((t - 3.4) / 0.6));
+    $('i-mark').style.opacity = ease(clamp(t / 0.6)) * out;
+    const tt = back((t - 0.3) / 0.9);
+    $('i-title').style.opacity = clamp((t - 0.3) / 0.4) * out; $('i-title').style.transform = `scale(${0.7 + 0.3 * tt})`;
+    [...$('i-wall').children].forEach((el, i) => {
+      const e = back((t - 1.0 - 0.12 * i) / 0.7);
+      el.style.opacity = clamp((t - 1.0 - 0.12 * i) / 0.3) * out;
+      el.style.transform = `translateY(${(1 - e) * 120}px) rotate(${(i - 2) * 3 * (1 - e) + (i - 2) * 1.5}deg)`;
+    });
+    $('i-sub').style.opacity = ease(clamp((t - 1.9) / 0.6)) * out;
+    $('i-sub').style.transform = `translateY(${(1 - ease(clamp((t - 1.9) / 0.6))) * 24}px)`;
+  } else if (cfg.kind === 'outro') {
+    const fade = 1 - ease(clamp((t - 9.4) / 0.6));
+    $('o-title').style.opacity = ease(clamp(t / 0.6)) * fade;
+    [...$('o-ladder').children].forEach((el, i) => {
+      const e = ease(clamp((t - 0.6 - 0.25 * i) / 0.6));
+      el.style.opacity = e * fade; el.style.transform = `translateX(${(1 - e) * -60}px)`;
+    });
+    $('o-end').style.opacity = 0.75 * ease(clamp((t - 1.8) / 0.6)) * fade;
+    $('o-cta').style.opacity = ease(clamp((t - 2.2) / 0.6)) * fade;
+  }
+};
+
+/* Standalone preview: ?kind=intro|outro|thumb&theme=flags&t=2 [&play=1] [&episode=/data/episodes/x.json] */
+const P = new URLSearchParams(location.search);
+window.cardCfg = async function (kind, ep) {
+  const pick = ep ? [0, 1, 2].map(i => ep.questions[Math.min(i, ep.questions.length - 1)]) : [];
+  return { kind, theme: ep ? ep.theme : (P.get('theme') || 'flags'), series: ep ? ep.series : P.get('series'),
+           total: ep ? ep.questions.length : Number(P.get('total') || 50), images: pick };
+};
+if (!P.get('render')) window.sceneReady = (async () => {
+  const ep = P.get('episode') ? await (await fetch(P.get('episode'))).json() : null;
+  const kind = P.get('kind') || 'intro';
+  await initScene(await cardCfg(kind, ep));
+  if (P.get('play')) {
+    const t0 = performance.now(), d = CARD_DURATION[kind] || 1;
+    const loop = now => { renderAtTime(((now - t0) / 1000) % d); requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  } else renderAtTime(parseFloat(P.get('t') ?? (kind === 'outro' ? '5' : '2.5')));
+})().catch(e => document.body.insertAdjacentHTML('beforeend', `<pre style="position:absolute;top:0;color:red;font-size:30px">${e.stack || e}</pre>`));
+</script>
+</body>
+</html>
