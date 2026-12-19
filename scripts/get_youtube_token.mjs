@@ -5,6 +5,8 @@
 import fs from "node:fs";
 import http from "node:http";
 import crypto from "node:crypto";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { spawn, execFileSync } from "node:child_process";
 
 const SCOPES = [
@@ -12,13 +14,32 @@ const SCOPES = [
   "https://www.googleapis.com/auth/youtube.force-ssl",
 ];
 
+const fail = (msg) => { console.error(`\nERROR: ${msg}\n`); process.exit(1); };
+
+// The secrets go to the repository this script lives in, whatever folder it is run from.
+const repoDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+let repo;
+try {
+  repo = execFileSync("gh", ["repo", "view", "--json", "nameWithOwner", "-q", ".nameWithOwner"],
+    { cwd: repoDir, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
+} catch (e) {
+  const why = String(e.stderr || e.message);
+  if (e.code === "ENOENT") fail("GitHub CLI (gh) is not installed or not in PATH.");
+  if (/auth login|not logged/i.test(why)) fail("GitHub CLI is not signed in. Run:  gh auth login   and try again.");
+  fail(`Could not find the GitHub repository of ${repoDir}: ${why.trim()}`);
+}
+
 const file = process.argv[2] || "client_secret.json";
-const raw = JSON.parse(fs.readFileSync(file, "utf8"));
+if (!fs.existsSync(file)) fail(`File not found: ${path.resolve(file)}\nPass the full path of the client JSON you downloaded, in quotes if it has spaces.`);
+let raw;
+try { raw = JSON.parse(fs.readFileSync(file, "utf8")); } catch { fail(`${file} is not valid JSON. Download the OAuth client JSON again.`); }
 const client = raw.installed || raw.web;
-if (!client?.client_id || !client?.client_secret) throw new Error(`${file} is not a Desktop OAuth client JSON`);
+if (!client?.client_id || !client?.client_secret) fail(`${file} is not an OAuth client JSON (expected an "installed" Desktop client).`);
+if (raw.web) console.log("Note: this is a Web client. A Desktop client is recommended; if Google shows redirect_uri_mismatch, create a Desktop client.");
+console.log(`Secrets will be saved in GitHub repository ${repo}.`);
 
 function setSecret(name, value) {
-  execFileSync("gh", ["secret", "set", name], { input: value, stdio: ["pipe", "inherit", "inherit"] });
+  execFileSync("gh", ["secret", "set", name, "--repo", repo], { input: value, stdio: ["pipe", "inherit", "inherit"] });
 }
 
 const state = crypto.randomBytes(16).toString("hex");
@@ -28,6 +49,13 @@ const challenge = crypto.createHash("sha256").update(verifier).digest("base64url
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, "http://127.0.0.1");
   if (url.pathname !== "/callback") { res.writeHead(404).end(); return; }
+  if (url.searchParams.get("error")) {
+    const err = url.searchParams.get("error");
+    res.writeHead(400).end(`Google returned: ${err}. See the terminal.`); server.close();
+    console.error(`\nERROR: Google returned "${err}".` + (err === "access_denied"
+      ? " If the app is in Testing, add your Gmail AND the channel's brand-account address as test users, or publish the app to production." : ""));
+    process.exitCode = 1; return;
+  }
   if (url.searchParams.get("state") !== state || !url.searchParams.get("code")) {
     res.writeHead(400).end("Invalid OAuth response."); server.close(); process.exitCode = 1; return;
   }
