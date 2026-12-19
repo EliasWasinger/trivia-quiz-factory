@@ -69,5 +69,13 @@
   "country-it",
   "country-in",
   "country-fi"
+ ],
+ "flags-short": [
+  "flag-tr",
+  "flag-us",
+  "flag-ru",
+  "flag-it",
+  "flag-in",
+  "flag-de"
  ]
 }

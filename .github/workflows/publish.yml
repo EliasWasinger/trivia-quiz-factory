@@ -1,8 +1,9 @@
 name: Publish
 
 # Renders and uploads the next episodes from data/upload_queue.json (pace in its "settings").
-# Safe by default: manual only, dry run on, privacy private. The daily schedule stays commented out
-# until the owner approves it; going public needs the owner's explicit OK.
+# Daily at 12:00 UTC (approved by the owner 2026-12-19), before the shared daily report at 13:00 UTC, which reads
+# docs/status.json. Scheduled runs use the repo variable SCHEDULED_PRIVACY (default private); manual runs default to
+# a private dry run. The queue refills itself from approved catalog items (settings in data/upload_queue.json).
 on:
   workflow_dispatch:
     inputs:
@@ -23,8 +24,8 @@ on:
         default: "private"
         type: choice
         options: [private, unlisted, public]
-  # schedule:
-  #   - cron: "0 14 * * *" # daily; enable only after the owner's OK
+  schedule:
+    - cron: "0 12 * * *" # daily; only runs on the default branch
 
 permissions:
   contents: write # commit the queue and credits/<id>.md back
@@ -56,7 +57,7 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          YOUTUBE_PRIVACY: ${{ inputs.privacy || 'private' }}
+          YOUTUBE_PRIVACY: ${{ inputs.privacy || vars.SCHEDULED_PRIVACY || 'private' }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
         run: |
           if [ "${{ inputs.mode }}" = "thumbs" ]; then node scripts/publish.mjs thumbs; else node scripts/publish.mjs next --render; fi
@@ -73,14 +74,14 @@ jobs:
         if: ${{ always() && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
         run: |
           git pull --rebase --autostash || true
-          git add data/upload_queue.json credits
+          git add data/upload_queue.json data/episodes credits docs/status.json 2>/dev/null || git add data/upload_queue.json data/episodes credits
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: publish queue and credits [skip ci]"
           git push
-      - name: Report (GitHub issue, emailed to the owner)
-        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+      - name: Report issue (manual runs, or scheduled runs that failed; daily summary is in the shared report)
+        if: ${{ always() && ((github.event_name == 'workflow_dispatch' && !inputs.dry_run) || (github.event_name == 'schedule' && steps.publish.outcome != 'success')) }}
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

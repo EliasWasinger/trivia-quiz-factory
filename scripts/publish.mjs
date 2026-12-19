@@ -1,8 +1,10 @@
 // Publishing queue for The Guess Gallery (data/upload_queue.json).
 //   node scripts/publish.mjs add <data/episodes/x.json> [long|short]   queue an episode
 //   node scripts/publish.mjs next [--dry-run] [--render]               publish the next items (pace in settings)
-//   node scripts/publish.mjs status                                     print the queue
+//   node scripts/publish.mjs status [--write]                           print the queue [and refresh docs/status.json]
 //   node scripts/publish.mjs thumbs                                     set thumbnails that failed earlier
+//   node scripts/publish.mjs refill                                     generate episodes when the queue runs low
+// Every "next" run also writes docs/status.json (read by the shared daily report).
 // "next" renders the episode (with --render), writes credits/<id>.md, builds the metadata and uploads the video,
 // its thumbnail and playlist entry. Uploads are PRIVATE unless YOUTUBE_PRIVACY says otherwise. A video id is
 // saved right after upload, so a re-run finishes that video instead of uploading a duplicate.
@@ -20,7 +22,49 @@ const load = () => fs.existsSync(QUEUE) ? JSON.parse(fs.readFileSync(QUEUE, "utf
 const save = (q) => fs.writeFileSync(QUEUE, JSON.stringify(q, null, 1) + "\n");
 const report = [];
 
-if (cmd === "add") {
+// Rotate themes so consecutive days differ; a theme is skipped when it has too few approved, unused items.
+function refill() {
+  const q = load(), s = q.settings, made = [];
+  const themes = s.themes || ["flags", "countries"];
+  for (const fmt of ["long", "short"]) {
+    const want = s[`${fmt}_per_run`] ?? 1, n = fmt === "long" ? s.long_questions || 40 : s.short_questions || 6;
+    let have = q.pending.filter((x) => x.format === fmt).length;
+    const last = [...q.uploaded, ...q.pending].filter((x) => x.format === fmt).map((x) => x.episode.split("/").pop().split("-")[0]).pop();
+    const order = [...themes.slice(themes.indexOf(last) + 1), ...themes.slice(0, themes.indexOf(last) + 1)];
+    for (let i = 0; have < want && i < order.length * want; i++) {
+      const theme = order[i % order.length];
+      const r = spawnSync("node", ["scripts/make_episodes.mjs", "--theme", theme, "--questions", String(n), ...(fmt === "short" ? ["--short"] : [])], { encoding: "utf8" });
+      const m = /\[episodes\] (\S+): /.exec(r.stdout || "");
+      if (r.status !== 0 || !m) { made.push(`- Not enough approved ${theme} items left for a ${fmt} episode.`); continue; }
+      q.pending.push({ episode: `data/episodes/${m[1]}.json`, format: fmt, added: new Date().toISOString().slice(0, 10), auto: true });
+      made.push(`- Queued new episode ${m[1]} (${fmt}).`); have++;
+    }
+  }
+  save(q);
+  return made;
+}
+
+function writeStatus(lines) {
+  const q = load(), cat = {};
+  for (const t of ["flags", "countries", "food", "celebs", "brands"]) {
+    const f = `data/questions/${t}.json`;
+    if (!fs.existsSync(f)) continue;
+    const items = JSON.parse(fs.readFileSync(f, "utf8")).items;
+    cat[t] = items.reduce((m, i) => (m[i.qa.status] = (m[i.qa.status] || 0) + 1, m), {});
+  }
+  const today = new Date().toISOString().slice(0, 10);
+  const status = { channel: "The Guess Gallery", handle: "@TheGuessGallery", updated: new Date().toISOString(),
+    published_today: q.uploaded.filter((x) => x.date === today).map((x) => ({ title: x.title, url: `https://youtu.be/${x.video_id}`, privacy: x.privacy, format: x.format })),
+    uploaded_total: q.uploaded.length, pending: { long: q.pending.filter((x) => x.format === "long").length, short: q.pending.filter((x) => x.format === "short").length },
+    thumbnails_pending: q.uploaded.filter((x) => x.thumb_pending).length, catalog: cat,
+    notes: lines.filter((l) => !l.startsWith("- **")).map((l) => l.replace(/^- /, "")) };
+  fs.mkdirSync("docs", { recursive: true });
+  fs.writeFileSync("docs/status.json", JSON.stringify(status, null, 1) + "\n");
+}
+
+if (cmd === "refill") {
+  console.log(refill().join("\n") || "queue is full enough");
+} else if (cmd === "add") {
   const [file, format] = rest.filter((a) => !a.startsWith("--"));
   const ep = JSON.parse(fs.readFileSync(file, "utf8"));
   if (ep.test_only) { console.error(`${file} uses items not approved yet (test_only): not queued`); process.exit(1); }
@@ -29,6 +73,7 @@ if (cmd === "add") {
   q.pending.push({ episode: file.replace(/\\/g, "/"), format: fmt, added: new Date().toISOString().slice(0, 10) });
   save(q); console.log(`[queue] added ${file} (${fmt}); ${q.pending.length} pending`);
 } else if (cmd === "status") {
+  if (rest.includes("--write")) writeStatus([]); // refresh docs/status.json without publishing
   const q = load();
   console.log(`pending ${q.pending.length}:`); q.pending.forEach((x) => console.log(`  ${x.format.padEnd(5)} ${x.episode}${x.video_id ? " (uploaded, finishing)" : ""}`));
   console.log(`uploaded ${q.uploaded.length}:`); q.uploaded.slice(-10).forEach((x) => console.log(`  ${x.format.padEnd(5)} ${x.episode} -> https://youtu.be/${x.video_id} (${x.privacy})`));
@@ -48,6 +93,7 @@ if (cmd === "add") {
   console.log(report.join("\n"));
 } else if (cmd === "next") {
   if (!dry && !hasCredentials()) { console.error("YouTube secrets are missing: run scripts/get_youtube_token.mjs in your own terminal first (see docs/publishing.md)."); process.exit(1); }
+  if (!dry && process.env.AUTO_REFILL !== "false") report.push(...refill());
   const q = load(), privacy = process.env.YOUTUBE_PRIVACY || "private";
   const take = (fmt, n) => q.pending.filter((x) => x.format === fmt).slice(0, n);
   const batch = [...take("long", q.settings.long_per_run ?? 1), ...take("short", q.settings.short_per_run ?? 1)];
@@ -96,6 +142,7 @@ if (cmd === "add") {
   }
   fs.mkdirSync("out", { recursive: true });
   fs.writeFileSync("out/report.md", `## Published\n${report.join("\n")}\n\n${load().pending.length} items still in the queue.\n`);
+  if (!dry) writeStatus(report);
   console.log(report.join("\n"));
   if (report.some((l) => l.startsWith("- Error") || l.startsWith("- Render failed"))) process.exitCode = 1;
 } else {

@@ -1,0 +1,128 @@
+{
+ "id": "flags-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "series": "Guess the Flag",
+ "title": "Guess the Flag Quiz | Can You Name All 6 Flags?",
+ "created": "2026-12-19",
+ "test_only": false,
+ "credits": [
+  "Turkey: Flag: David Benbennick (original author) · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg)",
+  "United States: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg)",
+  "Russia: Flag: Peter the Great · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg)",
+  "Italy: Flag: See below. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg)",
+  "India: Flag: Government of India · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_India.svg)",
+  "Germany: Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-tr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/1920px-Flag_of_Turkey.svg.png",
+   "fit": "contain",
+   "options": [
+    "Georgia",
+    "Azerbaijan",
+    "Yemen",
+    "Turkey"
+   ],
+   "correct": 3,
+   "answer": "Turkey",
+   "fact": "Its capital is Ankara.",
+   "credit": "Flag: David Benbennick (original author) · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-us",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/1920px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Canada",
+    "Jamaica",
+    "Haiti",
+    "United States"
+   ],
+   "correct": 3,
+   "answer": "United States",
+   "fact": "Its capital is Washington, D.C..",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ru",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/1920px-Flag_of_Russia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Moldova",
+    "Slovakia",
+    "Belarus",
+    "Russia"
+   ],
+   "correct": 3,
+   "answer": "Russia",
+   "fact": "Its capital is Moscow.",
+   "credit": "Flag: Peter the Great · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-it",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/1920px-Flag_of_Italy.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bosnia and Herzegovina",
+    "North Macedonia",
+    "Italy",
+    "Andorra"
+   ],
+   "correct": 2,
+   "answer": "Italy",
+   "fact": "Its capital is Rome.",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-in",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/1920px-Flag_of_India.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bhutan",
+    "Sri Lanka",
+    "India",
+    "Pakistan"
+   ],
+   "correct": 2,
+   "answer": "India",
+   "fact": "Its capital is New Delhi.",
+   "credit": "Flag: Government of India · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-de",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/1920px-Flag_of_Germany.svg.png",
+   "fit": "contain",
+   "options": [
+    "Liechtenstein",
+    "Switzerland",
+    "Luxembourg",
+    "Germany"
+   ],
+   "correct": 3,
+   "answer": "Germany",
+   "fact": "Its capital is Berlin.",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

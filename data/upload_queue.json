@@ -1,13 +1,26 @@
 {
  "settings": {
   "long_per_run": 1,
-  "short_per_run": 1
+  "short_per_run": 1,
+  "long_questions": 40,
+  "short_questions": 6,
+  "themes": [
+   "flags",
+   "countries"
+  ],
+  "note": "Add food/celebs/brands to themes once their items are approved in renderer/review.html."
  },
  "pending": [
   {
    "episode": "data/episodes/countries-001.json",
    "format": "long",
    "added": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/flags-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "auto": true
   }
  ],
  "uploaded": [

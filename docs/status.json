@@ -1,0 +1,47 @@
+{
+ "channel": "The Guess Gallery",
+ "handle": "@TheGuessGallery",
+ "updated": "2026-12-19T02:42:08.085Z",
+ "published_today": [
+  {
+   "title": "Guess the Flag Quiz | Can You Name All 50 Flags?",
+   "url": "https://youtu.be/Ai0IFo_O9gQ",
+   "privacy": "private",
+   "format": "long"
+  },
+  {
+   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "url": "https://youtu.be/y5Fhba7Kn4Q",
+   "privacy": "private",
+   "format": "short"
+  }
+ ],
+ "uploaded_total": 2,
+ "pending": {
+  "long": 1,
+  "short": 1
+ },
+ "thumbnails_pending": 1,
+ "catalog": {
+  "flags": {
+   "approved": 195,
+   "rejected": 1
+  },
+  "countries": {
+   "approved": 196
+  },
+  "food": {
+   "pending": 87,
+   "rejected": 19
+  },
+  "celebs": {
+   "rejected": 212,
+   "pending": 193
+  },
+  "brands": {
+   "pending": 490,
+   "rejected": 16
+  }
+ },
+ "notes": []
+}
