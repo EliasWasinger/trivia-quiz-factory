@@ -5,20 +5,29 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/flags-001.json",
-   "format": "long",
-   "added": "2026-12-19"
-  },
-  {
-   "episode": "data/episodes/countries-short-001.json",
-   "format": "short",
-   "added": "2026-12-19"
-  },
-  {
    "episode": "data/episodes/countries-001.json",
    "format": "long",
    "added": "2026-12-19"
   }
  ],
- "uploaded": []
+ "uploaded": [
+  {
+   "episode": "data/episodes/flags-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "video_id": "Ai0IFo_O9gQ",
+   "privacy": "private",
+   "title": "Guess the Flag Quiz | Can You Name All 50 Flags?",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/countries-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "video_id": "y5Fhba7Kn4Q",
+   "privacy": "private",
+   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "date": "2026-12-19"
+  }
+ ]
 }
