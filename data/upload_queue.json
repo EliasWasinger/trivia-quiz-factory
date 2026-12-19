@@ -128,26 +128,7 @@
   "long_plan_next": 1,
   "short_plan_next": 2
  },
- "pending": [
-  {
-   "episode": "data/episodes/capitals-easy-001.json",
-   "format": "long",
-   "added": "2026-12-19",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/states-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/flags-short-002.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "auto": true
-  }
- ],
+ "pending": [],
  "uploaded": [
   {
    "episode": "data/episodes/flags-001.json",
@@ -207,6 +188,37 @@
    "video_id": "ypnSxZOm0Yw",
    "privacy": "public",
    "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/capitals-easy-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "auto": true,
+   "video_id": "fsVpCjI3rqs",
+   "privacy": "public",
+   "thumb_pending": true,
+   "title": "Guess the Capital City on the Map · Easy Level (1/4) | Can You Name These 40 Capitals?",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/states-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "auto": true,
+   "video_id": "CX976nBMIlg",
+   "privacy": "public",
+   "title": "Guess the US State in 5 Seconds · 6 states #Shorts",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/flags-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "auto": true,
+   "video_id": "HLu2Go9ZHAc",
+   "privacy": "public",
+   "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
    "date": "2026-12-19"
   }
  ]
