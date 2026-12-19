@@ -130,7 +130,7 @@
   "boost": {
    "until": "2026-12-24",
    "long_per_run": 3,
-   "short_per_run": 4,
+   "short_per_run": 1,
    "note": "Christmas quizzes (10 locales) go first; normal pace again from 2026-12-25."
   }
  },
