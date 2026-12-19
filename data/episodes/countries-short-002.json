@@ -1,0 +1,152 @@
+{
+ "id": "countries-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "series": "Guess the Country",
+ "title": "Guess the Country by Its Shape | 6 Countries Quiz",
+ "created": "2026-12-19",
+ "test_only": false,
+ "credits": [
+  "Turkey: Map data: Natural Earth · public domain",
+  "United States: Map data: Natural Earth · public domain",
+  "Mexico: Map data: Natural Earth · public domain",
+  "Canada: Map data: Natural Earth · public domain",
+  "United Kingdom: Map data: Natural Earth · public domain",
+  "Spain: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "country-tr",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/tr-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/tr-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Yemen",
+    "Armenia",
+    "Lebanon",
+    "Turkey"
+   ],
+   "correct": 3,
+   "answer": "Turkey",
+   "fact": "About 85 million people live in Turkey.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-us",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/us-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/us-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Canada",
+    "Honduras",
+    "Guatemala",
+    "United States"
+   ],
+   "correct": 3,
+   "answer": "United States",
+   "fact": "About 340 million people live in United States.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-mx",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/mx-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/mx-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Panama",
+    "Mexico",
+    "Honduras",
+    "Nicaragua"
+   ],
+   "correct": 1,
+   "answer": "Mexico",
+   "fact": "About 132 million people live in Mexico.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ca",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ca-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ca-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Canada",
+    "United States",
+    "Nicaragua",
+    "Haiti"
+   ],
+   "correct": 0,
+   "answer": "Canada",
+   "fact": "About 37 million people live in Canada.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-gb",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/gb-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/gb-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Iceland",
+    "Sweden",
+    "Latvia",
+    "United Kingdom"
+   ],
+   "correct": 3,
+   "answer": "United Kingdom",
+   "fact": "About 67 million people live in United Kingdom.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-es",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/es-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/es-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Vatican City",
+    "Malta",
+    "Spain",
+    "Greece"
+   ],
+   "correct": 2,
+   "answer": "Spain",
+   "fact": "About 49 million people live in Spain.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

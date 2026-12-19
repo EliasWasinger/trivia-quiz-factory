@@ -1,7 +1,7 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-19T16:22:44.267Z",
+ "updated": "2026-12-19T16:31:33.222Z",
  "published_today": [
   {
    "title": "Guess the Flag Quiz | Can You Name All 50 Flags?",
@@ -26,14 +26,26 @@
    "url": "https://youtu.be/EeaF6mEFKGc",
    "privacy": "public",
    "format": "short"
+  },
+  {
+   "title": "Guess the Flag Quiz | Can You Name All 40 Flags?",
+   "url": "https://youtu.be/Yn0_rwr3F5o",
+   "privacy": "public",
+   "format": "long"
+  },
+  {
+   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "url": "https://youtu.be/ypnSxZOm0Yw",
+   "privacy": "public",
+   "format": "short"
   }
  ],
- "uploaded_total": 4,
+ "uploaded_total": 6,
  "pending": {
   "long": 0,
   "short": 0
  },
- "thumbnails_pending": 2,
+ "thumbnails_pending": 3,
  "catalog": {
   "flags": {
    "approved": 195,
@@ -55,5 +67,8 @@
    "rejected": 16
   }
  },
- "notes": []
+ "notes": [
+  "Queued new episode flags-002 (long).",
+  "Queued new episode countries-short-002 (short)."
+ ]
 }
