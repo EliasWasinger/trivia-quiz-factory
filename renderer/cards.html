@@ -158,6 +158,10 @@ window.initScene = async function (cfg) {
     });
   }
   await Promise.all(waits);
+  // The badge subtitle must stop before the picture frames (x ≈ 1000 px).
+  const sm = $('t-u').querySelector('small');
+  if (cfg.kind === 'thumb' && sm) { let fs = 46; const rr = document.createRange(); rr.selectNodeContents(sm); sm.style.whiteSpace = 'nowrap';
+    while (rr.getBoundingClientRect().right > 990 && fs > 24) { fs -= 2; sm.style.fontSize = fs + 'px'; } }
   // Shrink long titles so they never run into the picture frames.
   for (const id of ['t-l1', 't-l2', 'i-title']) {
     const el = $(id), max = id === 'i-title' ? 1760 : 880;
