@@ -1,0 +1,4906 @@
+{
+ "theme": "flags",
+ "generated": "2026-12-19",
+ "items": [
+  {
+   "id": "flag-tr",
+   "theme": "flags",
+   "answer": {
+    "en": "Turkey",
+    "es": "Turquía"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 434,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/1920px-Flag_of_Turkey.svg.png",
+   "fit": "contain",
+   "credit": "Flag: David Benbennick (original author) · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q43",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg"
+   },
+   "fact": "Its capital is Ankara.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-fr",
+   "theme": "flags",
+   "answer": {
+    "en": "France",
+    "es": "Francia"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 428,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/1920px-Flag_of_France.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q142",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg"
+   },
+   "fact": "Its capital is Paris.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-us",
+   "theme": "flags",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 427,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/1920px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q30",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg"
+   },
+   "fact": "Its capital is Washington, D.C..",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ru",
+   "theme": "flags",
+   "answer": {
+    "en": "Russia",
+    "es": "Rusia"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 421,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/1920px-Flag_of_Russia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Peter the Great · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q159",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg"
+   },
+   "fact": "Its capital is Moscow.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-jp",
+   "theme": "flags",
+   "answer": {
+    "en": "Japan",
+    "es": "Japón"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 419,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/1920px-Flag_of_Japan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q17",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+   },
+   "fact": "Its capital is Tokyo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-it",
+   "theme": "flags",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 408,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/1920px-Flag_of_Italy.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q38",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg"
+   },
+   "fact": "Its capital is Rome.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-in",
+   "theme": "flags",
+   "answer": {
+    "en": "India",
+    "es": "India"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 404,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/1920px-Flag_of_India.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Government of India · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q668",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg"
+   },
+   "fact": "Its capital is New Delhi.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-de",
+   "theme": "flags",
+   "answer": {
+    "en": "Germany",
+    "es": "Alemania"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 404,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/1920px-Flag_of_Germany.svg.png",
+   "fit": "contain",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q183",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg"
+   },
+   "fact": "Its capital is Berlin.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-fi",
+   "theme": "flags",
+   "answer": {
+    "en": "Finland",
+    "es": "Finlandia"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 402,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/1920px-Flag_of_Finland.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q33",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg"
+   },
+   "fact": "Its capital is Helsinki.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mx",
+   "theme": "flags",
+   "answer": {
+    "en": "Mexico",
+    "es": "México"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 402,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/1920px-Flag_of_Mexico.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q96",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
+   },
+   "fact": "Its capital is Mexico City.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cn",
+   "theme": "flags",
+   "answer": {
+    "en": "China",
+    "es": "República Popular China"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 402,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/1920px-Flag_of_the_People%27s_Republic_of_China.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Zeng Liansong · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q148",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg"
+   },
+   "fact": "Its capital is Beijing.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-au",
+   "theme": "flags",
+   "answer": {
+    "en": "Australia",
+    "es": "Australia"
+   },
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 401,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/1920px-Flag_of_Australia_%28converted%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q408",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg"
+   },
+   "fact": "Its capital is Canberra.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ca",
+   "theme": "flags",
+   "answer": {
+    "en": "Canada",
+    "es": "Canadá"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 398,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/1920px-Flag_of_Canada_%28Pantone%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q16",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg"
+   },
+   "fact": "Its capital is Ottawa.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-gb",
+   "theme": "flags",
+   "answer": {
+    "en": "United Kingdom",
+    "es": "Reino Unido"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 397,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/1920px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q145",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg"
+   },
+   "fact": "Its capital is London.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-es",
+   "theme": "flags",
+   "answer": {
+    "en": "Spain",
+    "es": "España"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 396,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q29",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg"
+   },
+   "fact": "Its capital is Madrid.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-no",
+   "theme": "flags",
+   "answer": {
+    "en": "Norway",
+    "es": "Noruega"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 394,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/1920px-Flag_of_Norway.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q20",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg"
+   },
+   "fact": "Its capital is Oslo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-eg",
+   "theme": "flags",
+   "answer": {
+    "en": "Egypt",
+    "es": "Egipto"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 393,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q79",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg"
+   },
+   "fact": "Its capital is Cairo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-pl",
+   "theme": "flags",
+   "answer": {
+    "en": "Poland",
+    "es": "Polonia"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 391,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/1920px-Flag_of_Poland.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q36",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg"
+   },
+   "fact": "Its capital is Warsaw.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ua",
+   "theme": "flags",
+   "answer": {
+    "en": "Ukraine",
+    "es": "Ucrania"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 389,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/1920px-Flag_of_Ukraine.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Government of Ukraine · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q212",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg"
+   },
+   "fact": "Its capital is Kyiv.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-al",
+   "theme": "flags",
+   "answer": {
+    "en": "Albania",
+    "es": "Albania"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 388,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/1920px-Flag_of_Albania.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Sadik Kaceli · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q222",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg"
+   },
+   "fact": "Its capital is Tirana.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-br",
+   "theme": "flags",
+   "answer": {
+    "en": "Brazil",
+    "es": "Brasil"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 387,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/1920px-Flag_of_Brazil.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q155",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg"
+   },
+   "fact": "Its capital is Brasília.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ch",
+   "theme": "flags",
+   "answer": {
+    "en": "Switzerland",
+    "es": "Suiza"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 386,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/1920px-Flag_of_Switzerland.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q39",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg"
+   },
+   "fact": "Its capital is Bern.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-be",
+   "theme": "flags",
+   "answer": {
+    "en": "Belgium",
+    "es": "Bélgica"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 385,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/1920px-Flag_of_Belgium.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Dbenbenn and others · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q31",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg"
+   },
+   "fact": "Its capital is Brussels.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cl",
+   "theme": "flags",
+   "answer": {
+    "en": "Chile",
+    "es": "Chile"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 384,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/1920px-Flag_of_Chile.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See file history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q298",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg"
+   },
+   "fact": "Its capital is Santiago.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-il",
+   "theme": "flags",
+   "answer": {
+    "en": "Israel",
+    "es": "Israel"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 380,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/1920px-Flag_of_Israel.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q801",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg"
+   },
+   "fact": "Its capital is Jerusalem.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ir",
+   "theme": "flags",
+   "answer": {
+    "en": "Iran",
+    "es": "Irán"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 378,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/1920px-Flag_of_Iran.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q794",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg"
+   },
+   "fact": "Its capital is Tehran.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-gr",
+   "theme": "flags",
+   "answer": {
+    "en": "Greece",
+    "es": "Grecia"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 377,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/1920px-Flag_of_Greece.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q41",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg"
+   },
+   "fact": "Its capital is Athens.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-dz",
+   "theme": "flags",
+   "answer": {
+    "en": "Algeria",
+    "es": "Argelia"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 374,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/1920px-Flag_of_Algeria.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q262",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg"
+   },
+   "fact": "Its capital is Algiers.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ar",
+   "theme": "flags",
+   "answer": {
+    "en": "Argentina",
+    "es": "Argentina"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 372,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/1920px-Flag_of_Argentina.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q414",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg"
+   },
+   "fact": "Its capital is Buenos Aires.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-at",
+   "theme": "flags",
+   "answer": {
+    "en": "Austria",
+    "es": "Austria"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 372,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/1920px-Flag_of_Austria.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q40",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg"
+   },
+   "fact": "Its capital is Vienna.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-pt",
+   "theme": "flags",
+   "answer": {
+    "en": "Portugal",
+    "es": "Portugal"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 372,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/1920px-Flag_of_Portugal_%28official%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q45",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg"
+   },
+   "fact": "Its capital is Lisbon.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-vn",
+   "theme": "flags",
+   "answer": {
+    "en": "Vietnam",
+    "es": "Vietnam"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 371,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Vietnam.svg/1920px-Flag_of_Vietnam.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q881",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg"
+   },
+   "fact": "Its capital is Hanoi.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-se",
+   "theme": "flags",
+   "answer": {
+    "en": "Sweden",
+    "es": "Suecia"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 369,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/1920px-Flag_of_Sweden.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q34",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg"
+   },
+   "fact": "Its capital is Stockholm.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-za",
+   "theme": "flags",
+   "answer": {
+    "en": "South Africa",
+    "es": "Sudáfrica"
+   },
+   "group": "Southern Africa",
+   "region": "Africa",
+   "popularity": 368,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/1920px-Flag_of_South_Africa.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q258",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
+   },
+   "fact": "Its capital is Bloemfontein.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-co",
+   "theme": "flags",
+   "answer": {
+    "en": "Colombia",
+    "es": "Colombia"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 367,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/1920px-Flag_of_Colombia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q739",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg"
+   },
+   "fact": "Its capital is Bogotá.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-id",
+   "theme": "flags",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 366,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/1920px-Flag_of_Indonesia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Jayakatwang · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q252",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg"
+   },
+   "fact": "Its capital is Jakarta.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-az",
+   "theme": "flags",
+   "answer": {
+    "en": "Azerbaijan",
+    "es": "Azerbaiyán"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 364,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Azerbaijan.svg/1920px-Flag_of_Azerbaijan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: SKopp and others · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q227",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg"
+   },
+   "fact": "Its capital is Baku.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-af",
+   "theme": "flags",
+   "answer": {
+    "en": "Afghanistan",
+    "es": "Afganistán"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 364,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_the_Taliban.svg/1920px-Flag_of_the_Taliban.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Taliban Vector: Lexicon · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q889",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg"
+   },
+   "fact": "Its capital is Kabul.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bg",
+   "theme": "flags",
+   "answer": {
+    "en": "Bulgaria",
+    "es": "Bulgaria"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 361,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/1920px-Flag_of_Bulgaria.svg.png",
+   "fit": "contain",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q219",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg"
+   },
+   "fact": "Its capital is Sofia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-by",
+   "theme": "flags",
+   "answer": {
+    "en": "Belarus",
+    "es": "Bielorrusia"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 360,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/1920px-Flag_of_Belarus.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Nikolai Gusev · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q184",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg"
+   },
+   "fact": "Its capital is Minsk.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-hu",
+   "theme": "flags",
+   "answer": {
+    "en": "Hungary",
+    "es": "Hungría"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 358,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/1920px-Flag_of_Hungary.svg.png",
+   "fit": "contain",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q28",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg"
+   },
+   "fact": "Its capital is Budapest.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-hr",
+   "theme": "flags",
+   "answer": {
+    "en": "Croatia",
+    "es": "Croacia"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 358,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/1920px-Flag_of_Croatia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q224",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg"
+   },
+   "fact": "Its capital is Zagreb.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-pk",
+   "theme": "flags",
+   "answer": {
+    "en": "Pakistan",
+    "es": "Pakistán"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 358,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/1920px-Flag_of_Pakistan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: User:Zscout370 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q843",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg"
+   },
+   "fact": "Its capital is Islamabad.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-am",
+   "theme": "flags",
+   "answer": {
+    "en": "Armenia",
+    "es": "Armenia"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 357,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_Armenia.svg/1920px-Flag_of_Armenia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Stepan Malkhasyants Vector: SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q399",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg"
+   },
+   "fact": "Its capital is Yerevan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-is",
+   "theme": "flags",
+   "answer": {
+    "en": "Iceland",
+    "es": "Islandia"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 356,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/1920px-Flag_of_Iceland.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q189",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg"
+   },
+   "fact": "Its capital is Reykjavík.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-kr",
+   "theme": "flags",
+   "answer": {
+    "en": "South Korea",
+    "es": "Corea del Sur"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 356,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/1920px-Flag_of_South_Korea.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q884",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg"
+   },
+   "fact": "Its capital is Seoul.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-th",
+   "theme": "flags",
+   "answer": {
+    "en": "Thailand",
+    "es": "Tailandia"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 356,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/1920px-Flag_of_Thailand.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q869",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg"
+   },
+   "fact": "Its capital is Bangkok.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cz",
+   "theme": "flags",
+   "answer": {
+    "en": "Czech Republic",
+    "es": "República Checa"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 355,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/1920px-Flag_of_the_Czech_Republic.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Jaroslav Kursa · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q213",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg"
+   },
+   "fact": "Its capital is Prague.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-nz",
+   "theme": "flags",
+   "answer": {
+    "en": "New Zealand",
+    "es": "Nueva Zelanda"
+   },
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 354,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/1920px-Flag_of_New_Zealand.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q664",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg"
+   },
+   "fact": "Its capital is Wellington.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ee",
+   "theme": "flags",
+   "answer": {
+    "en": "Estonia",
+    "es": "Estonia"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 353,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/1920px-Flag_of_Estonia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q191",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg"
+   },
+   "fact": "Its capital is Tallinn.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-lt",
+   "theme": "flags",
+   "answer": {
+    "en": "Lithuania",
+    "es": "Lituania"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 352,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/1920px-Flag_of_Lithuania.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q37",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg"
+   },
+   "fact": "Its capital is Vilnius.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-rs",
+   "theme": "flags",
+   "answer": {
+    "en": "Serbia",
+    "es": "Serbia"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 351,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/1920px-Flag_of_Serbia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q403",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg"
+   },
+   "fact": "Its capital is Belgrade.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sa",
+   "theme": "flags",
+   "answer": {
+    "en": "Saudi Arabia",
+    "es": "Arabia Saudí"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 351,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/1920px-Flag_of_Saudi_Arabia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: The Shura Council · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q851",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg"
+   },
+   "fact": "Its capital is Riyadh.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ge",
+   "theme": "flags",
+   "answer": {
+    "en": "Georgia",
+    "es": "Georgia"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 350,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Georgia.svg/1920px-Flag_of_Georgia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Last update by MapGrid SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q230",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg"
+   },
+   "fact": "Its capital is Tbilisi.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-iq",
+   "theme": "flags",
+   "answer": {
+    "en": "Iraq",
+    "es": "Irak"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 350,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/1920px-Flag_of_Iraq.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q796",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg"
+   },
+   "fact": "Its capital is Baghdad.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-kz",
+   "theme": "flags",
+   "answer": {
+    "en": "Kazakhstan",
+    "es": "Kazajistán"
+   },
+   "group": "Central Asia",
+   "region": "Asia",
+   "popularity": 350,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/1920px-Flag_of_Kazakhstan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Shaken Niyazbekop · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q232",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg"
+   },
+   "fact": "Its capital is Astana.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ng",
+   "theme": "flags",
+   "answer": {
+    "en": "Nigeria",
+    "es": "Nigeria"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 350,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/1920px-Flag_of_Nigeria.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Jon Harald Søby. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1033",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg"
+   },
+   "fact": "Its capital is Abuja.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-et",
+   "theme": "flags",
+   "answer": {
+    "en": "Ethiopia",
+    "es": "Etiopía"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 349,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/1920px-Flag_of_Ethiopia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q115",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg"
+   },
+   "fact": "Its capital is Addis Ababa.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bd",
+   "theme": "flags",
+   "answer": {
+    "en": "Bangladesh",
+    "es": "Bangladés"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 349,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/1920px-Flag_of_Bangladesh.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q902",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg"
+   },
+   "fact": "Its capital is Dhaka.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ro",
+   "theme": "flags",
+   "answer": {
+    "en": "Romania",
+    "es": "Rumania"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 348,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Romania.svg/1920px-Flag_of_Romania.svg.png",
+   "fit": "contain",
+   "credit": "Flag: AdiJapan · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q218",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg"
+   },
+   "fact": "Its capital is Bucharest.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ve",
+   "theme": "flags",
+   "answer": {
+    "en": "Venezuela",
+    "es": "Venezuela"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 347,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/1920px-Flag_of_Venezuela.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Various, see File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q717",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg"
+   },
+   "fact": "Its capital is Caracas.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-va",
+   "theme": "flags",
+   "answer": {
+    "en": "Vatican City",
+    "es": "Ciudad del Vaticano"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 345,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_%282023%E2%80%93present%29.svg/1920px-Flag_of_Vatican_City_%282023%E2%80%93present%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Goran_tek-en · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q237",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_(2023%E2%80%93present).svg"
+   },
+   "fact": "Its capital is Vatican City.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ie",
+   "theme": "flags",
+   "answer": {
+    "en": "Ireland",
+    "es": "Irlanda"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 344,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/1920px-Flag_of_Ireland.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Éire · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q27",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg"
+   },
+   "fact": "Its capital is Dublin.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-my",
+   "theme": "flags",
+   "answer": {
+    "en": "Malaysia",
+    "es": "Malasia"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 343,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/1920px-Flag_of_Malaysia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q833",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg"
+   },
+   "fact": "Its capital is Kuala Lumpur.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ba",
+   "theme": "flags",
+   "answer": {
+    "en": "Bosnia and Herzegovina",
+    "es": "Bosnia y Herzegovina"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 342,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Bosnia_and_Herzegovina.svg/1920px-Flag_of_Bosnia_and_Herzegovina.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Mladen Kolobarić · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q225",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Bosnia_and_Herzegovina.svg"
+   },
+   "fact": "Its capital is Sarajevo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sk",
+   "theme": "flags",
+   "answer": {
+    "en": "Slovakia",
+    "es": "Eslovaquia"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 340,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Flag_of_Slovakia.svg/1920px-Flag_of_Slovakia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q214",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg"
+   },
+   "fact": "Its capital is Bratislava.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ke",
+   "theme": "flags",
+   "answer": {
+    "en": "Kenya",
+    "es": "Kenia"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 338,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Kenya.svg/1920px-Flag_of_Kenya.svg.png",
+   "fit": "contain",
+   "credit": "Flag: User:Pumbaa80 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q114",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg"
+   },
+   "fact": "Its capital is Nairobi.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sy",
+   "theme": "flags",
+   "answer": {
+    "en": "Syria",
+    "es": "Siria"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 338,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/1920px-Flag_of_Syria_%282025-%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q858",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg"
+   },
+   "fact": "Its capital is Damascus.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-lv",
+   "theme": "flags",
+   "answer": {
+    "en": "Latvia",
+    "es": "Letonia"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 335,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/1920px-Flag_of_Latvia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Ansis Cīrulis Vector: SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q211",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg"
+   },
+   "fact": "Its capital is Riga.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cd",
+   "theme": "flags",
+   "answer": {
+    "en": "DR Congo",
+    "es": "República Democrática del Congo"
+   },
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 335,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg/1920px-Flag_of_the_Democratic_Republic_of_the_Congo.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Nightstallion · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q974",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg"
+   },
+   "fact": "Its capital is Kinshasa.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ph",
+   "theme": "flags",
+   "answer": {
+    "en": "Philippines",
+    "es": "Filipinas"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 335,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/1920px-Flag_of_the_Philippines.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q928",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg"
+   },
+   "fact": "Its capital is Manila.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ma",
+   "theme": "flags",
+   "answer": {
+    "en": "Morocco",
+    "es": "Marruecos"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 335,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/1920px-Flag_of_Morocco.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Denelson83, Zscout370 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1028",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg"
+   },
+   "fact": "Its capital is Rabat.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sd",
+   "theme": "flags",
+   "answer": {
+    "en": "Sudan",
+    "es": "Sudán"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 335,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/1920px-Flag_of_Sudan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1049",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg"
+   },
+   "fact": "Its capital is Khartoum.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-lu",
+   "theme": "flags",
+   "answer": {
+    "en": "Luxembourg",
+    "es": "Luxemburgo"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 334,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/1920px-Flag_of_Luxembourg.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q32",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg"
+   },
+   "fact": "Its capital is Luxembourg.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ly",
+   "theme": "flags",
+   "answer": {
+    "en": "Libya",
+    "es": "Libia"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 334,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/1920px-Flag_of_Libya.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1016",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg"
+   },
+   "fact": "Its capital is Tripoli.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sg",
+   "theme": "flags",
+   "answer": {
+    "en": "Singapore",
+    "es": "Singapur"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 333,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/1920px-Flag_of_Singapore.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q334",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg"
+   },
+   "fact": "Its capital is Singapore.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-kh",
+   "theme": "flags",
+   "answer": {
+    "en": "Cambodia",
+    "es": "Camboya"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 333,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_Cambodia.svg/1920px-Flag_of_Cambodia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q424",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg"
+   },
+   "fact": "Its capital is Phnom Penh.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-pe",
+   "theme": "flags",
+   "answer": {
+    "en": "Peru",
+    "es": "Perú"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 333,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/1920px-Flag_of_Peru.svg.png",
+   "fit": "contain",
+   "credit": "Flag: David Benbennick · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q419",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg"
+   },
+   "fact": "Its capital is Lima.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ad",
+   "theme": "flags",
+   "answer": {
+    "en": "Andorra",
+    "es": "Andorra"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 333,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Andorra.svg/1920px-Flag_of_Andorra.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Napoleon III Vector: HansenBCN · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q228",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Andorra.svg"
+   },
+   "fact": "Its capital is Andorra la Vella.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-si",
+   "theme": "flags",
+   "answer": {
+    "en": "Slovenia",
+    "es": "Eslovenia"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 331,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Flag_of_Slovenia.svg/1920px-Flag_of_Slovenia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Marko Pogačnik Vector: Achim1999 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q215",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg"
+   },
+   "fact": "Its capital is Ljubljana.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-md",
+   "theme": "flags",
+   "answer": {
+    "en": "Moldova",
+    "es": "Moldavia"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 330,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Moldova.svg/1920px-Flag_of_Moldova.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Gheorghe Vrabie · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q217",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg"
+   },
+   "fact": "Its capital is Chișinău.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-lb",
+   "theme": "flags",
+   "answer": {
+    "en": "Lebanon",
+    "es": "Líbano"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 330,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Flag_of_Lebanon.svg/1920px-Flag_of_Lebanon.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Henri Pharaon · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q822",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg"
+   },
+   "fact": "Its capital is Beirut.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-tn",
+   "theme": "flags",
+   "answer": {
+    "en": "Tunisia",
+    "es": "Túnez"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 329,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/1920px-Flag_of_Tunisia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Various Wikimedia Commons' contributors · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q948",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg"
+   },
+   "fact": "Its capital is Tunis.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mk",
+   "theme": "flags",
+   "answer": {
+    "en": "North Macedonia",
+    "es": "Macedonia del Norte"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 327,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_North_Macedonia.svg/1920px-Flag_of_North_Macedonia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: User:SKopp, redrawn by User:Gabbe · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q221",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg"
+   },
+   "fact": "Its capital is Skopje.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cy",
+   "theme": "flags",
+   "answer": {
+    "en": "Cyprus",
+    "es": "Chipre"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 327,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Cyprus.svg/1920px-Flag_of_Cyprus.svg.png",
+   "fit": "contain",
+   "credit": "Flag: İsmet Güney, SVG by User:Vzb83~commonswiki · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q229",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg"
+   },
+   "fact": "Its capital is Nicosia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-gh",
+   "theme": "flags",
+   "answer": {
+    "en": "Ghana",
+    "es": "Ghana"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 326,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Ghana.svg/1920px-Flag_of_Ghana.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Theodosia Okoh · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q117",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg"
+   },
+   "fact": "Its capital is Accra.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mt",
+   "theme": "flags",
+   "answer": {
+    "en": "Malta",
+    "es": "Malta"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 326,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Malta.svg/1920px-Flag_of_Malta.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q233",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg"
+   },
+   "fact": "Its capital is Valletta.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ao",
+   "theme": "flags",
+   "answer": {
+    "en": "Angola",
+    "es": "Angola"
+   },
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 326,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Flag_of_Angola.svg/1920px-Flag_of_Angola.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q916",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg"
+   },
+   "fact": "Its capital is Luanda.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-so",
+   "theme": "flags",
+   "answer": {
+    "en": "Somalia",
+    "es": "Somalia"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 326,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_Somalia.svg/1920px-Flag_of_Somalia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: see upload history · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1045",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg"
+   },
+   "fact": "Its capital is Mogadishu.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-uy",
+   "theme": "flags",
+   "answer": {
+    "en": "Uruguay",
+    "es": "Uruguay"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 325,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/1920px-Flag_of_Uruguay.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q77",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg"
+   },
+   "fact": "Its capital is Montevideo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-np",
+   "theme": "flags",
+   "answer": {
+    "en": "Nepal",
+    "es": "Nepal"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 325,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Flag_of_Nepal.svg/1920px-Flag_of_Nepal.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Drawn by Pumbaa80, Achim1999 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q837",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg"
+   },
+   "fact": "Its capital is Kathmandu.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mn",
+   "theme": "flags",
+   "answer": {
+    "en": "Mongolia",
+    "es": "Mongolia"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 323,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/1920px-Flag_of_Mongolia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q711",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg"
+   },
+   "fact": "Its capital is Ulaanbaatar.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-kg",
+   "theme": "flags",
+   "answer": {
+    "en": "Kyrgyzstan",
+    "es": "Kirguistán"
+   },
+   "group": "Central Asia",
+   "region": "Asia",
+   "popularity": 322,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Flag_of_Kyrgyzstan.svg/1920px-Flag_of_Kyrgyzstan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Shakiev N.T., Primov U.B. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q813",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg"
+   },
+   "fact": "Its capital is Bishkek.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-me",
+   "theme": "flags",
+   "answer": {
+    "en": "Montenegro",
+    "es": "Montenegro"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 322,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Montenegro.svg/1920px-Flag_of_Montenegro.svg.png",
+   "fit": "contain",
+   "credit": "Flag: B1mbo, Froztbyte, Great Brightstar · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q236",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg"
+   },
+   "fact": "Its capital is Podgorica.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mc",
+   "theme": "flags",
+   "answer": {
+    "en": "Monaco",
+    "es": "Mónaco"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 321,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/1920px-Flag_of_Monaco.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q235",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg"
+   },
+   "fact": "Its capital is Monaco.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mg",
+   "theme": "flags",
+   "answer": {
+    "en": "Madagascar",
+    "es": "Madagascar"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 321,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Madagascar.svg/1920px-Flag_of_Madagascar.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1019",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg"
+   },
+   "fact": "Its capital is Antananarivo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-tz",
+   "theme": "flags",
+   "answer": {
+    "en": "Tanzania",
+    "es": "Tanzania"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 321,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tanzania.svg/1920px-Flag_of_Tanzania.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q924",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg"
+   },
+   "fact": "Its capital is Dodoma.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-zw",
+   "theme": "flags",
+   "answer": {
+    "en": "Zimbabwe",
+    "es": "Zimbabue"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 320,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Flag_of_Zimbabwe.svg/1920px-Flag_of_Zimbabwe.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q954",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg"
+   },
+   "fact": "Its capital is Harare.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-td",
+   "theme": "flags",
+   "answer": {
+    "en": "Chad",
+    "es": "Chad"
+   },
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 319,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/1920px-Flag_of_Chad.svg.png",
+   "fit": "contain",
+   "credit": "Flag: SKopp &amp; others (see upload log) · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q657",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg"
+   },
+   "fact": "Its capital is N'Djamena.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ye",
+   "theme": "flags",
+   "answer": {
+    "en": "Yemen",
+    "es": "Yemen"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 319,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Yemen.svg/1920px-Flag_of_Yemen.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q805",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg"
+   },
+   "fact": "Its capital is Aden.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ae",
+   "theme": "flags",
+   "answer": {
+    "en": "United Arab Emirates",
+    "es": "Emiratos Árabes Unidos"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 319,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/1920px-Flag_of_the_United_Arab_Emirates.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Abdulla Mohammed Al Maainah · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q878",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Emirates.svg"
+   },
+   "fact": "Its capital is Abu Dhabi.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-la",
+   "theme": "flags",
+   "answer": {
+    "en": "Laos",
+    "es": "Laos"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 318,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Laos.svg/1920px-Flag_of_Laos.svg.png",
+   "fit": "contain",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q819",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg"
+   },
+   "fact": "Its capital is Vientiane.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mm",
+   "theme": "flags",
+   "answer": {
+    "en": "Myanmar",
+    "es": "Birmania"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 318,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/1920px-Flag_of_Myanmar.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q836",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg"
+   },
+   "fact": "Its capital is Naypyidaw.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ec",
+   "theme": "flags",
+   "answer": {
+    "en": "Ecuador",
+    "es": "Ecuador"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 317,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/1920px-Flag_of_Ecuador.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q736",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg"
+   },
+   "fact": "Its capital is Quito.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-tw",
+   "theme": "flags",
+   "answer": {
+    "en": "Taiwan",
+    "es": "República de China"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 317,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/1920px-Flag_of_the_Republic_of_China.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Sun Yat-sen · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q865",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg"
+   },
+   "fact": "Its capital is Taipei.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-na",
+   "theme": "flags",
+   "answer": {
+    "en": "Namibia",
+    "es": "Namibia"
+   },
+   "group": "Southern Africa",
+   "region": "Africa",
+   "popularity": 317,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Namibia.svg/1920px-Flag_of_Namibia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: SVG by Vzb83~commonswiki et al. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1030",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg"
+   },
+   "fact": "Its capital is Windhoek.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-jo",
+   "theme": "flags",
+   "answer": {
+    "en": "Jordan",
+    "es": "Jordania"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 316,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Flag_of_Jordan.svg/1920px-Flag_of_Jordan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q810",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg"
+   },
+   "fact": "Its capital is Amman.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-li",
+   "theme": "flags",
+   "answer": {
+    "en": "Liechtenstein",
+    "es": "Liechtenstein"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 315,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Flag_of_Liechtenstein.svg/1920px-Flag_of_Liechtenstein.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Mnmazur and others · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q347",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg"
+   },
+   "fact": "Its capital is Vaduz.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bw",
+   "theme": "flags",
+   "answer": {
+    "en": "Botswana",
+    "es": "Botsuana"
+   },
+   "group": "Southern Africa",
+   "region": "Africa",
+   "popularity": 315,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_Botswana.svg/1920px-Flag_of_Botswana.svg.png",
+   "fit": "contain",
+   "credit": "Flag: SKopp, Gabbe, Madden · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q963",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg"
+   },
+   "fact": "Its capital is Gaborone.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-kp",
+   "theme": "flags",
+   "answer": {
+    "en": "North Korea",
+    "es": "Corea del Norte"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 314,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Flag_of_North_Korea_%282026%E2%80%93present%29.svg/1920px-Flag_of_North_Korea_%282026%E2%80%93present%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q423",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea_(2026%E2%80%93present).svg"
+   },
+   "fact": "Its capital is Pyongyang.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bo",
+   "theme": "flags",
+   "answer": {
+    "en": "Bolivia",
+    "es": "Bolivia"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 314,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/1920px-Flag_of_Bolivia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See file history' below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q750",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Bolivia.svg"
+   },
+   "fact": "Its capital is Sucre.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ci",
+   "theme": "flags",
+   "answer": {
+    "en": "Ivory Coast",
+    "es": "Costa de Marfil"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 314,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_C%C3%B4te_d%27Ivoire.svg/1920px-Flag_of_C%C3%B4te_d%27Ivoire.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1008",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_C%C3%B4te_d%27Ivoire.svg"
+   },
+   "fact": "Its capital is Yamoussoukro.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cm",
+   "theme": "flags",
+   "answer": {
+    "en": "Cameroon",
+    "es": "Camerún"
+   },
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 314,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Flag_of_Cameroon.svg/1920px-Flag_of_Cameroon.svg.png",
+   "fit": "contain",
+   "credit": "Flag: (of code) -xfi- · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1009",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg"
+   },
+   "fact": "Its capital is Yaoundé.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sm",
+   "theme": "flags",
+   "answer": {
+    "en": "San Marino",
+    "es": "San Marino"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 313,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_San_Marino.svg/1920px-Flag_of_San_Marino.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q238",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg"
+   },
+   "fact": "Its capital is San Marino.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-py",
+   "theme": "flags",
+   "answer": {
+    "en": "Paraguay",
+    "es": "Paraguay"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 312,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Paraguay.svg/1920px-Flag_of_Paraguay.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Republica del Paraguay · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q733",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay.svg"
+   },
+   "fact": "Its capital is Asunción.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cu",
+   "theme": "flags",
+   "answer": {
+    "en": "Cuba",
+    "es": "Cuba"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 312,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/1920px-Flag_of_Cuba.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Miguel Teurbe Tolón and Narciso López · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q241",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg"
+   },
+   "fact": "Its capital is Havana.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ml",
+   "theme": "flags",
+   "answer": {
+    "en": "Mali",
+    "es": "Mali"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 312,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Mali.svg/1920px-Flag_of_Mali.svg.png",
+   "fit": "contain",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q912",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Mali.svg"
+   },
+   "fact": "Its capital is Bamako.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ug",
+   "theme": "flags",
+   "answer": {
+    "en": "Uganda",
+    "es": "Uganda"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 312,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/1920px-Flag_of_Uganda.svg.png",
+   "fit": "contain",
+   "credit": "Flag: tobias · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1036",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg"
+   },
+   "fact": "Its capital is Kampala.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-lk",
+   "theme": "flags",
+   "answer": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 311,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1920px-Flag_of_Sri_Lanka.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q854",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg"
+   },
+   "fact": "Its capital is Sri Jayawardenepura Kotte.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-uz",
+   "theme": "flags",
+   "answer": {
+    "en": "Uzbekistan",
+    "es": "Uzbekistán"
+   },
+   "group": "Central Asia",
+   "region": "Asia",
+   "popularity": 310,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Uzbekistan.svg/1920px-Flag_of_Uzbekistan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Farhod Yoʻldoshev · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q265",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Uzbekistan.svg"
+   },
+   "fact": "Its capital is Tashkent.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-er",
+   "theme": "flags",
+   "answer": {
+    "en": "Eritrea",
+    "es": "Eritrea"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 309,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Flag_of_Eritrea.svg/1920px-Flag_of_Eritrea.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q986",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg"
+   },
+   "fact": "Its capital is Asmara.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-zm",
+   "theme": "flags",
+   "answer": {
+    "en": "Zambia",
+    "es": "Zambia"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 309,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Zambia.svg/1920px-Flag_of_Zambia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Gabriel Ellison · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q953",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg"
+   },
+   "fact": "Its capital is Lusaka.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bf",
+   "theme": "flags",
+   "answer": {
+    "en": "Burkina Faso",
+    "es": "Burkina Faso"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 309,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Burkina_Faso.svg/1920px-Flag_of_Burkina_Faso.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q965",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg"
+   },
+   "fact": "Its capital is Ouagadougou.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sn",
+   "theme": "flags",
+   "answer": {
+    "en": "Senegal",
+    "es": "Senegal"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 309,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/1920px-Flag_of_Senegal.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original upload by Nightstallion · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1041",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg"
+   },
+   "fact": "Its capital is Dakar.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-tj",
+   "theme": "flags",
+   "answer": {
+    "en": "Tajikistan",
+    "es": "Tayikistán"
+   },
+   "group": "Central Asia",
+   "region": "Asia",
+   "popularity": 308,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Tajikistan.svg/1920px-Flag_of_Tajikistan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q863",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg"
+   },
+   "fact": "Its capital is Dushanbe.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bj",
+   "theme": "flags",
+   "answer": {
+    "en": "Benin",
+    "es": "Benín"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 308,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/1920px-Flag_of_Benin.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Drawn by User:SKopp, rewritten by User:Gabbe · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q962",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Benin.svg"
+   },
+   "fact": "Its capital is Porto-Novo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bh",
+   "theme": "flags",
+   "answer": {
+    "en": "Bahrain",
+    "es": "Baréin"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 307,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Bahrain.svg/1920px-Flag_of_Bahrain.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Source: Drawn by SKopp, rewritten by Zscout370 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q398",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg"
+   },
+   "fact": "Its capital is Manama.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mr",
+   "theme": "flags",
+   "answer": {
+    "en": "Mauritania",
+    "es": "Mauritania"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 307,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Flag_of_Mauritania.svg/1920px-Flag_of_Mauritania.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1025",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg"
+   },
+   "fact": "Its capital is Nouakchott.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-kw",
+   "theme": "flags",
+   "answer": {
+    "en": "Kuwait",
+    "es": "Kuwait"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 306,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Flag_of_Kuwait.svg/1920px-Flag_of_Kuwait.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q817",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuwait.svg"
+   },
+   "fact": "Its capital is Kuwait City.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bt",
+   "theme": "flags",
+   "answer": {
+    "en": "Bhutan",
+    "es": "Bután"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 306,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/1920px-Flag_of_Bhutan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q917",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+   },
+   "fact": "Its capital is Thimphu.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-pa",
+   "theme": "flags",
+   "answer": {
+    "en": "Panama",
+    "es": "Panamá"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 304,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Flag_of_Panama.svg/1920px-Flag_of_Panama.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Zscout370 et al. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q804",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg"
+   },
+   "fact": "Its capital is Panama City.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mz",
+   "theme": "flags",
+   "answer": {
+    "en": "Mozambique",
+    "es": "Mozambique"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 304,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Mozambique.svg/1920px-Flag_of_Mozambique.svg.png",
+   "fit": "contain",
+   "credit": "Flag: FRELIMO · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1029",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg"
+   },
+   "fact": "Its capital is Maputo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-rw",
+   "theme": "flags",
+   "answer": {
+    "en": "Rwanda",
+    "es": "Ruanda"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 304,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Rwanda.svg/1920px-Flag_of_Rwanda.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Unknown Vector: Zscout370 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1037",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg"
+   },
+   "fact": "Its capital is Kigali.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bi",
+   "theme": "flags",
+   "answer": {
+    "en": "Burundi",
+    "es": "Burundi"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 304,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Flag_of_Burundi.svg/1920px-Flag_of_Burundi.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q967",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg"
+   },
+   "fact": "Its capital is Gitega.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cr",
+   "theme": "flags",
+   "answer": {
+    "en": "Costa Rica",
+    "es": "Costa Rica"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 303,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Costa_Rica.svg/1920px-Flag_of_Costa_Rica.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q800",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg"
+   },
+   "fact": "Its capital is San José.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-gw",
+   "theme": "flags",
+   "answer": {
+    "en": "Guinea-Bissau",
+    "es": "Guinea-Bisáu"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 302,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Guinea-Bissau.svg/1920px-Flag_of_Guinea-Bissau.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1007",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg"
+   },
+   "fact": "Its capital is Bissau.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-gn",
+   "theme": "flags",
+   "answer": {
+    "en": "Guinea",
+    "es": "Guinea"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 302,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Flag_of_Guinea.svg/1920px-Flag_of_Guinea.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1006",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg"
+   },
+   "fact": "Its capital is Conakry.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cf",
+   "theme": "flags",
+   "answer": {
+    "en": "Central African Republic",
+    "es": "República Centroafricana"
+   },
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 302,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Central_African_Republic.svg/1920px-Flag_of_the_Central_African_Republic.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Barthélemy Boganda · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q929",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Central_African_Republic.svg"
+   },
+   "fact": "Its capital is Bangui.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-tg",
+   "theme": "flags",
+   "answer": {
+    "en": "Togo",
+    "es": "Togo"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 302,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_Togo_%283-2%29.svg/1920px-Flag_of_Togo_%283-2%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Sangjinhwa · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q945",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo_(3-2).svg"
+   },
+   "fact": "Its capital is Lomé.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ne",
+   "theme": "flags",
+   "answer": {
+    "en": "Niger",
+    "es": "Níger"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 302,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Flag_of_Niger.svg/1920px-Flag_of_Niger.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1032",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Niger.svg"
+   },
+   "fact": "Its capital is Niamey.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-hn",
+   "theme": "flags",
+   "answer": {
+    "en": "Honduras",
+    "es": "Honduras"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 301,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg/1920px-Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Kes47 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q783",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Honduras_(1949%E2%80%932022,_2026%E2%80%93present).svg"
+   },
+   "fact": "Its capital is Tegucigalpa.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-gm",
+   "theme": "flags",
+   "answer": {
+    "en": "Gambia",
+    "es": "Gambia"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 301,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_The_Gambia.svg/1920px-Flag_of_The_Gambia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1005",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg"
+   },
+   "fact": "Its capital is Banjul.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-dj",
+   "theme": "flags",
+   "answer": {
+    "en": "Djibouti",
+    "es": "Yibuti"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 300,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_Djibouti.svg/1920px-Flag_of_Djibouti.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q977",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg"
+   },
+   "fact": "Its capital is Djibouti.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cg",
+   "theme": "flags",
+   "answer": {
+    "en": "Congo",
+    "es": "Congo"
+   },
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 300,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_the_Republic_of_the_Congo.svg/1920px-Flag_of_the_Republic_of_the_Congo.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q971",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg"
+   },
+   "fact": "Its capital is Brazzaville.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-tm",
+   "theme": "flags",
+   "answer": {
+    "en": "Turkmenistan",
+    "es": "Turkmenistán"
+   },
+   "group": "Central Asia",
+   "region": "Asia",
+   "popularity": 299,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Turkmenistan.svg/1920px-Flag_of_Turkmenistan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q874",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkmenistan.svg"
+   },
+   "fact": "Its capital is Ashgabat.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-om",
+   "theme": "flags",
+   "answer": {
+    "en": "Oman",
+    "es": "Omán"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 298,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Oman.svg/1920px-Flag_of_Oman.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · OGL-om 1.0 · Wikimedia Commons",
+   "license": "OGL-om 1.0",
+   "source": {
+    "wikidata": "Q842",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg"
+   },
+   "fact": "Its capital is Muscat.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "license: OGL-om 1.0"
+   }
+  },
+  {
+   "id": "flag-mw",
+   "theme": "flags",
+   "answer": {
+    "en": "Malawi",
+    "es": "Malaui"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 298,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_Malawi.svg/1920px-Flag_of_Malawi.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Unknown author Vector: Achim1999 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1020",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Malawi.svg"
+   },
+   "fact": "Its capital is Lilongwe.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bn",
+   "theme": "flags",
+   "answer": {
+    "en": "Brunei",
+    "es": "Brunéi"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 298,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Brunei.svg/1920px-Flag_of_Brunei.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Nightstallion · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q921",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Brunei.svg"
+   },
+   "fact": "Its capital is Bandar Seri Begawan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ga",
+   "theme": "flags",
+   "answer": {
+    "en": "Gabon",
+    "es": "Gabón"
+   },
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 296,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Flag_of_Gabon.svg/1920px-Flag_of_Gabon.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Léon Augé and Pierre Claver Eyeghe · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1000",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Gabon.svg"
+   },
+   "fact": "Its capital is Libreville.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ht",
+   "theme": "flags",
+   "answer": {
+    "en": "Haiti",
+    "es": "Haití"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 294,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Haiti.svg/1920px-Flag_of_Haiti.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q790",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg"
+   },
+   "fact": "Its capital is Port-au-Prince.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-cv",
+   "theme": "flags",
+   "answer": {
+    "en": "Cape Verde",
+    "es": "Cabo Verde"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 294,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Cape_Verde_%2810-17%29.svg/1920px-Flag_of_Cape_Verde_%2810-17%29.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Pedro Gregório Vector: SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1011",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde_(10-17).svg"
+   },
+   "fact": "Its capital is Praia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sl",
+   "theme": "flags",
+   "answer": {
+    "en": "Sierra Leone",
+    "es": "Sierra Leona"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 294,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Sierra_Leone.svg/1920px-Flag_of_Sierra_Leone.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1044",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg"
+   },
+   "fact": "Its capital is Freetown.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-tl",
+   "theme": "flags",
+   "answer": {
+    "en": "Timor-Leste",
+    "es": "Timor Oriental"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 293,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_East_Timor.svg/1920px-Flag_of_East_Timor.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history, below, for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q574",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg"
+   },
+   "fact": "Its capital is Dili.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-lr",
+   "theme": "flags",
+   "answer": {
+    "en": "Liberia",
+    "es": "Liberia"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 293,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flag_of_Liberia.svg/1920px-Flag_of_Liberia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Government of Liberia · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1014",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Liberia.svg"
+   },
+   "fact": "Its capital is Monrovia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-qa",
+   "theme": "flags",
+   "answer": {
+    "en": "Qatar",
+    "es": "Catar"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 291,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Qatar.svg/1920px-Flag_of_Qatar.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q846",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg"
+   },
+   "fact": "Its capital is Doha.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mv",
+   "theme": "flags",
+   "answer": {
+    "en": "Maldives",
+    "es": "Maldivas"
+   },
+   "group": "Southern Asia",
+   "region": "Seven seas (open ocean)",
+   "popularity": 290,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Maldives.svg/1920px-Flag_of_Maldives.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history, below, for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q826",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg"
+   },
+   "fact": "Its capital is Malé.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-pg",
+   "theme": "flags",
+   "answer": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea"
+   },
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 289,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/1920px-Flag_of_Papua_New_Guinea.svg.png",
+   "fit": "contain",
+   "credit": "Flag: User:Nightstallion · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q691",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg"
+   },
+   "fact": "Its capital is Port Moresby.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sv",
+   "theme": "flags",
+   "answer": {
+    "en": "El Salvador",
+    "es": "El Salvador"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 289,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_El_Salvador.svg/1920px-Flag_of_El_Salvador.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q792",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg"
+   },
+   "fact": "Its capital is San Salvador.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sr",
+   "theme": "flags",
+   "answer": {
+    "en": "Suriname",
+    "es": "Surinam"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 288,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Flag_of_Suriname.svg/1920px-Flag_of_Suriname.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q730",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg"
+   },
+   "fact": "Its capital is Paramaribo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-gy",
+   "theme": "flags",
+   "answer": {
+    "en": "Guyana",
+    "es": "Guyana"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 287,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_Guyana.svg/1920px-Flag_of_Guyana.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Whitney Smith · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q734",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg"
+   },
+   "fact": "Its capital is Georgetown.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sz",
+   "theme": "flags",
+   "answer": {
+    "en": "Eswatini",
+    "es": "Suazilandia"
+   },
+   "group": "Southern Africa",
+   "region": "Africa",
+   "popularity": 287,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Flag_of_Eswatini.svg/1920px-Flag_of_Eswatini.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Sobhuza II · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1050",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg"
+   },
+   "fact": "Its capital is Mbabane.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-gq",
+   "theme": "flags",
+   "answer": {
+    "en": "Equatorial Guinea",
+    "es": "Guinea Ecuatorial"
+   },
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 285,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Equatorial_Guinea.svg/1920px-Flag_of_Equatorial_Guinea.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q983",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Equatorial_Guinea.svg"
+   },
+   "fact": "Its capital is Ciudad de la Paz.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-xk",
+   "theme": "flags",
+   "answer": {
+    "en": "Kosovo",
+    "es": "Kosovo"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 285,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Kosovo.svg/1920px-Flag_of_Kosovo.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1246",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Kosovo.svg"
+   },
+   "fact": "Its capital is Pristina.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mu",
+   "theme": "flags",
+   "answer": {
+    "en": "Mauritius",
+    "es": "Mauricio"
+   },
+   "group": "Eastern Africa",
+   "region": "Seven seas (open ocean)",
+   "popularity": 285,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Mauritius.svg/1920px-Flag_of_Mauritius.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1027",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritius.svg"
+   },
+   "fact": "Its capital is Port Louis.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ni",
+   "theme": "flags",
+   "answer": {
+    "en": "Nicaragua",
+    "es": "Nicaragua"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 284,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Nicaragua.svg/1920px-Flag_of_Nicaragua.svg.png",
+   "fit": "contain",
+   "credit": "Flag: C records · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q811",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg"
+   },
+   "fact": "Its capital is Managua.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-km",
+   "theme": "flags",
+   "answer": {
+    "en": "Comoros",
+    "es": "Comoras"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 284,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Flag_of_the_Comoros.svg/1920px-Flag_of_the_Comoros.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: Comoros; Vector: see file history · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q970",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Comoros.svg"
+   },
+   "fact": "Its capital is Moroni.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-jm",
+   "theme": "flags",
+   "answer": {
+    "en": "Jamaica",
+    "es": "Jamaica"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 283,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/1920px-Flag_of_Jamaica.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q766",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg"
+   },
+   "fact": "Its capital is Kingston.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-gt",
+   "theme": "flags",
+   "answer": {
+    "en": "Guatemala",
+    "es": "Guatemala"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 283,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Flag_of_Guatemala.svg/1920px-Flag_of_Guatemala.svg.png",
+   "fit": "contain",
+   "credit": "Flag: K21edgo · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q774",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg"
+   },
+   "fact": "Its capital is Guatemala City.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ls",
+   "theme": "flags",
+   "answer": {
+    "en": "Lesotho",
+    "es": "Lesoto"
+   },
+   "group": "Southern Africa",
+   "region": "Africa",
+   "popularity": 283,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Flag_of_Lesotho.svg/1920px-Flag_of_Lesotho.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1013",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Lesotho.svg"
+   },
+   "fact": "Its capital is Maseru.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ss",
+   "theme": "flags",
+   "answer": {
+    "en": "South Sudan",
+    "es": "Sudán del Sur"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 283,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_South_Sudan.svg/1920px-Flag_of_South_Sudan.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Achim1999 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q958",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg"
+   },
+   "fact": "Its capital is Juba.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-fj",
+   "theme": "flags",
+   "answer": {
+    "en": "Fiji",
+    "es": "Fiyi"
+   },
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 282,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Fiji.svg/1920px-Flag_of_Fiji.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Tessa Mackenzie · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q712",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg"
+   },
+   "fact": "Its capital is Suva.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-do",
+   "theme": "flags",
+   "answer": {
+    "en": "Dominican Republic",
+    "es": "República Dominicana"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 282,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_the_Dominican_Republic.svg/1920px-Flag_of_the_Dominican_Republic.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Juan Pablo Duarte · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q786",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg"
+   },
+   "fact": "Its capital is Santo Domingo.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bz",
+   "theme": "flags",
+   "answer": {
+    "en": "Belize",
+    "es": "Belice"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 282,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Flag_of_Belize.svg/1920px-Flag_of_Belize.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Caleb Moore · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q242",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Belize.svg"
+   },
+   "fact": "Its capital is Belmopan.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bs",
+   "theme": "flags",
+   "answer": {
+    "en": "Bahamas",
+    "es": "Bahamas"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 281,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Flag_of_the_Bahamas.svg/1920px-Flag_of_the_Bahamas.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Government of Bahamas · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q778",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg"
+   },
+   "fact": "Its capital is Nassau.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-bb",
+   "theme": "flags",
+   "answer": {
+    "en": "Barbados",
+    "es": "Barbados"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 278,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/1920px-Flag_of_Barbados.svg.png",
+   "fit": "contain",
+   "credit": "Flag: User:Denelson83 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q244",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg"
+   },
+   "fact": "Its capital is Bridgetown.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sc",
+   "theme": "flags",
+   "answer": {
+    "en": "Seychelles",
+    "es": "Seychelles"
+   },
+   "group": "Eastern Africa",
+   "region": "Seven seas (open ocean)",
+   "popularity": 278,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Seychelles.svg/1920px-Flag_of_Seychelles.svg.png",
+   "fit": "contain",
+   "credit": "Flag: User:Vxb83 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1042",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg"
+   },
+   "fact": "Its capital is Victoria.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-st",
+   "theme": "flags",
+   "answer": {
+    "en": "São Tomé and Príncipe",
+    "es": "Santo Tomé y Príncipe"
+   },
+   "group": "Middle Africa",
+   "region": "Africa",
+   "popularity": 275,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg/1920px-Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1039",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg"
+   },
+   "fact": "Its capital is São Tomé.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-dm",
+   "theme": "flags",
+   "answer": {
+    "en": "Dominica",
+    "es": "Dominica"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 268,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flag_of_Dominica.svg/1920px-Flag_of_Dominica.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Alwin Bully · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q784",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg"
+   },
+   "fact": "Its capital is Roseau.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-nr",
+   "theme": "flags",
+   "answer": {
+    "en": "Nauru",
+    "es": "Nauru"
+   },
+   "group": "Micronesia",
+   "region": "Oceania",
+   "popularity": 266,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Flag_of_Nauru.svg/1920px-Flag_of_Nauru.svg.png",
+   "fit": "contain",
+   "credit": "Flag: User:Skimel · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q697",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Nauru.svg"
+   },
+   "fact": "Its capital is Yaren District.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-vu",
+   "theme": "flags",
+   "answer": {
+    "en": "Vanuatu",
+    "es": "Vanuatu"
+   },
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 266,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/1920px-Flag_of_Vanuatu.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Kalontas Mahlon · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q686",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg"
+   },
+   "fact": "Its capital is Port Vila.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ag",
+   "theme": "flags",
+   "answer": {
+    "en": "Antigua and Barbuda",
+    "es": "Antigua y Barbuda"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 266,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Antigua_and_Barbuda.svg/1920px-Flag_of_Antigua_and_Barbuda.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q781",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg"
+   },
+   "fact": "Its capital is St. John's.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ws",
+   "theme": "flags",
+   "answer": {
+    "en": "Samoa",
+    "es": "Samoa"
+   },
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 264,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Samoa.svg/1920px-Flag_of_Samoa.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q683",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg"
+   },
+   "fact": "Its capital is Apia.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-to",
+   "theme": "flags",
+   "answer": {
+    "en": "Tonga",
+    "es": "Tonga"
+   },
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 263,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Tonga.svg/1920px-Flag_of_Tonga.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Uelingatoni Ngu Tupoumalohi · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q678",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg"
+   },
+   "fact": "Its capital is Nukuʻalofa.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-pw",
+   "theme": "flags",
+   "answer": {
+    "en": "Palau",
+    "es": "Palaos"
+   },
+   "group": "Micronesia",
+   "region": "Oceania",
+   "popularity": 259,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Palau.svg/1920px-Flag_of_Palau.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Original: John Blau Skebong Vector: Nightstallion · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q695",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Palau.svg"
+   },
+   "fact": "Its capital is Ngerulmud.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-tv",
+   "theme": "flags",
+   "answer": {
+    "en": "Tuvalu",
+    "es": "Tuvalu"
+   },
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 255,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tuvalu.svg/1920px-Flag_of_Tuvalu.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q672",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg"
+   },
+   "fact": "Its capital is Funafuti.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-gd",
+   "theme": "flags",
+   "answer": {
+    "en": "Grenada",
+    "es": "Granada"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 253,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Grenada.svg/1920px-Flag_of_Grenada.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See file history below for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q769",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg"
+   },
+   "fact": "Its capital is St. George's.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ki",
+   "theme": "flags",
+   "answer": {
+    "en": "Kiribati",
+    "es": "Kiribati"
+   },
+   "group": "Micronesia",
+   "region": "Oceania",
+   "popularity": 251,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kiribati.svg/1920px-Flag_of_Kiribati.svg.png",
+   "fit": "contain",
+   "credit": "Flag: User:Hanzlan · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q710",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg"
+   },
+   "fact": "Its capital is South Tarawa.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-tt",
+   "theme": "flags",
+   "answer": {
+    "en": "Trinidad and Tobago",
+    "es": "Trinidad y Tobago"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 251,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Trinidad_and_Tobago.svg/1920px-Flag_of_Trinidad_and_Tobago.svg.png",
+   "fit": "contain",
+   "credit": "Flag: See File history, below, for details. · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q754",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg"
+   },
+   "fact": "Its capital is Port of Spain.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-sb",
+   "theme": "flags",
+   "answer": {
+    "en": "Solomon Islands",
+    "es": "Islas Salomón"
+   },
+   "group": "Oceania",
+   "region": "Oceania",
+   "popularity": 245,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Flag_of_the_Solomon_Islands.svg/1920px-Flag_of_the_Solomon_Islands.svg.png",
+   "fit": "contain",
+   "credit": "Flag: User:SKopp · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q685",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg"
+   },
+   "fact": "Its capital is Honiara.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-kn",
+   "theme": "flags",
+   "answer": {
+    "en": "Saint Kitts and Nevis",
+    "es": "San Cristóbal y Nieves"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 239,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Saint_Kitts_and_Nevis.svg/1920px-Flag_of_Saint_Kitts_and_Nevis.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Edrice Lewis · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q763",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg"
+   },
+   "fact": "Its capital is Basseterre.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-mh",
+   "theme": "flags",
+   "answer": {
+    "en": "Marshall Islands",
+    "es": "Islas Marshall"
+   },
+   "group": "Micronesia",
+   "region": "Oceania",
+   "popularity": 238,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flag_of_the_Marshall_Islands.svg/1920px-Flag_of_the_Marshall_Islands.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q709",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Marshall_Islands.svg"
+   },
+   "fact": "Its capital is Majuro.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-vc",
+   "theme": "flags",
+   "answer": {
+    "en": "Saint Vincent and the Grenadines",
+    "es": "San Vicente y las Granadinas"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 238,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Flag_of_Saint_Vincent_and_the_Grenadines.svg/1920px-Flag_of_Saint_Vincent_and_the_Grenadines.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q757",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg"
+   },
+   "fact": "Its capital is Kingstown.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-lc",
+   "theme": "flags",
+   "answer": {
+    "en": "Saint Lucia",
+    "es": "Santa Lucía"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 237,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Saint_Lucia.svg/1920px-Flag_of_Saint_Lucia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Dunstan St Omer · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q760",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg"
+   },
+   "fact": "Its capital is Castries.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-ps",
+   "theme": "flags",
+   "answer": {
+    "en": "Palestine",
+    "es": "Palestina"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 227,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/1920px-Flag_of_Palestine.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q219060",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg"
+   },
+   "fact": "Its capital is Ramallah.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-fm",
+   "theme": "flags",
+   "answer": {
+    "en": "Micronesia",
+    "es": "Estados Federados de Micronesia"
+   },
+   "group": "Micronesia",
+   "region": "Oceania",
+   "popularity": 225,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Flag_of_the_Federated_States_of_Micronesia.svg/1920px-Flag_of_the_Federated_States_of_Micronesia.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q702",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Federated_States_of_Micronesia.svg"
+   },
+   "fact": "Its capital is Palikir.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  },
+  {
+   "id": "flag-nl",
+   "theme": "flags",
+   "answer": {
+    "en": "Netherlands",
+    "es": "Reino de los Países Bajos"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 107,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/1920px-Flag_of_the_Netherlands.svg.png",
+   "fit": "contain",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q29999",
+    "commons": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg"
+   },
+   "fact": "Its capital is Amsterdam.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "official flag"
+   }
+  }
+ ]
+}

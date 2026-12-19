@@ -1,0 +1,3186 @@
+{
+ "theme": "food",
+ "generated": "2026-12-19",
+ "items": [
+  {
+   "id": "food-Q188788",
+   "theme": "food",
+   "answer": {
+    "en": "Egypt",
+    "es": "Egipto"
+   },
+   "dish": {
+    "en": "falafel",
+    "es": "faláfel"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 87,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Falafel_beim_Isarinselfest_M%C3%BCnchen_2.jpg/1280px-Falafel_beim_Isarinselfest_M%C3%BCnchen_2.jpg",
+   "fit": "cover",
+   "caption": "falafel · Egypt",
+   "credit": "Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q188788",
+    "commons": "https://commons.wikimedia.org/wiki/File:Falafel_beim_Isarinselfest_M%C3%BCnchen_2.jpg"
+   },
+   "fact": "falafel: Tamiyya or falafel  or  is an Egyptian fried  minced beans  dish which spread to other countries with some variations and alternatives as using  minced chickpeas  instead of minced beans.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q20034",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "lasagna",
+    "es": "lasaña"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 81,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Meaty_Lasagna_8of8_%288736299782%29.jpg",
+   "fit": "cover",
+   "caption": "lasagna · Italy",
+   "credit": "Photo: Breville USA · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q20034",
+    "commons": "https://commons.wikimedia.org/wiki/File:Meaty_Lasagna_8of8_(8736299782).jpg"
+   },
+   "fact": "lasagna: layered pasta dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q375",
+   "theme": "food",
+   "answer": {
+    "en": "France",
+    "es": "Francia"
+   },
+   "dish": {
+    "en": "waffle",
+    "es": "gofre"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 68,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Gaufre_molle.jpg",
+   "fit": "cover",
+   "caption": "waffle · France",
+   "credit": "Photo: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q375",
+    "commons": "https://commons.wikimedia.org/wiki/File:Gaufre_molle.jpg"
+   },
+   "fact": "waffle: batter- or dough-based food cooked between two patterned, shaped plates.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q44541",
+   "theme": "food",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "dish": {
+    "en": "pancake",
+    "es": "panqueque"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 67,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pancakes_on_table_3.jpg/1280px-Pancakes_on_table_3.jpg",
+   "fit": "cover",
+   "caption": "pancake · United States",
+   "credit": "Photo: Shisma · CC BY 4.0 · Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "source": {
+    "wikidata": "Q44541",
+    "commons": "https://commons.wikimedia.org/wiki/File:Pancakes_on_table_3.jpg"
+   },
+   "fact": "pancake: a brown thin, round cake made of eggs, milk and flour.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q208105",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "risotto",
+    "es": "risotto"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 66,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Risotto_Weihnachten_2020_13.jpg/1280px-Risotto_Weihnachten_2020_13.jpg",
+   "fit": "cover",
+   "caption": "risotto · Italy",
+   "credit": "Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q208105",
+    "commons": "https://commons.wikimedia.org/wiki/File:Risotto_Weihnachten_2020_13.jpg"
+   },
+   "fact": "risotto: Italian rice dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q281278",
+   "theme": "food",
+   "answer": {
+    "en": "Russia",
+    "es": "Rusia"
+   },
+   "dish": {
+    "en": "Olivier salad",
+    "es": "ensalada rusa"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 66,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2023_Sa%C5%82atka_jarzynowa_%281%29.jpg/1280px-2023_Sa%C5%82atka_jarzynowa_%281%29.jpg",
+   "fit": "cover",
+   "caption": "Olivier salad · Russia",
+   "credit": "Photo: Jacek Halicki · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q281278",
+    "commons": "https://commons.wikimedia.org/wiki/File:2023_Sa%C5%82atka_jarzynowa_(1).jpg"
+   },
+   "fact": "Olivier salad: salad dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q12200",
+   "theme": "food",
+   "answer": {
+    "en": "France",
+    "es": "Francia"
+   },
+   "dish": {
+    "en": "crêpe",
+    "es": "crepe"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 64,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/1280px-Crepes_dsc07085.jpg",
+   "fit": "cover",
+   "caption": "crêpe · France",
+   "credit": "Photo: David Monniaux · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q12200",
+    "commons": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg"
+   },
+   "fact": "crêpe: type of very thin pancake.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q390823",
+   "theme": "food",
+   "answer": {
+    "en": "Mexico",
+    "es": "México"
+   },
+   "dish": {
+    "en": "burrito",
+    "es": "burrito"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 59,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Breakfast_burritos.jpg/1280px-Breakfast_burritos.jpg",
+   "fit": "cover",
+   "caption": "burrito · Mexico",
+   "credit": "Photo: jeffreyw · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q390823",
+    "commons": "https://commons.wikimedia.org/wiki/File:Breakfast_burritos.jpg"
+   },
+   "fact": "burrito: Mexican dish consisting of a wheat flour tortilla wrapped or folded into a cylindrical shape to completely enclose the filling.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q404973",
+   "theme": "food",
+   "answer": {
+    "en": "China",
+    "es": "República Popular China"
+   },
+   "dish": {
+    "en": "Peking duck",
+    "es": "Pato laqueado a la pekinesa"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 55,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Vit-quay-bac-kinh-by-vit-quay-to-thi.jpg",
+   "fit": "cover",
+   "caption": "Peking duck · China",
+   "credit": "Photo: Vitquaytothi · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q404973",
+    "commons": "https://commons.wikimedia.org/wiki/File:Vit-quay-bac-kinh-by-vit-quay-to-thi.jpg"
+   },
+   "fact": "Peking duck: roast duck from Beijing (Peking).",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (500px)"
+   }
+  },
+  {
+   "id": "food-Q52406",
+   "theme": "food",
+   "answer": {
+    "en": "Switzerland",
+    "es": "Suiza"
+   },
+   "dish": {
+    "en": "muesli",
+    "es": "Muesli"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 54,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Muesli.jpg/1280px-Muesli.jpg",
+   "fit": "cover",
+   "caption": "muesli · Switzerland",
+   "credit": "Photo: CC BY-SA 2.5 · Wikimedia Commons",
+   "license": "CC BY-SA 2.5",
+   "source": {
+    "wikidata": "Q52406",
+    "commons": "https://commons.wikimedia.org/wiki/File:Muesli.jpg"
+   },
+   "fact": "muesli: breakfast dish based on unboiled rolled oats and other ingredients.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q598222",
+   "theme": "food",
+   "answer": {
+    "en": "Poland",
+    "es": "Polonia"
+   },
+   "dish": {
+    "en": "bigos",
+    "es": "Bigos"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 52,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Bigos_in_Krak%C3%B3w_%28Rynek_G%C5%82%C3%B3wny%29.jpg",
+   "fit": "cover",
+   "caption": "bigos · Poland",
+   "credit": "Photo: Alberto Racatumba from Spain / España · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q598222",
+    "commons": "https://commons.wikimedia.org/wiki/File:Bigos_in_Krak%C3%B3w_(Rynek_G%C5%82%C3%B3wny).jpg"
+   },
+   "fact": "bigos: meat and cabbage stew from Poland.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q863794",
+   "theme": "food",
+   "answer": {
+    "en": "Mexico",
+    "es": "México"
+   },
+   "dish": {
+    "en": "chili",
+    "es": "Chili con carne"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 50,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bowl_of_chili.jpg/1280px-Bowl_of_chili.jpg",
+   "fit": "cover",
+   "caption": "chili · Mexico",
+   "credit": "Photo: Carstor · CC BY-SA 2.5 · Wikimedia Commons",
+   "license": "CC BY-SA 2.5",
+   "source": {
+    "wikidata": "Q863794",
+    "commons": "https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg"
+   },
+   "fact": "chili: American stew.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q941004",
+   "theme": "food",
+   "answer": {
+    "en": "Ghana",
+    "es": "Ghana"
+   },
+   "dish": {
+    "en": "fufu",
+    "es": "Fufu"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 50,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Fufu_serving_01.jpg/1280px-Fufu_serving_01.jpg",
+   "fit": "cover",
+   "caption": "fufu · Ghana",
+   "credit": "Photo: Agoetee 123 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q941004",
+    "commons": "https://commons.wikimedia.org/wiki/File:Fufu_serving_01.jpg"
+   },
+   "fact": "fufu: dough-like food in African cuisine.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1076874",
+   "theme": "food",
+   "answer": {
+    "en": "China",
+    "es": "República Popular China"
+   },
+   "dish": {
+    "en": "fried rice",
+    "es": "arroz frito"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 50,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Malapascua%2C_Vegetable_fried_rice%2C_Philippines.jpg/1280px-Malapascua%2C_Vegetable_fried_rice%2C_Philippines.jpg",
+   "fit": "cover",
+   "caption": "fried rice · China",
+   "credit": "Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "source": {
+    "wikidata": "Q1076874",
+    "commons": "https://commons.wikimedia.org/wiki/File:Malapascua,_Vegetable_fried_rice,_Philippines.jpg"
+   },
+   "fact": "fried rice: cooked rice stir-fried with eggs and other ingredients.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q865004",
+   "theme": "food",
+   "answer": {
+    "en": "Morocco",
+    "es": "Marruecos"
+   },
+   "dish": {
+    "en": "tajine",
+    "es": "tajín"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 49,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tajines_in_a_pottery_shop_in_Morocco.jpg/1280px-Tajines_in_a_pottery_shop_in_Morocco.jpg",
+   "fit": "cover",
+   "caption": "tajine · Morocco",
+   "credit": "Photo: Jafri Ali · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q865004",
+    "commons": "https://commons.wikimedia.org/wiki/File:Tajines_in_a_pottery_shop_in_Morocco.jpg"
+   },
+   "fact": "tajine: traditional Amazigh (Berber) stew named after the earthenware pot it was cooked in Morocco.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q905527",
+   "theme": "food",
+   "answer": {
+    "en": "Japan",
+    "es": "Japón"
+   },
+   "dish": {
+    "en": "takoyaki",
+    "es": "Takoyaki"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 46,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Takoyaki_by_yomi955.jpg",
+   "fit": "cover",
+   "caption": "takoyaki · Japan",
+   "credit": "Photo: heiwa4126 · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q905527",
+    "commons": "https://commons.wikimedia.org/wiki/File:Takoyaki_by_yomi955.jpg"
+   },
+   "fact": "takoyaki: ball-shaped Japanese snack with octopus.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (800px)"
+   }
+  },
+  {
+   "id": "food-Q865325",
+   "theme": "food",
+   "answer": {
+    "en": "Mexico",
+    "es": "México"
+   },
+   "dish": {
+    "en": "quesadilla",
+    "es": "quesadilla mexicana"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 44,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Quesadilles_de_Blanes_amb_salses.jpg/1280px-Quesadilles_de_Blanes_amb_salses.jpg",
+   "fit": "cover",
+   "caption": "quesadilla · Mexico",
+   "credit": "Photo: Brunnaiz · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q865325",
+    "commons": "https://commons.wikimedia.org/wiki/File:Quesadilles_de_Blanes_amb_salses.jpg"
+   },
+   "fact": "quesadilla: Mexican dish consisting of a tortilla filled with cheese and then grilled.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1432724",
+   "theme": "food",
+   "answer": {
+    "en": "Turkey",
+    "es": "Turquía"
+   },
+   "dish": {
+    "en": "sujuk",
+    "es": "sucuk"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 43,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sucuk-1.jpg/1280px-Sucuk-1.jpg",
+   "fit": "cover",
+   "caption": "sujuk · Turkey",
+   "credit": "Photo: Rainer Zenz · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q1432724",
+    "commons": "https://commons.wikimedia.org/wiki/File:Sucuk-1.jpg"
+   },
+   "fact": "sujuk: dry, spicy, fermented sausage of several Anatolian, Balkan, Middle Eastern and Central Asian cuisines.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1520293",
+   "theme": "food",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "dish": {
+    "en": "rendang",
+    "es": "Rendang"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 43,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Rendang-padang.jpg",
+   "fit": "cover",
+   "caption": "rendang · Indonesia",
+   "credit": "Photo: Icfam90 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q1520293",
+    "commons": "https://commons.wikimedia.org/wiki/File:Rendang-padang.jpg"
+   },
+   "fact": "rendang: spicy meat dish.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (640px)"
+   }
+  },
+  {
+   "id": "food-Q575790",
+   "theme": "food",
+   "answer": {
+    "en": "Hungary",
+    "es": "Hungría"
+   },
+   "dish": {
+    "en": "lángos",
+    "es": "Lángos"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 43,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Langos_Eger_Hungary.jpg/1280px-Langos_Eger_Hungary.jpg",
+   "fit": "cover",
+   "caption": "lángos · Hungary",
+   "credit": "Photo: sikeri · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q575790",
+    "commons": "https://commons.wikimedia.org/wiki/File:Langos_Eger_Hungary.jpg"
+   },
+   "fact": "lángos: Hungarian snack.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q876096",
+   "theme": "food",
+   "answer": {
+    "en": "Mexico",
+    "es": "México"
+   },
+   "dish": {
+    "en": "enchilada",
+    "es": "Enchilada"
+   },
+   "group": "Central America",
+   "region": "North America",
+   "popularity": 43,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Festival_de_la_Enchilada_59.jpg/1280px-Festival_de_la_Enchilada_59.jpg",
+   "fit": "cover",
+   "caption": "enchilada · Mexico",
+   "credit": "Photo: Lameirasb · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q876096",
+    "commons": "https://commons.wikimedia.org/wiki/File:Festival_de_la_Enchilada_59.jpg"
+   },
+   "fact": "enchilada: corn tortilla rolled around a filling and covered with a chili pepper sauce.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q828043",
+   "theme": "food",
+   "answer": {
+    "en": "France",
+    "es": "Francia"
+   },
+   "dish": {
+    "en": "bouillabaisse",
+    "es": "Bouillabaisse"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 43,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bullabessa.jpg",
+   "fit": "cover",
+   "caption": "bouillabaisse · France",
+   "credit": "Photo: Slastic · CC BY 3.0 · Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "source": {
+    "wikidata": "Q828043",
+    "commons": "https://commons.wikimedia.org/wiki/File:Bullabessa.jpg"
+   },
+   "fact": "bouillabaisse: traditional Provençal fish stew.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (674px)"
+   }
+  },
+  {
+   "id": "food-Q12491",
+   "theme": "food",
+   "answer": {
+    "en": "France",
+    "es": "Francia"
+   },
+   "dish": {
+    "en": "mille-feuille",
+    "es": "milhojas"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 42,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Mille-feuille_20100916.jpg/1280px-Mille-feuille_20100916.jpg",
+   "fit": "cover",
+   "caption": "mille-feuille · France",
+   "credit": "Photo: Georges Seguin (Okki) · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q12491",
+    "commons": "https://commons.wikimedia.org/wiki/File:Mille-feuille_20100916.jpg"
+   },
+   "fact": "mille-feuille: French pastry.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q141293",
+   "theme": "food",
+   "answer": {
+    "en": "Turkey",
+    "es": "Turquía"
+   },
+   "dish": {
+    "en": "dondurma",
+    "es": "Maraş dondurması"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 40,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dondurma_with_kabak.jpg/1280px-Dondurma_with_kabak.jpg",
+   "fit": "cover",
+   "caption": "dondurma · Turkey",
+   "credit": "Photo: E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q141293",
+    "commons": "https://commons.wikimedia.org/wiki/File:Dondurma_with_kabak.jpg"
+   },
+   "fact": "dondurma: Turkish variety of ice cream.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q209304",
+   "theme": "food",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "dish": {
+    "en": "gado-gado",
+    "es": "Gado-gado"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 40,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gado-gado_in_Jakarta.JPG/1280px-Gado-gado_in_Jakarta.JPG",
+   "fit": "cover",
+   "caption": "gado-gado · Indonesia",
+   "credit": "Photo: Sakurai Midori · CC BY 3.0 · Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "source": {
+    "wikidata": "Q209304",
+    "commons": "https://commons.wikimedia.org/wiki/File:Gado-gado_in_Jakarta.JPG"
+   },
+   "fact": "gado-gado: Indonesian salad dish originating from Java island.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q500724",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "Pizza Margherita",
+    "es": "pizza margarita"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 40,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pizza-napoletana.jpg/1280px-Pizza-napoletana.jpg",
+   "fit": "cover",
+   "caption": "Pizza Margherita · Italy",
+   "credit": "Photo: Fabryx98 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q500724",
+    "commons": "https://commons.wikimedia.org/wiki/File:Pizza-napoletana.jpg"
+   },
+   "fact": "Pizza Margherita: typical Neapolitan pizza topped with tomato, mozzarella, and fresh basil.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q590076",
+   "theme": "food",
+   "answer": {
+    "en": "Canada",
+    "es": "Canadá"
+   },
+   "dish": {
+    "en": "Hawaiian pizza",
+    "es": "pizza hawaiana"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 40,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hawaiian_pizza_1.jpg/1280px-Hawaiian_pizza_1.jpg",
+   "fit": "cover",
+   "caption": "Hawaiian pizza · Canada",
+   "credit": "Photo: @joefoodie from USA · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q590076",
+    "commons": "https://commons.wikimedia.org/wiki/File:Hawaiian_pizza_1.jpg"
+   },
+   "fact": "Hawaiian pizza: pizza variety, usually topped with pineapple pieces and ham.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q934095",
+   "theme": "food",
+   "answer": {
+    "en": "Iran",
+    "es": "Irán"
+   },
+   "dish": {
+    "en": "laksa",
+    "es": "Laksa"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 39,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Thai_laksa_dish_at_Yim_Thai_Yeronga%2C_Queensland.jpg/1280px-Thai_laksa_dish_at_Yim_Thai_Yeronga%2C_Queensland.jpg",
+   "fit": "cover",
+   "caption": "laksa · Iran",
+   "credit": "Photo: Chris Olszewski · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q934095",
+    "commons": "https://commons.wikimedia.org/wiki/File:Thai_laksa_dish_at_Yim_Thai_Yeronga,_Queensland.jpg"
+   },
+   "fact": "laksa: Southeast Asian noodle soup origin from Malacca, originally introduced by Persian trader.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1057256",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "ossobuco",
+    "es": "Ossobuco"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 39,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ossobuco.jpg",
+   "fit": "cover",
+   "caption": "ossobuco · Italy",
+   "credit": "Photo: Mogens Engelund · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q1057256",
+    "commons": "https://commons.wikimedia.org/wiki/File:Ossobuco.jpg"
+   },
+   "fact": "ossobuco: Lombard dish.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (900px)"
+   }
+  },
+  {
+   "id": "food-Q1142841",
+   "theme": "food",
+   "answer": {
+    "en": "Japan",
+    "es": "Japón"
+   },
+   "dish": {
+    "en": "tonkatsu",
+    "es": "Tonkatsu"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 39,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tonkatsu_of_Kimukatsu.jpg/1280px-Tonkatsu_of_Kimukatsu.jpg",
+   "fit": "cover",
+   "caption": "tonkatsu · Japan",
+   "credit": "Photo: Minseong Kim · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q1142841",
+    "commons": "https://commons.wikimedia.org/wiki/File:Tonkatsu_of_Kimukatsu.jpg"
+   },
+   "fact": "tonkatsu: Japanese dish of deep-fried pork.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q209486",
+   "theme": "food",
+   "answer": {
+    "en": "France",
+    "es": "Francia"
+   },
+   "dish": {
+    "en": "Niçard salad",
+    "es": "ensalada nizarda"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 38,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Salade_ni%C3%A7oise_%287545098258%29.jpg/1280px-Salade_ni%C3%A7oise_%287545098258%29.jpg",
+   "fit": "cover",
+   "caption": "Niçard salad · France",
+   "credit": "Photo: cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q209486",
+    "commons": "https://commons.wikimedia.org/wiki/File:Salade_ni%C3%A7oise_(7545098258).jpg"
+   },
+   "fact": "Niçard salad: composed tomato, egg, fish and vegetable salad.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1473422",
+   "theme": "food",
+   "answer": {
+    "en": "Egypt",
+    "es": "Egipto"
+   },
+   "dish": {
+    "en": "ful medames",
+    "es": "Ful medames"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 38,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ful_medames_salad.jpg",
+   "fit": "cover",
+   "caption": "ful medames · Egypt",
+   "credit": "Photo: Canbel · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q1473422",
+    "commons": "https://commons.wikimedia.org/wiki/File:Ful_medames_salad.jpg"
+   },
+   "fact": "ful medames: Egyptian dish (salad of fava beans, chopped tomatoes, onion, parsley, lemon juice, olive oil, pepper and salt).",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (773px)"
+   }
+  },
+  {
+   "id": "food-Q429518",
+   "theme": "food",
+   "answer": {
+    "en": "Switzerland",
+    "es": "Suiza"
+   },
+   "dish": {
+    "en": "cordon bleu",
+    "es": "sanjacobo"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 38,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Cordon-bleu-2.jpg",
+   "fit": "cover",
+   "caption": "cordon bleu · Switzerland",
+   "credit": "Photo: Rainer Zenz · GPL · Wikimedia Commons",
+   "license": "GPL",
+   "source": {
+    "wikidata": "Q429518",
+    "commons": "https://commons.wikimedia.org/wiki/File:Cordon-bleu-2.jpg"
+   },
+   "fact": "cordon bleu: meat and cheese dish.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "license: GPL"
+   }
+  },
+  {
+   "id": "food-Q1197104",
+   "theme": "food",
+   "answer": {
+    "en": "Egypt",
+    "es": "Egipto"
+   },
+   "dish": {
+    "en": "koshari",
+    "es": "kushari"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 38,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Egyptian_food_Koshary.jpg/1280px-Egyptian_food_Koshary.jpg",
+   "fit": "cover",
+   "caption": "koshari · Egypt",
+   "credit": "Photo: Dina Said · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q1197104",
+    "commons": "https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg"
+   },
+   "fact": "koshari: Egyptian dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q2056399",
+   "theme": "food",
+   "answer": {
+    "en": "Turkey",
+    "es": "Turquía"
+   },
+   "dish": {
+    "en": "pastırma",
+    "es": "Pastırma"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 37,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Turkish_pastirma.jpg/1280px-Turkish_pastirma.jpg",
+   "fit": "cover",
+   "caption": "pastırma · Turkey",
+   "credit": "Photo: E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q2056399",
+    "commons": "https://commons.wikimedia.org/wiki/File:Turkish_pastirma.jpg"
+   },
+   "fact": "pastırma: Anatolian cuisine cold cut, also found in neighbouring countries.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1435874",
+   "theme": "food",
+   "answer": {
+    "en": "Kenya",
+    "es": "Kenia"
+   },
+   "dish": {
+    "en": "ugali",
+    "es": "ugali"
+   },
+   "group": "Eastern Africa",
+   "region": "Africa",
+   "popularity": 35,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ugali_and_cabbage.jpg/1280px-Ugali_and_cabbage.jpg",
+   "fit": "cover",
+   "caption": "ugali · Kenya",
+   "credit": "Photo: Mark Skipper · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q1435874",
+    "commons": "https://commons.wikimedia.org/wiki/File:Ugali_and_cabbage.jpg"
+   },
+   "fact": "ugali: type of maize flour porridge made in Africa.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q2317875",
+   "theme": "food",
+   "answer": {
+    "en": "Egypt",
+    "es": "Egipto"
+   },
+   "dish": {
+    "en": "basbousa",
+    "es": "Basbousa"
+   },
+   "group": "Northern Africa",
+   "region": "Africa",
+   "popularity": 34,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Basboosa.jpg/1280px-Basboosa.jpg",
+   "fit": "cover",
+   "caption": "basbousa · Egypt",
+   "credit": "Photo: stu_spivack · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q2317875",
+    "commons": "https://commons.wikimedia.org/wiki/File:Basboosa.jpg"
+   },
+   "fact": "basbousa: semolina or farina cake soaked in simple syrup, it was invented in the 12-16 century.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q612661",
+   "theme": "food",
+   "answer": {
+    "en": "Finland",
+    "es": "Finlandia"
+   },
+   "dish": {
+    "en": "kalakukko",
+    "es": "kalakukko"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 34,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Kalakukko_%28opened%29.jpg",
+   "fit": "cover",
+   "caption": "kalakukko · Finland",
+   "credit": "Photo: Rst2000 · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q612661",
+    "commons": "https://commons.wikimedia.org/wiki/File:Kalakukko_(opened).jpg"
+   },
+   "fact": "kalakukko: traditional food from the Finnish region of Savonia.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (800px)"
+   }
+  },
+  {
+   "id": "food-Q1133127",
+   "theme": "food",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "dish": {
+    "en": "corn dog",
+    "es": "corn dog"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 34,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Corn_dog_001.jpg/1280px-Corn_dog_001.jpg",
+   "fit": "cover",
+   "caption": "corn dog · United States",
+   "credit": "Photo: Ocdp · CC0 · Wikimedia Commons",
+   "license": "CC0",
+   "source": {
+    "wikidata": "Q1133127",
+    "commons": "https://commons.wikimedia.org/wiki/File:Corn_dog_001.jpg"
+   },
+   "fact": "corn dog: deep-fried, corn-battered hot dog on a stick.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1703796",
+   "theme": "food",
+   "answer": {
+    "en": "Iceland",
+    "es": "Islandia"
+   },
+   "dish": {
+    "en": "Hákarl",
+    "es": "Hákarl"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 34,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Brazils_cape_20260524_105118_899.png",
+   "fit": "cover",
+   "caption": "Hákarl · Iceland",
+   "credit": "Photo: Kolcria · CC0 · Wikimedia Commons",
+   "license": "CC0",
+   "source": {
+    "wikidata": "Q1703796",
+    "commons": "https://commons.wikimedia.org/wiki/File:Brazils_cape_20260524_105118_899.png"
+   },
+   "fact": "Hákarl: oi.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (64px)"
+   }
+  },
+  {
+   "id": "food-Q2339814",
+   "theme": "food",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "dish": {
+    "en": "s'more",
+    "es": "S'more"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 33,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/HersheySmore.jpg/1280px-HersheySmore.jpg",
+   "fit": "cover",
+   "caption": "s'more · United States",
+   "credit": "Photo: Jonathunder · GFDL 1.2 · Wikimedia Commons",
+   "license": "GFDL 1.2",
+   "source": {
+    "wikidata": "Q2339814",
+    "commons": "https://commons.wikimedia.org/wiki/File:HersheySmore.jpg"
+   },
+   "fact": "s'more: North American dessert.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "license: GFDL 1.2"
+   }
+  },
+  {
+   "id": "food-Q713869",
+   "theme": "food",
+   "answer": {
+    "en": "China",
+    "es": "República Popular China"
+   },
+   "dish": {
+    "en": "grass jelly",
+    "es": "Jalea de hierba"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 33,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Cincau.jpg/1280px-Cincau.jpg",
+   "fit": "cover",
+   "caption": "grass jelly · China",
+   "credit": "Photo: Supardisahabu · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q713869",
+    "commons": "https://commons.wikimedia.org/wiki/File:Cincau.jpg"
+   },
+   "fact": "grass jelly: jelly-like dessert eaten in East Asia.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q2082064",
+   "theme": "food",
+   "answer": {
+    "en": "France",
+    "es": "Francia"
+   },
+   "dish": {
+    "en": "Consommé",
+    "es": "Consomé"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 33,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bruehe-2.jpg/1280px-Bruehe-2.jpg",
+   "fit": "cover",
+   "caption": "Consommé · France",
+   "credit": "Photo: User:Rainer Zenz · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q2082064",
+    "commons": "https://commons.wikimedia.org/wiki/File:Bruehe-2.jpg"
+   },
+   "fact": "Consommé: type of clear soup.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1726195",
+   "theme": "food",
+   "answer": {
+    "en": "Ukraine",
+    "es": "Ucrania"
+   },
+   "dish": {
+    "en": "Syrniki",
+    "es": "Syrniki"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 33,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Syrniki6.jpg/1280px-Syrniki6.jpg",
+   "fit": "cover",
+   "caption": "Syrniki · Ukraine",
+   "credit": "Photo: Tatyana Morozyuk, color processing by Off-shell · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q1726195",
+    "commons": "https://commons.wikimedia.org/wiki/File:Syrniki6.jpg"
+   },
+   "fact": "Syrniki: fried cheese pancakes from Eastern cuisine.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q997633",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "amatriciana sauce",
+    "es": "Amatriciana"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 32,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bucatini_amatriciana_Roma_2019.jpg/1280px-Bucatini_amatriciana_Roma_2019.jpg",
+   "fit": "cover",
+   "caption": "amatriciana sauce · Italy",
+   "credit": "Photo: Blackcat · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q997633",
+    "commons": "https://commons.wikimedia.org/wiki/File:Bucatini_amatriciana_Roma_2019.jpg"
+   },
+   "fact": "amatriciana sauce: Italian sauce.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1284887",
+   "theme": "food",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "dish": {
+    "en": "red velvet cake",
+    "es": "pastel de terciopelo rojo"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 32,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Red_Velvet_Cake_Waldorf_Astoria.jpg/1280px-Red_Velvet_Cake_Waldorf_Astoria.jpg",
+   "fit": "cover",
+   "caption": "red velvet cake · United States",
+   "credit": "Photo: Hennem08 · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q1284887",
+    "commons": "https://commons.wikimedia.org/wiki/File:Red_Velvet_Cake_Waldorf_Astoria.jpg"
+   },
+   "fact": "red velvet cake: chocolate cake.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q720230",
+   "theme": "food",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "dish": {
+    "en": "rojak",
+    "es": "Rujak"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 31,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Mamak_rojak.jpg/1280px-Mamak_rojak.jpg",
+   "fit": "cover",
+   "caption": "rojak · Indonesia",
+   "credit": "Photo: CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q720230",
+    "commons": "https://commons.wikimedia.org/wiki/File:Mamak_rojak.jpg"
+   },
+   "fact": "rojak: Indonesian traditional fruit and vegetable dish originating from Java island.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1061604",
+   "theme": "food",
+   "answer": {
+    "en": "India",
+    "es": "India"
+   },
+   "dish": {
+    "en": "chana masala",
+    "es": "Chana masala"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 31,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Choleindia.jpg",
+   "fit": "cover",
+   "caption": "chana masala · India",
+   "credit": "Photo: kspoddar · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q1061604",
+    "commons": "https://commons.wikimedia.org/wiki/File:Choleindia.jpg"
+   },
+   "fact": "chana masala: chickpea dish from the Indian subcontinent.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q11343150",
+   "theme": "food",
+   "answer": {
+    "en": "Iran",
+    "es": "Irán"
+   },
+   "dish": {
+    "en": "mehallabiyya",
+    "es": "muhallebi"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 30,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Turkish_muhallebi.jpg",
+   "fit": "cover",
+   "caption": "mehallabiyya · Iran",
+   "credit": "Photo: E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q11343150",
+    "commons": "https://commons.wikimedia.org/wiki/File:Turkish_muhallebi.jpg"
+   },
+   "fact": "mehallabiyya: Levantine dessert, milk pudding.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q867426",
+   "theme": "food",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "dish": {
+    "en": "Cendol",
+    "es": "Cendol"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 29,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Jakarta_street-side_Es_Cendol_4.jpg/1280px-Jakarta_street-side_Es_Cendol_4.jpg",
+   "fit": "cover",
+   "caption": "Cendol · Indonesia",
+   "credit": "Photo: Gunawan Kartapranata · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q867426",
+    "commons": "https://commons.wikimedia.org/wiki/File:Jakarta_street-side_Es_Cendol_4.jpg"
+   },
+   "fact": "Cendol: Indonesian traditional drink from Jawa Tengah.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q888832",
+   "theme": "food",
+   "answer": {
+    "en": "South Africa",
+    "es": "Sudáfrica"
+   },
+   "dish": {
+    "en": "bobotie",
+    "es": "Bobotie"
+   },
+   "group": "Southern Africa",
+   "region": "Africa",
+   "popularity": 29,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Bobotie-01.jpg",
+   "fit": "cover",
+   "caption": "bobotie · South Africa",
+   "credit": "Photo: cherrylet · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q888832",
+    "commons": "https://commons.wikimedia.org/wiki/File:Bobotie-01.jpg"
+   },
+   "fact": "bobotie: South African dish.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (511px)"
+   }
+  },
+  {
+   "id": "food-Q862557",
+   "theme": "food",
+   "answer": {
+    "en": "Japan",
+    "es": "Japón"
+   },
+   "dish": {
+    "en": "osechi",
+    "es": "Osechi"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 29,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Japanese_Osechi.jpg/1280px-Japanese_Osechi.jpg",
+   "fit": "cover",
+   "caption": "osechi · Japan",
+   "credit": "Photo: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q862557",
+    "commons": "https://commons.wikimedia.org/wiki/File:Japanese_Osechi.jpg"
+   },
+   "fact": "osechi: assortment of food delicacies celebrating Japanese New Year.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q995376",
+   "theme": "food",
+   "answer": {
+    "en": "Spain",
+    "es": "España"
+   },
+   "dish": {
+    "en": "Fabada asturiana",
+    "es": "Fabada"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 29,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Fabada_con_compangu.jpg",
+   "fit": "cover",
+   "caption": "Fabada asturiana · Spain",
+   "credit": "Photo: Amasuela, Luis Lafuente Agudín · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q995376",
+    "commons": "https://commons.wikimedia.org/wiki/File:Fabada_con_compangu.jpg"
+   },
+   "fact": "Fabada asturiana: Spanish bean stew.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1093380",
+   "theme": "food",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "dish": {
+    "en": "club sandwich",
+    "es": "Club sandwich"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 29,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Club-sandwich.jpg",
+   "fit": "cover",
+   "caption": "club sandwich · United States",
+   "credit": "Photo: Memm · CC BY 3.0 · Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "source": {
+    "wikidata": "Q1093380",
+    "commons": "https://commons.wikimedia.org/wiki/File:Club-sandwich.jpg"
+   },
+   "fact": "club sandwich: type of sandwich.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q3629971",
+   "theme": "food",
+   "answer": {
+    "en": "India",
+    "es": "India"
+   },
+   "dish": {
+    "en": "Pav bhaji",
+    "es": "Pav bhaji"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 29,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Pav_Bhaji.jpg",
+   "fit": "cover",
+   "caption": "Pav bhaji · India",
+   "credit": "Photo: Rishika Palvankar · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q3629971",
+    "commons": "https://commons.wikimedia.org/wiki/File:Pav_Bhaji.jpg"
+   },
+   "fact": "Pav bhaji: vegetable curry and bread-roll dish originating in Mumbai, India.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (732px)"
+   }
+  },
+  {
+   "id": "food-Q5016033",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "cacio e pepe",
+    "es": "cacio e pepe"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 29,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cacio_e_pepe.jpg/1280px-Cacio_e_pepe.jpg",
+   "fit": "cover",
+   "caption": "cacio e pepe · Italy",
+   "credit": "Photo: Popo le Chien · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q5016033",
+    "commons": "https://commons.wikimedia.org/wiki/File:Cacio_e_pepe.jpg"
+   },
+   "fact": "cacio e pepe: Italian pasta dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q7208574",
+   "theme": "food",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "dish": {
+    "en": "poke",
+    "es": "poke"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 29,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Shoyu_and_onion_poke.jpg",
+   "fit": "cover",
+   "caption": "poke · United States",
+   "credit": "Photo: Aquateamhungerforce · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q7208574",
+    "commons": "https://commons.wikimedia.org/wiki/File:Shoyu_and_onion_poke.jpg"
+   },
+   "fact": "poke: Hawaiian raw fish dish.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (320px)"
+   }
+  },
+  {
+   "id": "food-Q1920415",
+   "theme": "food",
+   "answer": {
+    "en": "Turkey",
+    "es": "Turquía"
+   },
+   "dish": {
+    "en": "menemen",
+    "es": "Menemen (comida)"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 29,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Menemen_%2849657982813%29.jpg/1280px-Menemen_%2849657982813%29.jpg",
+   "fit": "cover",
+   "caption": "menemen · Turkey",
+   "credit": "Photo: やましこ · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q1920415",
+    "commons": "https://commons.wikimedia.org/wiki/File:Menemen_(49657982813).jpg"
+   },
+   "fact": "menemen: Turkish tomato, fresh pepper and optional onion with egg..",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1684997",
+   "theme": "food",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "dish": {
+    "en": "lemang",
+    "es": "Lemang"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 29,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Piece_of_Lemang.jpg/1280px-Piece_of_Lemang.jpg",
+   "fit": "cover",
+   "caption": "lemang · Indonesia",
+   "credit": "Photo: Ezagren (bicara / talk) · Attribution · Wikimedia Commons",
+   "license": "Attribution",
+   "source": {
+    "wikidata": "Q1684997",
+    "commons": "https://commons.wikimedia.org/wiki/File:Piece_of_Lemang.jpg"
+   },
+   "fact": "lemang: Indonesian and Malaysian traditional food.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "license: Attribution"
+   }
+  },
+  {
+   "id": "food-Q703313",
+   "theme": "food",
+   "answer": {
+    "en": "Poland",
+    "es": "Polonia"
+   },
+   "dish": {
+    "en": "sour rye soup",
+    "es": "Żurek"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 28,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Zur.jpg/1280px-Zur.jpg",
+   "fit": "cover",
+   "caption": "sour rye soup · Poland",
+   "credit": "Photo: Radosław Drożdżewski (User:Zwiadowca21) · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q703313",
+    "commons": "https://commons.wikimedia.org/wiki/File:Zur.jpg"
+   },
+   "fact": "sour rye soup: traditional West Slavic soup.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1139527",
+   "theme": "food",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "dish": {
+    "en": "California roll",
+    "es": "California roll"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 28,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/California_Sushi_mit_Kaviar_%2826545022496%29.jpg/1280px-California_Sushi_mit_Kaviar_%2826545022496%29.jpg",
+   "fit": "cover",
+   "caption": "California roll · United States",
+   "credit": "Photo: Tim Reckmann from Hamm, Deutschland · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q1139527",
+    "commons": "https://commons.wikimedia.org/wiki/File:California_Sushi_mit_Kaviar_(26545022496).jpg"
+   },
+   "fact": "California roll: uramakizushi containing cucumber, crab or imitation crab, and avocado, originating in North America.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1202255",
+   "theme": "food",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "dish": {
+    "en": "Loco moco",
+    "es": "Loco Moco"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 28,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Loco_moco_%2832605169782%29.jpg/1280px-Loco_moco_%2832605169782%29.jpg",
+   "fit": "cover",
+   "caption": "Loco moco · United States",
+   "credit": "Photo: California Cow from Seattle, USA · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q1202255",
+    "commons": "https://commons.wikimedia.org/wiki/File:Loco_moco_(32605169782).jpg"
+   },
+   "fact": "Loco moco: Hawaiian dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q213105",
+   "theme": "food",
+   "answer": {
+    "en": "China",
+    "es": "República Popular China"
+   },
+   "dish": {
+    "en": "biangbiang noodles",
+    "es": "Fideos biangbiang"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 27,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Biang_Biang_Mian.jpg/1280px-Biang_Biang_Mian.jpg",
+   "fit": "cover",
+   "caption": "biangbiang noodles · China",
+   "credit": "Photo: Gary Soup · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q213105",
+    "commons": "https://commons.wikimedia.org/wiki/File:Biang_Biang_Mian.jpg"
+   },
+   "fact": "biangbiang noodles: Shaanxi dish of thick, broad, hand-made noodles.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1244010",
+   "theme": "food",
+   "answer": {
+    "en": "Greece",
+    "es": "Grecia"
+   },
+   "dish": {
+    "en": "Saganaki",
+    "es": "Saganaki"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 27,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Saganaki.jpg/1280px-Saganaki.jpg",
+   "fit": "cover",
+   "caption": "Saganaki · Greece",
+   "credit": "Photo: Tammy Green from Chicago, USA · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q1244010",
+    "commons": "https://commons.wikimedia.org/wiki/File:Saganaki.jpg"
+   },
+   "fact": "Saganaki: style of Greek dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q481774",
+   "theme": "food",
+   "answer": {
+    "en": "France",
+    "es": "Francia"
+   },
+   "dish": {
+    "en": "amuse-bouche",
+    "es": "amuse-gueule"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 26,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Parmesan_Pannacotta_-_Amuse_Bouche_-_Lake_House_Restaurant%2C_Daylesford.jpg",
+   "fit": "cover",
+   "caption": "amuse-bouche · France",
+   "credit": "Photo: Alpha · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q481774",
+    "commons": "https://commons.wikimedia.org/wiki/File:Parmesan_Pannacotta_-_Amuse_Bouche_-_Lake_House_Restaurant,_Daylesford.jpg"
+   },
+   "fact": "amuse-bouche: single, bite-sized hors d’œuvre.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (800px)"
+   }
+  },
+  {
+   "id": "food-Q600438",
+   "theme": "food",
+   "answer": {
+    "en": "Romania",
+    "es": "Rumania"
+   },
+   "dish": {
+    "en": "Mititei",
+    "es": "Mititei"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 26,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mititei_la_gratar.jpg/1280px-Mititei_la_gratar.jpg",
+   "fit": "cover",
+   "caption": "Mititei · Romania",
+   "credit": "Photo: Nicubunu · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q600438",
+    "commons": "https://commons.wikimedia.org/wiki/File:Mititei_la_gratar.jpg"
+   },
+   "fact": "Mititei: Romanian meat roll.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q923729",
+   "theme": "food",
+   "answer": {
+    "en": "France",
+    "es": "Francia"
+   },
+   "dish": {
+    "en": "galantine",
+    "es": "galantina"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 26,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Wachtelgalantine_mit_Taubenbrust_Sonnora_2003.jpg/1280px-Wachtelgalantine_mit_Taubenbrust_Sonnora_2003.jpg",
+   "fit": "cover",
+   "caption": "galantine · France",
+   "credit": "Photo: Palauenc05 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q923729",
+    "commons": "https://commons.wikimedia.org/wiki/File:Wachtelgalantine_mit_Taubenbrust_Sonnora_2003.jpg"
+   },
+   "fact": "galantine: stuffed meat dish from French cuisine.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q2023763",
+   "theme": "food",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "dish": {
+    "en": "Jin deui",
+    "es": "Jin deui"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 26,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Onde-onde_isi_kacang.JPG/1280px-Onde-onde_isi_kacang.JPG",
+   "fit": "cover",
+   "caption": "Jin deui · Indonesia",
+   "credit": "Photo: PL09Puryono · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q2023763",
+    "commons": "https://commons.wikimedia.org/wiki/File:Onde-onde_isi_kacang.JPG"
+   },
+   "fact": "Jin deui: Chinese fried pastry.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q2431975",
+   "theme": "food",
+   "answer": {
+    "en": "Japan",
+    "es": "Japón"
+   },
+   "dish": {
+    "en": "yakiniku",
+    "es": "Yakiniku"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 25,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Yakiniku_002.jpg",
+   "fit": "cover",
+   "caption": "yakiniku · Japan",
+   "credit": "Photo: Jonathan Lin · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q2431975",
+    "commons": "https://commons.wikimedia.org/wiki/File:Yakiniku_002.jpg"
+   },
+   "fact": "yakiniku: Japanese term meaning grilled meat.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1052236",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "pasta salad",
+    "es": "Ensalada de pasta"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 25,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Pasta_salad_closeup.JPG/1280px-Pasta_salad_closeup.JPG",
+   "fit": "cover",
+   "caption": "pasta salad · Italy",
+   "credit": "Photo: Brynn · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q1052236",
+    "commons": "https://commons.wikimedia.org/wiki/File:Pasta_salad_closeup.JPG"
+   },
+   "fact": "pasta salad: salad containing pasta.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q91908928",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "pizza quattro formaggi",
+    "es": "pizza cuatro quesos"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 25,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Pizza_quattro_formaggi_at_restaurant%2C_Chalk_Farm_Road%2C_London.jpg/1280px-Pizza_quattro_formaggi_at_restaurant%2C_Chalk_Farm_Road%2C_London.jpg",
+   "fit": "cover",
+   "caption": "pizza quattro formaggi · Italy",
+   "credit": "Photo: Ewan Munro from London, UK · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q91908928",
+    "commons": "https://commons.wikimedia.org/wiki/File:Pizza_quattro_formaggi_at_restaurant,_Chalk_Farm_Road,_London.jpg"
+   },
+   "fact": "pizza quattro formaggi: kind of pizza.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1559248",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "ribollita",
+    "es": "Ribollita"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 25,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ribollita_toscana.JPG/1280px-Ribollita_toscana.JPG",
+   "fit": "cover",
+   "caption": "ribollita · Italy",
+   "credit": "Photo: Ithunn · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q1559248",
+    "commons": "https://commons.wikimedia.org/wiki/File:Ribollita_toscana.JPG"
+   },
+   "fact": "ribollita: Tuscan kale soup.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1753265",
+   "theme": "food",
+   "answer": {
+    "en": "Greece",
+    "es": "Grecia"
+   },
+   "dish": {
+    "en": "skordalia",
+    "es": "Skordalia"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 25,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Skordalia.jpg/1280px-Skordalia.jpg",
+   "fit": "cover",
+   "caption": "skordalia · Greece",
+   "credit": "Photo: Amymoni · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q1753265",
+    "commons": "https://commons.wikimedia.org/wiki/File:Skordalia.jpg"
+   },
+   "fact": "skordalia: potato-based dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q681770",
+   "theme": "food",
+   "answer": {
+    "en": "Germany",
+    "es": "Alemania"
+   },
+   "dish": {
+    "en": "Frankfurter Würstchen",
+    "es": "Salchicha de Frankfurt"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 24,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Frankfurter_wuerstchen.jpg/1280px-Frankfurter_wuerstchen.jpg",
+   "fit": "cover",
+   "caption": "Frankfurter Würstchen · Germany",
+   "credit": "Photo: WordRidden / Jessica Spengler · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q681770",
+    "commons": "https://commons.wikimedia.org/wiki/File:Frankfurter_wuerstchen.jpg"
+   },
+   "fact": "Frankfurter Würstchen: sausage specialty from Frankfurt, Hesse.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1236601",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "spaghetti alle vongole",
+    "es": "Spaghetti a vongole"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 24,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Spaghetti_vongole_2.jpg",
+   "fit": "cover",
+   "caption": "spaghetti alle vongole · Italy",
+   "credit": "Photo: Popo le Chien · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q1236601",
+    "commons": "https://commons.wikimedia.org/wiki/File:Spaghetti_vongole_2.jpg"
+   },
+   "fact": "spaghetti alle vongole: pasta dish.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (640px)"
+   }
+  },
+  {
+   "id": "food-Q3104777",
+   "theme": "food",
+   "answer": {
+    "en": "Armenia",
+    "es": "Armenia"
+   },
+   "dish": {
+    "en": "Ghapama",
+    "es": "Ghapama"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 24,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Ghapama.jpg",
+   "fit": "cover",
+   "caption": "Ghapama · Armenia",
+   "credit": "Photo: AndyHM · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q3104777",
+    "commons": "https://commons.wikimedia.org/wiki/File:Ghapama.jpg"
+   },
+   "fact": "Ghapama: Armenian stuffed pumpkin dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q3848253",
+   "theme": "food",
+   "answer": {
+    "en": "Russia",
+    "es": "Rusia"
+   },
+   "dish": {
+    "en": "stroganina",
+    "es": "stroganina"
+   },
+   "group": "Eastern Europe",
+   "region": "Europe",
+   "popularity": 24,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Dish_Stroganina_.jpg/1280px-Dish_Stroganina_.jpg",
+   "fit": "cover",
+   "caption": "stroganina · Russia",
+   "credit": "Photo: Cholbon · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q3848253",
+    "commons": "https://commons.wikimedia.org/wiki/File:Dish_Stroganina_.jpg"
+   },
+   "fact": "stroganina: Siberian dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q171983",
+   "theme": "food",
+   "answer": {
+    "en": "India",
+    "es": "India"
+   },
+   "dish": {
+    "en": "dhokla",
+    "es": "Dhokla"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 23,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Dhokla_prepared_at_home%2C_Gurgaon%2C_India.jpg/1280px-Dhokla_prepared_at_home%2C_Gurgaon%2C_India.jpg",
+   "fit": "cover",
+   "caption": "dhokla · India",
+   "credit": "Photo: Tarunpant · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q171983",
+    "commons": "https://commons.wikimedia.org/wiki/File:Dhokla_prepared_at_home,_Gurgaon,_India.jpg"
+   },
+   "fact": "dhokla: Indian vegetarian dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1059273",
+   "theme": "food",
+   "answer": {
+    "en": "South Africa",
+    "es": "Sudáfrica"
+   },
+   "dish": {
+    "en": "chakalaka",
+    "es": "Chakalaka"
+   },
+   "group": "Southern Africa",
+   "region": "Africa",
+   "popularity": 23,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chakalaka.jpg/1280px-Chakalaka.jpg",
+   "fit": "cover",
+   "caption": "chakalaka · South Africa",
+   "credit": "Photo: philipp from cape town, south africa · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q1059273",
+    "commons": "https://commons.wikimedia.org/wiki/File:Chakalaka.jpg"
+   },
+   "fact": "chakalaka: South African vegetable relish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1068574",
+   "theme": "food",
+   "answer": {
+    "en": "Japan",
+    "es": "Japón"
+   },
+   "dish": {
+    "en": "chawanmushi",
+    "es": "Chawanmushi"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 23,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chawan-mushi.JPG/1280px-Chawan-mushi.JPG",
+   "fit": "cover",
+   "caption": "chawanmushi · Japan",
+   "credit": "Photo: Brücke-Osteuropa · CC0 · Wikimedia Commons",
+   "license": "CC0",
+   "source": {
+    "wikidata": "Q1068574",
+    "commons": "https://commons.wikimedia.org/wiki/File:Chawan-mushi.JPG"
+   },
+   "fact": "chawanmushi: Japanese egg custard dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1135831",
+   "theme": "food",
+   "answer": {
+    "en": "Iran",
+    "es": "Irán"
+   },
+   "dish": {
+    "en": "Rogan josh",
+    "es": "Rogan josh"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 23,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Rogan_josh02.jpg",
+   "fit": "cover",
+   "caption": "Rogan josh · Iran",
+   "credit": "Photo: gahdjun · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q1135831",
+    "commons": "https://commons.wikimedia.org/wiki/File:Rogan_josh02.jpg"
+   },
+   "fact": "Rogan josh: Aromatic curried meat.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q7000528",
+   "theme": "food",
+   "answer": {
+    "en": "Turkey",
+    "es": "Turquía"
+   },
+   "dish": {
+    "en": "nettle soup",
+    "es": "La sopa de ortiga"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 23,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/St_John_Restaurant%2C_Smithfield%2C_London_%283445306202%29.jpg/1280px-St_John_Restaurant%2C_Smithfield%2C_London_%283445306202%29.jpg",
+   "fit": "cover",
+   "caption": "nettle soup · Turkey",
+   "credit": "Photo: Ewan Munro from London, UK · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q7000528",
+    "commons": "https://commons.wikimedia.org/wiki/File:St_John_Restaurant,_Smithfield,_London_(3445306202).jpg"
+   },
+   "fact": "nettle soup: traditional soup prepared from stinging nettles.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q2060858",
+   "theme": "food",
+   "answer": {
+    "en": "Cape Verde",
+    "es": "Cabo Verde"
+   },
+   "dish": {
+    "en": "Cachupa",
+    "es": "Cachupa"
+   },
+   "group": "Western Africa",
+   "region": "Africa",
+   "popularity": 23,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cachupa_2.jpg/1280px-Cachupa_2.jpg",
+   "fit": "cover",
+   "caption": "Cachupa · Cape Verde",
+   "credit": "Photo: Xandu · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q2060858",
+    "commons": "https://commons.wikimedia.org/wiki/File:Cachupa_2.jpg"
+   },
+   "fact": "Cachupa: traditional dish from Cape Verde, considered the national dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q2548949",
+   "theme": "food",
+   "answer": {
+    "en": "Turkey",
+    "es": "Turquía"
+   },
+   "dish": {
+    "en": "vine leaf roll",
+    "es": "yaprak"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 23,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Sarma.jpg/1280px-Sarma.jpg",
+   "fit": "cover",
+   "caption": "vine leaf roll · Turkey",
+   "credit": "Photo: Noumenon · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q2548949",
+    "commons": "https://commons.wikimedia.org/wiki/File:Sarma.jpg"
+   },
+   "fact": "vine leaf roll: dishes made by stuffing rice, cheese or ground meat in vine (grape) leaves (rolls).",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1683716",
+   "theme": "food",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "dish": {
+    "en": "lontong",
+    "es": "Lontong"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 23,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Lontong.jpg/1280px-Lontong.jpg",
+   "fit": "cover",
+   "caption": "lontong · Indonesia",
+   "credit": "Photo: CC BY 3.0 · Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "source": {
+    "wikidata": "Q1683716",
+    "commons": "https://commons.wikimedia.org/wiki/File:Lontong.jpg"
+   },
+   "fact": "lontong: Indonesian traditional rice cake originally from Java island.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1397036",
+   "theme": "food",
+   "answer": {
+    "en": "Brazil",
+    "es": "Brasil"
+   },
+   "dish": {
+    "en": "farofa",
+    "es": "farofa"
+   },
+   "group": "South America",
+   "region": "South America",
+   "popularity": 22,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Farofa_brazil.jpg/1280px-Farofa_brazil.jpg",
+   "fit": "cover",
+   "caption": "farofa · Brazil",
+   "credit": "Photo: User Carioca · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q1397036",
+    "commons": "https://commons.wikimedia.org/wiki/File:Farofa_brazil.jpg"
+   },
+   "fact": "farofa: cassava flour dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q2485491",
+   "theme": "food",
+   "answer": {
+    "en": "Belgium",
+    "es": "Bélgica"
+   },
+   "dish": {
+    "en": "mitraillette",
+    "es": "Mitraillette"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 22,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Mitraillette_%28fast_food%29.jpg/1280px-Mitraillette_%28fast_food%29.jpg",
+   "fit": "cover",
+   "caption": "mitraillette · Belgium",
+   "credit": "Photo: Renatus · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q2485491",
+    "commons": "https://commons.wikimedia.org/wiki/File:Mitraillette_(fast_food).jpg"
+   },
+   "fact": "mitraillette: Belgian snack bar dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1853883",
+   "theme": "food",
+   "answer": {
+    "en": "Sweden",
+    "es": "Suecia"
+   },
+   "dish": {
+    "en": "ostkaka",
+    "es": "Ostkaka"
+   },
+   "group": "Northern Europe",
+   "region": "Europe",
+   "popularity": 22,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ostkaka.jpg",
+   "fit": "cover",
+   "caption": "ostkaka · Sweden",
+   "credit": "Photo: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q1853883",
+    "commons": "https://commons.wikimedia.org/wiki/File:Ostkaka.jpg"
+   },
+   "fact": "ostkaka: traditional Swedish oven-baked dessert based on milk, flour, and rennet, particularly in Hälsingland and Småland.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1200514",
+   "theme": "food",
+   "answer": {
+    "en": "Belgium",
+    "es": "Bélgica"
+   },
+   "dish": {
+    "en": "moules-frites",
+    "es": "moules-frites"
+   },
+   "group": "Western Europe",
+   "region": "Europe",
+   "popularity": 21,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Moules_Frites.jpg",
+   "fit": "cover",
+   "caption": "moules-frites · Belgium",
+   "credit": "Photo: dennis and aimee jonez · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q1200514",
+    "commons": "https://commons.wikimedia.org/wiki/File:Moules_Frites.jpg"
+   },
+   "fact": "moules-frites: dish of mussels and fries.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (800px)"
+   }
+  },
+  {
+   "id": "food-Q2746599",
+   "theme": "food",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "dish": {
+    "en": "tumpeng",
+    "es": "Tumpeng"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 21,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nasi_Tumpeng.jpg",
+   "fit": "cover",
+   "caption": "tumpeng · Indonesia",
+   "credit": "Photo: brother-harahap · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q2746599",
+    "commons": "https://commons.wikimedia.org/wiki/File:Nasi_Tumpeng.jpg"
+   },
+   "fact": "tumpeng: Indonesian rice dish molded into a mountain shape and served with various side dishes originating from Java island.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q4189322",
+   "theme": "food",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "dish": {
+    "en": "gulai",
+    "es": "Gulai"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 21,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gulai_ayam.JPG/1280px-Gulai_ayam.JPG",
+   "fit": "cover",
+   "caption": "gulai · Indonesia",
+   "credit": "Photo: Midori · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q4189322",
+    "commons": "https://commons.wikimedia.org/wiki/File:Gulai_ayam.JPG"
+   },
+   "fact": "gulai: Indonesian curry-like dish originating from Sumatra island.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q7565043",
+   "theme": "food",
+   "answer": {
+    "en": "Haiti",
+    "es": "Haití"
+   },
+   "dish": {
+    "en": "soup joumou",
+    "es": "Joumou"
+   },
+   "group": "Caribbean",
+   "region": "North America",
+   "popularity": 21,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Soup_joumou.jpg/1280px-Soup_joumou.jpg",
+   "fit": "cover",
+   "caption": "soup joumou · Haiti",
+   "credit": "Photo: Lëa-Kim Châteauneuf · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q7565043",
+    "commons": "https://commons.wikimedia.org/wiki/File:Soup_joumou.jpg"
+   },
+   "fact": "soup joumou: Haitian soup.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q7572829",
+   "theme": "food",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "dish": {
+    "en": "spaghetti with meatballs",
+    "es": "Espagueti con albóndigas"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 21,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Spaghetti_and_meatballs_1.jpg/1280px-Spaghetti_and_meatballs_1.jpg",
+   "fit": "cover",
+   "caption": "spaghetti with meatballs · United States",
+   "credit": "Photo: jeffreyw · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q7572829",
+    "commons": "https://commons.wikimedia.org/wiki/File:Spaghetti_and_meatballs_1.jpg"
+   },
+   "fact": "spaghetti with meatballs: Italian first course consisting of spaghetti, tomato sauce and meatballs.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q11853198",
+   "theme": "food",
+   "answer": {
+    "en": "United States",
+    "es": "Estados Unidos"
+   },
+   "dish": {
+    "en": "dishwasher salmon",
+    "es": "Salmón al lavavajillas"
+   },
+   "group": "North America",
+   "region": "North America",
+   "popularity": 21,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/2008-08-05ExtremeCooking010.jpg",
+   "fit": "cover",
+   "caption": "dishwasher salmon · United States",
+   "credit": "Photo: Wildfeuer · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q11853198",
+    "commons": "https://commons.wikimedia.org/wiki/File:2008-08-05ExtremeCooking010.jpg"
+   },
+   "fact": "dishwasher salmon: American fish dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q18542598",
+   "theme": "food",
+   "answer": {
+    "en": "Italy",
+    "es": "Italia"
+   },
+   "dish": {
+    "en": "pizza quattro stagioni",
+    "es": "Pizza cuatro estaciones"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 21,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pizza_Quattro_Stagioni.jpg/1280px-Pizza_Quattro_Stagioni.jpg",
+   "fit": "cover",
+   "caption": "pizza quattro stagioni · Italy",
+   "credit": "Photo: --Xocolatl (talk) 22:23, 6 February 2010 (UTC) · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q18542598",
+    "commons": "https://commons.wikimedia.org/wiki/File:Pizza_Quattro_Stagioni.jpg"
+   },
+   "fact": "pizza quattro stagioni: pizza variety.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1561248",
+   "theme": "food",
+   "answer": {
+    "en": "China",
+    "es": "República Popular China"
+   },
+   "dish": {
+    "en": "lamian",
+    "es": "lamian"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 21,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Chinese_noodles.JPG",
+   "fit": "cover",
+   "caption": "lamian · China",
+   "credit": "Photo: Youngjediboy at English Wikipedia · CC BY 3.0 · Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "source": {
+    "wikidata": "Q1561248",
+    "commons": "https://commons.wikimedia.org/wiki/File:Chinese_noodles.JPG"
+   },
+   "fact": "lamian: Chinese noodle made by twisting, stretching and folding the dough into strands.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (800px)"
+   }
+  },
+  {
+   "id": "food-Q50634",
+   "theme": "food",
+   "answer": {
+    "en": "Vietnam",
+    "es": "Vietnam"
+   },
+   "dish": {
+    "en": "Bun cha",
+    "es": "Bún chả"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 20,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/B%C3%BAn_ch%E1%BA%A3_H%C3%A0ng_M%C3%A0nh.jpg/1280px-B%C3%BAn_ch%E1%BA%A3_H%C3%A0ng_M%C3%A0nh.jpg",
+   "fit": "cover",
+   "caption": "Bun cha · Vietnam",
+   "credit": "Photo: Larry · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q50634",
+    "commons": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_H%C3%A0ng_M%C3%A0nh.jpg"
+   },
+   "fact": "Bun cha: Vietnamese dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q2402333",
+   "theme": "food",
+   "answer": {
+    "en": "China",
+    "es": "República Popular China"
+   },
+   "dish": {
+    "en": "Buddha's delight",
+    "es": "Delicias de Buda"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 20,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Boeddha%27s_Delight.jpg",
+   "fit": "cover",
+   "caption": "Buddha's delight · China",
+   "credit": "Photo: FotoosVanRobin from Netherlands · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q2402333",
+    "commons": "https://commons.wikimedia.org/wiki/File:Boeddha%27s_Delight.jpg"
+   },
+   "fact": "Buddha's delight: vegetarian dish of China.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small (700px)"
+   }
+  },
+  {
+   "id": "food-Q868158",
+   "theme": "food",
+   "answer": {
+    "en": "Spain",
+    "es": "España"
+   },
+   "dish": {
+    "en": "cocido",
+    "es": "Cocido"
+   },
+   "group": "Southern Europe",
+   "region": "Europe",
+   "popularity": 20,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cozido_de_gr%C3%A3o.jpg/1280px-Cozido_de_gr%C3%A3o.jpg",
+   "fit": "cover",
+   "caption": "cocido · Spain",
+   "credit": "Photo: Elingunnur · CC BY 3.0 · Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "source": {
+    "wikidata": "Q868158",
+    "commons": "https://commons.wikimedia.org/wiki/File:Cozido_de_gr%C3%A3o.jpg"
+   },
+   "fact": "cocido: Spanish or Portuguese dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q839910",
+   "theme": "food",
+   "answer": {
+    "en": "Turkey",
+    "es": "Turquía"
+   },
+   "dish": {
+    "en": "pişmaniye",
+    "es": "pişmaniye"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 20,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pismaniye_1_%28Piotr_Kuczynski%29.jpg/1280px-Pismaniye_1_%28Piotr_Kuczynski%29.jpg",
+   "fit": "cover",
+   "caption": "pişmaniye · Turkey",
+   "credit": "Photo: Pkuczynski · CC BY 3.0 · Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "source": {
+    "wikidata": "Q839910",
+    "commons": "https://commons.wikimedia.org/wiki/File:Pismaniye_1_(Piotr_Kuczynski).jpg"
+   },
+   "fact": "pişmaniye: Turkish sweet.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1352897",
+   "theme": "food",
+   "answer": {
+    "en": "Japan",
+    "es": "Japón"
+   },
+   "dish": {
+    "en": "unadon",
+    "es": "Unadon"
+   },
+   "group": "Eastern Asia",
+   "region": "Asia",
+   "popularity": 20,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tokyo_Chikuyotei_Unadon01s2100.jpg/1280px-Tokyo_Chikuyotei_Unadon01s2100.jpg",
+   "fit": "cover",
+   "caption": "unadon · Japan",
+   "credit": "Photo: 663highland · CC BY 2.5 · Wikimedia Commons",
+   "license": "CC BY 2.5",
+   "source": {
+    "wikidata": "Q1352897",
+    "commons": "https://commons.wikimedia.org/wiki/File:Tokyo_Chikuyotei_Unadon01s2100.jpg"
+   },
+   "fact": "unadon: Japanese dish.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q2565922",
+   "theme": "food",
+   "answer": {
+    "en": "Bhutan",
+    "es": "Bután"
+   },
+   "dish": {
+    "en": "Ema datshi",
+    "es": "Ema datshi"
+   },
+   "group": "Southern Asia",
+   "region": "Asia",
+   "popularity": 20,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bhutanese_hemadatsi.jpg/1280px-Bhutanese_hemadatsi.jpg",
+   "fit": "cover",
+   "caption": "Ema datshi · Bhutan",
+   "credit": "Photo: CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q2565922",
+    "commons": "https://commons.wikimedia.org/wiki/File:Bhutanese_hemadatsi.jpg"
+   },
+   "fact": "Ema datshi: a cheese and chili-based dish from Bhutan.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q4803469",
+   "theme": "food",
+   "answer": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+   },
+   "dish": {
+    "en": "asam pedas",
+    "es": "asam pedas"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 20,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ikan_Asam_Padeh_Padang.jpg/1280px-Ikan_Asam_Padeh_Padang.jpg",
+   "fit": "cover",
+   "caption": "asam pedas · Indonesia",
+   "credit": "Photo: Gunawan Kartapranata · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q4803469",
+    "commons": "https://commons.wikimedia.org/wiki/File:Ikan_Asam_Padeh_Padang.jpg"
+   },
+   "fact": "asam pedas: Malay and Minangkabau food.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q8077757",
+   "theme": "food",
+   "answer": {
+    "en": "Turkey",
+    "es": "Turquía"
+   },
+   "dish": {
+    "en": "çoban salad",
+    "es": "çoban salatası"
+   },
+   "group": "Western Asia",
+   "region": "Asia",
+   "popularity": 20,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bira_ve_%C3%A7oban_salata.jpg/1280px-Bira_ve_%C3%A7oban_salata.jpg",
+   "fit": "cover",
+   "caption": "çoban salad · Turkey",
+   "credit": "Photo: Atacameño · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q8077757",
+    "commons": "https://commons.wikimedia.org/wiki/File:Bira_ve_%C3%A7oban_salata.jpg"
+   },
+   "fact": "çoban salad: Turkish cuisine salad.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q55629806",
+   "theme": "food",
+   "answer": {
+    "en": "Thailand",
+    "es": "Tailandia"
+   },
+   "dish": {
+    "en": "phat kaphrao",
+    "es": "phat kaphrao"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 20,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kraphao_mu_khai_dao.jpg/1280px-Kraphao_mu_khai_dao.jpg",
+   "fit": "cover",
+   "caption": "phat kaphrao · Thailand",
+   "credit": "Photo: Takeaway · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q55629806",
+    "commons": "https://commons.wikimedia.org/wiki/File:Kraphao_mu_khai_dao.jpg"
+   },
+   "fact": "phat kaphrao: Thai food.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  },
+  {
+   "id": "food-Q1721014",
+   "theme": "food",
+   "answer": {
+    "en": "Thailand",
+    "es": "Tailandia"
+   },
+   "dish": {
+    "en": "red curry",
+    "es": "curry rojo"
+   },
+   "group": "South-Eastern Asia",
+   "region": "Asia",
+   "popularity": 20,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kaeng_phet_mu.jpg/1280px-Kaeng_phet_mu.jpg",
+   "fit": "cover",
+   "caption": "red curry · Thailand",
+   "credit": "Photo: Takeaway · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q1721014",
+    "commons": "https://commons.wikimedia.org/wiki/File:Kaeng_phet_mu.jpg"
+   },
+   "fact": "red curry: Thai dish consisting of red curry paste cooked in coconut milk with meat or tofu.",
+   "qa": {
+    "status": "pending",
+    "by": "auto",
+    "notes": "check: real photo, close-up, appetising, no text"
+   }
+  }
+ ]
+}

@@ -34,18 +34,19 @@ function run(cmd, argv) {
 }
 
 // Serve the renderer folder over http so canvas reads of CORS images behave like in the browser preview.
-const root = path.resolve("renderer");
+const root = path.resolve(".");
 const server = http.createServer((req, res) => {
   const file = path.join(root, decodeURIComponent(new URL(req.url, "http://x").pathname));
   if (!file.startsWith(root)) { res.writeHead(403); return res.end(); }
   fs.readFile(file, (err, data) => {
     if (err) { res.writeHead(404); return res.end(); }
-    res.writeHead(200, { "Content-Type": file.endsWith(".html") ? "text/html; charset=utf-8" : "application/octet-stream" });
+    const types = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".json": "application/json" };
+    res.writeHead(200, { "Content-Type": types[path.extname(file)] || "application/octet-stream" });
     res.end(data);
   });
 });
 await new Promise((r) => server.listen(0, "127.0.0.1", r));
-const templateUrl = `http://127.0.0.1:${server.address().port}/template.html?render=1`;
+const templateUrl = `http://127.0.0.1:${server.address().port}/renderer/template.html?render=1`;
 
 async function renderQuestion(browser, format, i, outFile) {
   const [width, height] = formats[format];

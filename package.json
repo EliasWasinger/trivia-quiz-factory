@@ -6,7 +6,7 @@
   "description": "Automated trivia quiz videos (flags, countries, food, celebrities, brands) rendered with Playwright + FFmpeg in GitHub Actions.",
   "scripts": {
     "render": "node renderer/render_episode.mjs",
-    "preview": "node tools/serve.mjs renderer 8766"
+    "preview": "node tools/serve.mjs . 8766"
   },
   "dependencies": {
     "playwright": "1.65.2"
