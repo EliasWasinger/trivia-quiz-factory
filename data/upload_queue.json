@@ -10,19 +10,7 @@
   ],
   "note": "Add food/celebs/brands to themes once their items are approved in renderer/review.html."
  },
- "pending": [
-  {
-   "episode": "data/episodes/countries-001.json",
-   "format": "long",
-   "added": "2026-12-19"
-  },
-  {
-   "episode": "data/episodes/flags-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "auto": true
-  }
- ],
+ "pending": [],
  "uploaded": [
   {
    "episode": "data/episodes/flags-001.json",
@@ -41,6 +29,26 @@
    "video_id": "y5Fhba7Kn4Q",
    "privacy": "public",
    "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/countries-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "video_id": "iNxkbcWctYw",
+   "privacy": "public",
+   "thumb_pending": true,
+   "title": "Guess the Country by Its Shape | 6 Countries Quiz",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/flags-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "auto": true,
+   "video_id": "EeaF6mEFKGc",
+   "privacy": "public",
+   "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
    "date": "2026-12-19"
   }
  ]
