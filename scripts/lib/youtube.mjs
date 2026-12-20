@@ -92,6 +92,16 @@ export async function setVideoPrivacy(videoId, privacyStatus) {
 }
 
 // Find (or create) a series playlist; a public video makes it public too.
+// New playlists get the searchable description from data/channel.json (same text as scripts/channel.mjs apply).
+function playlistDescription(title) {
+  try {
+    const cfg = JSON.parse(fs.readFileSync("data/channel.json", "utf8"));
+    const key = Object.keys(cfg.playlists).find((k) => title === k || title.startsWith(k + " ·"));
+    if (key) return cfg.playlists[key] + (title.endsWith("Shorts") ? " Quick 5-second Shorts." : "") + "\n\n" + cfg.playlist_footer;
+  } catch {}
+  return `${title} quizzes by The Guess Gallery.`;
+}
+
 export async function ensurePlaylist(title, privacyStatus) {
   if (!playlists.has(title)) {
     let page = "", found = null;
@@ -104,7 +114,7 @@ export async function ensurePlaylist(title, privacyStatus) {
       await call("PUT", `${API}/playlists?part=snippet,status`, { id: found.id, snippet: { title: found.snippet.title,
         description: found.snippet.description || "" }, status: { privacyStatus: "public" } }, "playlists.update");
     const id = found ? found.id : (await call("POST", `${API}/playlists?part=snippet,status`,
-      { snippet: { title: title.slice(0, 150), description: `${title} quizzes by The Guess Gallery.` }, status: { privacyStatus } }, "playlists.insert")).id;
+      { snippet: { title: title.slice(0, 150), description: playlistDescription(title) }, status: { privacyStatus } }, "playlists.insert")).id;
     playlists.set(title, id);
   }
   return playlists.get(title);
