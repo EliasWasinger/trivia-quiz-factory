@@ -1,0 +1,50 @@
+name: Channel page setup
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "inspect = read the current setup; apply = set description, banner, watermark, playlists, shelves"
+        default: "inspect"
+        type: choice
+        options: [inspect, apply]
+      dry_run:
+        description: "With apply: show what would change, change nothing"
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  channel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+      - name: Render branding images
+        if: ${{ inputs.mode == 'apply' }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-noto-color-emoji >/dev/null
+          npm ci
+          npx playwright install --with-deps chromium >/dev/null
+          node renderer/render_branding.mjs
+      - name: Channel
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: node scripts/channel.mjs ${{ inputs.mode }} ${{ (inputs.mode == 'apply' && inputs.dry_run) && '--dry' || '' }}
+      - name: Summary
+        if: always()
+        run: |
+          [ -f out/channel.md ] && cat out/channel.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: ${{ inputs.mode == 'apply' }}
+        with:
+          name: branding
+          path: out/branding/

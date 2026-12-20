@@ -3,7 +3,7 @@
 // YOUTUBE_REFRESH_TOKEN. Nothing secret is ever printed.
 import fs from "node:fs";
 
-const API = "https://www.googleapis.com/youtube/v3", UP = "https://www.googleapis.com/upload/youtube/v3";
+export const API = "https://www.googleapis.com/youtube/v3", UP = "https://www.googleapis.com/upload/youtube/v3";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const RETRY = [409, 429, 500, 502, 503, 504];
 let token = null;
@@ -12,7 +12,7 @@ export function hasCredentials() {
   return ["YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"].every((k) => process.env[k]);
 }
 
-async function accessToken() {
+export async function accessToken() {
   if (token && token.exp > Date.now() + 60000) return token.value;
   const r = await fetch("https://oauth2.googleapis.com/token", {
     method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
@@ -26,7 +26,7 @@ async function accessToken() {
 }
 
 // JSON call with retries on transient errors (409 right after playlist creation, 5xx, 429).
-async function call(method, url, body, what, attempts = 5) {
+export async function call(method, url, body, what, attempts = 5) {
   for (let a = 1; ; a++) {
     const r = await fetch(url, { method, headers: { Authorization: `Bearer ${await accessToken()}`, ...(body ? { "Content-Type": "application/json" } : {}) },
                                  body: body ? JSON.stringify(body) : undefined });
