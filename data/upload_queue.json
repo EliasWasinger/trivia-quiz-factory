@@ -136,18 +136,6 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/xmas-uk-001.json",
-   "format": "long",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-de-001.json",
-   "format": "long",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
    "episode": "data/episodes/xmas-es-001.json",
    "format": "long",
    "added": "2026-12-19",
@@ -186,30 +174,6 @@
   {
    "episode": "data/episodes/xmas-gr-001.json",
    "format": "long",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-us-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-uk-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-de-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-es-short-001.json",
-   "format": "short",
    "added": "2026-12-19",
    "season": "xmas"
   },
@@ -412,6 +376,68 @@
    "thumb_pending": true,
    "title": "Christmas Quiz 🎄 | Guess the Treats, Songs & Traditions | 24 Questions",
    "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/xmas-uk-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "isVKqHWAxDM",
+   "privacy": "public",
+   "thumb_pending": true,
+   "title": "Christmas Quiz UK 🎄 | Mince Pies, Carols & Crackers | 24 Questions",
+   "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-de-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "FnshBRWTElU",
+   "privacy": "public",
+   "thumb_pending": true,
+   "title": "Weihnachtsquiz 🎄 | Plätzchen, Lieder & Bräuche | 24 Fragen",
+   "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-us-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "xQ84PidtOtA",
+   "privacy": "public",
+   "title": "Christmas Quiz in 5 Seconds 🎄 #Shorts",
+   "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-uk-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "NcNYK870jZ4",
+   "privacy": "public",
+   "title": "UK Christmas Quiz in 5 Seconds 🎄 #Shorts",
+   "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-de-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "QJOOyDYLen0",
+   "privacy": "public",
+   "title": "Weihnachtsquiz in 5 Sekunden 🎄 #Shorts",
+   "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-es-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "REx_sEkB7LA",
+   "privacy": "public",
+   "title": "Quiz de Navidad en 5 segundos 🎄 #Shorts",
+   "date": "2026-12-20"
   }
  ]
 }
