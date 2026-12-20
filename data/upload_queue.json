@@ -282,8 +282,7 @@
    "video_id": "Ai0IFo_O9gQ",
    "privacy": "public",
    "title": "Guess the Flag Quiz | Can You Name All 50 Flags?",
-   "date": "2026-12-19",
-   "thumb_pending": true
+   "date": "2026-12-19"
   },
   {
    "episode": "data/episodes/countries-short-001.json",
@@ -300,7 +299,6 @@
    "added": "2026-12-19",
    "video_id": "iNxkbcWctYw",
    "privacy": "public",
-   "thumb_pending": true,
    "title": "Guess the Country by Its Shape | 6 Countries Quiz",
    "date": "2026-12-19"
   },
@@ -321,7 +319,6 @@
    "auto": true,
    "video_id": "Yn0_rwr3F5o",
    "privacy": "public",
-   "thumb_pending": true,
    "title": "Guess the Flag Quiz | Can You Name All 40 Flags?",
    "date": "2026-12-19"
   },
@@ -342,7 +339,6 @@
    "auto": true,
    "video_id": "fsVpCjI3rqs",
    "privacy": "public",
-   "thumb_pending": true,
    "title": "Guess the Capital City on the Map · Easy Level (1/4) | Can You Name These 40 Capitals?",
    "date": "2026-12-19"
   },
@@ -373,7 +369,6 @@
    "season": "xmas",
    "video_id": "nOn0c1gxj0g",
    "privacy": "public",
-   "thumb_pending": true,
    "title": "Christmas Quiz 🎄 | Guess the Treats, Songs & Traditions | 24 Questions",
    "date": "2026-12-19"
   },
@@ -384,7 +379,6 @@
    "season": "xmas",
    "video_id": "isVKqHWAxDM",
    "privacy": "public",
-   "thumb_pending": true,
    "title": "Christmas Quiz UK 🎄 | Mince Pies, Carols & Crackers | 24 Questions",
    "date": "2026-12-20"
   },
@@ -395,7 +389,6 @@
    "season": "xmas",
    "video_id": "FnshBRWTElU",
    "privacy": "public",
-   "thumb_pending": true,
    "title": "Weihnachtsquiz 🎄 | Plätzchen, Lieder & Bräuche | 24 Fragen",
    "date": "2026-12-20"
   },
