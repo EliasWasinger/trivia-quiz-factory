@@ -1,0 +1,24 @@
+{
+  "country": "AR",
+  "default_language": "en",
+  "description": "Can you guess it in 5 seconds? The Guess Gallery is a picture trivia channel: every question shows a flag, a country's outline, a capital on the map or a US state, gives you 5 seconds and four choices, then reveals the answer with a fun fact.\n\n🗺️ Guess the Flag · Guess the Country by Its Shape · Guess the Capital City · Guess the US State\n🎚️ Four levels, from Easy (1/4) to Expert (4/4), plus quizzes by continent\n⏱️ A new full quiz and new Shorts every day\n🎄 Seasonal specials, like Christmas quizzes from 10 countries in 7 languages\n\nPlay along, count your points and tell us your score in the comments. Perfect for geography fans, families, classrooms and anyone who loves a pub-quiz challenge.\n\nImages: real flags and maps (public domain and Wikimedia Commons, credited in each video's description).\n\nSubscribe and see how many you can name tomorrow!",
+  "keywords": ["guess the flag", "flag quiz", "geography quiz", "guess the country", "country quiz", "capital city quiz", "us states quiz", "trivia", "picture quiz", "quiz", "5 second quiz", "christmas quiz", "pub quiz", "general knowledge"],
+  "playlists": {
+    "Guess the Flag": "Guess the flag of every country in the world: 5 seconds per flag, four choices, levels from Easy to Expert and continent specials.",
+    "Guess the Country": "Guess the country by its shape: one silhouette, 5 seconds, four choices, then the map reveal and a fun fact.",
+    "Guess the Capital": "Guess the capital city marked on the map: 5 seconds, four choices, levels from Easy to Expert.",
+    "Guess the US State": "Guess the US state by its shape: all 50 states, 5 seconds each, four choices.",
+    "Christmas Quiz": "Christmas quiz: guess the festive treats, carols, traditions and how to say Merry Christmas around the world.",
+    "Christmas Quiz UK": "UK Christmas quiz: mince pies, carols, crackers and Christmas traditions from Britain and around the world.",
+    "Trivia de Navidad": "Trivia navideña argentina: comidas, villancicos, tradiciones y cómo se dice Feliz Navidad en otros idiomas.",
+    "Quiz de Navidad": "Quiz de Navidad: dulces, villancicos y tradiciones de España y del mundo.",
+    "Quiz de Noël": "Quiz de Noël : desserts, chants et traditions de Noël en France et dans le monde.",
+    "Weihnachtsquiz": "Weihnachtsquiz: Plätzchen, Lieder und Bräuche aus Deutschland und der ganzen Welt.",
+    "Weihnachtsquiz Österreich": "Weihnachtsquiz aus Österreich: Kekse, Lieder, Christkind und Bräuche aus aller Welt.",
+    "Quiz di Natale": "Quiz di Natale: dolci, canzoni e tradizioni natalizie dall'Italia e dal mondo.",
+    "Kerstquiz": "Kerstquiz: lekkernijen, kerstliedjes en tradities uit België en de rest van de wereld.",
+    "Κουίζ Χριστουγέννων": "Κουίζ Χριστουγέννων: γλυκά, κάλαντα και έθιμα από την Ελλάδα και όλο τον κόσμο."
+  },
+  "playlist_footer": "New quizzes every day on The Guess Gallery. Subscribe and tell us your score in the comments!",
+  "home_shelves": ["Guess the Flag", "Guess the Capital", "Guess the Country", "Christmas Quiz", "Guess the Flag · Shorts"]
+}

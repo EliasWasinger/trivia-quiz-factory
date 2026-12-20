@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<title>The Guess Gallery — branding</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+  :root { --gold: #d9b45b; --ink: #f3ead6; --navy: #070e1f; }
+  html, body { margin: 0; background: transparent; }
+  .stage { position: relative; overflow: hidden; font-family: Cinzel, serif; color: var(--ink); }
+  .bg { background: radial-gradient(1400px 900px at 50% 50%, #13254a, #070e1f 72%); }
+  /* gallery wall pattern */
+  .bg::before { content: ""; position: absolute; inset: 0; opacity: .07;
+    background: repeating-linear-gradient(90deg, #d9b45b 0 2px, transparent 2px 160px); }
+  .frame { position: absolute; box-sizing: border-box; border: 12px solid var(--gold); background: rgba(255,255,255,.04);
+           box-shadow: 0 0 0 4px #070e1f, 0 0 0 7px rgba(217,180,91,.45), 0 24px 50px rgba(0,0,0,.55); display: grid; place-items: center; }
+  .frame img { width: 78%; height: 78%; object-fit: contain; filter: brightness(0) invert(.92) sepia(.35); }
+  .frame .q { font-family: Cinzel, serif; font-weight: 900; color: var(--gold); line-height: 1; text-shadow: 0 0 30px rgba(217,180,91,.35); }
+  .lamp { position: absolute; width: 60%; height: 18px; top: -40px; left: 20%; border-radius: 0 0 50% 50%;
+          background: radial-gradient(closest-side, rgba(255,230,160,.5), transparent); }
+  .title { position: absolute; left: 0; right: 0; text-align: center; }
+  .title .the { font-size: 58px; letter-spacing: .5em; color: var(--ink); opacity: .85; }
+  .title .name { font-size: 124px; font-weight: 900; color: var(--gold); letter-spacing: .04em; line-height: 1;
+                 text-shadow: 0 6px 26px rgba(0,0,0,.6), 0 0 40px rgba(217,180,91,.25); }
+  .title .tag { margin-top: 16px; font-family: 'Playfair Display', serif; font-style: italic; font-size: 46px; color: var(--ink); }
+  .title .tag i { font-style: normal; color: var(--gold); margin: 0 .5em; }
+</style></head>
+<body>
+<script>
+const what = new URLSearchParams(location.search).get('what') || 'banner';
+const A = (f) => `../assets/${f}`;
+const frame = (x, y, w, h, inner, size) => `<div class="frame" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">
+  <div class="lamp"></div>${inner.startsWith('?') ? `<div class="q" style="font-size:${size || h * .6}px">?</div>` : `<img src="${inner}">`}</div>`;
+let html = '';
+if (what === 'banner') {
+  // 2560x1440; desktop shows the 2560x423 strip at y 508-931, phones the centre 1546x423.
+  html = `<div class="stage bg" style="width:2560px;height:1440px">
+    ${frame(40, 560, 250, 320, A('countries/it-shape.svg'))}
+    ${frame(320, 610, 240, 220, '?')}
+    ${frame(2270, 560, 250, 320, A('countries/jp-shape.svg'))}
+    ${frame(2000, 610, 240, 220, A('states/tx-shape.svg'))}
+    ${frame(60, 140, 420, 300, A('countries/br-shape.svg'))}
+    ${frame(2080, 140, 420, 300, '?')}
+    ${frame(80, 1000, 380, 300, '?')}
+    ${frame(2100, 1000, 380, 300, A('countries/au-shape.svg'))}
+    <div class="title" style="top:572px">
+      <div class="the">THE</div>
+      <div class="name">GUESS GALLERY</div>
+      <div class="tag">Flags<i>·</i>Countries<i>·</i>Capitals<i>·</i>States<i>·</i>new quiz every day</div>
+    </div></div>`;
+} else if (what === 'avatar') {
+  html = `<div class="stage bg" style="width:800px;height:800px">
+    ${frame(170, 150, 460, 500, '?', 380)}
+    <div class="title" style="top:668px"><div class="the" style="font-size:40px;letter-spacing:.35em;color:#d9b45b">GALLERY</div></div></div>`;
+} else {
+  // watermark: 150x150, transparent background, simple shape (YouTube shows it small on every video)
+  html = `<div class="stage" style="width:150px;height:150px">
+    <div class="frame" style="left:22px;top:14px;width:106px;height:122px;border-width:8px;box-shadow:0 0 0 3px #070e1f;background:#0b1630">
+      <div class="q" style="font-size:84px">?</div></div></div>`;
+}
+document.body.innerHTML = html;
+</script>
+</body></html>
