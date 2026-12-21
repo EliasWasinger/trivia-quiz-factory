@@ -175,56 +175,7 @@
   },
   "pace_note": "2026-12-21 (owner): 1 long + 4 Shorts a day, 3 of 4 Shorts on countries/flags. Review after a week; the channel cap was 10 uploads in 24 h on 2026-12-19, before phone verification."
  },
- "pending": [
-  {
-   "episode": "data/episodes/xmas-es-001.json",
-   "format": "long",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-ar-001.json",
-   "format": "long",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-ar-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-fr-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-it-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-at-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-be-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "season": "xmas"
-  },
-  {
-   "episode": "data/episodes/xmas-gr-short-001.json",
-   "format": "short",
-   "added": "2026-12-19",
-   "season": "xmas"
-  }
- ],
+ "pending": [],
  "uploaded": [
   {
    "episode": "data/episodes/flags-001.json",
@@ -382,6 +333,86 @@
    "privacy": "public",
    "title": "Quiz de Navidad en 5 segundos 🎄 #Shorts",
    "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-es-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "1Ew8eMZj9Eo",
+   "privacy": "public",
+   "title": "Quiz de Navidad 🎄 | Turrón, villancicos y tradiciones | 24 preguntas",
+   "date": "2026-12-21"
+  },
+  {
+   "episode": "data/episodes/xmas-ar-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "ivlXJaywnLg",
+   "privacy": "public",
+   "title": "Trivia de Navidad 🎄 | Vitel toné, villancicos y tradiciones | 24 preguntas",
+   "date": "2026-12-21"
+  },
+  {
+   "episode": "data/episodes/xmas-ar-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "1pGbtLJ6pho",
+   "privacy": "public",
+   "title": "Trivia de Navidad en 5 segundos 🎄 #Shorts",
+   "date": "2026-12-21"
+  },
+  {
+   "episode": "data/episodes/xmas-fr-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "QKlrvrWeYjM",
+   "privacy": "public",
+   "title": "Quiz de Noël en 5 secondes 🎄 #Shorts",
+   "date": "2026-12-21"
+  },
+  {
+   "episode": "data/episodes/xmas-it-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "qRi3LB8MTec",
+   "privacy": "public",
+   "title": "Quiz di Natale in 5 secondi 🎄 #Shorts",
+   "date": "2026-12-21"
+  },
+  {
+   "episode": "data/episodes/xmas-at-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "5HgJyFvz3r0",
+   "privacy": "public",
+   "title": "Österreich-Weihnachtsquiz in 5 Sekunden 🎄 #Shorts",
+   "date": "2026-12-21"
+  },
+  {
+   "episode": "data/episodes/xmas-be-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "yVhAIKPYmjU",
+   "privacy": "public",
+   "title": "Kerstquiz in 5 seconden 🎄 #Shorts",
+   "date": "2026-12-21"
+  },
+  {
+   "episode": "data/episodes/xmas-gr-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "jNxVtbhgFtI",
+   "privacy": "public",
+   "title": "Κουίζ Χριστουγέννων σε 5 δευτερόλεπτα 🎄 #Shorts",
+   "date": "2026-12-21"
   }
  ],
  "paused": [
