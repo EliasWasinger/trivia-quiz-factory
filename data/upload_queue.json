@@ -1,438 +1,479 @@
 {
-  "settings": {
-    "long_per_run": 1,
-    "short_per_run": 2,
-    "long_questions": 40,
-    "short_questions": 6,
-    "note": "Recipes rotate daily; difficulty climbs (easy → expert) and themes alternate. A recipe without enough approved items is skipped. Add food/celebs/brands recipes once their items are approved.",
-    "long_plan": [
-      {
-        "theme": "capitals",
-        "level": "easy"
-      },
-      {
-        "theme": "states"
-      },
-      {
-        "theme": "flags",
-        "level": "medium"
-      },
-      {
-        "theme": "countries",
-        "level": "easy"
-      },
-      {
-        "theme": "flags",
-        "region": "Europe"
-      },
-      {
-        "theme": "capitals",
-        "level": "medium"
-      },
-      {
-        "theme": "countries",
-        "level": "medium"
-      },
-      {
-        "theme": "flags",
-        "level": "hard"
-      },
-      {
-        "theme": "countries",
-        "region": "Africa"
-      },
-      {
-        "theme": "capitals",
-        "level": "hard"
-      },
-      {
-        "theme": "flags",
-        "region": "Asia"
-      },
-      {
-        "theme": "countries",
-        "level": "hard"
-      },
-      {
-        "theme": "states",
-        "level": "hard",
-        "questions": 13
-      },
-      {
-        "theme": "flags",
-        "level": "expert"
-      },
-      {
-        "theme": "capitals",
-        "region": "Europe"
-      },
-      {
-        "theme": "flags",
-        "region": "Africa"
-      },
-      {
-        "theme": "countries",
-        "level": "expert"
-      },
-      {
-        "theme": "capitals",
-        "level": "expert"
-      },
-      {
-        "theme": "flags",
-        "region": "South America"
-      },
-      {
-        "theme": "countries",
-        "region": "Asia"
-      }
-    ],
-    "short_plan": [
-      {
-        "theme": "states"
-      },
-      {
-        "theme": "flags"
-      },
-      {
-        "theme": "capitals"
-      },
-      {
-        "theme": "countries"
-      },
-      {
-        "theme": "flags",
-        "level": "hard"
-      },
-      {
-        "theme": "states",
-        "level": "hard"
-      },
-      {
-        "theme": "capitals",
-        "level": "hard"
-      },
-      {
-        "theme": "countries",
-        "level": "hard"
-      },
-      {
-        "theme": "flags",
-        "level": "expert"
-      },
-      {
-        "theme": "capitals",
-        "level": "expert"
-      }
-    ],
-    "long_plan_next": 2,
-    "short_plan_next": 3,
-    "boost": {
-      "until": "2026-12-21",
-      "long_per_run": 2,
-      "short_per_run": 6,
-      "note": "Christmas paused 2026-12-21 (owner): flags/countries Shorts got about 10x the views. Last Christmas batch 2026-12-21; the rest is parked in \"paused\" (move back to \"pending\" to resume)."
-    }
+ "settings": {
+  "long_per_run": 1,
+  "short_per_run": 4,
+  "long_questions": 40,
+  "short_questions": 6,
+  "note": "Recipes rotate daily; difficulty climbs (easy → expert) and themes alternate. A recipe without enough approved items is skipped. Add food/celebs/brands recipes once their items are approved.",
+  "long_plan": [
+   {
+    "theme": "capitals",
+    "level": "easy"
+   },
+   {
+    "theme": "states"
+   },
+   {
+    "theme": "flags",
+    "level": "medium"
+   },
+   {
+    "theme": "countries",
+    "level": "easy"
+   },
+   {
+    "theme": "flags",
+    "region": "Europe"
+   },
+   {
+    "theme": "capitals",
+    "level": "medium"
+   },
+   {
+    "theme": "countries",
+    "level": "medium"
+   },
+   {
+    "theme": "flags",
+    "level": "hard"
+   },
+   {
+    "theme": "countries",
+    "region": "Africa"
+   },
+   {
+    "theme": "capitals",
+    "level": "hard"
+   },
+   {
+    "theme": "flags",
+    "region": "Asia"
+   },
+   {
+    "theme": "countries",
+    "level": "hard"
+   },
+   {
+    "theme": "states",
+    "level": "hard",
+    "questions": 13
+   },
+   {
+    "theme": "flags",
+    "level": "expert"
+   },
+   {
+    "theme": "capitals",
+    "region": "Europe"
+   },
+   {
+    "theme": "flags",
+    "region": "Africa"
+   },
+   {
+    "theme": "countries",
+    "level": "expert"
+   },
+   {
+    "theme": "capitals",
+    "level": "expert"
+   },
+   {
+    "theme": "flags",
+    "region": "South America"
+   },
+   {
+    "theme": "countries",
+    "region": "Asia"
+   }
+  ],
+  "short_plan": [
+   {
+    "theme": "countries"
+   },
+   {
+    "theme": "flags"
+   },
+   {
+    "theme": "countries",
+    "level": "easy"
+   },
+   {
+    "theme": "capitals"
+   },
+   {
+    "theme": "countries",
+    "level": "medium"
+   },
+   {
+    "theme": "flags",
+    "level": "medium"
+   },
+   {
+    "theme": "flags",
+    "region": "Europe"
+   },
+   {
+    "theme": "states"
+   },
+   {
+    "theme": "countries",
+    "level": "hard"
+   },
+   {
+    "theme": "flags",
+    "level": "hard"
+   },
+   {
+    "theme": "countries",
+    "region": "Europe"
+   },
+   {
+    "theme": "capitals",
+    "level": "medium"
+   },
+   {
+    "theme": "countries",
+    "region": "Africa"
+   },
+   {
+    "theme": "flags",
+    "region": "Asia"
+   },
+   {
+    "theme": "flags",
+    "level": "expert"
+   },
+   {
+    "theme": "states",
+    "level": "hard"
+   },
+   {
+    "theme": "countries",
+    "region": "Asia"
+   },
+   {
+    "theme": "flags",
+    "region": "Africa"
+   },
+   {
+    "theme": "countries",
+    "level": "expert"
+   },
+   {
+    "theme": "capitals",
+    "level": "hard"
+   }
+  ],
+  "long_plan_next": 2,
+  "short_plan_next": 0,
+  "boost": {
+   "until": "2026-12-21",
+   "long_per_run": 2,
+   "short_per_run": 6,
+   "note": "Christmas paused 2026-12-21 (owner): flags/countries Shorts got about 10x the views. Last Christmas batch 2026-12-21; the rest is parked in \"paused\" (move back to \"pending\" to resume)."
   },
-  "pending": [
-    {
-      "episode": "data/episodes/xmas-es-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-ar-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-ar-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-fr-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-it-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-at-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-be-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-gr-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    }
-  ],
-  "uploaded": [
-    {
-      "episode": "data/episodes/flags-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "video_id": "Ai0IFo_O9gQ",
-      "privacy": "public",
-      "title": "Guess the Flag Quiz | Can You Name All 50 Flags?",
-      "date": "2026-12-19"
-    },
-    {
-      "episode": "data/episodes/countries-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "video_id": "y5Fhba7Kn4Q",
-      "privacy": "public",
-      "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
-      "date": "2026-12-19"
-    },
-    {
-      "episode": "data/episodes/countries-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "video_id": "iNxkbcWctYw",
-      "privacy": "public",
-      "title": "Guess the Country by Its Shape | 6 Countries Quiz",
-      "date": "2026-12-19"
-    },
-    {
-      "episode": "data/episodes/flags-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "auto": true,
-      "video_id": "EeaF6mEFKGc",
-      "privacy": "public",
-      "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
-      "date": "2026-12-19"
-    },
-    {
-      "episode": "data/episodes/flags-002.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "auto": true,
-      "video_id": "Yn0_rwr3F5o",
-      "privacy": "public",
-      "title": "Guess the Flag Quiz | Can You Name All 40 Flags?",
-      "date": "2026-12-19"
-    },
-    {
-      "episode": "data/episodes/countries-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "auto": true,
-      "video_id": "ypnSxZOm0Yw",
-      "privacy": "public",
-      "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
-      "date": "2026-12-19"
-    },
-    {
-      "episode": "data/episodes/capitals-easy-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "auto": true,
-      "video_id": "fsVpCjI3rqs",
-      "privacy": "public",
-      "title": "Guess the Capital City on the Map · Easy Level (1/4) | Can You Name These 40 Capitals?",
-      "date": "2026-12-19"
-    },
-    {
-      "episode": "data/episodes/states-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "auto": true,
-      "video_id": "CX976nBMIlg",
-      "privacy": "public",
-      "title": "Guess the US State in 5 Seconds · 6 states #Shorts",
-      "date": "2026-12-19"
-    },
-    {
-      "episode": "data/episodes/flags-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "auto": true,
-      "video_id": "HLu2Go9ZHAc",
-      "privacy": "public",
-      "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
-      "date": "2026-12-19"
-    },
-    {
-      "episode": "data/episodes/xmas-us-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "season": "xmas",
-      "video_id": "nOn0c1gxj0g",
-      "privacy": "public",
-      "title": "Christmas Quiz 🎄 | Guess the Treats, Songs & Traditions | 24 Questions",
-      "date": "2026-12-19"
-    },
-    {
-      "episode": "data/episodes/xmas-uk-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "season": "xmas",
-      "video_id": "isVKqHWAxDM",
-      "privacy": "public",
-      "title": "Christmas Quiz UK 🎄 | Mince Pies, Carols & Crackers | 24 Questions",
-      "date": "2026-12-20"
-    },
-    {
-      "episode": "data/episodes/xmas-de-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "season": "xmas",
-      "video_id": "FnshBRWTElU",
-      "privacy": "public",
-      "title": "Weihnachtsquiz 🎄 | Plätzchen, Lieder & Bräuche | 24 Fragen",
-      "date": "2026-12-20"
-    },
-    {
-      "episode": "data/episodes/xmas-us-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas",
-      "video_id": "xQ84PidtOtA",
-      "privacy": "public",
-      "title": "Christmas Quiz in 5 Seconds 🎄 #Shorts",
-      "date": "2026-12-20"
-    },
-    {
-      "episode": "data/episodes/xmas-uk-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas",
-      "video_id": "NcNYK870jZ4",
-      "privacy": "public",
-      "title": "UK Christmas Quiz in 5 Seconds 🎄 #Shorts",
-      "date": "2026-12-20"
-    },
-    {
-      "episode": "data/episodes/xmas-de-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas",
-      "video_id": "QJOOyDYLen0",
-      "privacy": "public",
-      "title": "Weihnachtsquiz in 5 Sekunden 🎄 #Shorts",
-      "date": "2026-12-20"
-    },
-    {
-      "episode": "data/episodes/xmas-es-short-001.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas",
-      "video_id": "REx_sEkB7LA",
-      "privacy": "public",
-      "title": "Quiz de Navidad en 5 segundos 🎄 #Shorts",
-      "date": "2026-12-20"
-    }
-  ],
-  "paused": [
-    {
-      "episode": "data/episodes/xmas-fr-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-it-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-at-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-be-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-gr-001.json",
-      "format": "long",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-us-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-uk-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-de-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-es-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-ar-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-fr-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-it-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-at-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-be-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    },
-    {
-      "episode": "data/episodes/xmas-gr-short-002.json",
-      "format": "short",
-      "added": "2026-12-19",
-      "season": "xmas"
-    }
-  ]
+  "pace_note": "2026-12-21 (owner): 1 long + 4 Shorts a day, 3 of 4 Shorts on countries/flags. Review after a week; the channel cap was 10 uploads in 24 h on 2026-12-19, before phone verification."
+ },
+ "pending": [
+  {
+   "episode": "data/episodes/xmas-es-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-ar-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-ar-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-fr-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-it-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-at-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-be-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-gr-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  }
+ ],
+ "uploaded": [
+  {
+   "episode": "data/episodes/flags-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "video_id": "Ai0IFo_O9gQ",
+   "privacy": "public",
+   "title": "Guess the Flag Quiz | Can You Name All 50 Flags?",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/countries-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "video_id": "y5Fhba7Kn4Q",
+   "privacy": "public",
+   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/countries-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "video_id": "iNxkbcWctYw",
+   "privacy": "public",
+   "title": "Guess the Country by Its Shape | 6 Countries Quiz",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/flags-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "auto": true,
+   "video_id": "EeaF6mEFKGc",
+   "privacy": "public",
+   "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/flags-002.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "auto": true,
+   "video_id": "Yn0_rwr3F5o",
+   "privacy": "public",
+   "title": "Guess the Flag Quiz | Can You Name All 40 Flags?",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/countries-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "auto": true,
+   "video_id": "ypnSxZOm0Yw",
+   "privacy": "public",
+   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/capitals-easy-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "auto": true,
+   "video_id": "fsVpCjI3rqs",
+   "privacy": "public",
+   "title": "Guess the Capital City on the Map · Easy Level (1/4) | Can You Name These 40 Capitals?",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/states-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "auto": true,
+   "video_id": "CX976nBMIlg",
+   "privacy": "public",
+   "title": "Guess the US State in 5 Seconds · 6 states #Shorts",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/flags-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "auto": true,
+   "video_id": "HLu2Go9ZHAc",
+   "privacy": "public",
+   "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/xmas-us-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "nOn0c1gxj0g",
+   "privacy": "public",
+   "title": "Christmas Quiz 🎄 | Guess the Treats, Songs & Traditions | 24 Questions",
+   "date": "2026-12-19"
+  },
+  {
+   "episode": "data/episodes/xmas-uk-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "isVKqHWAxDM",
+   "privacy": "public",
+   "title": "Christmas Quiz UK 🎄 | Mince Pies, Carols & Crackers | 24 Questions",
+   "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-de-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "FnshBRWTElU",
+   "privacy": "public",
+   "title": "Weihnachtsquiz 🎄 | Plätzchen, Lieder & Bräuche | 24 Fragen",
+   "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-us-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "xQ84PidtOtA",
+   "privacy": "public",
+   "title": "Christmas Quiz in 5 Seconds 🎄 #Shorts",
+   "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-uk-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "NcNYK870jZ4",
+   "privacy": "public",
+   "title": "UK Christmas Quiz in 5 Seconds 🎄 #Shorts",
+   "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-de-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "QJOOyDYLen0",
+   "privacy": "public",
+   "title": "Weihnachtsquiz in 5 Sekunden 🎄 #Shorts",
+   "date": "2026-12-20"
+  },
+  {
+   "episode": "data/episodes/xmas-es-short-001.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas",
+   "video_id": "REx_sEkB7LA",
+   "privacy": "public",
+   "title": "Quiz de Navidad en 5 segundos 🎄 #Shorts",
+   "date": "2026-12-20"
+  }
+ ],
+ "paused": [
+  {
+   "episode": "data/episodes/xmas-fr-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-it-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-at-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-be-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-gr-001.json",
+   "format": "long",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-us-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-uk-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-de-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-es-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-ar-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-fr-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-it-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-at-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-be-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  },
+  {
+   "episode": "data/episodes/xmas-gr-short-002.json",
+   "format": "short",
+   "added": "2026-12-19",
+   "season": "xmas"
+  }
+ ]
 }
