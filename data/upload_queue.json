@@ -4,18 +4,10 @@
   "short_per_run": 4,
   "long_questions": 40,
   "short_questions": 6,
-  "note": "Recipes rotate daily; difficulty climbs (easy → expert) and themes alternate. A recipe without enough approved items is skipped. Add food/celebs/brands recipes once their items are approved.",
+  "note": "2026-12-22 (owner): prioritize the formats with most views. Shorts on flags/countries with well-known countries and no level got 1.2-1.3K views each; flags lead among long videos. Hard/expert, states and capitals are out of the rotation for now.",
   "long_plan": [
    {
-    "theme": "capitals",
-    "level": "easy"
-   },
-   {
-    "theme": "states"
-   },
-   {
-    "theme": "flags",
-    "level": "medium"
+    "theme": "flags"
    },
    {
     "theme": "countries",
@@ -26,65 +18,23 @@
     "region": "Europe"
    },
    {
-    "theme": "capitals",
+    "theme": "countries"
+   },
+   {
+    "theme": "flags",
     "level": "medium"
    },
    {
     "theme": "countries",
-    "level": "medium"
-   },
-   {
-    "theme": "flags",
-    "level": "hard"
-   },
-   {
-    "theme": "countries",
-    "region": "Africa"
-   },
-   {
-    "theme": "capitals",
-    "level": "hard"
-   },
-   {
-    "theme": "flags",
-    "region": "Asia"
-   },
-   {
-    "theme": "countries",
-    "level": "hard"
-   },
-   {
-    "theme": "states",
-    "level": "hard",
-    "questions": 13
-   },
-   {
-    "theme": "flags",
-    "level": "expert"
-   },
-   {
-    "theme": "capitals",
     "region": "Europe"
    },
    {
     "theme": "flags",
-    "region": "Africa"
-   },
-   {
-    "theme": "countries",
-    "level": "expert"
-   },
-   {
-    "theme": "capitals",
-    "level": "expert"
-   },
-   {
-    "theme": "flags",
-    "region": "South America"
-   },
-   {
-    "theme": "countries",
     "region": "Asia"
+   },
+   {
+    "theme": "countries",
+    "level": "medium"
    }
   ],
   "short_plan": [
@@ -99,54 +49,42 @@
     "level": "easy"
    },
    {
-    "theme": "capitals"
-   },
-   {
-    "theme": "countries",
-    "level": "medium"
-   },
-   {
     "theme": "flags",
-    "level": "medium"
+    "level": "easy"
    },
    {
-    "theme": "flags",
-    "region": "Europe"
+    "theme": "countries"
    },
    {
-    "theme": "states"
-   },
-   {
-    "theme": "countries",
-    "level": "hard"
-   },
-   {
-    "theme": "flags",
-    "level": "hard"
+    "theme": "flags"
    },
    {
     "theme": "countries",
     "region": "Europe"
    },
    {
-    "theme": "capitals",
-    "level": "medium"
+    "theme": "flags",
+    "region": "Europe"
+   },
+   {
+    "theme": "countries"
+   },
+   {
+    "theme": "flags"
    },
    {
     "theme": "countries",
-    "region": "Africa"
+    "level": "easy"
    },
    {
     "theme": "flags",
-    "region": "Asia"
+    "level": "medium"
    },
    {
-    "theme": "flags",
-    "level": "expert"
+    "theme": "countries"
    },
    {
-    "theme": "states",
-    "level": "hard"
+    "theme": "flags"
    },
    {
     "theme": "countries",
@@ -154,18 +92,10 @@
    },
    {
     "theme": "flags",
-    "region": "Africa"
-   },
-   {
-    "theme": "countries",
-    "level": "expert"
-   },
-   {
-    "theme": "capitals",
-    "level": "hard"
+    "region": "Asia"
    }
   ],
-  "long_plan_next": 2,
+  "long_plan_next": 0,
   "short_plan_next": 0,
   "boost": {
    "until": "2026-12-21",
