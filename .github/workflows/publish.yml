@@ -23,6 +23,11 @@ on:
         default: "private"
         type: choice
         options: [private, unlisted, public]
+      slot:
+        description: "Publish one slot only (at most 1 long + 1 Short, within the daily pace); off = the whole daily batch"
+        required: false
+        default: true
+        type: boolean
   schedule:
     # Hourly check; most runs stop at "Check slot". A run publishes at most 1 Short (plus the daily long), with
     # settings.slot_gap_minutes between Shorts and the daily pace as the cap, so delayed or dropped runs do no harm.
@@ -41,6 +46,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }} # branch tip, not the trigger's commit: a run that waited must see the last queue
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
@@ -63,7 +70,7 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_PRIVACY: ${{ inputs.privacy || vars.SCHEDULED_PRIVACY || 'private' }}
-          SLOT: ${{ github.event_name == 'schedule' && 'true' || 'false' }}
+          SLOT: ${{ (github.event_name == 'schedule' || inputs.slot) && 'true' || 'false' }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
         run: |
           case "${{ inputs.mode }}" in thumbs) node scripts/publish.mjs thumbs ;; publicize) node scripts/publish.mjs publicize ;; *) node scripts/publish.mjs next --render ;; esac
