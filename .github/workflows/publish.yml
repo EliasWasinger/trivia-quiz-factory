@@ -1,9 +1,8 @@
 name: Publish
 
 # Renders and uploads the next episodes from data/upload_queue.json (pace in its "settings").
-# Daily at 12:00 UTC (approved by the owner 2026-12-19), before the shared daily report at 13:00 UTC, which reads
-# docs/status.json. Scheduled runs use the repo variable SCHEDULED_PRIVACY (default private); manual runs default to
-# a private dry run. The queue refills itself from approved catalog items (settings in data/upload_queue.json).
+# Shorts are spread over the day (approved by the owner 2026-12-22). The shared daily report reads docs/status.json.
+# Scheduled runs use the repo variable SCHEDULED_PRIVACY (default private); manual runs default to a private dry run. The queue refills itself from approved catalog items (settings in data/upload_queue.json).
 on:
   workflow_dispatch:
     inputs:
@@ -25,7 +24,9 @@ on:
         type: choice
         options: [private, unlisted, public]
   schedule:
-    - cron: "0 11 * * *" # daily, before the shared daily report (13:00 UTC); only runs on the default branch
+    # Hourly check; most runs stop at "Check slot". A run publishes at most 1 Short (plus the daily long), with
+    # settings.slot_gap_minutes between Shorts and the daily pace as the cap, so delayed or dropped runs do no harm.
+    - cron: "17 10-23 * * *"
 
 permissions:
   contents: write # commit the queue and credits/<id>.md back
@@ -44,7 +45,11 @@ jobs:
         with:
           node-version: "20"
           cache: "npm"
+      - name: Check slot
+        id: slot
+        run: echo "due=${{ github.event_name == 'schedule' && '$(node scripts/publish.mjs due)' || 'true' }}" | tee -a "$GITHUB_OUTPUT"
       - name: Install dependencies
+        if: ${{ steps.slot.outputs.due == 'true' }}
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-noto-core
@@ -52,11 +57,13 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Render and publish next items
         id: publish
+        if: ${{ steps.slot.outputs.due == 'true' }}
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_PRIVACY: ${{ inputs.privacy || vars.SCHEDULED_PRIVACY || 'private' }}
+          SLOT: ${{ github.event_name == 'schedule' && 'true' || 'false' }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
         run: |
           case "${{ inputs.mode }}" in thumbs) node scripts/publish.mjs thumbs ;; publicize) node scripts/publish.mjs publicize ;; *) node scripts/publish.mjs next --render ;; esac

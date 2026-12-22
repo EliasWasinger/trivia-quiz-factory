@@ -103,7 +103,8 @@
    "short_per_run": 6,
    "note": "Christmas paused 2026-12-21 (owner): flags/countries Shorts got about 10x the views. Last Christmas batch 2026-12-21; the rest is parked in \"paused\" (move back to \"pending\" to resume)."
   },
-  "pace_note": "2026-12-21 (owner): 1 long + 4 Shorts a day, 3 of 4 Shorts on countries/flags. Review after a week; the channel cap was 10 uploads in 24 h on 2026-12-19, before phone verification."
+  "pace_note": "2026-12-21 (owner): 1 long + 4 Shorts a day, 3 of 4 Shorts on countries/flags. Review after a week; the channel cap was 10 uploads in 24 h on 2026-12-19, before phone verification.",
+  "slot_gap_minutes": 170
  },
  "pending": [],
  "uploaded": [

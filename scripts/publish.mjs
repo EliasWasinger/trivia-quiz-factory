@@ -4,6 +4,7 @@
 //   node scripts/publish.mjs status [--write]                           print the queue [and refresh docs/status.json]
 //   node scripts/publish.mjs thumbs                                     set thumbnails that failed earlier
 //   node scripts/publish.mjs publicize                                  make every private uploaded video public (owner OK only)
+//   node scripts/publish.mjs due                                        "true" when a scheduled slot has something to publish
 //   node scripts/publish.mjs refill                                     generate episodes when the queue runs low
 // Every "next" run also writes docs/status.json (read by the shared daily report).
 // "next" renders the episode (with --render), writes credits/<id>.md, builds the metadata and uploads the video,
@@ -29,6 +30,15 @@ const report = [];
 function perRun(s, fmt) {
   const b = s.boost, today = new Date().toISOString().slice(0, 10);
   return b && today <= b.until && b[`${fmt}_per_run`] != null ? b[`${fmt}_per_run`] : s[`${fmt}_per_run`] ?? 1;
+}
+// Scheduled runs (SLOT=true) spread the daily pace: each one publishes at most one long and one Short, never more
+// than the daily pace per UTC day, and no Short within settings.slot_gap_minutes of the previous one. The hourly
+// slots make up for runs that GitHub delays or drops.
+function slotCount(q, fmt, now = new Date()) {
+  const day = now.toISOString().slice(0, 10), mine = q.uploaded.filter((x) => x.format === fmt);
+  if (mine.filter((x) => x.date === day).length >= perRun(q.settings, fmt)) return 0;
+  const last = Math.max(0, ...mine.map((x) => Date.parse(x.uploaded_at || 0) || 0));
+  return now - last < (q.settings.slot_gap_minutes ?? 170) * 60000 ? 0 : 1;
 }
 function refill() {
   const q = load(), s = q.settings, made = [];
@@ -65,7 +75,8 @@ function writeStatus(lines) {
   }
   const today = new Date().toISOString().slice(0, 10);
   const status = { channel: "The Guess Gallery", handle: "@TheGuessGallery", updated: new Date().toISOString(),
-    published_today: q.uploaded.filter((x) => x.date === today).map((x) => ({ title: x.title, url: `https://youtu.be/${x.video_id}`, privacy: x.privacy, format: x.format })),
+    // last 24 h: Shorts are spread over the day and the shared report reads this once a day
+    published_today: q.uploaded.filter((x) => x.uploaded_at ? Date.now() - Date.parse(x.uploaded_at) < 864e5 : x.date === today).map((x) => ({ title: x.title, url: `https://youtu.be/${x.video_id}`, privacy: x.privacy, format: x.format })),
     uploaded_total: q.uploaded.length, pending: { long: q.pending.filter((x) => x.format === "long").length, short: q.pending.filter((x) => x.format === "short").length },
     thumbnails_pending: q.uploaded.filter((x) => x.thumb_pending).length, catalog: cat,
     notes: lines.filter((l) => !l.startsWith("- **")).map((l) => l.replace(/^- /, "")) };
@@ -73,7 +84,10 @@ function writeStatus(lines) {
   fs.writeFileSync("docs/status.json", JSON.stringify(status, null, 1) + "\n");
 }
 
-if (cmd === "refill") {
+if (cmd === "due") { // cheap check before installing anything: does this scheduled slot have something to publish?
+  const q = load();
+  console.log(["long", "short"].some((f) => slotCount(q, f)) ? "true" : "false");
+} else if (cmd === "refill") {
   console.log(refill().join("\n") || "queue is full enough");
 } else if (cmd === "add") {
   const [file, format] = rest.filter((a) => !a.startsWith("--"));
@@ -124,10 +138,13 @@ if (cmd === "refill") {
   console.log(report.join("\n"));
 } else if (cmd === "next") {
   if (!dry && !hasCredentials()) { console.error("YouTube secrets are missing: run scripts/get_youtube_token.mjs in your own terminal first (see docs/publishing.md)."); process.exit(1); }
+  const slot = process.env.SLOT === "true", due = {};
+  for (const fmt of ["long", "short"]) due[fmt] = slot ? slotCount(load(), fmt) : perRun(load().settings, fmt);
+  if (!due.long && !due.short) { console.log("Nothing due in this slot (daily pace reached or too soon)."); process.exit(0); }
   if (!dry && process.env.AUTO_REFILL !== "false") report.push(...refill());
   const q = load(), privacy = process.env.YOUTUBE_PRIVACY || "private";
   const take = (fmt, n) => q.pending.filter((x) => x.format === fmt).slice(0, n);
-  const batch = [...take("long", perRun(q.settings, "long")), ...take("short", perRun(q.settings, "short"))];
+  const batch = [...take("long", due.long), ...take("short", due.short)];
   if (!batch.length) { report.push("- Queue is empty: nothing to publish. Add episodes with `node scripts/publish.mjs add`."); }
   for (const item of batch) {
     const ep = JSON.parse(fs.readFileSync(item.episode, "utf8"));
@@ -154,7 +171,7 @@ if (cmd === "refill") {
     try {
       if (!item.video_id) {
         item.video_id = await uploadVideo(video, snippet, status);
-        item.privacy = privacy; save(q); // never upload the same video twice
+        item.privacy = privacy; item.uploaded_at = new Date().toISOString(); save(q); // never upload the same video twice
         console.log(`[youtube] uploaded ${ep.id} -> ${item.video_id}`);
       }
       const thumb = path.join(outDir, "thumb.jpg");
