@@ -1,0 +1,154 @@
+{
+ "id": "countries-short-003",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "series": "Guess the Country",
+ "title": "Guess the Country by Its Shape | 6 Countries Quiz",
+ "level": null,
+ "region": null,
+ "created": "2026-12-22",
+ "test_only": false,
+ "credits": [
+  "Italy: Map data: Natural Earth · public domain",
+  "China: Map data: Natural Earth · public domain",
+  "Australia: Map data: Natural Earth · public domain",
+  "Norway: Map data: Natural Earth · public domain",
+  "Ukraine: Map data: Natural Earth · public domain",
+  "Brazil: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "country-it",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/it-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/it-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Spain",
+    "Italy",
+    "Portugal",
+    "Slovenia"
+   ],
+   "correct": 1,
+   "answer": "Italy",
+   "fact": "About 59 million people live in Italy.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-cn",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/cn-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/cn-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Japan",
+    "China",
+    "Mongolia",
+    "North Korea"
+   ],
+   "correct": 1,
+   "answer": "China",
+   "fact": "About 1.4 billion people live in China.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-au",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/au-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/au-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "New Zealand",
+    "Solomon Islands",
+    "Samoa",
+    "Australia"
+   ],
+   "correct": 3,
+   "answer": "Australia",
+   "fact": "About 28 million people live in Australia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-no",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/no-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/no-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Norway",
+    "Sweden",
+    "Iceland",
+    "Finland"
+   ],
+   "correct": 0,
+   "answer": "Norway",
+   "fact": "About 6 million people live in Norway.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ua",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ua-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ua-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Ukraine",
+    "Hungary",
+    "Moldova",
+    "Russia"
+   ],
+   "correct": 0,
+   "answer": "Ukraine",
+   "fact": "About 41 million people live in Ukraine.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-br",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/br-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/br-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Brazil",
+    "Chile",
+    "Uruguay",
+    "Bolivia"
+   ],
+   "correct": 0,
+   "answer": "Brazil",
+   "fact": "About 214 million people live in Brazil.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

@@ -95,8 +95,8 @@
     "region": "Asia"
    }
   ],
-  "long_plan_next": 0,
-  "short_plan_next": 0,
+  "long_plan_next": 1,
+  "short_plan_next": 4,
   "boost": {
    "until": "2026-12-21",
    "long_per_run": 2,
@@ -106,7 +106,26 @@
   "pace_note": "2026-12-21 (owner): 1 long + 4 Shorts a day, 3 of 4 Shorts on countries/flags. Review after a week; the channel cap was 10 uploads in 24 h on 2026-12-19, before phone verification.",
   "slot_gap_minutes": 170
  },
- "pending": [],
+ "pending": [
+  {
+   "episode": "data/episodes/flags-short-003.json",
+   "format": "short",
+   "added": "2026-12-22",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/countries-easy-short-001.json",
+   "format": "short",
+   "added": "2026-12-22",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/flags-easy-short-001.json",
+   "format": "short",
+   "added": "2026-12-22",
+   "auto": true
+  }
+ ],
  "uploaded": [
   {
    "episode": "data/episodes/flags-001.json",
@@ -344,6 +363,28 @@
    "privacy": "public",
    "title": "Κουίζ Χριστουγέννων σε 5 δευτερόλεπτα 🎄 #Shorts",
    "date": "2026-12-21"
+  },
+  {
+   "episode": "data/episodes/flags-003.json",
+   "format": "long",
+   "added": "2026-12-22",
+   "auto": true,
+   "video_id": "EnL0JDKqbaQ",
+   "privacy": "public",
+   "uploaded_at": "2026-12-22T20:57:49.394Z",
+   "title": "Guess the Flag Quiz | Can You Name All 40 Flags?",
+   "date": "2026-12-22"
+  },
+  {
+   "episode": "data/episodes/countries-short-003.json",
+   "format": "short",
+   "added": "2026-12-22",
+   "auto": true,
+   "video_id": "151gkPITnU8",
+   "privacy": "public",
+   "uploaded_at": "2026-12-22T20:58:48.248Z",
+   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "date": "2026-12-22"
   }
  ],
  "paused": [

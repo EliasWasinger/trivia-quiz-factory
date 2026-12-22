@@ -1,0 +1,130 @@
+{
+ "id": "flags-easy-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "series": "Guess the Flag · Easy",
+ "title": "Guess the Flag Quiz · Easy Level (1/4) | Can You Name These 6 Flags?",
+ "level": "easy",
+ "region": null,
+ "created": "2026-12-22",
+ "test_only": false,
+ "credits": [
+  "Poland: Flag: See below. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg)",
+  "Switzerland: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg)",
+  "Belgium: Flag: Dbenbenn and others · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg)",
+  "Chile: Flag: See file history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg)",
+  "Iran: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg)",
+  "Greece: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-pl",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/1920px-Flag_of_Poland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bulgaria",
+    "Slovakia",
+    "Poland",
+    "Czech Republic"
+   ],
+   "correct": 2,
+   "answer": "Poland",
+   "fact": "Its capital is Warsaw.",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ch",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/1920px-Flag_of_Switzerland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Switzerland",
+    "Austria",
+    "Monaco",
+    "Luxembourg"
+   ],
+   "correct": 0,
+   "answer": "Switzerland",
+   "fact": "Its capital is Bern.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-be",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/1920px-Flag_of_Belgium.svg.png",
+   "fit": "contain",
+   "options": [
+    "France",
+    "Belgium",
+    "Liechtenstein",
+    "Luxembourg"
+   ],
+   "correct": 1,
+   "answer": "Belgium",
+   "fact": "Its capital is Brussels.",
+   "credit": "Flag: Dbenbenn and others · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cl",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/1920px-Flag_of_Chile.svg.png",
+   "fit": "contain",
+   "options": [
+    "Chile",
+    "Suriname",
+    "Peru",
+    "Colombia"
+   ],
+   "correct": 0,
+   "answer": "Chile",
+   "fact": "Its capital is Santiago.",
+   "credit": "Flag: See file history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ir",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/1920px-Flag_of_Iran.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iran",
+    "Sri Lanka",
+    "India",
+    "Nepal"
+   ],
+   "correct": 0,
+   "answer": "Iran",
+   "fact": "Its capital is Tehran.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/1920px-Flag_of_Greece.svg.png",
+   "fit": "contain",
+   "options": [
+    "Greece",
+    "North Macedonia",
+    "Albania",
+    "Bosnia and Herzegovina"
+   ],
+   "correct": 0,
+   "answer": "Greece",
+   "fact": "Its capital is Athens.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "countries-easy-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "series": "Guess the Country · Easy",
+ "title": "Guess the Country by Its Shape · Easy Level (1/4) | Can You Name These 6 Countries?",
+ "level": "easy",
+ "region": null,
+ "created": "2026-12-22",
+ "test_only": false,
+ "credits": [
+  "Egypt: Map data: Natural Earth · public domain",
+  "Poland: Map data: Natural Earth · public domain",
+  "Albania: Map data: Natural Earth · public domain",
+  "Switzerland: Map data: Natural Earth · public domain",
+  "Iran: Map data: Natural Earth · public domain",
+  "Greece: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "country-eg",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/eg-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/eg-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Algeria",
+    "Morocco",
+    "Sudan",
+    "Egypt"
+   ],
+   "correct": 3,
+   "answer": "Egypt",
+   "fact": "About 115 million people live in Egypt.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-pl",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/pl-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/pl-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Belarus",
+    "Czech Republic",
+    "Moldova",
+    "Poland"
+   ],
+   "correct": 3,
+   "answer": "Poland",
+   "fact": "About 38 million people live in Poland.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-al",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/al-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/al-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Slovenia",
+    "Andorra",
+    "Albania",
+    "Malta"
+   ],
+   "correct": 2,
+   "answer": "Albania",
+   "fact": "About 3 million people live in Albania.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ch",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ch-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ch-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Germany",
+    "France",
+    "Liechtenstein",
+    "Switzerland"
+   ],
+   "correct": 3,
+   "answer": "Switzerland",
+   "fact": "About 9 million people live in Switzerland.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ir",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ir-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ir-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Bhutan",
+    "Pakistan",
+    "Sri Lanka",
+    "Iran"
+   ],
+   "correct": 3,
+   "answer": "Iran",
+   "fact": "About 92 million people live in Iran.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-gr",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/gr-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/gr-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Croatia",
+    "Vatican City",
+    "Greece",
+    "North Macedonia"
+   ],
+   "correct": 2,
+   "answer": "Greece",
+   "fact": "About 10 million people live in Greece.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

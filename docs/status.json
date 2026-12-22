@@ -1,61 +1,25 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-21T20:15:31.523Z",
+ "updated": "2026-12-22T20:58:48.925Z",
  "published_today": [
   {
-   "title": "Quiz de Navidad 🎄 | Turrón, villancicos y tradiciones | 24 preguntas",
-   "url": "https://youtu.be/1Ew8eMZj9Eo",
+   "title": "Guess the Flag Quiz | Can You Name All 40 Flags?",
+   "url": "https://youtu.be/EnL0JDKqbaQ",
    "privacy": "public",
    "format": "long"
   },
   {
-   "title": "Trivia de Navidad 🎄 | Vitel toné, villancicos y tradiciones | 24 preguntas",
-   "url": "https://youtu.be/ivlXJaywnLg",
-   "privacy": "public",
-   "format": "long"
-  },
-  {
-   "title": "Trivia de Navidad en 5 segundos 🎄 #Shorts",
-   "url": "https://youtu.be/1pGbtLJ6pho",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Quiz de Noël en 5 secondes 🎄 #Shorts",
-   "url": "https://youtu.be/QKlrvrWeYjM",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Quiz di Natale in 5 secondi 🎄 #Shorts",
-   "url": "https://youtu.be/qRi3LB8MTec",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Österreich-Weihnachtsquiz in 5 Sekunden 🎄 #Shorts",
-   "url": "https://youtu.be/5HgJyFvz3r0",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Kerstquiz in 5 seconden 🎄 #Shorts",
-   "url": "https://youtu.be/yVhAIKPYmjU",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Κουίζ Χριστουγέννων σε 5 δευτερόλεπτα 🎄 #Shorts",
-   "url": "https://youtu.be/jNxVtbhgFtI",
+   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "url": "https://youtu.be/151gkPITnU8",
    "privacy": "public",
    "format": "short"
   }
  ],
- "uploaded_total": 24,
+ "uploaded_total": 26,
  "pending": {
   "long": 0,
-  "short": 0
+  "short": 3
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -79,5 +43,11 @@
    "rejected": 16
   }
  },
- "notes": []
+ "notes": [
+  "Queued new episode flags-003 (long).",
+  "Queued new episode countries-short-003 (short).",
+  "Queued new episode flags-short-003 (short).",
+  "Queued new episode countries-easy-short-001 (short).",
+  "Queued new episode flags-easy-short-001 (short)."
+ ]
 }
