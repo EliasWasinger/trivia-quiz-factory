@@ -1,0 +1,154 @@
+{
+ "id": "countries-europe-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "series": "Guess the Country · Europe",
+ "title": "Countries of Europe Quiz | Can You Name All 6?",
+ "level": null,
+ "region": "Europe",
+ "created": "2026-12-23",
+ "test_only": false,
+ "credits": [
+  "Portugal: Map data: Natural Earth · public domain",
+  "Bulgaria: Map data: Natural Earth · public domain",
+  "Belarus: Map data: Natural Earth · public domain",
+  "Hungary: Map data: Natural Earth · public domain",
+  "Estonia: Map data: Natural Earth · public domain",
+  "Lithuania: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "country-pt",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/pt-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/pt-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Albania",
+    "Portugal",
+    "Slovenia",
+    "Bosnia and Herzegovina"
+   ],
+   "correct": 1,
+   "answer": "Portugal",
+   "fact": "About 10 million people live in Portugal.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-bg",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/bg-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/bg-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Moldova",
+    "Bulgaria",
+    "Hungary",
+    "Belarus"
+   ],
+   "correct": 1,
+   "answer": "Bulgaria",
+   "fact": "About 6 million people live in Bulgaria.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-by",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/by-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/by-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Belarus",
+    "Ukraine",
+    "Poland",
+    "Bulgaria"
+   ],
+   "correct": 0,
+   "answer": "Belarus",
+   "fact": "About 9 million people live in Belarus.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-hu",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/hu-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/hu-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Russia",
+    "Czech Republic",
+    "Romania",
+    "Hungary"
+   ],
+   "correct": 3,
+   "answer": "Hungary",
+   "fact": "About 10 million people live in Hungary.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ee",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ee-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ee-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Latvia",
+    "Norway",
+    "United Kingdom",
+    "Estonia"
+   ],
+   "correct": 3,
+   "answer": "Estonia",
+   "fact": "About 1 million people live in Estonia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-lt",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/lt-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/lt-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "United Kingdom",
+    "Iceland",
+    "Finland",
+    "Lithuania"
+   ],
+   "correct": 3,
+   "answer": "Lithuania",
+   "fact": "About 3 million people live in Lithuania.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

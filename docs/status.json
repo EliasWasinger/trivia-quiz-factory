@@ -1,20 +1,8 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-23T17:18:44.303Z",
+ "updated": "2026-12-23T22:00:33.113Z",
  "published_today": [
-  {
-   "title": "Guess the Flag Quiz | Can You Name All 40 Flags?",
-   "url": "https://youtu.be/EnL0JDKqbaQ",
-   "privacy": "public",
-   "format": "long"
-  },
-  {
-   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
-   "url": "https://youtu.be/151gkPITnU8",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Guess the Country by Its Shape · Easy Level (1/4) | Can You Name These 40 Countries?",
    "url": "https://youtu.be/Mi8cCD-v-HM",
@@ -32,9 +20,15 @@
    "url": "https://youtu.be/_uZRsuF8FdY",
    "privacy": "public",
    "format": "short"
+  },
+  {
+   "title": "Guess the Flag in 5 Seconds · 6 flags · Easy #Shorts",
+   "url": "https://youtu.be/qJ0ZJm89kzo",
+   "privacy": "public",
+   "format": "short"
   }
  ],
- "uploaded_total": 29,
+ "uploaded_total": 30,
  "pending": {
   "long": 1,
   "short": 3
@@ -62,7 +56,6 @@
   }
  },
  "notes": [
-  "Queued new episode flags-europe-001 (long).",
-  "Queued new episode flags-short-004 (short)."
+  "Queued new episode countries-europe-short-001 (short)."
  ]
 }

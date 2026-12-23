@@ -96,7 +96,7 @@
    }
   ],
   "long_plan_next": 3,
-  "short_plan_next": 6,
+  "short_plan_next": 7,
   "boost": {
    "until": "2026-12-21",
    "long_per_run": 2,
@@ -107,12 +107,6 @@
   "slot_gap_minutes": 170
  },
  "pending": [
-  {
-   "episode": "data/episodes/flags-easy-short-001.json",
-   "format": "short",
-   "added": "2026-12-22",
-   "auto": true
-  },
   {
    "episode": "data/episodes/countries-short-004.json",
    "format": "short",
@@ -127,6 +121,12 @@
   },
   {
    "episode": "data/episodes/flags-short-004.json",
+   "format": "short",
+   "added": "2026-12-23",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/countries-europe-short-001.json",
    "format": "short",
    "added": "2026-12-23",
    "auto": true
@@ -423,6 +423,17 @@
    "privacy": "public",
    "uploaded_at": "2026-12-23T17:18:43.608Z",
    "title": "Guess the Country in 5 Seconds · 6 countries · Easy #Shorts",
+   "date": "2026-12-23"
+  },
+  {
+   "episode": "data/episodes/flags-easy-short-001.json",
+   "format": "short",
+   "added": "2026-12-22",
+   "auto": true,
+   "video_id": "qJ0ZJm89kzo",
+   "privacy": "public",
+   "uploaded_at": "2026-12-23T22:00:32.393Z",
+   "title": "Guess the Flag in 5 Seconds · 6 flags · Easy #Shorts",
    "date": "2026-12-23"
   }
  ],
