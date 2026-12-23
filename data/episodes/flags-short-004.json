@@ -1,0 +1,130 @@
+{
+ "id": "flags-short-004",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "series": "Guess the Flag",
+ "title": "Guess the Flag Quiz | Can You Name All 6 Flags?",
+ "level": null,
+ "region": null,
+ "created": "2026-12-23",
+ "test_only": false,
+ "credits": [
+  "Japan: Flag: Various · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg)",
+  "Norway: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg)",
+  "Israel: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg)",
+  "Algeria: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg)",
+  "Argentina: Flag: Manuel Belgrano · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg)",
+  "Sweden: Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-jp",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/1920px-Flag_of_Japan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Taiwan",
+    "South Korea",
+    "North Korea",
+    "Japan"
+   ],
+   "correct": 3,
+   "answer": "Japan",
+   "fact": "Its capital is Tokyo.",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-no",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/1920px-Flag_of_Norway.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iceland",
+    "Estonia",
+    "Norway",
+    "Sweden"
+   ],
+   "correct": 2,
+   "answer": "Norway",
+   "fact": "Its capital is Oslo.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-il",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/1920px-Flag_of_Israel.svg.png",
+   "fit": "contain",
+   "options": [
+    "Syria",
+    "United Arab Emirates",
+    "Lebanon",
+    "Israel"
+   ],
+   "correct": 3,
+   "answer": "Israel",
+   "fact": "Its capital is Jerusalem.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-dz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/1920px-Flag_of_Algeria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Egypt",
+    "Tunisia",
+    "Algeria",
+    "Sudan"
+   ],
+   "correct": 2,
+   "answer": "Algeria",
+   "fact": "Its capital is Algiers.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ar",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/1920px-Flag_of_Argentina.svg.png",
+   "fit": "contain",
+   "options": [
+    "Colombia",
+    "Uruguay",
+    "Brazil",
+    "Argentina"
+   ],
+   "correct": 3,
+   "answer": "Argentina",
+   "fact": "Its capital is Buenos Aires.",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-se",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/1920px-Flag_of_Sweden.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iceland",
+    "Sweden",
+    "Latvia",
+    "Ireland"
+   ],
+   "correct": 1,
+   "answer": "Sweden",
+   "fact": "Its capital is Stockholm.",
+   "credit": "Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

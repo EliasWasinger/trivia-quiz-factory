@@ -1,0 +1,776 @@
+{
+ "id": "flags-europe-001",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "long",
+ "series": "Guess the Flag · Europe",
+ "title": "Flags of Europe Quiz | Can You Name All 40?",
+ "level": null,
+ "region": "Europe",
+ "created": "2026-12-23",
+ "test_only": false,
+ "credits": [
+  "France: Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_France.svg)",
+  "Russia: Flag: Peter the Great · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg)",
+  "Italy: Flag: See below. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg)",
+  "Germany: Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg)",
+  "Finland: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg)",
+  "United Kingdom: Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg)",
+  "Spain: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg)",
+  "Norway: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg)",
+  "Ukraine: Flag: Government of Ukraine · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg)",
+  "Albania: Flag: Sadik Kaceli · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg)",
+  "Switzerland: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg)",
+  "Greece: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg)",
+  "Portugal: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg)",
+  "Austria: Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg)",
+  "Sweden: Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg)",
+  "Bulgaria: Flag: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg)",
+  "Belarus: Flag: Nikolai Gusev · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg)",
+  "Croatia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg)",
+  "Hungary: Flag: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg)",
+  "Iceland: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg)",
+  "Czech Republic: Flag: Jaroslav Kursa · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg)",
+  "Estonia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg)",
+  "Lithuania: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg)",
+  "Serbia: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg)",
+  "Romania: Flag: AdiJapan · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg)",
+  "Vatican City: Flag: Goran_tek-en · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_(2023%E2%80%93present).svg)",
+  "Bosnia and Herzegovina: Flag: Mladen Kolobarić · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bosnia_and_Herzegovina.svg)",
+  "Slovakia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg)",
+  "Latvia: Flag: Original: Ansis Cīrulis Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg)",
+  "Luxembourg: Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg)",
+  "Andorra: Flag: Original: Napoleon III Vector: HansenBCN · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Andorra.svg)",
+  "Slovenia: Flag: Original: Marko Pogačnik Vector: Achim1999 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg)",
+  "North Macedonia: Flag: User:SKopp, redrawn by User:Gabbe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg)",
+  "Malta: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg)",
+  "Montenegro: Flag: B1mbo, Froztbyte, Great Brightstar · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg)",
+  "Monaco: Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg)",
+  "Liechtenstein: Flag: Mnmazur and others · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg)",
+  "San Marino: Flag: Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg)",
+  "Kosovo: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kosovo.svg)",
+  "Netherlands: Flag: Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-fr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/1920px-Flag_of_France.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belgium",
+    "Switzerland",
+    "France",
+    "Luxembourg"
+   ],
+   "correct": 2,
+   "answer": "France",
+   "fact": "Its capital is Paris.",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ru",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/1920px-Flag_of_Russia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ukraine",
+    "Bulgaria",
+    "Romania",
+    "Russia"
+   ],
+   "correct": 3,
+   "answer": "Russia",
+   "fact": "Its capital is Moscow.",
+   "credit": "Flag: Peter the Great · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-it",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/1920px-Flag_of_Italy.svg.png",
+   "fit": "contain",
+   "options": [
+    "Greece",
+    "Vatican City",
+    "Italy",
+    "Andorra"
+   ],
+   "correct": 2,
+   "answer": "Italy",
+   "fact": "Its capital is Rome.",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-de",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/1920px-Flag_of_Germany.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belgium",
+    "Germany",
+    "Liechtenstein",
+    "Monaco"
+   ],
+   "correct": 1,
+   "answer": "Germany",
+   "fact": "Its capital is Berlin.",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-fi",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/1920px-Flag_of_Finland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iceland",
+    "United Kingdom",
+    "Finland",
+    "Estonia"
+   ],
+   "correct": 2,
+   "answer": "Finland",
+   "fact": "Its capital is Helsinki.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gb",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/1920px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sweden",
+    "Ireland",
+    "Finland",
+    "United Kingdom"
+   ],
+   "correct": 3,
+   "answer": "United Kingdom",
+   "fact": "Its capital is London.",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-es",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "options": [
+    "North Macedonia",
+    "Spain",
+    "Serbia",
+    "Malta"
+   ],
+   "correct": 1,
+   "answer": "Spain",
+   "fact": "Its capital is Madrid.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-no",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/1920px-Flag_of_Norway.svg.png",
+   "fit": "contain",
+   "options": [
+    "Latvia",
+    "Sweden",
+    "Estonia",
+    "Norway"
+   ],
+   "correct": 3,
+   "answer": "Norway",
+   "fact": "Its capital is Oslo.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ua",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/1920px-Flag_of_Ukraine.svg.png",
+   "fit": "contain",
+   "options": [
+    "Slovakia",
+    "Belarus",
+    "Russia",
+    "Ukraine"
+   ],
+   "correct": 3,
+   "answer": "Ukraine",
+   "fact": "Its capital is Kyiv.",
+   "credit": "Flag: Government of Ukraine · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-al",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/1920px-Flag_of_Albania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bosnia and Herzegovina",
+    "Albania",
+    "Croatia",
+    "North Macedonia"
+   ],
+   "correct": 1,
+   "answer": "Albania",
+   "fact": "Its capital is Tirana.",
+   "credit": "Flag: Sadik Kaceli · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ch",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/1920px-Flag_of_Switzerland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Monaco",
+    "Belgium",
+    "Luxembourg",
+    "Switzerland"
+   ],
+   "correct": 3,
+   "answer": "Switzerland",
+   "fact": "Its capital is Bern.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/1920px-Flag_of_Greece.svg.png",
+   "fit": "contain",
+   "options": [
+    "Malta",
+    "Croatia",
+    "Albania",
+    "Greece"
+   ],
+   "correct": 3,
+   "answer": "Greece",
+   "fact": "Its capital is Athens.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-pt",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/1920px-Flag_of_Portugal_%28official%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Italy",
+    "Portugal",
+    "Bosnia and Herzegovina",
+    "Malta"
+   ],
+   "correct": 1,
+   "answer": "Portugal",
+   "fact": "Its capital is Lisbon.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-at",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/1920px-Flag_of_Austria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belgium",
+    "Austria",
+    "Netherlands",
+    "Liechtenstein"
+   ],
+   "correct": 1,
+   "answer": "Austria",
+   "fact": "Its capital is Vienna.",
+   "credit": "Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-se",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/1920px-Flag_of_Sweden.svg.png",
+   "fit": "contain",
+   "options": [
+    "Finland",
+    "Sweden",
+    "Norway",
+    "Estonia"
+   ],
+   "correct": 1,
+   "answer": "Sweden",
+   "fact": "Its capital is Stockholm.",
+   "credit": "Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/1920px-Flag_of_Bulgaria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Russia",
+    "Bulgaria",
+    "Poland",
+    "Slovakia"
+   ],
+   "correct": 1,
+   "answer": "Bulgaria",
+   "fact": "Its capital is Sofia.",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-by",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/1920px-Flag_of_Belarus.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bulgaria",
+    "Poland",
+    "Belarus",
+    "Ukraine"
+   ],
+   "correct": 2,
+   "answer": "Belarus",
+   "fact": "Its capital is Minsk.",
+   "credit": "Flag: Nikolai Gusev · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-hr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/1920px-Flag_of_Croatia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Spain",
+    "North Macedonia",
+    "Croatia",
+    "Albania"
+   ],
+   "correct": 2,
+   "answer": "Croatia",
+   "fact": "Its capital is Zagreb.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-hu",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/1920px-Flag_of_Hungary.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bulgaria",
+    "Hungary",
+    "Slovakia",
+    "Belarus"
+   ],
+   "correct": 1,
+   "answer": "Hungary",
+   "fact": "Its capital is Budapest.",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-is",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/1920px-Flag_of_Iceland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iceland",
+    "Norway",
+    "Ireland",
+    "Lithuania"
+   ],
+   "correct": 0,
+   "answer": "Iceland",
+   "fact": "Its capital is Reykjavík.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/1920px-Flag_of_the_Czech_Republic.svg.png",
+   "fit": "contain",
+   "options": [
+    "Poland",
+    "Moldova",
+    "Hungary",
+    "Czech Republic"
+   ],
+   "correct": 3,
+   "answer": "Czech Republic",
+   "fact": "Its capital is Prague.",
+   "credit": "Flag: Jaroslav Kursa · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ee",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/1920px-Flag_of_Estonia.svg.png",
+   "fit": "contain",
+   "options": [
+    "United Kingdom",
+    "Estonia",
+    "Ireland",
+    "Sweden"
+   ],
+   "correct": 1,
+   "answer": "Estonia",
+   "fact": "Its capital is Tallinn.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lt",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/1920px-Flag_of_Lithuania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iceland",
+    "Lithuania",
+    "Finland",
+    "Norway"
+   ],
+   "correct": 1,
+   "answer": "Lithuania",
+   "fact": "Its capital is Vilnius.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-rs",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/1920px-Flag_of_Serbia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Serbia",
+    "Andorra",
+    "Greece",
+    "Vatican City"
+   ],
+   "correct": 0,
+   "answer": "Serbia",
+   "fact": "Its capital is Belgrade.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ro",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Romania.svg/1920px-Flag_of_Romania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ukraine",
+    "Belarus",
+    "Czech Republic",
+    "Romania"
+   ],
+   "correct": 3,
+   "answer": "Romania",
+   "fact": "Its capital is Bucharest.",
+   "credit": "Flag: AdiJapan · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-va",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_%282023%E2%80%93present%29.svg/1920px-Flag_of_Vatican_City_%282023%E2%80%93present%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Malta",
+    "Slovenia",
+    "Vatican City",
+    "North Macedonia"
+   ],
+   "correct": 2,
+   "answer": "Vatican City",
+   "fact": "Its capital is Vatican City.",
+   "credit": "Flag: Goran_tek-en · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ba",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Bosnia_and_Herzegovina.svg/1920px-Flag_of_Bosnia_and_Herzegovina.svg.png",
+   "fit": "contain",
+   "options": [
+    "Italy",
+    "Bosnia and Herzegovina",
+    "Albania",
+    "Vatican City"
+   ],
+   "correct": 1,
+   "answer": "Bosnia and Herzegovina",
+   "fact": "Its capital is Sarajevo.",
+   "credit": "Flag: Mladen Kolobarić · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sk",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Flag_of_Slovakia.svg/1920px-Flag_of_Slovakia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Moldova",
+    "Slovakia",
+    "Poland",
+    "Bulgaria"
+   ],
+   "correct": 1,
+   "answer": "Slovakia",
+   "fact": "Its capital is Bratislava.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lv",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/1920px-Flag_of_Latvia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Estonia",
+    "Lithuania",
+    "Latvia",
+    "Finland"
+   ],
+   "correct": 2,
+   "answer": "Latvia",
+   "fact": "Its capital is Riga.",
+   "credit": "Flag: Original: Ansis Cīrulis Vector: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lu",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/1920px-Flag_of_Luxembourg.svg.png",
+   "fit": "contain",
+   "options": [
+    "Liechtenstein",
+    "Luxembourg",
+    "Switzerland",
+    "Monaco"
+   ],
+   "correct": 1,
+   "answer": "Luxembourg",
+   "fact": "Its capital is Luxembourg.",
+   "credit": "Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ad",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Andorra.svg/1920px-Flag_of_Andorra.svg.png",
+   "fit": "contain",
+   "options": [
+    "Andorra",
+    "Slovenia",
+    "Serbia",
+    "Croatia"
+   ],
+   "correct": 0,
+   "answer": "Andorra",
+   "fact": "Its capital is Andorra la Vella.",
+   "credit": "Flag: Original: Napoleon III Vector: HansenBCN · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-si",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Flag_of_Slovenia.svg/1920px-Flag_of_Slovenia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Portugal",
+    "Greece",
+    "Slovenia",
+    "Bosnia and Herzegovina"
+   ],
+   "correct": 2,
+   "answer": "Slovenia",
+   "fact": "Its capital is Ljubljana.",
+   "credit": "Flag: Original: Marko Pogačnik Vector: Achim1999 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mk",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_North_Macedonia.svg/1920px-Flag_of_North_Macedonia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Spain",
+    "North Macedonia",
+    "Malta",
+    "Portugal"
+   ],
+   "correct": 1,
+   "answer": "North Macedonia",
+   "fact": "Its capital is Skopje.",
+   "credit": "Flag: User:SKopp, redrawn by User:Gabbe · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mt",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Malta.svg/1920px-Flag_of_Malta.svg.png",
+   "fit": "contain",
+   "options": [
+    "Albania",
+    "Andorra",
+    "Malta",
+    "Italy"
+   ],
+   "correct": 2,
+   "answer": "Malta",
+   "fact": "Its capital is Valletta.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-me",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Montenegro.svg/1920px-Flag_of_Montenegro.svg.png",
+   "fit": "contain",
+   "options": [
+    "Slovenia",
+    "Montenegro",
+    "Vatican City",
+    "Croatia"
+   ],
+   "correct": 1,
+   "answer": "Montenegro",
+   "fact": "Its capital is Podgorica.",
+   "credit": "Flag: B1mbo, Froztbyte, Great Brightstar · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mc",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/1920px-Flag_of_Monaco.svg.png",
+   "fit": "contain",
+   "options": [
+    "Netherlands",
+    "Monaco",
+    "Liechtenstein",
+    "Switzerland"
+   ],
+   "correct": 1,
+   "answer": "Monaco",
+   "fact": "Its capital is Monaco.",
+   "credit": "Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-li",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Flag_of_Liechtenstein.svg/1920px-Flag_of_Liechtenstein.svg.png",
+   "fit": "contain",
+   "options": [
+    "Luxembourg",
+    "Liechtenstein",
+    "Netherlands",
+    "Belgium"
+   ],
+   "correct": 1,
+   "answer": "Liechtenstein",
+   "fact": "Its capital is Vaduz.",
+   "credit": "Flag: Mnmazur and others · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sm",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_San_Marino.svg/1920px-Flag_of_San_Marino.svg.png",
+   "fit": "contain",
+   "options": [
+    "Portugal",
+    "Croatia",
+    "Spain",
+    "San Marino"
+   ],
+   "correct": 3,
+   "answer": "San Marino",
+   "fact": "Its capital is San Marino.",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-xk",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Kosovo.svg/1920px-Flag_of_Kosovo.svg.png",
+   "fit": "contain",
+   "options": [
+    "Kosovo",
+    "Albania",
+    "Spain",
+    "Bosnia and Herzegovina"
+   ],
+   "correct": 0,
+   "answer": "Kosovo",
+   "fact": "Its capital is Pristina.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-nl",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/1920px-Flag_of_the_Netherlands.svg.png",
+   "fit": "contain",
+   "options": [
+    "Monaco",
+    "Switzerland",
+    "Netherlands",
+    "Liechtenstein"
+   ],
+   "correct": 2,
+   "answer": "Netherlands",
+   "fact": "Its capital is Amsterdam.",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}
