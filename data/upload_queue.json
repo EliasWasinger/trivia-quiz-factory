@@ -95,8 +95,8 @@
     "region": "Asia"
    }
   ],
-  "long_plan_next": 1,
-  "short_plan_next": 4,
+  "long_plan_next": 2,
+  "short_plan_next": 5,
   "boost": {
    "until": "2026-12-21",
    "long_per_run": 2,
@@ -108,12 +108,6 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/flags-short-003.json",
-   "format": "short",
-   "added": "2026-12-22",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/countries-easy-short-001.json",
    "format": "short",
    "added": "2026-12-22",
@@ -123,6 +117,12 @@
    "episode": "data/episodes/flags-easy-short-001.json",
    "format": "short",
    "added": "2026-12-22",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/countries-short-004.json",
+   "format": "short",
+   "added": "2026-12-23",
    "auto": true
   }
  ],
@@ -385,6 +385,28 @@
    "uploaded_at": "2026-12-22T20:58:48.248Z",
    "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
    "date": "2026-12-22"
+  },
+  {
+   "episode": "data/episodes/countries-easy-001.json",
+   "format": "long",
+   "added": "2026-12-23",
+   "auto": true,
+   "video_id": "Mi8cCD-v-HM",
+   "privacy": "public",
+   "uploaded_at": "2026-12-23T01:30:13.749Z",
+   "title": "Guess the Country by Its Shape · Easy Level (1/4) | Can You Name These 40 Countries?",
+   "date": "2026-12-23"
+  },
+  {
+   "episode": "data/episodes/flags-short-003.json",
+   "format": "short",
+   "added": "2026-12-22",
+   "auto": true,
+   "video_id": "YRsOQBVi-uU",
+   "privacy": "public",
+   "uploaded_at": "2026-12-23T01:31:04.140Z",
+   "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
+   "date": "2026-12-23"
   }
  ],
  "paused": [
