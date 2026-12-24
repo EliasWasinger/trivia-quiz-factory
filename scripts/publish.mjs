@@ -42,6 +42,7 @@ const usable = (q, fmt) => q.pending.filter((x) => x.format === fmt && (x.fails 
 async function check(q) {
   q.problems = [];
   for (const { item: i, act, why } of await checkVideos(q.uploaded)) {
+    if (act === "early") { console.log(`${i.title}: ${why}; its release time ${i.publish_at} is free again`); i.publish_at = new Date().toISOString(); continue; }
     const again = act === "again" && (i.redo || 0) < 2;
     if (again) {
       q.uploaded.splice(q.uploaded.indexOf(i), 1);
