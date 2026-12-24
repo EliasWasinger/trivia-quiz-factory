@@ -96,7 +96,7 @@
    }
   ],
   "long_plan_next": 3,
-  "short_plan_next": 7,
+  "short_plan_next": 8,
   "boost": {
    "until": "2026-12-21",
    "long_per_run": 2,
@@ -108,18 +108,6 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/countries-short-004.json",
-   "format": "short",
-   "added": "2026-12-23",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/flags-europe-001.json",
-   "format": "long",
-   "added": "2026-12-23",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/flags-short-004.json",
    "format": "short",
    "added": "2026-12-23",
@@ -129,6 +117,12 @@
    "episode": "data/episodes/countries-europe-short-001.json",
    "format": "short",
    "added": "2026-12-23",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/flags-europe-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
    "auto": true
   }
  ],
@@ -435,6 +429,28 @@
    "uploaded_at": "2026-12-23T22:00:32.393Z",
    "title": "Guess the Flag in 5 Seconds · 6 flags · Easy #Shorts",
    "date": "2026-12-23"
+  },
+  {
+   "episode": "data/episodes/flags-europe-001.json",
+   "format": "long",
+   "added": "2026-12-23",
+   "auto": true,
+   "video_id": "p0IHYdtaaIA",
+   "privacy": "public",
+   "uploaded_at": "2026-12-24T02:43:40.694Z",
+   "title": "Flags of Europe Quiz | Can You Name All 40?",
+   "date": "2026-12-24"
+  },
+  {
+   "episode": "data/episodes/countries-short-004.json",
+   "format": "short",
+   "added": "2026-12-23",
+   "auto": true,
+   "video_id": "ry4PCfgNVGk",
+   "privacy": "public",
+   "uploaded_at": "2026-12-24T02:44:22.736Z",
+   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "date": "2026-12-24"
   }
  ],
  "paused": [

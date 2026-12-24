@@ -1,0 +1,130 @@
+{
+ "id": "flags-europe-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "series": "Guess the Flag · Europe",
+ "title": "Flags of Europe Quiz | Can You Name All 6?",
+ "level": null,
+ "region": "Europe",
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Austria: Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg)",
+  "Bulgaria: Flag: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg)",
+  "Belarus: Flag: Nikolai Gusev · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg)",
+  "Croatia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg)",
+  "Czech Republic: Flag: Jaroslav Kursa · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg)",
+  "Estonia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-at",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/1920px-Flag_of_Austria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Liechtenstein",
+    "Monaco",
+    "Germany",
+    "Austria"
+   ],
+   "correct": 3,
+   "answer": "Austria",
+   "fact": "Its capital is Vienna.",
+   "credit": "Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/1920px-Flag_of_Bulgaria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Poland",
+    "Moldova",
+    "Bulgaria",
+    "Romania"
+   ],
+   "correct": 2,
+   "answer": "Bulgaria",
+   "fact": "Its capital is Sofia.",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-by",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/1920px-Flag_of_Belarus.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belarus",
+    "Hungary",
+    "Romania",
+    "Poland"
+   ],
+   "correct": 0,
+   "answer": "Belarus",
+   "fact": "Its capital is Minsk.",
+   "credit": "Flag: Nikolai Gusev · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-hr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/1920px-Flag_of_Croatia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bosnia and Herzegovina",
+    "Albania",
+    "Croatia",
+    "Italy"
+   ],
+   "correct": 2,
+   "answer": "Croatia",
+   "fact": "Its capital is Zagreb.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/1920px-Flag_of_the_Czech_Republic.svg.png",
+   "fit": "contain",
+   "options": [
+    "Russia",
+    "Czech Republic",
+    "Hungary",
+    "Poland"
+   ],
+   "correct": 1,
+   "answer": "Czech Republic",
+   "fact": "Its capital is Prague.",
+   "credit": "Flag: Jaroslav Kursa · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ee",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/1920px-Flag_of_Estonia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Estonia",
+    "Iceland",
+    "Finland",
+    "United Kingdom"
+   ],
+   "correct": 0,
+   "answer": "Estonia",
+   "fact": "Its capital is Tallinn.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}
