@@ -1,0 +1,188 @@
+{
+ "id": "es-animals-short-004",
+ "channel": "The Guess Gallery",
+ "theme": "animals",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina el animal",
+ "title": "Adivina 6 animales en 5 segundos | Fácil, medio, difícil, imposible",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Animales",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Visitante",
+   "Explorador",
+   "Guardaparques",
+   "Zoólogo"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina 6 animales en 5 segundos | Fácil, medio, difícil, imposible",
+  "shortTitle": "Adivina el animal en 5 segundos #4 · ¡Sin pausar! #Shorts",
+  "hook": "¿Puedes nombrar 6 animales con solo ver una foto? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #adivinaelanimal",
+  "tags": [
+   "adivina el animal",
+   "quiz de animales",
+   "animales",
+   "trivia de animales",
+   "adivina el animal en 3 segundos",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el animal (español)"
+ },
+ "credits": [
+  "Morsa: Foto: Nixette · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg)",
+  "Guacamaya roja: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg)",
+  "Frailecillo atlántico: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg)",
+  "Lémur de cola anillada: Foto: Alex Dunkel (Maky) · CC BY 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lemur_catta_001.jpg)",
+  "Cisne blanco: Foto: Geni · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mute_Swan_Emsworth2.JPG)",
+  "Cocodrilo del Nilo: Foto: Tim Muttoo · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus6.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "animals-walrus",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg/1280px-Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg",
+   "fit": "cover",
+   "options": [
+    "Alce",
+    "Guepardo",
+    "Zorro rojo",
+    "Morsa"
+   ],
+   "correct": 3,
+   "answer": "Morsa",
+   "fact": "Tanto los machos como las hembras tienen colmillos.",
+   "credit": "Foto: Nixette · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg"
+  },
+  {
+   "id": "animals-scarlet-macaw",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/1280px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg",
+   "fit": "cover",
+   "options": [
+    "Cisne blanco",
+    "Frailecillo atlántico",
+    "Guacamaya roja",
+    "Lechuza común"
+   ],
+   "correct": 2,
+   "answer": "Guacamaya roja",
+   "fact": "El ave nacional de Honduras.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg"
+  },
+  {
+   "id": "animals-atlantic-puffin",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Puffin_%28Fratercula_arctica%29.jpg/1280px-Puffin_%28Fratercula_arctica%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Cisne blanco",
+    "Tucán toco",
+    "Emú",
+    "Frailecillo atlántico"
+   ],
+   "correct": 3,
+   "answer": "Frailecillo atlántico",
+   "fact": "Su pico es más colorido en la época de cría.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
+  },
+  {
+   "id": "animals-ring-tailed-lemur",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lemur_catta_001.jpg/1280px-Lemur_catta_001.jpg",
+   "fit": "cover",
+   "options": [
+    "Morsa",
+    "Panda rojo",
+    "Lémur de cola anillada",
+    "Facóquero"
+   ],
+   "correct": 2,
+   "answer": "Lémur de cola anillada",
+   "fact": "En libertad, los lémures solo viven en Madagascar.",
+   "credit": "Foto: Alex Dunkel (Maky) · CC BY 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Lemur_catta_001.jpg"
+  },
+  {
+   "id": "animals-mute-swan",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/1280px-Mute_Swan_Emsworth2.JPG",
+   "fit": "cover",
+   "options": [
+    "Cisne blanco",
+    "Martín pescador",
+    "Emú",
+    "Tucán toco"
+   ],
+   "correct": 0,
+   "answer": "Cisne blanco",
+   "fact": "Una de las aves más pesadas que pueden volar.",
+   "credit": "Foto: Geni · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Mute_Swan_Emsworth2.JPG"
+  },
+  {
+   "id": "animals-nile-crocodile",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Crocodylus_niloticus6.jpg",
+   "fit": "cover",
+   "options": [
+    "Cocodrilo del Nilo",
+    "Rana de ojos rojos",
+    "Camaleón pantera",
+    "Iguana verde"
+   ],
+   "correct": 0,
+   "answer": "Cocodrilo del Nilo",
+   "fact": "Lleva a sus crías recién nacidas con cuidado en la boca.",
+   "credit": "Foto: Tim Muttoo · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus6.jpg"
+  }
+ ]
+}

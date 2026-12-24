@@ -148,7 +148,19 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/es-animals-001.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
    "episode": "data/episodes/vowels-001.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/es-vowels-001.json",
    "format": "long",
    "added": "2026-12-24",
    "auto": true
@@ -160,7 +172,19 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/es-flags-004.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
    "episode": "data/episodes/fruits-001.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/es-fruits-001.json",
    "format": "long",
    "added": "2026-12-24",
    "auto": true
@@ -172,7 +196,19 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/es-animals-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
    "episode": "data/episodes/vowels-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/es-vowels-short-001.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
@@ -184,7 +220,19 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/es-fruits-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
    "episode": "data/episodes/animals-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/es-animals-short-002.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
@@ -196,7 +244,19 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/es-animals-short-003.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
    "episode": "data/episodes/vowels-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/es-vowels-short-002.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
@@ -208,7 +268,19 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/es-fruits-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
    "episode": "data/episodes/animals-short-004.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/es-animals-short-004.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true

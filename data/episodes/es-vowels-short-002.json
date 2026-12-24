@@ -1,0 +1,173 @@
+{
+ "id": "es-vowels-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "vowels",
+ "format": "short",
+ "lang": "es",
+ "series": "País sin vocales",
+ "title": "¿Adivinas el país sin vocales? | 6 países",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Países",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Lector",
+   "Descifrador",
+   "Genio de la geografía"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "¿Adivinas el país sin vocales? | 6 países",
+  "shortTitle": "Adivina el país sin vocales en 5 segundos #2 · ¿Aciertas todas? #Shorts",
+  "hook": "¡Se fueron las vocales! ¿Puedes leer estos 6 países? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #geografia",
+  "tags": [
+   "adivina el país",
+   "países sin vocales",
+   "quiz de países",
+   "quiz de geografía",
+   "juego de palabras",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el país sin vocales (español)"
+ },
+ "credits": [],
+ "questions": [
+  {
+   "id": "vowels-fr",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "FRNC",
+   "options": [
+    "Bélgica",
+    "Finlandia",
+    "Francia",
+    "Filipinas"
+   ],
+   "correct": 2,
+   "answer": "Francia",
+   "fact": "Su frontera terrestre más larga no está en Europa: es con Brasil.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-au",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "STRL",
+   "options": [
+    "Eslovaquia",
+    "Australia",
+    "Eslovenia",
+    "Sudáfrica"
+   ],
+   "correct": 1,
+   "answer": "Australia",
+   "fact": "Es el único país que ocupa un continente entero.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-br",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "BRSL",
+   "options": [
+    "Brasil",
+    "Bielorrusia",
+    "Bahamas",
+    "Botsuana"
+   ],
+   "correct": 0,
+   "answer": "Brasil",
+   "fact": "Limita con todos los países de Sudamérica, menos Chile y Ecuador.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-be",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "BLGC",
+   "options": [
+    "Bélgica",
+    "Brasil",
+    "Bangladés",
+    "Burundi"
+   ],
+   "correct": 0,
+   "answer": "Bélgica",
+   "fact": "En Baarle, la frontera con los Países Bajos cruza casas y cafés.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-pt",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "PRTGL",
+   "options": [
+    "Brasil",
+    "Guatemala",
+    "Pakistán",
+    "Portugal"
+   ],
+   "correct": 3,
+   "answer": "Portugal",
+   "fact": "Su frontera con España es una de las más antiguas de Europa.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-nz",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "NV   ZLND",
+   "options": [
+    "Antigua y Barbuda",
+    "Nueva Zelanda",
+    "Cabo Verde",
+    "El Salvador"
+   ],
+   "correct": 1,
+   "answer": "Nueva Zelanda",
+   "fact": "Ningún lugar del país está a mucho más de 120 km del mar.",
+   "credit": "",
+   "qa": "approved"
+  }
+ ]
+}

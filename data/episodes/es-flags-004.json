@@ -1,0 +1,3969 @@
+{
+ "id": "es-flags-004",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "long",
+ "lang": "es",
+ "series": "Adivina la bandera",
+ "title": "Adivina 195 banderas del mundo en 3 segundos | De fácil a imposible",
+ "created": "2026-12-24",
+ "test_only": false,
+ "guess": 3,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Banderas",
+  "seconds": "3 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Viajero",
+   "Diplomático",
+   "Embajador"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina 195 banderas del mundo en 3 segundos | De fácil a imposible",
+  "shortTitle": "Adivina la bandera en 3 segundos #4 · ¡Sin pausar! #Shorts",
+  "hook": "¿Puedes nombrar 195 banderas del mundo? Tienes 3 segundos por pregunta, y van de fácil a difícil. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 40,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #banderas",
+  "tags": [
+   "adivina la bandera",
+   "quiz de banderas",
+   "banderas del mundo",
+   "banderas de países",
+   "quiz de geografía",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina la bandera (español)"
+ },
+ "credits": [
+  "Turquía: Bandera: David Benbennick (original author) · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg)",
+  "Francia: Bandera: Original: Unknown Vector: SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_France.svg)",
+  "Estados Unidos: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg)",
+  "Rusia: Bandera: Peter the Great · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg)",
+  "Japón: Bandera: Various · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg)",
+  "Italia: Bandera: See below. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg)",
+  "Alemania: Bandera: User:SKopp, User:Madden, and other users · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg)",
+  "India: Bandera: Government of India · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_India.svg)",
+  "China: Bandera: Zeng Liansong · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg)",
+  "México: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg)",
+  "Finlandia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg)",
+  "Australia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg)",
+  "Canadá: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg)",
+  "Reino Unido: Bandera: Original: Acts of Union 1800 Vector: Yaddah · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg)",
+  "España: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg)",
+  "Noruega: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg)",
+  "Egipto: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg)",
+  "Polonia: Bandera: See below. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg)",
+  "Ucrania: Bandera: Government of Ukraine · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg)",
+  "Albania: Bandera: Sadik Kaceli · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg)",
+  "Brasil: Bandera: Raimundo Teixeira Mendes · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg)",
+  "Suiza: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg)",
+  "Bélgica: Bandera: Dbenbenn and others · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg)",
+  "Chile: Bandera: See file history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg)",
+  "Israel: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg)",
+  "Irán: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg)",
+  "Grecia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg)",
+  "Argelia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg)",
+  "Portugal: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg)",
+  "Argentina: Bandera: Manuel Belgrano · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg)",
+  "Austria: Bandera: Bundesministerium für Landesverteidigung · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg)",
+  "Vietnam: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg)",
+  "Suecia: Bandera: Jon Harald Søby and others. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg)",
+  "Sudáfrica: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg)",
+  "Colombia: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg)",
+  "Indonesia: Bandera: Jayakatwang · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg)",
+  "Azerbaiyán: Bandera: SKopp and others · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg)",
+  "Afganistán: Bandera: Original: Taliban Vector: Lexicon · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg)",
+  "Bulgaria: Bandera: SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg)",
+  "Bielorrusia: Bandera: Nikolai Gusev · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg)",
+  "Pakistán: Bandera: User:Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg)",
+  "Hungría: Bandera: SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg)",
+  "Croacia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg)",
+  "Armenia: Bandera: Original: Stepan Malkhasyants Vector: SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg)",
+  "Islandia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg)",
+  "Tailandia: Bandera: Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg)",
+  "Corea del Sur: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg)",
+  "República Checa: Bandera: Jaroslav Kursa · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg)",
+  "Nueva Zelanda: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg)",
+  "Estonia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg)",
+  "Lituania: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg)",
+  "Arabia Saudita: Bandera: The Shura Council · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg)",
+  "Serbia: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg)",
+  "Kazajistán: Bandera: Shaken Niyazbekop · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg)",
+  "Nigeria: Bandera: Jon Harald Søby. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg)",
+  "Irak: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg)",
+  "Georgia: Bandera: Last update by MapGrid SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg)",
+  "Etiopía: Bandera: Drawn by User:SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg)",
+  "Bangladés: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg)",
+  "Rumania: Bandera: AdiJapan · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg)",
+  "Venezuela: Bandera: Various, see File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg)",
+  "Ciudad del Vaticano: Bandera: Goran_tek-en · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_(2023%E2%80%93present).svg)",
+  "Irlanda: Bandera: Éire · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg)",
+  "Malasia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg)",
+  "Bosnia y Herzegovina: Bandera: Mladen Kolobarić · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bosnia_and_Herzegovina.svg)",
+  "Eslovaquia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg)",
+  "Kenia: Bandera: User:Pumbaa80 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg)",
+  "Siria: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg)",
+  "Sudán: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg)",
+  "RD del Congo: Bandera: Nightstallion · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg)",
+  "Letonia: Bandera: Original: Ansis Cīrulis Vector: SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg)",
+  "Filipinas: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg)",
+  "Marruecos: Bandera: Denelson83, Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg)",
+  "Luxemburgo: Bandera: Drawn by User:SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg)",
+  "Libia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg)",
+  "Singapur: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg)",
+  "Camboya: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg)",
+  "Perú: Bandera: David Benbennick · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg)",
+  "Andorra: Bandera: Original: Napoleon III Vector: HansenBCN · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Andorra.svg)",
+  "Eslovenia: Bandera: Original: Marko Pogačnik Vector: Achim1999 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg)",
+  "Moldavia: Bandera: Gheorghe Vrabie · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg)",
+  "Líbano: Bandera: Henri Pharaon · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg)",
+  "Túnez: Bandera: Various Wikimedia Commons' contributors · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg)",
+  "Chipre: Bandera: İsmet Güney, SVG by User:Vzb83~commonswiki · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg)",
+  "Macedonia del Norte: Bandera: User:SKopp, redrawn by User:Gabbe · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg)",
+  "Ghana: Bandera: Theodosia Okoh · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg)",
+  "Somalia: Bandera: see upload history · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg)",
+  "Angola: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg)",
+  "Malta: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg)",
+  "Uruguay: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg)",
+  "Nepal: Bandera: Drawn by Pumbaa80, Achim1999 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg)",
+  "Mongolia: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg)",
+  "Montenegro: Bandera: B1mbo, Froztbyte, Great Brightstar · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg)",
+  "Kirguistán: Bandera: Shakiev N.T., Primov U.B. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg)",
+  "Mónaco: Bandera: Drawn by User:SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg)",
+  "Madagascar: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg)",
+  "Tanzania: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg)",
+  "Zimbabue: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg)",
+  "Chad: Bandera: SKopp &amp; others (see upload log) · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg)",
+  "Emiratos Árabes Unidos: Bandera: Abdulla Mohammed Al Maainah · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Emirates.svg)",
+  "Yemen: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg)",
+  "Myanmar: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg)",
+  "Laos: Bandera: SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg)",
+  "Ecuador: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg)",
+  "Taiwán: Bandera: Sun Yat-sen · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg)",
+  "Namibia: Bandera: SVG by Vzb83~commonswiki et al. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg)",
+  "Jordania: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg)",
+  "Botsuana: Bandera: SKopp, Gabbe, Madden · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg)",
+  "Liechtenstein: Bandera: Mnmazur and others · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg)",
+  "Bolivia: Bandera: See file history' below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bolivia.svg)",
+  "Camerún: Bandera: (of code) -xfi- · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg)",
+  "Corea del Norte: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea_(2026%E2%80%93present).svg)",
+  "Costa de Marfil: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_C%C3%B4te_d%27Ivoire.svg)",
+  "San Marino: Bandera: Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg)",
+  "Mali: Bandera: SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mali.svg)",
+  "Cuba: Bandera: Miguel Teurbe Tolón and Narciso López · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg)",
+  "Uganda: Bandera: tobias · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg)",
+  "Paraguay: Bandera: Republica del Paraguay · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay.svg)",
+  "Sri Lanka: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg)",
+  "Uzbekistán: Bandera: Farhod Yoʻldoshev · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Uzbekistan.svg)",
+  "Eritrea: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg)",
+  "Zambia: Bandera: Gabriel Ellison · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg)",
+  "Senegal: Bandera: Original upload by Nightstallion · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg)",
+  "Burkina Faso: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg)",
+  "Tayikistán: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg)",
+  "Benín: Bandera: Drawn by User:SKopp, rewritten by User:Gabbe · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Benin.svg)",
+  "Mauritania: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg)",
+  "Baréin: Bandera: Source: Drawn by SKopp, rewritten by Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg)",
+  "Kuwait: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kuwait.svg)",
+  "Bután: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg)",
+  "Burundi: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg)",
+  "Ruanda: Bandera: Original: Unknown Vector: Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg)",
+  "Panamá: Bandera: Zscout370 et al. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg)",
+  "Mozambique: Bandera: FRELIMO · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg)",
+  "Costa Rica: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg)",
+  "Guinea: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg)",
+  "Guinea-Bisáu: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg)",
+  "Níger: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Niger.svg)",
+  "República Centroafricana: Bandera: Barthélemy Boganda · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Central_African_Republic.svg)",
+  "Togo: Bandera: Sangjinhwa · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Togo_(3-2).svg)",
+  "Honduras: Bandera: Kes47 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Honduras_(1949%E2%80%932022,_2026%E2%80%93present).svg)",
+  "Gambia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg)",
+  "Yibuti: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg)",
+  "República del Congo: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg)",
+  "Turkmenistán: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Turkmenistan.svg)",
+  "Brunéi: Bandera: Nightstallion · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Brunei.svg)",
+  "Malaui: Bandera: Original: Unknown author Vector: Achim1999 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Malawi.svg)",
+  "Gabón: Bandera: Léon Augé and Pierre Claver Eyeghe · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Gabon.svg)",
+  "Cabo Verde: Bandera: Original: Pedro Gregório Vector: SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde_(10-17).svg)",
+  "Haití: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg)",
+  "Sierra Leona: Bandera: Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg)",
+  "Timor Oriental: Bandera: See File history, below, for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg)",
+  "Liberia: Bandera: Government of Liberia · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Liberia.svg)",
+  "Catar: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg)",
+  "Maldivas: Bandera: See File history, below, for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg)",
+  "El Salvador: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg)",
+  "Papúa Nueva Guinea: Bandera: User:Nightstallion · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg)",
+  "Surinam: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg)",
+  "Guyana: Bandera: Whitney Smith · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg)",
+  "Esuatini: Bandera: Sobhuza II · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg)",
+  "Mauricio: Bandera: Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mauritius.svg)",
+  "Guinea Ecuatorial: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Equatorial_Guinea.svg)",
+  "Kosovo: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kosovo.svg)",
+  "Comoras: Bandera: Original: Comoros; Vector: see file history · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Comoros.svg)",
+  "Nicaragua: Bandera: C records · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg)",
+  "Lesoto: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lesotho.svg)",
+  "Sudán del Sur: Bandera: Achim1999 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg)",
+  "Guatemala: Bandera: K21edgo · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg)",
+  "Jamaica: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg)",
+  "Belice: Bandera: Caleb Moore · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belize.svg)",
+  "República Dominicana: Bandera: Juan Pablo Duarte · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg)",
+  "Fiyi: Bandera: Tessa Mackenzie · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg)",
+  "Bahamas: Bandera: Government of Bahamas · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg)",
+  "Barbados: Bandera: User:Denelson83 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg)",
+  "Seychelles: Bandera: User:Vxb83 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg)",
+  "Santo Tomé y Príncipe: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg)",
+  "Dominica: Bandera: Alwin Bully · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg)",
+  "Antigua y Barbuda: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg)",
+  "Vanuatu: Bandera: Kalontas Mahlon · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg)",
+  "Nauru: Bandera: User:Skimel · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Nauru.svg)",
+  "Samoa: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg)",
+  "Tonga: Bandera: Uelingatoni Ngu Tupoumalohi · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg)",
+  "Palaos: Bandera: Original: John Blau Skebong Vector: Nightstallion · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Palau.svg)",
+  "Tuvalu: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg)",
+  "Granada: Bandera: See file history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg)",
+  "Kiribati: Bandera: User:Hanzlan · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg)",
+  "Trinidad y Tobago: Bandera: See File history, below, for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg)",
+  "Islas Salomón: Bandera: User:SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg)",
+  "San Cristóbal y Nieves: Bandera: Edrice Lewis · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg)",
+  "Islas Marshall: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Marshall_Islands.svg)",
+  "San Vicente y las Granadinas: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg)",
+  "Santa Lucía: Bandera: Dunstan St Omer · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg)",
+  "Palestina: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg)",
+  "Micronesia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Federated_States_of_Micronesia.svg)",
+  "Países Bajos: Bandera: Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-tr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/1920px-Flag_of_Turkey.svg.png",
+   "fit": "contain",
+   "options": [
+    "Turquía",
+    "Israel",
+    "Emiratos Árabes Unidos",
+    "Armenia"
+   ],
+   "correct": 0,
+   "answer": "Turquía",
+   "fact": "La media luna y la estrella ya estaban en la bandera del Imperio otomano.",
+   "credit": "Bandera: David Benbennick (original author) · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg"
+  },
+  {
+   "id": "flag-fr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/1920px-Flag_of_France.svg.png",
+   "fit": "contain",
+   "options": [
+    "Luxemburgo",
+    "Francia",
+    "Mónaco",
+    "Suiza"
+   ],
+   "correct": 1,
+   "answer": "Francia",
+   "fact": "El azul y el rojo son los colores de París; el blanco era el del rey.",
+   "credit": "Bandera: Original: Unknown Vector: SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg"
+  },
+  {
+   "id": "flag-us",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/1920px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Estados Unidos",
+    "México",
+    "Costa Rica",
+    "Canadá"
+   ],
+   "correct": 0,
+   "answer": "Estados Unidos",
+   "fact": "El diseño de 50 estrellas nació como trabajo escolar de Robert Heft.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg"
+  },
+  {
+   "id": "flag-ru",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/1920px-Flag_of_Russia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Hungría",
+    "Rumania",
+    "Bielorrusia",
+    "Rusia"
+   ],
+   "correct": 3,
+   "answer": "Rusia",
+   "fact": "Rusia recuperó esta bandera en 1991, al terminar la Unión Soviética.",
+   "credit": "Bandera: Peter the Great · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg"
+  },
+  {
+   "id": "flag-jp",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/1920px-Flag_of_Japan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Taiwán",
+    "Corea del Norte",
+    "China",
+    "Japón"
+   ],
+   "correct": 3,
+   "answer": "Japón",
+   "fact": "El disco rojo es el sol, y la bandera se llama Hinomaru.",
+   "credit": "Bandera: Various · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+  },
+  {
+   "id": "flag-it",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/1920px-Flag_of_Italy.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bosnia y Herzegovina",
+    "España",
+    "Italia",
+    "Portugal"
+   ],
+   "correct": 2,
+   "answer": "Italia",
+   "fact": "La tricolor italiana se adoptó por primera vez en 1797, en Reggio Emilia.",
+   "credit": "Bandera: See below. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg"
+  },
+  {
+   "id": "flag-de",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/1920px-Flag_of_Germany.svg.png",
+   "fit": "contain",
+   "options": [
+    "Países Bajos",
+    "Alemania",
+    "Bélgica",
+    "Luxemburgo"
+   ],
+   "correct": 1,
+   "answer": "Alemania",
+   "fact": "Negro, rojo y dorado fueron los colores nacionales en la revolución de 1848.",
+   "credit": "Bandera: User:SKopp, User:Madden, and other users · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg"
+  },
+  {
+   "id": "flag-in",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/1920px-Flag_of_India.svg.png",
+   "fit": "contain",
+   "options": [
+    "India",
+    "Bangladés",
+    "Sri Lanka",
+    "Pakistán"
+   ],
+   "correct": 0,
+   "answer": "India",
+   "fact": "La rueda del centro, el chakra de Ashoka, tiene 24 rayos.",
+   "credit": "Bandera: Government of India · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg"
+  },
+  {
+   "id": "flag-cn",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/1920px-Flag_of_the_People%27s_Republic_of_China.svg.png",
+   "fit": "contain",
+   "options": [
+    "China",
+    "Corea del Norte",
+    "Mongolia",
+    "Taiwán"
+   ],
+   "correct": 0,
+   "answer": "China",
+   "fact": "Cada una de las cuatro estrellas chicas apunta al centro de la grande.",
+   "credit": "Bandera: Zeng Liansong · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg"
+  },
+  {
+   "id": "flag-mx",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/1920px-Flag_of_Mexico.svg.png",
+   "fit": "contain",
+   "options": [
+    "El Salvador",
+    "Costa Rica",
+    "Guatemala",
+    "México"
+   ],
+   "correct": 3,
+   "answer": "México",
+   "fact": "El águila que devora una serpiente viene de la leyenda de Tenochtitlan.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
+  },
+  {
+   "id": "flag-fi",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/1920px-Flag_of_Finland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Reino Unido",
+    "Estonia",
+    "Finlandia",
+    "Noruega"
+   ],
+   "correct": 2,
+   "answer": "Finlandia",
+   "fact": "El azul representa los lagos de Finlandia, y el blanco, la nieve.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg"
+  },
+  {
+   "id": "flag-au",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/1920px-Flag_of_Australia_%28converted%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Nueva Zelanda",
+    "Australia",
+    "Islas Salomón",
+    "Fiyi"
+   ],
+   "correct": 1,
+   "answer": "Australia",
+   "fact": "La estrella grande tiene siete puntas: seis estados y los territorios.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg"
+  },
+  {
+   "id": "flag-ca",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/1920px-Flag_of_Canada_%28Pantone%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Canadá",
+    "Haití",
+    "Estados Unidos",
+    "Belice"
+   ],
+   "correct": 0,
+   "answer": "Canadá",
+   "fact": "La bandera con la hoja de arce es de 1965.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg"
+  },
+  {
+   "id": "flag-gb",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/1920px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Lituania",
+    "Letonia",
+    "Reino Unido",
+    "Suecia"
+   ],
+   "correct": 2,
+   "answer": "Reino Unido",
+   "fact": "Une tres cruces: la de San Jorge, la de San Andrés y la de San Patricio.",
+   "credit": "Bandera: Original: Acts of Union 1800 Vector: Yaddah · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg"
+  },
+  {
+   "id": "flag-es",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eslovenia",
+    "Albania",
+    "España",
+    "Malta"
+   ],
+   "correct": 2,
+   "answer": "España",
+   "fact": "Las dos columnas del escudo son las de Hércules, en Gibraltar.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg"
+  },
+  {
+   "id": "flag-no",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/1920px-Flag_of_Norway.svg.png",
+   "fit": "contain",
+   "options": [
+    "Noruega",
+    "Estonia",
+    "Lituania",
+    "Finlandia"
+   ],
+   "correct": 0,
+   "answer": "Noruega",
+   "fact": "Mira bien: adentro se esconden las banderas de Francia, Polonia y Finlandia.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg"
+  },
+  {
+   "id": "flag-eg",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sudán",
+    "Túnez",
+    "Argelia",
+    "Egipto"
+   ],
+   "correct": 3,
+   "answer": "Egipto",
+   "fact": "El ave dorada del centro es el águila de Saladino.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg"
+  },
+  {
+   "id": "flag-pl",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/1920px-Flag_of_Poland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Rumania",
+    "Eslovaquia",
+    "Polonia",
+    "República Checa"
+   ],
+   "correct": 2,
+   "answer": "Polonia",
+   "fact": "Dala vuelta y tienes la bandera de Mónaco o la de Indonesia.",
+   "credit": "Bandera: See below. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg"
+  },
+  {
+   "id": "flag-ua",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/1920px-Flag_of_Ukraine.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ucrania",
+    "Moldavia",
+    "Rusia",
+    "Eslovaquia"
+   ],
+   "correct": 0,
+   "answer": "Ucrania",
+   "fact": "Suele leerse como un cielo azul sobre campos de trigo amarillo.",
+   "credit": "Bandera: Government of Ukraine · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg"
+  },
+  {
+   "id": "flag-al",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/1920px-Flag_of_Albania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Grecia",
+    "Albania",
+    "Ciudad del Vaticano",
+    "Macedonia del Norte"
+   ],
+   "correct": 1,
+   "answer": "Albania",
+   "fact": "Los albaneses llaman a su país Shqipëria, 'tierra de las águilas'.",
+   "credit": "Bandera: Sadik Kaceli · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg"
+  },
+  {
+   "id": "flag-br",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/1920px-Flag_of_Brazil.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ecuador",
+    "Chile",
+    "Brasil",
+    "Argentina"
+   ],
+   "correct": 2,
+   "answer": "Brasil",
+   "fact": "Sus 27 estrellas muestran el cielo de Río de Janeiro el 15/11/1889.",
+   "credit": "Bandera: Raimundo Teixeira Mendes · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg"
+  },
+  {
+   "id": "flag-ch",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/1920px-Flag_of_Switzerland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Liechtenstein",
+    "Suiza",
+    "Mónaco",
+    "Francia"
+   ],
+   "correct": 1,
+   "answer": "Suiza",
+   "fact": "Solo dos países soberanos tienen bandera cuadrada: Suiza y el Vaticano.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg"
+  },
+  {
+   "id": "flag-be",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/1920px-Flag_of_Belgium.svg.png",
+   "fit": "contain",
+   "options": [
+    "Suiza",
+    "Liechtenstein",
+    "Alemania",
+    "Bélgica"
+   ],
+   "correct": 3,
+   "answer": "Bélgica",
+   "fact": "Sus proporciones oficiales son 13 a 15: es casi cuadrada.",
+   "credit": "Bandera: Dbenbenn and others · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg"
+  },
+  {
+   "id": "flag-cl",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/1920px-Flag_of_Chile.svg.png",
+   "fit": "contain",
+   "options": [
+    "Colombia",
+    "Chile",
+    "Bolivia",
+    "Perú"
+   ],
+   "correct": 1,
+   "answer": "Chile",
+   "fact": "Su apodo es La Estrella Solitaria.",
+   "credit": "Bandera: See file history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg"
+  },
+  {
+   "id": "flag-il",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/1920px-Flag_of_Israel.svg.png",
+   "fit": "contain",
+   "options": [
+    "Arabia Saudita",
+    "Chipre",
+    "Irak",
+    "Israel"
+   ],
+   "correct": 3,
+   "answer": "Israel",
+   "fact": "Las dos franjas azules recuerdan al talit, el manto judío de oración.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg"
+  },
+  {
+   "id": "flag-ir",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/1920px-Flag_of_Iran.svg.png",
+   "fit": "contain",
+   "options": [
+    "Irán",
+    "Afganistán",
+    "Bután",
+    "Nepal"
+   ],
+   "correct": 0,
+   "answer": "Irán",
+   "fact": "'Dios es grande' está escrito 22 veces en los bordes de las franjas.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg"
+  },
+  {
+   "id": "flag-gr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/1920px-Flag_of_Greece.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eslovenia",
+    "Albania",
+    "Grecia",
+    "Malta"
+   ],
+   "correct": 2,
+   "answer": "Grecia",
+   "fact": "Sus nueve franjas se asocian a las sílabas de 'Libertad o muerte' en griego.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg"
+  },
+  {
+   "id": "flag-dz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/1920px-Flag_of_Algeria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Argelia",
+    "Egipto",
+    "Túnez",
+    "Marruecos"
+   ],
+   "correct": 0,
+   "answer": "Argelia",
+   "fact": "Su capital es Argel.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg"
+  },
+  {
+   "id": "flag-pt",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/1920px-Flag_of_Portugal_%28official%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Portugal",
+    "Serbia",
+    "Andorra",
+    "España"
+   ],
+   "correct": 0,
+   "answer": "Portugal",
+   "fact": "Detrás del escudo hay una esfera armilar, instrumento de los navegantes.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg"
+  },
+  {
+   "id": "flag-ar",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/1920px-Flag_of_Argentina.svg.png",
+   "fit": "contain",
+   "options": [
+    "Brasil",
+    "Ecuador",
+    "Argentina",
+    "Surinam"
+   ],
+   "correct": 2,
+   "answer": "Argentina",
+   "fact": "La cara dorada es el Sol de Mayo, por la Revolución de Mayo de 1810.",
+   "credit": "Bandera: Manuel Belgrano · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg"
+  },
+  {
+   "id": "flag-at",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/1920px-Flag_of_Austria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Liechtenstein",
+    "Francia",
+    "Austria",
+    "Mónaco"
+   ],
+   "correct": 2,
+   "answer": "Austria",
+   "fact": "Uno de los diseños más antiguos en uso, conocido desde el siglo XIII.",
+   "credit": "Bandera: Bundesministerium für Landesverteidigung · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg"
+  },
+  {
+   "id": "flag-vn",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Vietnam.svg/1920px-Flag_of_Vietnam.svg.png",
+   "fit": "contain",
+   "options": [
+    "Malasia",
+    "Myanmar",
+    "Timor Oriental",
+    "Vietnam"
+   ],
+   "correct": 3,
+   "answer": "Vietnam",
+   "fact": "Las cinco puntas: obreros, campesinos, soldados, intelectuales y comerciantes.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg"
+  },
+  {
+   "id": "flag-se",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/1920px-Flag_of_Sweden.svg.png",
+   "fit": "contain",
+   "options": [
+    "Estonia",
+    "Reino Unido",
+    "Suecia",
+    "Lituania"
+   ],
+   "correct": 2,
+   "answer": "Suecia",
+   "fact": "La cruz amarilla sobre azul lleva los colores del escudo sueco.",
+   "credit": "Bandera: Jon Harald Søby and others. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg"
+  },
+  {
+   "id": "flag-za",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/1920px-Flag_of_South_Africa.svg.png",
+   "fit": "contain",
+   "options": [
+    "Esuatini",
+    "Namibia",
+    "Lesoto",
+    "Sudáfrica"
+   ],
+   "correct": 3,
+   "answer": "Sudáfrica",
+   "fact": "Se diseñó en 1994 como bandera provisoria, y la gente quiso conservarla.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
+  },
+  {
+   "id": "flag-co",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/1920px-Flag_of_Colombia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guyana",
+    "Colombia",
+    "Bolivia",
+    "Brasil"
+   ],
+   "correct": 1,
+   "answer": "Colombia",
+   "fact": "El amarillo ocupa la mitad de la bandera, el doble que los otros colores.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg"
+  },
+  {
+   "id": "flag-id",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/1920px-Flag_of_Indonesia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Vietnam",
+    "Indonesia",
+    "Malasia",
+    "Singapur"
+   ],
+   "correct": 1,
+   "answer": "Indonesia",
+   "fact": "Es casi idéntica a la de Mónaco: solo cambian las proporciones.",
+   "credit": "Bandera: Jayakatwang · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg"
+  },
+  {
+   "id": "flag-az",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Azerbaijan.svg/1920px-Flag_of_Azerbaijan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Israel",
+    "Azerbaiyán",
+    "Chipre",
+    "Georgia"
+   ],
+   "correct": 1,
+   "answer": "Azerbaiyán",
+   "fact": "Su capital es Bakú.",
+   "credit": "Bandera: SKopp and others · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg"
+  },
+  {
+   "id": "flag-af",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_the_Taliban.svg/1920px-Flag_of_the_Taliban.svg.png",
+   "fit": "contain",
+   "options": [
+    "Afganistán",
+    "Pakistán",
+    "Nepal",
+    "Maldivas"
+   ],
+   "correct": 0,
+   "answer": "Afganistán",
+   "fact": "Es uno de los países que más cambió de bandera desde 1900.",
+   "credit": "Bandera: Original: Taliban Vector: Lexicon · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg"
+  },
+  {
+   "id": "flag-bg",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/1920px-Flag_of_Bulgaria.svg.png",
+   "fit": "contain",
+   "options": [
+    "República Checa",
+    "Bielorrusia",
+    "Eslovaquia",
+    "Bulgaria"
+   ],
+   "correct": 3,
+   "answer": "Bulgaria",
+   "fact": "Es la tricolor eslava con verde en lugar de azul.",
+   "credit": "Bandera: SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg"
+  },
+  {
+   "id": "flag-by",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/1920px-Flag_of_Belarus.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bielorrusia",
+    "República Checa",
+    "Bulgaria",
+    "Moldavia"
+   ],
+   "correct": 0,
+   "answer": "Bielorrusia",
+   "fact": "El dibujo rojo del costado copia un tejido tradicional.",
+   "credit": "Bandera: Nikolai Gusev · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg"
+  },
+  {
+   "id": "flag-pk",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/1920px-Flag_of_Pakistan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Nepal",
+    "Irán",
+    "Pakistán",
+    "Bután"
+   ],
+   "correct": 2,
+   "answer": "Pakistán",
+   "fact": "La franja blanca representa a las minorías religiosas del país.",
+   "credit": "Bandera: User:Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg"
+  },
+  {
+   "id": "flag-hu",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/1920px-Flag_of_Hungary.svg.png",
+   "fit": "contain",
+   "options": [
+    "República Checa",
+    "Hungría",
+    "Ucrania",
+    "Rusia"
+   ],
+   "correct": 1,
+   "answer": "Hungría",
+   "fact": "Tiene los mismos colores que Italia, pero acostados.",
+   "credit": "Bandera: SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg"
+  },
+  {
+   "id": "flag-hr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/1920px-Flag_of_Croatia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bosnia y Herzegovina",
+    "Macedonia del Norte",
+    "Croacia",
+    "Serbia"
+   ],
+   "correct": 2,
+   "answer": "Croacia",
+   "fact": "El tablero rojo y blanco se llama šahovnica.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg"
+  },
+  {
+   "id": "flag-am",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_Armenia.svg/1920px-Flag_of_Armenia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Chipre",
+    "Armenia",
+    "Jordania",
+    "Irak"
+   ],
+   "correct": 1,
+   "answer": "Armenia",
+   "fact": "La tercera franja, oficialmente, es de color damasco, no naranja.",
+   "credit": "Bandera: Original: Stepan Malkhasyants Vector: SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg"
+  },
+  {
+   "id": "flag-is",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/1920px-Flag_of_Iceland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Letonia",
+    "Finlandia",
+    "Islandia",
+    "Irlanda"
+   ],
+   "correct": 2,
+   "answer": "Islandia",
+   "fact": "Es la bandera de Noruega con el rojo y el azul intercambiados.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg"
+  },
+  {
+   "id": "flag-th",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/1920px-Flag_of_Thailand.svg.png",
+   "fit": "contain",
+   "options": [
+    "Tailandia",
+    "Malasia",
+    "Brunéi",
+    "Timor Oriental"
+   ],
+   "correct": 0,
+   "answer": "Tailandia",
+   "fact": "Su bandera mostraba antes un elefante blanco sobre fondo rojo.",
+   "credit": "Bandera: Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg"
+  },
+  {
+   "id": "flag-kr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/1920px-Flag_of_South_Korea.svg.png",
+   "fit": "contain",
+   "options": [
+    "Corea del Norte",
+    "China",
+    "Taiwán",
+    "Corea del Sur"
+   ],
+   "correct": 3,
+   "answer": "Corea del Sur",
+   "fact": "Los cuatro grupos de barras son el cielo, la tierra, el agua y el fuego.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg"
+  },
+  {
+   "id": "flag-cz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/1920px-Flag_of_the_Czech_Republic.svg.png",
+   "fit": "contain",
+   "options": [
+    "República Checa",
+    "Eslovaquia",
+    "Bielorrusia",
+    "Moldavia"
+   ],
+   "correct": 0,
+   "answer": "República Checa",
+   "fact": "Conservó la bandera de Checoslovaquia tras la separación de 1993.",
+   "credit": "Bandera: Jaroslav Kursa · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg"
+  },
+  {
+   "id": "flag-nz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/1920px-Flag_of_New_Zealand.svg.png",
+   "fit": "contain",
+   "options": [
+    "Samoa",
+    "Tonga",
+    "Vanuatu",
+    "Nueva Zelanda"
+   ],
+   "correct": 3,
+   "answer": "Nueva Zelanda",
+   "fact": "En 2016 votaron si cambiarla, y eligieron quedarse con esta.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg"
+  },
+  {
+   "id": "flag-ee",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/1920px-Flag_of_Estonia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Reino Unido",
+    "Islandia",
+    "Finlandia",
+    "Estonia"
+   ],
+   "correct": 3,
+   "answer": "Estonia",
+   "fact": "El azul, negro y blanco nació en una sociedad de estudiantes en la década de 1880.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg"
+  },
+  {
+   "id": "flag-lt",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/1920px-Flag_of_Lithuania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Islandia",
+    "Irlanda",
+    "Lituania",
+    "Suecia"
+   ],
+   "correct": 2,
+   "answer": "Lituania",
+   "fact": "Su capital es Vilna.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg"
+  },
+  {
+   "id": "flag-sa",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/1920px-Flag_of_Saudi_Arabia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Georgia",
+    "Arabia Saudita",
+    "Turquía",
+    "Yemen"
+   ],
+   "correct": 1,
+   "answer": "Arabia Saudita",
+   "fact": "Lleva una declaración de fe, por eso no se iza a media asta.",
+   "credit": "Bandera: The Shura Council · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg"
+  },
+  {
+   "id": "flag-rs",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/1920px-Flag_of_Serbia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Albania",
+    "Eslovenia",
+    "Andorra",
+    "Serbia"
+   ],
+   "correct": 3,
+   "answer": "Serbia",
+   "fact": "Su capital es Belgrado.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg"
+  },
+  {
+   "id": "flag-kz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/1920px-Flag_of_Kazakhstan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Turkmenistán",
+    "Kirguistán",
+    "Uzbekistán",
+    "Kazajistán"
+   ],
+   "correct": 3,
+   "answer": "Kazajistán",
+   "fact": "Bajo el sol dorado vuela un águila esteparia.",
+   "credit": "Bandera: Shaken Niyazbekop · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg"
+  },
+  {
+   "id": "flag-ng",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/1920px-Flag_of_Nigeria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Senegal",
+    "Togo",
+    "Ghana",
+    "Nigeria"
+   ],
+   "correct": 3,
+   "answer": "Nigeria",
+   "fact": "Su capital es Abuya.",
+   "credit": "Bandera: Jon Harald Søby. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg"
+  },
+  {
+   "id": "flag-iq",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/1920px-Flag_of_Iraq.svg.png",
+   "fit": "contain",
+   "options": [
+    "Jordania",
+    "Irak",
+    "Azerbaiyán",
+    "Siria"
+   ],
+   "correct": 1,
+   "answer": "Irak",
+   "fact": "Su capital es Bagdad.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg"
+  },
+  {
+   "id": "flag-ge",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Georgia.svg/1920px-Flag_of_Georgia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Turquía",
+    "Georgia",
+    "Armenia",
+    "Jordania"
+   ],
+   "correct": 1,
+   "answer": "Georgia",
+   "fact": "La bandera de las cinco cruces es medieval, y es oficial desde 2004.",
+   "credit": "Bandera: Last update by MapGrid SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg"
+  },
+  {
+   "id": "flag-et",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/1920px-Flag_of_Ethiopia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ruanda",
+    "Zimbabue",
+    "Etiopía",
+    "Tanzania"
+   ],
+   "correct": 2,
+   "answer": "Etiopía",
+   "fact": "Su capital es Adís Abeba.",
+   "credit": "Bandera: Drawn by User:SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg"
+  },
+  {
+   "id": "flag-bd",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/1920px-Flag_of_Bangladesh.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bután",
+    "Bangladés",
+    "Afganistán",
+    "Pakistán"
+   ],
+   "correct": 1,
+   "answer": "Bangladés",
+   "fact": "El círculo está un poco corrido, para verse centrado cuando flamea.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg"
+  },
+  {
+   "id": "flag-ro",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Romania.svg/1920px-Flag_of_Romania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Rumania",
+    "Bielorrusia",
+    "Eslovaquia",
+    "Bulgaria"
+   ],
+   "correct": 0,
+   "answer": "Rumania",
+   "fact": "Es casi idéntica a la bandera de Chad.",
+   "credit": "Bandera: AdiJapan · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg"
+  },
+  {
+   "id": "flag-ve",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/1920px-Flag_of_Venezuela.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ecuador",
+    "Guyana",
+    "Colombia",
+    "Venezuela"
+   ],
+   "correct": 3,
+   "answer": "Venezuela",
+   "fact": "Su capital es Caracas.",
+   "credit": "Bandera: Various, see File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg"
+  },
+  {
+   "id": "flag-va",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_%282023%E2%80%93present%29.svg/1920px-Flag_of_Vatican_City_%282023%E2%80%93present%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ciudad del Vaticano",
+    "Albania",
+    "Bosnia y Herzegovina",
+    "Macedonia del Norte"
+   ],
+   "correct": 0,
+   "answer": "Ciudad del Vaticano",
+   "fact": "Junto con la de Suiza, es una de las dos únicas banderas cuadradas.",
+   "credit": "Bandera: Goran_tek-en · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_(2023%E2%80%93present).svg"
+  },
+  {
+   "id": "flag-ie",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/1920px-Flag_of_Ireland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Reino Unido",
+    "Irlanda",
+    "Noruega",
+    "Lituania"
+   ],
+   "correct": 1,
+   "answer": "Irlanda",
+   "fact": "El blanco representa la paz entre la tradición verde y la naranja.",
+   "credit": "Bandera: Éire · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg"
+  },
+  {
+   "id": "flag-my",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/1920px-Flag_of_Malaysia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Malasia",
+    "Laos",
+    "Camboya",
+    "Timor Oriental"
+   ],
+   "correct": 0,
+   "answer": "Malasia",
+   "fact": "Tiene 14 franjas y una estrella de 14 puntas.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg"
+  },
+  {
+   "id": "flag-ba",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Bosnia_and_Herzegovina.svg/1920px-Flag_of_Bosnia_and_Herzegovina.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bosnia y Herzegovina",
+    "Serbia",
+    "Italia",
+    "Ciudad del Vaticano"
+   ],
+   "correct": 0,
+   "answer": "Bosnia y Herzegovina",
+   "fact": "Las estrellas están cortadas en los bordes, como si siguieran para siempre.",
+   "credit": "Bandera: Mladen Kolobarić · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bosnia_and_Herzegovina.svg"
+  },
+  {
+   "id": "flag-sk",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Flag_of_Slovakia.svg/1920px-Flag_of_Slovakia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bielorrusia",
+    "Moldavia",
+    "Rusia",
+    "Eslovaquia"
+   ],
+   "correct": 3,
+   "answer": "Eslovaquia",
+   "fact": "Su capital es Bratislava.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg"
+  },
+  {
+   "id": "flag-ke",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Kenya.svg/1920px-Flag_of_Kenya.svg.png",
+   "fit": "contain",
+   "options": [
+    "Kenia",
+    "Burundi",
+    "Mozambique",
+    "Madagascar"
+   ],
+   "correct": 0,
+   "answer": "Kenia",
+   "fact": "El escudo y las lanzas son de la tradición masái.",
+   "credit": "Bandera: User:Pumbaa80 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg"
+  },
+  {
+   "id": "flag-sy",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/1920px-Flag_of_Syria_%282025-%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Siria",
+    "Jordania",
+    "Georgia",
+    "Turquía"
+   ],
+   "correct": 0,
+   "answer": "Siria",
+   "fact": "Su capital es Damasco.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg"
+  },
+  {
+   "id": "flag-sd",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/1920px-Flag_of_Sudan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sudán",
+    "Egipto",
+    "Marruecos",
+    "Argelia"
+   ],
+   "correct": 0,
+   "answer": "Sudán",
+   "fact": "Su capital es Jartum.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg"
+  },
+  {
+   "id": "flag-cd",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg/1920px-Flag_of_the_Democratic_Republic_of_the_Congo.svg.png",
+   "fit": "contain",
+   "options": [
+    "República Centroafricana",
+    "República del Congo",
+    "RD del Congo",
+    "Gabón"
+   ],
+   "correct": 2,
+   "answer": "RD del Congo",
+   "fact": "Su capital es Kinsasa.",
+   "credit": "Bandera: Nightstallion · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg"
+  },
+  {
+   "id": "flag-lv",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/1920px-Flag_of_Latvia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Finlandia",
+    "Letonia",
+    "Irlanda",
+    "Reino Unido"
+   ],
+   "correct": 1,
+   "answer": "Letonia",
+   "fact": "Su rojo oscuro es tan especial que se conoce como rojo letón.",
+   "credit": "Bandera: Original: Ansis Cīrulis Vector: SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg"
+  },
+  {
+   "id": "flag-ph",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/1920px-Flag_of_the_Philippines.svg.png",
+   "fit": "contain",
+   "options": [
+    "Brunéi",
+    "Tailandia",
+    "Filipinas",
+    "Myanmar"
+   ],
+   "correct": 2,
+   "answer": "Filipinas",
+   "fact": "En tiempos de guerra se iza al revés, con el rojo arriba.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg"
+  },
+  {
+   "id": "flag-ma",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/1920px-Flag_of_Morocco.svg.png",
+   "fit": "contain",
+   "options": [
+    "Marruecos",
+    "Egipto",
+    "Argelia",
+    "Libia"
+   ],
+   "correct": 0,
+   "answer": "Marruecos",
+   "fact": "La estrella verde se dibuja con una sola línea continua.",
+   "credit": "Bandera: Denelson83, Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg"
+  },
+  {
+   "id": "flag-lu",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/1920px-Flag_of_Luxembourg.svg.png",
+   "fit": "contain",
+   "options": [
+    "Alemania",
+    "Luxemburgo",
+    "Bélgica",
+    "Francia"
+   ],
+   "correct": 1,
+   "answer": "Luxemburgo",
+   "fact": "Se parece a la de los Países Bajos, pero su azul es más claro.",
+   "credit": "Bandera: Drawn by User:SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg"
+  },
+  {
+   "id": "flag-ly",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/1920px-Flag_of_Libya.svg.png",
+   "fit": "contain",
+   "options": [
+    "Libia",
+    "Túnez",
+    "Sudán",
+    "Marruecos"
+   ],
+   "correct": 0,
+   "answer": "Libia",
+   "fact": "De 1977 a 2011 fue toda verde, sin ningún dibujo.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg"
+  },
+  {
+   "id": "flag-sg",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/1920px-Flag_of_Singapore.svg.png",
+   "fit": "contain",
+   "options": [
+    "Timor Oriental",
+    "Singapur",
+    "Myanmar",
+    "Indonesia"
+   ],
+   "correct": 1,
+   "answer": "Singapur",
+   "fact": "Cinco estrellas: democracia, paz, progreso, justicia e igualdad.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg"
+  },
+  {
+   "id": "flag-kh",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_Cambodia.svg/1920px-Flag_of_Cambodia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Timor Oriental",
+    "Camboya",
+    "Filipinas",
+    "Tailandia"
+   ],
+   "correct": 1,
+   "answer": "Camboya",
+   "fact": "El edificio del centro es el templo de Angkor Wat.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg"
+  },
+  {
+   "id": "flag-pe",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/1920px-Flag_of_Peru.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guyana",
+    "Uruguay",
+    "Perú",
+    "Ecuador"
+   ],
+   "correct": 2,
+   "answer": "Perú",
+   "fact": "Su capital es Lima.",
+   "credit": "Bandera: David Benbennick · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg"
+  },
+  {
+   "id": "flag-ad",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Andorra.svg/1920px-Flag_of_Andorra.svg.png",
+   "fit": "contain",
+   "options": [
+    "Portugal",
+    "Grecia",
+    "Malta",
+    "Andorra"
+   ],
+   "correct": 3,
+   "answer": "Andorra",
+   "fact": "Su capital es Andorra la Vella.",
+   "credit": "Bandera: Original: Napoleon III Vector: HansenBCN · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Andorra.svg"
+  },
+  {
+   "id": "flag-si",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Flag_of_Slovenia.svg/1920px-Flag_of_Slovenia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Macedonia del Norte",
+    "Bosnia y Herzegovina",
+    "Italia",
+    "Eslovenia"
+   ],
+   "correct": 3,
+   "answer": "Eslovenia",
+   "fact": "La montaña del escudo es el Triglav, la más alta del país.",
+   "credit": "Bandera: Original: Marko Pogačnik Vector: Achim1999 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg"
+  },
+  {
+   "id": "flag-md",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Moldova.svg/1920px-Flag_of_Moldova.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eslovaquia",
+    "Moldavia",
+    "República Checa",
+    "Polonia"
+   ],
+   "correct": 1,
+   "answer": "Moldavia",
+   "fact": "Su capital es Chisináu.",
+   "credit": "Bandera: Gheorghe Vrabie · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg"
+  },
+  {
+   "id": "flag-lb",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Flag_of_Lebanon.svg/1920px-Flag_of_Lebanon.svg.png",
+   "fit": "contain",
+   "options": [
+    "Irak",
+    "Líbano",
+    "Emiratos Árabes Unidos",
+    "Siria"
+   ],
+   "correct": 1,
+   "answer": "Líbano",
+   "fact": "El árbol es un cedro, el símbolo nacional del Líbano.",
+   "credit": "Bandera: Henri Pharaon · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg"
+  },
+  {
+   "id": "flag-tn",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/1920px-Flag_of_Tunisia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Egipto",
+    "Túnez",
+    "Marruecos",
+    "Sudán"
+   ],
+   "correct": 1,
+   "answer": "Túnez",
+   "fact": "Su capital es Túnez.",
+   "credit": "Bandera: Various Wikimedia Commons' contributors · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg"
+  },
+  {
+   "id": "flag-cy",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Cyprus.svg/1920px-Flag_of_Cyprus.svg.png",
+   "fit": "contain",
+   "options": [
+    "Israel",
+    "Emiratos Árabes Unidos",
+    "Líbano",
+    "Chipre"
+   ],
+   "correct": 3,
+   "answer": "Chipre",
+   "fact": "Muestra el mapa de la isla sobre dos ramas de olivo.",
+   "credit": "Bandera: İsmet Güney, SVG by User:Vzb83~commonswiki · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg"
+  },
+  {
+   "id": "flag-mk",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_North_Macedonia.svg/1920px-Flag_of_North_Macedonia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Portugal",
+    "Macedonia del Norte",
+    "Eslovenia",
+    "Andorra"
+   ],
+   "correct": 1,
+   "answer": "Macedonia del Norte",
+   "fact": "Su capital es Skopie.",
+   "credit": "Bandera: User:SKopp, redrawn by User:Gabbe · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg"
+  },
+  {
+   "id": "flag-gh",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Ghana.svg/1920px-Flag_of_Ghana.svg.png",
+   "fit": "contain",
+   "options": [
+    "Togo",
+    "Costa de Marfil",
+    "Ghana",
+    "Guinea"
+   ],
+   "correct": 2,
+   "answer": "Ghana",
+   "fact": "Su capital es Acra.",
+   "credit": "Bandera: Theodosia Okoh · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg"
+  },
+  {
+   "id": "flag-so",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_Somalia.svg/1920px-Flag_of_Somalia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Somalia",
+    "Eritrea",
+    "Uganda",
+    "Yibuti"
+   ],
+   "correct": 0,
+   "answer": "Somalia",
+   "fact": "Su capital es Mogadiscio.",
+   "credit": "Bandera: see upload history · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg"
+  },
+  {
+   "id": "flag-ao",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Flag_of_Angola.svg/1920px-Flag_of_Angola.svg.png",
+   "fit": "contain",
+   "options": [
+    "Gabón",
+    "Angola",
+    "Chad",
+    "Guinea Ecuatorial"
+   ],
+   "correct": 1,
+   "answer": "Angola",
+   "fact": "Su capital es Luanda.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg"
+  },
+  {
+   "id": "flag-mt",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Malta.svg/1920px-Flag_of_Malta.svg.png",
+   "fit": "contain",
+   "options": [
+    "Malta",
+    "Macedonia del Norte",
+    "Croacia",
+    "Ciudad del Vaticano"
+   ],
+   "correct": 0,
+   "answer": "Malta",
+   "fact": "La medalla de la esquina es la Cruz de Jorge, dada a toda la isla en 1942.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg"
+  },
+  {
+   "id": "flag-uy",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/1920px-Flag_of_Uruguay.svg.png",
+   "fit": "contain",
+   "options": [
+    "Uruguay",
+    "Perú",
+    "Paraguay",
+    "Bolivia"
+   ],
+   "correct": 0,
+   "answer": "Uruguay",
+   "fact": "Sus nueve franjas representan los nueve departamentos originales.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg"
+  },
+  {
+   "id": "flag-np",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Flag_of_Nepal.svg/1920px-Flag_of_Nepal.svg.png",
+   "fit": "contain",
+   "options": [
+    "Afganistán",
+    "Nepal",
+    "India",
+    "Bangladés"
+   ],
+   "correct": 1,
+   "answer": "Nepal",
+   "fact": "La única bandera nacional que no es un rectángulo.",
+   "credit": "Bandera: Drawn by Pumbaa80, Achim1999 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg"
+  },
+  {
+   "id": "flag-mn",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/1920px-Flag_of_Mongolia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mongolia",
+    "Corea del Norte",
+    "Japón",
+    "China"
+   ],
+   "correct": 0,
+   "answer": "Mongolia",
+   "fact": "Su capital es Ulán Bator.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg"
+  },
+  {
+   "id": "flag-me",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Montenegro.svg/1920px-Flag_of_Montenegro.svg.png",
+   "fit": "contain",
+   "options": [
+    "Montenegro",
+    "Italia",
+    "Croacia",
+    "Serbia"
+   ],
+   "correct": 0,
+   "answer": "Montenegro",
+   "fact": "Su capital es Podgorica.",
+   "credit": "Bandera: B1mbo, Froztbyte, Great Brightstar · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg"
+  },
+  {
+   "id": "flag-kg",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Flag_of_Kyrgyzstan.svg/1920px-Flag_of_Kyrgyzstan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Turkmenistán",
+    "Kirguistán",
+    "Tayikistán",
+    "Kazajistán"
+   ],
+   "correct": 1,
+   "answer": "Kirguistán",
+   "fact": "El centro del sol es el techo de una yurta, visto desde adentro.",
+   "credit": "Bandera: Shakiev N.T., Primov U.B. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg"
+  },
+  {
+   "id": "flag-mc",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/1920px-Flag_of_Monaco.svg.png",
+   "fit": "contain",
+   "options": [
+    "Francia",
+    "Mónaco",
+    "Luxemburgo",
+    "Países Bajos"
+   ],
+   "correct": 1,
+   "answer": "Mónaco",
+   "fact": "Su capital es Monaco.",
+   "credit": "Bandera: Drawn by User:SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg"
+  },
+  {
+   "id": "flag-mg",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Madagascar.svg/1920px-Flag_of_Madagascar.svg.png",
+   "fit": "contain",
+   "options": [
+    "Etiopía",
+    "Somalia",
+    "Madagascar",
+    "Mozambique"
+   ],
+   "correct": 2,
+   "answer": "Madagascar",
+   "fact": "Su capital es Antananarivo.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg"
+  },
+  {
+   "id": "flag-tz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tanzania.svg/1920px-Flag_of_Tanzania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Zambia",
+    "Tanzania",
+    "Yibuti",
+    "Madagascar"
+   ],
+   "correct": 1,
+   "answer": "Tanzania",
+   "fact": "Mezcla las banderas de Tanganica y Zanzíbar, que se unieron en 1964.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg"
+  },
+  {
+   "id": "flag-zw",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Flag_of_Zimbabwe.svg/1920px-Flag_of_Zimbabwe.svg.png",
+   "fit": "contain",
+   "options": [
+    "Yibuti",
+    "Kenia",
+    "Somalia",
+    "Zimbabue"
+   ],
+   "correct": 3,
+   "answer": "Zimbabue",
+   "fact": "El ave copia antiguas esculturas de piedra de Gran Zimbabue.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg"
+  },
+  {
+   "id": "flag-td",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/1920px-Flag_of_Chad.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guinea Ecuatorial",
+    "Chad",
+    "Angola",
+    "República del Congo"
+   ],
+   "correct": 1,
+   "answer": "Chad",
+   "fact": "Es casi idéntica a la bandera de Rumania.",
+   "credit": "Bandera: SKopp &amp; others (see upload log) · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg"
+  },
+  {
+   "id": "flag-ae",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/1920px-Flag_of_the_United_Arab_Emirates.svg.png",
+   "fit": "contain",
+   "options": [
+    "Chipre",
+    "Emiratos Árabes Unidos",
+    "Turquía",
+    "Yemen"
+   ],
+   "correct": 1,
+   "answer": "Emiratos Árabes Unidos",
+   "fact": "Su capital es Abu Dabi.",
+   "credit": "Bandera: Abdulla Mohammed Al Maainah · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Emirates.svg"
+  },
+  {
+   "id": "flag-ye",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Yemen.svg/1920px-Flag_of_Yemen.svg.png",
+   "fit": "contain",
+   "options": [
+    "Emiratos Árabes Unidos",
+    "Líbano",
+    "Turquía",
+    "Yemen"
+   ],
+   "correct": 3,
+   "answer": "Yemen",
+   "fact": "Su capital es Saná.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg"
+  },
+  {
+   "id": "flag-mm",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/1920px-Flag_of_Myanmar.svg.png",
+   "fit": "contain",
+   "options": [
+    "Vietnam",
+    "Filipinas",
+    "Myanmar",
+    "Indonesia"
+   ],
+   "correct": 2,
+   "answer": "Myanmar",
+   "fact": "Su capital es Naipyidó.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg"
+  },
+  {
+   "id": "flag-la",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Laos.svg/1920px-Flag_of_Laos.svg.png",
+   "fit": "contain",
+   "options": [
+    "Timor Oriental",
+    "Malasia",
+    "Laos",
+    "Myanmar"
+   ],
+   "correct": 2,
+   "answer": "Laos",
+   "fact": "El disco blanco es la luna que brilla sobre el río Mekong.",
+   "credit": "Bandera: SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg"
+  },
+  {
+   "id": "flag-ec",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/1920px-Flag_of_Ecuador.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guyana",
+    "Paraguay",
+    "Ecuador",
+    "Argentina"
+   ],
+   "correct": 2,
+   "answer": "Ecuador",
+   "fact": "Comparte colores con Colombia y Venezuela, por la Gran Colombia.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg"
+  },
+  {
+   "id": "flag-tw",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/1920px-Flag_of_the_Republic_of_China.svg.png",
+   "fit": "contain",
+   "options": [
+    "Corea del Sur",
+    "Taiwán",
+    "Corea del Norte",
+    "Japón"
+   ],
+   "correct": 1,
+   "answer": "Taiwán",
+   "fact": "Su capital es Taipéi.",
+   "credit": "Bandera: Sun Yat-sen · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg"
+  },
+  {
+   "id": "flag-na",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Namibia.svg/1920px-Flag_of_Namibia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Lesoto",
+    "Esuatini",
+    "Namibia",
+    "Botsuana"
+   ],
+   "correct": 2,
+   "answer": "Namibia",
+   "fact": "Su capital es Windhoek.",
+   "credit": "Bandera: SVG by Vzb83~commonswiki et al. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg"
+  },
+  {
+   "id": "flag-jo",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Flag_of_Jordan.svg/1920px-Flag_of_Jordan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Chipre",
+    "Azerbaiyán",
+    "Jordania",
+    "Turquía"
+   ],
+   "correct": 2,
+   "answer": "Jordania",
+   "fact": "La estrella tiene siete puntas, por los siete versos que abren el Corán.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg"
+  },
+  {
+   "id": "flag-bw",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_Botswana.svg/1920px-Flag_of_Botswana.svg.png",
+   "fit": "contain",
+   "options": [
+    "Namibia",
+    "Botsuana",
+    "Lesoto",
+    "Esuatini"
+   ],
+   "correct": 1,
+   "answer": "Botsuana",
+   "fact": "Las franjas negras y blancas recuerdan a la cebra, el animal nacional.",
+   "credit": "Bandera: SKopp, Gabbe, Madden · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg"
+  },
+  {
+   "id": "flag-li",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Flag_of_Liechtenstein.svg/1920px-Flag_of_Liechtenstein.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mónaco",
+    "Austria",
+    "Suiza",
+    "Liechtenstein"
+   ],
+   "correct": 3,
+   "answer": "Liechtenstein",
+   "fact": "Sumó la corona tras los Juegos de 1936: Haití tenía la misma bandera.",
+   "credit": "Bandera: Mnmazur and others · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg"
+  },
+  {
+   "id": "flag-bo",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/1920px-Flag_of_Bolivia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Brasil",
+    "Bolivia",
+    "Paraguay",
+    "Guyana"
+   ],
+   "correct": 1,
+   "answer": "Bolivia",
+   "fact": "Su capital es Sucre.",
+   "credit": "Bandera: See file history' below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bolivia.svg"
+  },
+  {
+   "id": "flag-cm",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Flag_of_Cameroon.svg/1920px-Flag_of_Cameroon.svg.png",
+   "fit": "contain",
+   "options": [
+    "República del Congo",
+    "Camerún",
+    "Angola",
+    "RD del Congo"
+   ],
+   "correct": 1,
+   "answer": "Camerún",
+   "fact": "Su capital es Yaundé.",
+   "credit": "Bandera: (of code) -xfi- · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg"
+  },
+  {
+   "id": "flag-kp",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Flag_of_North_Korea_%282026%E2%80%93present%29.svg/1920px-Flag_of_North_Korea_%282026%E2%80%93present%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Corea del Norte",
+    "Corea del Sur",
+    "Taiwán",
+    "China"
+   ],
+   "correct": 0,
+   "answer": "Corea del Norte",
+   "fact": "Su capital es Pionyang.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea_(2026%E2%80%93present).svg"
+  },
+  {
+   "id": "flag-ci",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_C%C3%B4te_d%27Ivoire.svg/1920px-Flag_of_C%C3%B4te_d%27Ivoire.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mali",
+    "Benín",
+    "Costa de Marfil",
+    "Senegal"
+   ],
+   "correct": 2,
+   "answer": "Costa de Marfil",
+   "fact": "Es la de Irlanda al revés, con el naranja junto al mástil.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_C%C3%B4te_d%27Ivoire.svg"
+  },
+  {
+   "id": "flag-sm",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_San_Marino.svg/1920px-Flag_of_San_Marino.svg.png",
+   "fit": "contain",
+   "options": [
+    "San Marino",
+    "Croacia",
+    "Grecia",
+    "Albania"
+   ],
+   "correct": 0,
+   "answer": "San Marino",
+   "fact": "Su capital es San Marino.",
+   "credit": "Bandera: Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg"
+  },
+  {
+   "id": "flag-ml",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Mali.svg/1920px-Flag_of_Mali.svg.png",
+   "fit": "contain",
+   "options": [
+    "Benín",
+    "Guinea",
+    "Togo",
+    "Mali"
+   ],
+   "correct": 3,
+   "answer": "Mali",
+   "fact": "Su capital es Bamako.",
+   "credit": "Bandera: SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mali.svg"
+  },
+  {
+   "id": "flag-cu",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/1920px-Flag_of_Cuba.svg.png",
+   "fit": "contain",
+   "options": [
+    "Cuba",
+    "San Vicente y las Granadinas",
+    "Granada",
+    "Dominica"
+   ],
+   "correct": 0,
+   "answer": "Cuba",
+   "fact": "Quienes la diseñaron en 1849 eran exiliados que vivían en Nueva York.",
+   "credit": "Bandera: Miguel Teurbe Tolón and Narciso López · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg"
+  },
+  {
+   "id": "flag-ug",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/1920px-Flag_of_Uganda.svg.png",
+   "fit": "contain",
+   "options": [
+    "Burundi",
+    "Ruanda",
+    "Uganda",
+    "Mozambique"
+   ],
+   "correct": 2,
+   "answer": "Uganda",
+   "fact": "Su capital es Kampala.",
+   "credit": "Bandera: tobias · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg"
+  },
+  {
+   "id": "flag-py",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Paraguay.svg/1920px-Flag_of_Paraguay.svg.png",
+   "fit": "contain",
+   "options": [
+    "Perú",
+    "Uruguay",
+    "Paraguay",
+    "Ecuador"
+   ],
+   "correct": 2,
+   "answer": "Paraguay",
+   "fact": "Es distinta de cada lado: el emblema de atrás es otro.",
+   "credit": "Bandera: Republica del Paraguay · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay.svg"
+  },
+  {
+   "id": "flag-lk",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1920px-Flag_of_Sri_Lanka.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sri Lanka",
+    "Bangladés",
+    "Bután",
+    "Afganistán"
+   ],
+   "correct": 0,
+   "answer": "Sri Lanka",
+   "fact": "El león dorado sostiene una espada.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg"
+  },
+  {
+   "id": "flag-uz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Uzbekistan.svg/1920px-Flag_of_Uzbekistan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Uzbekistán",
+    "Kazajistán",
+    "Turkmenistán",
+    "Tayikistán"
+   ],
+   "correct": 0,
+   "answer": "Uzbekistán",
+   "fact": "Su capital es Taskent.",
+   "credit": "Bandera: Farhod Yoʻldoshev · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Uzbekistan.svg"
+  },
+  {
+   "id": "flag-er",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Flag_of_Eritrea.svg/1920px-Flag_of_Eritrea.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eritrea",
+    "Kenia",
+    "Uganda",
+    "Etiopía"
+   ],
+   "correct": 0,
+   "answer": "Eritrea",
+   "fact": "Su capital es Asmara.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg"
+  },
+  {
+   "id": "flag-zm",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Zambia.svg/1920px-Flag_of_Zambia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Zimbabue",
+    "Somalia",
+    "Zambia",
+    "Kenia"
+   ],
+   "correct": 2,
+   "answer": "Zambia",
+   "fact": "Su capital es Lusaka.",
+   "credit": "Bandera: Gabriel Ellison · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg"
+  },
+  {
+   "id": "flag-sn",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/1920px-Flag_of_Senegal.svg.png",
+   "fit": "contain",
+   "options": [
+    "Costa de Marfil",
+    "Senegal",
+    "Níger",
+    "Guinea-Bisáu"
+   ],
+   "correct": 1,
+   "answer": "Senegal",
+   "fact": "Su capital es Dakar.",
+   "credit": "Bandera: Original upload by Nightstallion · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg"
+  },
+  {
+   "id": "flag-bf",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Burkina_Faso.svg/1920px-Flag_of_Burkina_Faso.svg.png",
+   "fit": "contain",
+   "options": [
+    "Senegal",
+    "Guinea-Bisáu",
+    "Burkina Faso",
+    "Togo"
+   ],
+   "correct": 2,
+   "answer": "Burkina Faso",
+   "fact": "Su capital es Uagadugú.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg"
+  },
+  {
+   "id": "flag-tj",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Tajikistan.svg/1920px-Flag_of_Tajikistan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Uzbekistán",
+    "Kirguistán",
+    "Tayikistán",
+    "Kazajistán"
+   ],
+   "correct": 2,
+   "answer": "Tayikistán",
+   "fact": "Su capital es Dusambé.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg"
+  },
+  {
+   "id": "flag-bj",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/1920px-Flag_of_Benin.svg.png",
+   "fit": "contain",
+   "options": [
+    "Burkina Faso",
+    "Gambia",
+    "Benín",
+    "Mauritania"
+   ],
+   "correct": 2,
+   "answer": "Benín",
+   "fact": "Su capital es Porto Novo.",
+   "credit": "Bandera: Drawn by User:SKopp, rewritten by User:Gabbe · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Benin.svg"
+  },
+  {
+   "id": "flag-mr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Flag_of_Mauritania.svg/1920px-Flag_of_Mauritania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mauritania",
+    "Costa de Marfil",
+    "Guinea-Bisáu",
+    "Togo"
+   ],
+   "correct": 0,
+   "answer": "Mauritania",
+   "fact": "Su capital es Nuakchot.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg"
+  },
+  {
+   "id": "flag-bh",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Bahrain.svg/1920px-Flag_of_Bahrain.svg.png",
+   "fit": "contain",
+   "options": [
+    "Irak",
+    "Baréin",
+    "Yemen",
+    "Siria"
+   ],
+   "correct": 1,
+   "answer": "Baréin",
+   "fact": "Su capital es Manama.",
+   "credit": "Bandera: Source: Drawn by SKopp, rewritten by Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg"
+  },
+  {
+   "id": "flag-kw",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Flag_of_Kuwait.svg/1920px-Flag_of_Kuwait.svg.png",
+   "fit": "contain",
+   "options": [
+    "Chipre",
+    "Armenia",
+    "Israel",
+    "Kuwait"
+   ],
+   "correct": 3,
+   "answer": "Kuwait",
+   "fact": "Su capital es Ciudad de Kuwait.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuwait.svg"
+  },
+  {
+   "id": "flag-bt",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/1920px-Flag_of_Bhutan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sri Lanka",
+    "Bangladés",
+    "Maldivas",
+    "Bután"
+   ],
+   "correct": 3,
+   "answer": "Bután",
+   "fact": "El dragón blanco es el Druk, el Dragón del Trueno.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+  },
+  {
+   "id": "flag-bi",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Flag_of_Burundi.svg/1920px-Flag_of_Burundi.svg.png",
+   "fit": "contain",
+   "options": [
+    "Madagascar",
+    "Ruanda",
+    "Burundi",
+    "Zimbabue"
+   ],
+   "correct": 2,
+   "answer": "Burundi",
+   "fact": "Su capital es Gitega.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg"
+  },
+  {
+   "id": "flag-rw",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Rwanda.svg/1920px-Flag_of_Rwanda.svg.png",
+   "fit": "contain",
+   "options": [
+    "Zimbabue",
+    "Burundi",
+    "Ruanda",
+    "Madagascar"
+   ],
+   "correct": 2,
+   "answer": "Ruanda",
+   "fact": "Reemplazó a la anterior en 2001, como señal de un nuevo comienzo.",
+   "credit": "Bandera: Original: Unknown Vector: Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg"
+  },
+  {
+   "id": "flag-pa",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Flag_of_Panama.svg/1920px-Flag_of_Panama.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belice",
+    "Panamá",
+    "Nicaragua",
+    "Guatemala"
+   ],
+   "correct": 1,
+   "answer": "Panamá",
+   "fact": "Su capital es Ciudad de Panamá.",
+   "credit": "Bandera: Zscout370 et al. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg"
+  },
+  {
+   "id": "flag-mz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Mozambique.svg/1920px-Flag_of_Mozambique.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mozambique",
+    "Tanzania",
+    "Uganda",
+    "Kenia"
+   ],
+   "correct": 0,
+   "answer": "Mozambique",
+   "fact": "La única bandera nacional que muestra un fusil de asalto moderno.",
+   "credit": "Bandera: FRELIMO · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg"
+  },
+  {
+   "id": "flag-cr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Costa_Rica.svg/1920px-Flag_of_Costa_Rica.svg.png",
+   "fit": "contain",
+   "options": [
+    "Nicaragua",
+    "México",
+    "El Salvador",
+    "Costa Rica"
+   ],
+   "correct": 3,
+   "answer": "Costa Rica",
+   "fact": "Su capital es San José.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg"
+  },
+  {
+   "id": "flag-gn",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Flag_of_Guinea.svg/1920px-Flag_of_Guinea.svg.png",
+   "fit": "contain",
+   "options": [
+    "Benín",
+    "Guinea",
+    "Guinea-Bisáu",
+    "Mali"
+   ],
+   "correct": 1,
+   "answer": "Guinea",
+   "fact": "Su capital es Conakri.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg"
+  },
+  {
+   "id": "flag-gw",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Guinea-Bissau.svg/1920px-Flag_of_Guinea-Bissau.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guinea-Bisáu",
+    "Nigeria",
+    "Gambia",
+    "Ghana"
+   ],
+   "correct": 0,
+   "answer": "Guinea-Bisáu",
+   "fact": "Su capital es Bisáu.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg"
+  },
+  {
+   "id": "flag-ne",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Flag_of_Niger.svg/1920px-Flag_of_Niger.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mauritania",
+    "Ghana",
+    "Togo",
+    "Níger"
+   ],
+   "correct": 3,
+   "answer": "Níger",
+   "fact": "Su capital es Niamey.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Niger.svg"
+  },
+  {
+   "id": "flag-cf",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Central_African_Republic.svg/1920px-Flag_of_the_Central_African_Republic.svg.png",
+   "fit": "contain",
+   "options": [
+    "República del Congo",
+    "República Centroafricana",
+    "Santo Tomé y Príncipe",
+    "Gabón"
+   ],
+   "correct": 1,
+   "answer": "República Centroafricana",
+   "fact": "Su capital es Bangui.",
+   "credit": "Bandera: Barthélemy Boganda · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Central_African_Republic.svg"
+  },
+  {
+   "id": "flag-tg",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_Togo_%283-2%29.svg/1920px-Flag_of_Togo_%283-2%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Níger",
+    "Togo",
+    "Ghana",
+    "Gambia"
+   ],
+   "correct": 1,
+   "answer": "Togo",
+   "fact": "Su capital es Lomé.",
+   "credit": "Bandera: Sangjinhwa · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo_(3-2).svg"
+  },
+  {
+   "id": "flag-hn",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg/1920px-Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Costa Rica",
+    "Honduras",
+    "Guatemala",
+    "Nicaragua"
+   ],
+   "correct": 1,
+   "answer": "Honduras",
+   "fact": "Su capital es Tegucigalpa.",
+   "credit": "Bandera: Kes47 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Honduras_(1949%E2%80%932022,_2026%E2%80%93present).svg"
+  },
+  {
+   "id": "flag-gm",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_The_Gambia.svg/1920px-Flag_of_The_Gambia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Gambia",
+    "Costa de Marfil",
+    "Guinea",
+    "Ghana"
+   ],
+   "correct": 0,
+   "answer": "Gambia",
+   "fact": "La franja azul es el río Gambia, que atraviesa el país por el medio.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg"
+  },
+  {
+   "id": "flag-dj",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_Djibouti.svg/1920px-Flag_of_Djibouti.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mozambique",
+    "Kenia",
+    "Eritrea",
+    "Yibuti"
+   ],
+   "correct": 3,
+   "answer": "Yibuti",
+   "fact": "Su capital es Yibuti.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg"
+  },
+  {
+   "id": "flag-cg",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_the_Republic_of_the_Congo.svg/1920px-Flag_of_the_Republic_of_the_Congo.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guinea Ecuatorial",
+    "República del Congo",
+    "RD del Congo",
+    "Santo Tomé y Príncipe"
+   ],
+   "correct": 1,
+   "answer": "República del Congo",
+   "fact": "Su capital es Brazzaville.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg"
+  },
+  {
+   "id": "flag-tm",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Turkmenistan.svg/1920px-Flag_of_Turkmenistan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Turkmenistán",
+    "Uzbekistán",
+    "Kirguistán",
+    "Tayikistán"
+   ],
+   "correct": 0,
+   "answer": "Turkmenistán",
+   "fact": "La banda roja muestra cinco diseños tradicionales de alfombras.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkmenistan.svg"
+  },
+  {
+   "id": "flag-bn",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Brunei.svg/1920px-Flag_of_Brunei.svg.png",
+   "fit": "contain",
+   "options": [
+    "Singapur",
+    "Brunéi",
+    "Myanmar",
+    "Timor Oriental"
+   ],
+   "correct": 1,
+   "answer": "Brunéi",
+   "fact": "Su capital es Bandar Seri Begawan.",
+   "credit": "Bandera: Nightstallion · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Brunei.svg"
+  },
+  {
+   "id": "flag-mw",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_Malawi.svg/1920px-Flag_of_Malawi.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ruanda",
+    "Malaui",
+    "Zambia",
+    "Zimbabue"
+   ],
+   "correct": 1,
+   "answer": "Malaui",
+   "fact": "Su capital es Lilongüe.",
+   "credit": "Bandera: Original: Unknown author Vector: Achim1999 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Malawi.svg"
+  },
+  {
+   "id": "flag-ga",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Flag_of_Gabon.svg/1920px-Flag_of_Gabon.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guinea Ecuatorial",
+    "República Centroafricana",
+    "Gabón",
+    "Camerún"
+   ],
+   "correct": 2,
+   "answer": "Gabón",
+   "fact": "Su capital es Libreville.",
+   "credit": "Bandera: Léon Augé and Pierre Claver Eyeghe · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Gabon.svg"
+  },
+  {
+   "id": "flag-cv",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Cape_Verde_%2810-17%29.svg/1920px-Flag_of_Cape_Verde_%2810-17%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mali",
+    "Togo",
+    "Guinea-Bisáu",
+    "Cabo Verde"
+   ],
+   "correct": 3,
+   "answer": "Cabo Verde",
+   "fact": "Su capital es Praia.",
+   "credit": "Bandera: Original: Pedro Gregório Vector: SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde_(10-17).svg"
+  },
+  {
+   "id": "flag-ht",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Haiti.svg/1920px-Flag_of_Haiti.svg.png",
+   "fit": "contain",
+   "options": [
+    "Cuba",
+    "Barbados",
+    "Granada",
+    "Haití"
+   ],
+   "correct": 3,
+   "answer": "Haití",
+   "fact": "Su capital es Puerto Príncipe.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg"
+  },
+  {
+   "id": "flag-sl",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Sierra_Leone.svg/1920px-Flag_of_Sierra_Leone.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sierra Leona",
+    "Benín",
+    "Ghana",
+    "Níger"
+   ],
+   "correct": 0,
+   "answer": "Sierra Leona",
+   "fact": "Su capital es Freetown.",
+   "credit": "Bandera: Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg"
+  },
+  {
+   "id": "flag-tl",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_East_Timor.svg/1920px-Flag_of_East_Timor.svg.png",
+   "fit": "contain",
+   "options": [
+    "Timor Oriental",
+    "Filipinas",
+    "Camboya",
+    "Tailandia"
+   ],
+   "correct": 0,
+   "answer": "Timor Oriental",
+   "fact": "Su capital es Dili.",
+   "credit": "Bandera: See File history, below, for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg"
+  },
+  {
+   "id": "flag-lr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flag_of_Liberia.svg/1920px-Flag_of_Liberia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guinea",
+    "Liberia",
+    "Mali",
+    "Ghana"
+   ],
+   "correct": 1,
+   "answer": "Liberia",
+   "fact": "Su capital es Monrovia.",
+   "credit": "Bandera: Government of Liberia · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Liberia.svg"
+  },
+  {
+   "id": "flag-qa",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Qatar.svg/1920px-Flag_of_Qatar.svg.png",
+   "fit": "contain",
+   "options": [
+    "Líbano",
+    "Georgia",
+    "Armenia",
+    "Catar"
+   ],
+   "correct": 3,
+   "answer": "Catar",
+   "fact": "Es la más alargada de todas: mide más del doble de largo que de alto.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg"
+  },
+  {
+   "id": "flag-mv",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Maldives.svg/1920px-Flag_of_Maldives.svg.png",
+   "fit": "contain",
+   "options": [
+    "Maldivas",
+    "Bangladés",
+    "Sri Lanka",
+    "Nepal"
+   ],
+   "correct": 0,
+   "answer": "Maldivas",
+   "fact": "Su capital es Malé.",
+   "credit": "Bandera: See File history, below, for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg"
+  },
+  {
+   "id": "flag-sv",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_El_Salvador.svg/1920px-Flag_of_El_Salvador.svg.png",
+   "fit": "contain",
+   "options": [
+    "Panamá",
+    "El Salvador",
+    "Costa Rica",
+    "México"
+   ],
+   "correct": 1,
+   "answer": "El Salvador",
+   "fact": "Su capital es San Salvador.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg"
+  },
+  {
+   "id": "flag-pg",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/1920px-Flag_of_Papua_New_Guinea.svg.png",
+   "fit": "contain",
+   "options": [
+    "Fiyi",
+    "Nueva Zelanda",
+    "Papúa Nueva Guinea",
+    "Tonga"
+   ],
+   "correct": 2,
+   "answer": "Papúa Nueva Guinea",
+   "fact": "La diseñó Susan Karike, una estudiante de 15 años.",
+   "credit": "Bandera: User:Nightstallion · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg"
+  },
+  {
+   "id": "flag-sr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Flag_of_Suriname.svg/1920px-Flag_of_Suriname.svg.png",
+   "fit": "contain",
+   "options": [
+    "Paraguay",
+    "Chile",
+    "Argentina",
+    "Surinam"
+   ],
+   "correct": 3,
+   "answer": "Surinam",
+   "fact": "Su capital es Paramaribo.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg"
+  },
+  {
+   "id": "flag-gy",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_Guyana.svg/1920px-Flag_of_Guyana.svg.png",
+   "fit": "contain",
+   "options": [
+    "Perú",
+    "Paraguay",
+    "Guyana",
+    "Chile"
+   ],
+   "correct": 2,
+   "answer": "Guyana",
+   "fact": "Su capital es Georgetown.",
+   "credit": "Bandera: Whitney Smith · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg"
+  },
+  {
+   "id": "flag-sz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Flag_of_Eswatini.svg/1920px-Flag_of_Eswatini.svg.png",
+   "fit": "contain",
+   "options": [
+    "Botsuana",
+    "Lesoto",
+    "Esuatini",
+    "Sudáfrica"
+   ],
+   "correct": 2,
+   "answer": "Esuatini",
+   "fact": "Su capital es Mbabane.",
+   "credit": "Bandera: Sobhuza II · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg"
+  },
+  {
+   "id": "flag-mu",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Mauritius.svg/1920px-Flag_of_Mauritius.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mauricio",
+    "Uganda",
+    "Tanzania",
+    "Etiopía"
+   ],
+   "correct": 0,
+   "answer": "Mauricio",
+   "fact": "Su capital es Port Louis.",
+   "credit": "Bandera: Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritius.svg"
+  },
+  {
+   "id": "flag-gq",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Equatorial_Guinea.svg/1920px-Flag_of_Equatorial_Guinea.svg.png",
+   "fit": "contain",
+   "options": [
+    "Chad",
+    "República del Congo",
+    "Santo Tomé y Príncipe",
+    "Guinea Ecuatorial"
+   ],
+   "correct": 3,
+   "answer": "Guinea Ecuatorial",
+   "fact": "Su capital es Ciudad de la Paz.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Equatorial_Guinea.svg"
+  },
+  {
+   "id": "flag-xk",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Kosovo.svg/1920px-Flag_of_Kosovo.svg.png",
+   "fit": "contain",
+   "options": [
+    "Andorra",
+    "Kosovo",
+    "Grecia",
+    "Bosnia y Herzegovina"
+   ],
+   "correct": 1,
+   "answer": "Kosovo",
+   "fact": "Su capital es Pristina.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kosovo.svg"
+  },
+  {
+   "id": "flag-km",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Flag_of_the_Comoros.svg/1920px-Flag_of_the_Comoros.svg.png",
+   "fit": "contain",
+   "options": [
+    "Kenia",
+    "Somalia",
+    "Etiopía",
+    "Comoras"
+   ],
+   "correct": 3,
+   "answer": "Comoras",
+   "fact": "Su capital es Moroni.",
+   "credit": "Bandera: Original: Comoros; Vector: see file history · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Comoros.svg"
+  },
+  {
+   "id": "flag-ni",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Nicaragua.svg/1920px-Flag_of_Nicaragua.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belice",
+    "México",
+    "Nicaragua",
+    "Guatemala"
+   ],
+   "correct": 2,
+   "answer": "Nicaragua",
+   "fact": "Su capital es Managua.",
+   "credit": "Bandera: C records · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg"
+  },
+  {
+   "id": "flag-ls",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Flag_of_Lesotho.svg/1920px-Flag_of_Lesotho.svg.png",
+   "fit": "contain",
+   "options": [
+    "Esuatini",
+    "Botsuana",
+    "Lesoto",
+    "Namibia"
+   ],
+   "correct": 2,
+   "answer": "Lesoto",
+   "fact": "Su capital es Maseru.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Lesotho.svg"
+  },
+  {
+   "id": "flag-ss",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_South_Sudan.svg/1920px-Flag_of_South_Sudan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eritrea",
+    "Ruanda",
+    "Sudán del Sur",
+    "Somalia"
+   ],
+   "correct": 2,
+   "answer": "Sudán del Sur",
+   "fact": "Su capital es Juba.",
+   "credit": "Bandera: Achim1999 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg"
+  },
+  {
+   "id": "flag-gt",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Flag_of_Guatemala.svg/1920px-Flag_of_Guatemala.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belice",
+    "Guatemala",
+    "Costa Rica",
+    "El Salvador"
+   ],
+   "correct": 1,
+   "answer": "Guatemala",
+   "fact": "Su capital es Ciudad de Guatemala.",
+   "credit": "Bandera: K21edgo · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg"
+  },
+  {
+   "id": "flag-jm",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/1920px-Flag_of_Jamaica.svg.png",
+   "fit": "contain",
+   "options": [
+    "Santa Lucía",
+    "Barbados",
+    "Granada",
+    "Jamaica"
+   ],
+   "correct": 3,
+   "answer": "Jamaica",
+   "fact": "Una de las pocas banderas nacionales sin rojo, blanco ni azul.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg"
+  },
+  {
+   "id": "flag-bz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Flag_of_Belize.svg/1920px-Flag_of_Belize.svg.png",
+   "fit": "contain",
+   "options": [
+    "Panamá",
+    "Belice",
+    "Honduras",
+    "Nicaragua"
+   ],
+   "correct": 1,
+   "answer": "Belice",
+   "fact": "La única bandera nacional con personas como parte principal del diseño.",
+   "credit": "Bandera: Caleb Moore · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Belize.svg"
+  },
+  {
+   "id": "flag-do",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_the_Dominican_Republic.svg/1920px-Flag_of_the_Dominican_Republic.svg.png",
+   "fit": "contain",
+   "options": [
+    "República Dominicana",
+    "Antigua y Barbuda",
+    "Cuba",
+    "Haití"
+   ],
+   "correct": 0,
+   "answer": "República Dominicana",
+   "fact": "Hay una Biblia abierta en el centro del escudo.",
+   "credit": "Bandera: Juan Pablo Duarte · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg"
+  },
+  {
+   "id": "flag-fj",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Fiji.svg/1920px-Flag_of_Fiji.svg.png",
+   "fit": "contain",
+   "options": [
+    "Tuvalu",
+    "Tonga",
+    "Vanuatu",
+    "Fiyi"
+   ],
+   "correct": 3,
+   "answer": "Fiyi",
+   "fact": "Su capital es Suva.",
+   "credit": "Bandera: Tessa Mackenzie · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg"
+  },
+  {
+   "id": "flag-bs",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Flag_of_the_Bahamas.svg/1920px-Flag_of_the_Bahamas.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bahamas",
+    "San Vicente y las Granadinas",
+    "Antigua y Barbuda",
+    "Cuba"
+   ],
+   "correct": 0,
+   "answer": "Bahamas",
+   "fact": "Su capital es Nassau.",
+   "credit": "Bandera: Government of Bahamas · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg"
+  },
+  {
+   "id": "flag-bb",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/1920px-Flag_of_Barbados.svg.png",
+   "fit": "contain",
+   "options": [
+    "San Cristóbal y Nieves",
+    "Barbados",
+    "Haití",
+    "Dominica"
+   ],
+   "correct": 1,
+   "answer": "Barbados",
+   "fact": "El tridente está roto en el mango: es la ruptura con el pasado colonial.",
+   "credit": "Bandera: User:Denelson83 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg"
+  },
+  {
+   "id": "flag-sc",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Seychelles.svg/1920px-Flag_of_Seychelles.svg.png",
+   "fit": "contain",
+   "options": [
+    "Madagascar",
+    "Seychelles",
+    "Mozambique",
+    "Somalia"
+   ],
+   "correct": 1,
+   "answer": "Seychelles",
+   "fact": "Cinco colores se abren desde una sola esquina.",
+   "credit": "Bandera: User:Vxb83 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg"
+  },
+  {
+   "id": "flag-st",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg/1920px-Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg.png",
+   "fit": "contain",
+   "options": [
+    "Santo Tomé y Príncipe",
+    "Chad",
+    "República Centroafricana",
+    "Camerún"
+   ],
+   "correct": 0,
+   "answer": "Santo Tomé y Príncipe",
+   "fact": "Su capital es Santo Tomé.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg"
+  },
+  {
+   "id": "flag-dm",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flag_of_Dominica.svg/1920px-Flag_of_Dominica.svg.png",
+   "fit": "contain",
+   "options": [
+    "Barbados",
+    "San Cristóbal y Nieves",
+    "Cuba",
+    "Dominica"
+   ],
+   "correct": 3,
+   "answer": "Dominica",
+   "fact": "El loro es el sisserou, que vive solo en esta isla.",
+   "credit": "Bandera: Alwin Bully · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg"
+  },
+  {
+   "id": "flag-ag",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Antigua_and_Barbuda.svg/1920px-Flag_of_Antigua_and_Barbuda.svg.png",
+   "fit": "contain",
+   "options": [
+    "Antigua y Barbuda",
+    "San Cristóbal y Nieves",
+    "San Vicente y las Granadinas",
+    "Dominica"
+   ],
+   "correct": 0,
+   "answer": "Antigua y Barbuda",
+   "fact": "Su capital es Saint John's.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg"
+  },
+  {
+   "id": "flag-vu",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/1920px-Flag_of_Vanuatu.svg.png",
+   "fit": "contain",
+   "options": [
+    "Tuvalu",
+    "Nueva Zelanda",
+    "Vanuatu",
+    "Tonga"
+   ],
+   "correct": 2,
+   "answer": "Vanuatu",
+   "fact": "Su capital es Port Vila.",
+   "credit": "Bandera: Kalontas Mahlon · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg"
+  },
+  {
+   "id": "flag-nr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Flag_of_Nauru.svg/1920px-Flag_of_Nauru.svg.png",
+   "fit": "contain",
+   "options": [
+    "Islas Marshall",
+    "Nauru",
+    "Palaos",
+    "Kiribati"
+   ],
+   "correct": 1,
+   "answer": "Nauru",
+   "fact": "La estrella bajo la línea marca la isla: justo debajo del ecuador.",
+   "credit": "Bandera: User:Skimel · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Nauru.svg"
+  },
+  {
+   "id": "flag-ws",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Samoa.svg/1920px-Flag_of_Samoa.svg.png",
+   "fit": "contain",
+   "options": [
+    "Tuvalu",
+    "Papúa Nueva Guinea",
+    "Samoa",
+    "Islas Salomón"
+   ],
+   "correct": 2,
+   "answer": "Samoa",
+   "fact": "Su capital es Apia.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg"
+  },
+  {
+   "id": "flag-to",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Tonga.svg/1920px-Flag_of_Tonga.svg.png",
+   "fit": "contain",
+   "options": [
+    "Tonga",
+    "Vanuatu",
+    "Australia",
+    "Papúa Nueva Guinea"
+   ],
+   "correct": 0,
+   "answer": "Tonga",
+   "fact": "Su capital es Nukualofa.",
+   "credit": "Bandera: Uelingatoni Ngu Tupoumalohi · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg"
+  },
+  {
+   "id": "flag-pw",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Palau.svg/1920px-Flag_of_Palau.svg.png",
+   "fit": "contain",
+   "options": [
+    "Kiribati",
+    "Islas Marshall",
+    "Micronesia",
+    "Palaos"
+   ],
+   "correct": 3,
+   "answer": "Palaos",
+   "fact": "Su capital es Ngerulmud.",
+   "credit": "Bandera: Original: John Blau Skebong Vector: Nightstallion · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Palau.svg"
+  },
+  {
+   "id": "flag-tv",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tuvalu.svg/1920px-Flag_of_Tuvalu.svg.png",
+   "fit": "contain",
+   "options": [
+    "Islas Salomón",
+    "Australia",
+    "Tuvalu",
+    "Papúa Nueva Guinea"
+   ],
+   "correct": 2,
+   "answer": "Tuvalu",
+   "fact": "Su capital es Funafuti.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg"
+  },
+  {
+   "id": "flag-gd",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Grenada.svg/1920px-Flag_of_Grenada.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bahamas",
+    "Granada",
+    "Jamaica",
+    "San Vicente y las Granadinas"
+   ],
+   "correct": 1,
+   "answer": "Granada",
+   "fact": "Su capital es Saint George's.",
+   "credit": "Bandera: See file history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg"
+  },
+  {
+   "id": "flag-ki",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kiribati.svg/1920px-Flag_of_Kiribati.svg.png",
+   "fit": "contain",
+   "options": [
+    "Islas Marshall",
+    "Kiribati",
+    "Nauru",
+    "Palaos"
+   ],
+   "correct": 1,
+   "answer": "Kiribati",
+   "fact": "Una fragata vuela sobre el sol que sale del Pacífico.",
+   "credit": "Bandera: User:Hanzlan · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg"
+  },
+  {
+   "id": "flag-tt",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Trinidad_and_Tobago.svg/1920px-Flag_of_Trinidad_and_Tobago.svg.png",
+   "fit": "contain",
+   "options": [
+    "Haití",
+    "Cuba",
+    "Dominica",
+    "Trinidad y Tobago"
+   ],
+   "correct": 3,
+   "answer": "Trinidad y Tobago",
+   "fact": "Su capital es Puerto España.",
+   "credit": "Bandera: See File history, below, for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg"
+  },
+  {
+   "id": "flag-sb",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Flag_of_the_Solomon_Islands.svg/1920px-Flag_of_the_Solomon_Islands.svg.png",
+   "fit": "contain",
+   "options": [
+    "Fiyi",
+    "Samoa",
+    "Islas Salomón",
+    "Nueva Zelanda"
+   ],
+   "correct": 2,
+   "answer": "Islas Salomón",
+   "fact": "Su capital es Honiara.",
+   "credit": "Bandera: User:SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg"
+  },
+  {
+   "id": "flag-kn",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Saint_Kitts_and_Nevis.svg/1920px-Flag_of_Saint_Kitts_and_Nevis.svg.png",
+   "fit": "contain",
+   "options": [
+    "Trinidad y Tobago",
+    "San Cristóbal y Nieves",
+    "Barbados",
+    "Jamaica"
+   ],
+   "correct": 1,
+   "answer": "San Cristóbal y Nieves",
+   "fact": "Su capital es Basseterre.",
+   "credit": "Bandera: Edrice Lewis · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg"
+  },
+  {
+   "id": "flag-mh",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flag_of_the_Marshall_Islands.svg/1920px-Flag_of_the_Marshall_Islands.svg.png",
+   "fit": "contain",
+   "options": [
+    "Islas Marshall",
+    "Nauru",
+    "Palaos",
+    "Kiribati"
+   ],
+   "correct": 0,
+   "answer": "Islas Marshall",
+   "fact": "Su capital es Majuro.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Marshall_Islands.svg"
+  },
+  {
+   "id": "flag-vc",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Flag_of_Saint_Vincent_and_the_Grenadines.svg/1920px-Flag_of_Saint_Vincent_and_the_Grenadines.svg.png",
+   "fit": "contain",
+   "options": [
+    "San Vicente y las Granadinas",
+    "Barbados",
+    "Cuba",
+    "Haití"
+   ],
+   "correct": 0,
+   "answer": "San Vicente y las Granadinas",
+   "fact": "Su capital es Kingstown.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg"
+  },
+  {
+   "id": "flag-lc",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Saint_Lucia.svg/1920px-Flag_of_Saint_Lucia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Barbados",
+    "Santa Lucía",
+    "Jamaica",
+    "Dominica"
+   ],
+   "correct": 1,
+   "answer": "Santa Lucía",
+   "fact": "Su capital es Castries.",
+   "credit": "Bandera: Dunstan St Omer · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg"
+  },
+  {
+   "id": "flag-ps",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/1920px-Flag_of_Palestine.svg.png",
+   "fit": "contain",
+   "options": [
+    "Siria",
+    "Palestina",
+    "Chipre",
+    "Georgia"
+   ],
+   "correct": 1,
+   "answer": "Palestina",
+   "fact": "Su capital es Ramala.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg"
+  },
+  {
+   "id": "flag-fm",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Flag_of_the_Federated_States_of_Micronesia.svg/1920px-Flag_of_the_Federated_States_of_Micronesia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Nauru",
+    "Islas Marshall",
+    "Kiribati",
+    "Micronesia"
+   ],
+   "correct": 3,
+   "answer": "Micronesia",
+   "fact": "Su capital es Palikir.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Federated_States_of_Micronesia.svg"
+  },
+  {
+   "id": "flag-nl",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/1920px-Flag_of_the_Netherlands.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bélgica",
+    "Países Bajos",
+    "Liechtenstein",
+    "Austria"
+   ],
+   "correct": 1,
+   "answer": "Países Bajos",
+   "fact": "La franja de arriba era naranja, antes de volverse roja.",
+   "credit": "Bandera: Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg"
+  }
+ ]
+}

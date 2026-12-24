@@ -1,0 +1,173 @@
+{
+ "id": "es-vowels-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "vowels",
+ "format": "short",
+ "lang": "es",
+ "series": "País sin vocales",
+ "title": "¿Adivinas el país sin vocales? | 6 países",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Países",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Lector",
+   "Descifrador",
+   "Genio de la geografía"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "¿Adivinas el país sin vocales? | 6 países",
+  "shortTitle": "Adivina el país sin vocales en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
+  "hook": "¡Se fueron las vocales! ¿Puedes leer estos 6 países? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #geografia",
+  "tags": [
+   "adivina el país",
+   "países sin vocales",
+   "quiz de países",
+   "quiz de geografía",
+   "juego de palabras",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el país sin vocales (español)"
+ },
+ "credits": [],
+ "questions": [
+  {
+   "id": "vowels-fi",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "FNLND",
+   "options": [
+    "Finlandia",
+    "Afganistán",
+    "Islandia",
+    "Filipinas"
+   ],
+   "correct": 0,
+   "answer": "Finlandia",
+   "fact": "La llaman la tierra de los mil lagos, pero tiene muchos más.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-gb",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "RN   ND",
+   "options": [
+    "Irlanda",
+    "Argentina",
+    "Cabo Verde",
+    "Reino Unido"
+   ],
+   "correct": 3,
+   "answer": "Reino Unido",
+   "fact": "Ningún punto de Gran Bretaña está a mucho más de 110 km del mar.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-za",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "SDFRC",
+   "options": [
+    "Islandia",
+    "Australia",
+    "Sudáfrica",
+    "Santa Lucía"
+   ],
+   "correct": 2,
+   "answer": "Sudáfrica",
+   "fact": "El hueco en su mapa es otro país: Lesoto.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-pk",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "PKSTN",
+   "options": [
+    "Palestina",
+    "Uzbekistán",
+    "Pakistán",
+    "Kirguistán"
+   ],
+   "correct": 2,
+   "answer": "Pakistán",
+   "fact": "El K2, la segunda montaña más alta, está en su frontera con China.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-kr",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "CR   DL   SR",
+   "options": [
+    "Corea del Norte",
+    "Corea del Sur",
+    "Ciudad del Vaticano",
+    "Costa Rica"
+   ],
+   "correct": 1,
+   "answer": "Corea del Sur",
+   "fact": "Tiene una sola frontera terrestre, una de las más vigiladas del mundo.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-cz",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "RPBLC   CHC",
+   "options": [
+    "Reino Unido",
+    "Arabia Saudita",
+    "República Checa",
+    "República Dominicana"
+   ],
+   "correct": 2,
+   "answer": "República Checa",
+   "fact": "Sus fronteras siguen montañas casi por todos lados.",
+   "credit": "",
+   "qa": "approved"
+  }
+ ]
+}

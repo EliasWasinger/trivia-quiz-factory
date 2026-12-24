@@ -62,7 +62,7 @@ export function credits(ep) {
   return ep.questions.map((q, i) => {
     const it = cat[q.id] || {};
     const free = /public domain|cc0|^pd/i.test(it.license || q.credit || "");
-    return { n: i + 1, answer: (it.answer && it.answer.en) || q.answer, credit: q.credit, license: it.license || "",
+    return { n: i + 1, answer: (!ep.lang && it.answer && it.answer.en) || q.answer, credit: q.credit, license: it.license || "",
              link: (it.source && it.source.commons) || q.link || "", attribution: !free && !!q.credit };
   });
 }
@@ -135,13 +135,14 @@ function localMetadata(ep) {
   const lines = [m.hook, ""];
   if (!short) {
     lines.push(`⏱ ${m.chapters}`, `0:00 ${m.intro}`);
-    for (let s = 0; s < n; s += 6) lines.push(`${ts(INTRO + s * Q)} ${ui.unit} ${s + 1}–${Math.min(n, s + 6)}${m.blocks ? " · " + m.blocks[Math.min(s / 6, m.blocks.length - 1)] : ""}`);
+    const b = m.block || 6;
+    for (let s = 0; s < n; s += b) lines.push(`${ts(INTRO + s * Q)} ${m.unitChapter || ui.unit} ${s + 1}–${Math.min(n, s + b)}${m.blocks ? " · " + m.blocks[Math.min(s / b, m.blocks.length - 1)] : ""}`);
     lines.push(`${ts(INTRO + n * Q)} ${m.score}`);
     const cut = [0, Math.round(0.4 * n), Math.round(0.7 * n), n - 1];
     lines.push("", `🏆 ${ui.ranks.map((name, i) => `${i === 3 ? `${ui.all} ${n}` : `${cut[i] + (i ? 1 : 0)}–${cut[i + 1]}`} ${name}`).join(" · ")}`);
   }
   const cr = credits(ep).filter((c) => c.credit), file = `${REPO}/blob/main/credits/${ep.id}.md`;
-  const head = ["", `📸 ${m.creditsHead}`], tail = [`${m.creditsAll}: ${file}`];
+  const head = m.creditsHead ? ["", `📸 ${m.creditsHead}`] : [], tail = m.creditsHead ? [`${m.creditsAll}: ${file}`] : [];
   const outro = ["", m.channelLine, `${m.subscribe}: https://www.youtube.com/${HANDLE}?sub_confirmation=1`, "", m.hashtags];
   let attr = cr.filter((c) => c.attribution).map((c) => `• ${c.answer}: ${c.credit.replace(/ · Wikimedia Commons$/, "")}`);
   const size = (a) => [...lines, ...head, ...a, ...tail, ...outro].join("\n").length;

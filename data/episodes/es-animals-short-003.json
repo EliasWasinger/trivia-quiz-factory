@@ -1,0 +1,188 @@
+{
+ "id": "es-animals-short-003",
+ "channel": "The Guess Gallery",
+ "theme": "animals",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina el animal",
+ "title": "Adivina 6 animales en 5 segundos | Fácil, medio, difícil, imposible",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Animales",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Visitante",
+   "Explorador",
+   "Guardaparques",
+   "Zoólogo"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina 6 animales en 5 segundos | Fácil, medio, difícil, imposible",
+  "shortTitle": "Adivina el animal en 5 segundos #3 · La última es la más difícil #Shorts",
+  "hook": "¿Puedes nombrar 6 animales con solo ver una foto? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #adivinaelanimal",
+  "tags": [
+   "adivina el animal",
+   "quiz de animales",
+   "animales",
+   "trivia de animales",
+   "adivina el animal en 3 segundos",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el animal (español)"
+ },
+ "credits": [
+  "Panda gigante: Foto: Jeff Kubina · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg)",
+  "Gorila: Foto: Macinate · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gorille.jpg)",
+  "Mapache: Foto: Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg)",
+  "Búho nival: Foto: Bill Bouton from San Luis Obispo, CA, USA · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg)",
+  "Tucán toco: Foto: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg)",
+  "Suricata: Foto: Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta).jpg)"
+ ],
+ "questions": [
+  {
+   "id": "animals-giant-panda",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Giant_Panda_2004-03-2.jpg/1280px-Giant_Panda_2004-03-2.jpg",
+   "fit": "cover",
+   "options": [
+    "Oso polar",
+    "Panda gigante",
+    "Elefante africano",
+    "Koala"
+   ],
+   "correct": 1,
+   "answer": "Panda gigante",
+   "fact": "Casi todo lo que come es bambú.",
+   "credit": "Foto: Jeff Kubina · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg"
+  },
+  {
+   "id": "animals-gorilla",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gorille.jpg/1280px-Gorille.jpg",
+   "fit": "cover",
+   "options": [
+    "Hipopótamo",
+    "Gorila",
+    "Suricata",
+    "Zorro rojo"
+   ],
+   "correct": 1,
+   "answer": "Gorila",
+   "fact": "A los machos adultos se les llama espalda plateada.",
+   "credit": "Foto: Macinate · CC BY 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Gorille.jpg"
+  },
+  {
+   "id": "animals-raccoon",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Raccoon_in_Central_Park_%2835264%29.jpg/1280px-Raccoon_in_Central_Park_%2835264%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Gorila",
+    "Mapache",
+    "Morsa",
+    "Guepardo"
+   ],
+   "correct": 1,
+   "answer": "Mapache",
+   "fact": "Explora la comida sobre todo con el tacto de sus patas delanteras.",
+   "credit": "Foto: Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg"
+  },
+  {
+   "id": "animals-snowy-owl",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bubo_scandiacus_male_Muskegon.jpg",
+   "fit": "cover",
+   "options": [
+    "Tucán toco",
+    "Guacamaya roja",
+    "Búho nival",
+    "Avestruz"
+   ],
+   "correct": 2,
+   "answer": "Búho nival",
+   "fact": "A diferencia de casi todos los búhos, suele cazar de día.",
+   "credit": "Foto: Bill Bouton from San Luis Obispo, CA, USA · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg"
+  },
+  {
+   "id": "animals-toco-toucan",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+   "fit": "cover",
+   "options": [
+    "Frailecillo atlántico",
+    "Tucán toco",
+    "Búho nival",
+    "Flamenco del Caribe"
+   ],
+   "correct": 1,
+   "answer": "Tucán toco",
+   "fact": "Su pico enorme también lo ayuda a perder calor.",
+   "credit": "Foto: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+   "id": "animals-meerkat",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Meerkat_%28Suricata_suricatta%29.jpg/1280px-Meerkat_%28Suricata_suricatta%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Lémur de cola anillada",
+    "Suricata",
+    "Morsa",
+    "Zorro rojo"
+   ],
+   "correct": 1,
+   "answer": "Suricata",
+   "fact": "Siempre hay una de guardia mientras las demás buscan comida.",
+   "credit": "Foto: Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta).jpg"
+  }
+ ]
+}

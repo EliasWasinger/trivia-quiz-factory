@@ -1,0 +1,188 @@
+{
+ "id": "es-fruits-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "fruits",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina la fruta",
+ "title": "Adivina 6 frutas | De las más fáciles a las más exóticas",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Frutas",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Curioso",
+   "Comprador",
+   "Jardinero",
+   "Maestro frutero"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina 6 frutas | De las más fáciles a las más exóticas",
+  "shortTitle": "Adivina la fruta en 5 segundos #2 · ¿Aciertas todas? #Shorts",
+  "hook": "¿Puedes nombrar 6 frutas, de las de todos los días a las más exóticas? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #adivinalafruta",
+  "tags": [
+   "adivina la fruta",
+   "quiz de frutas",
+   "frutas exóticas",
+   "trivia de frutas",
+   "quiz de comida",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina la fruta (español)"
+ },
+ "credits": [
+  "Sandía: Foto: Harsha K R · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sliced_Watermelon.jpg)",
+  "Pera: Foto: Bahnmoeller · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Clairgeaus_Butterbirne.jpg)",
+  "Mango: Foto: W.A. Djatmiko (Wie146) · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mangga_aneka_071019-0835_tmo.jpg)",
+  "Aguacate (palta): Foto: B.navez · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG)",
+  "Coco: Foto: Bijay chaurasia · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sliced_coconut_in_Vivah_Mandap,_Janakpur-September_22,_2016-IMG_7411.jpg)",
+  "Papaya: Foto: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Papaya_-_longitudinal_section.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "fruits-watermelon",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sliced_Watermelon.jpg/1280px-Sliced_Watermelon.jpg",
+   "fit": "cover",
+   "options": [
+    "Frambuesa",
+    "Cereza",
+    "Sandía",
+    "Fresa (frutilla)"
+   ],
+   "correct": 2,
+   "answer": "Sandía",
+   "fact": "Más del 90 % es agua.",
+   "credit": "Foto: Harsha K R · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Sliced_Watermelon.jpg"
+  },
+  {
+   "id": "fruits-pear",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Clairgeaus_Butterbirne.jpg/1280px-Clairgeaus_Butterbirne.jpg",
+   "fit": "cover",
+   "options": [
+    "Cereza",
+    "Aguacate (palta)",
+    "Coco",
+    "Pera"
+   ],
+   "correct": 3,
+   "answer": "Pera",
+   "fact": "Madura mejor después de cosechada.",
+   "credit": "Foto: Bahnmoeller · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Clairgeaus_Butterbirne.jpg"
+  },
+  {
+   "id": "fruits-mango",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Mangga_aneka_071019-0835_tmo.jpg",
+   "fit": "cover",
+   "options": [
+    "Pera",
+    "Frambuesa",
+    "Coco",
+    "Mango"
+   ],
+   "correct": 3,
+   "answer": "Mango",
+   "fact": "Es la fruta nacional de la India.",
+   "credit": "Foto: W.A. Djatmiko (Wie146) · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Mangga_aneka_071019-0835_tmo.jpg"
+  },
+  {
+   "id": "fruits-avocado",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Persea_americana_fruit_2.JPG/1280px-Persea_americana_fruit_2.JPG",
+   "fit": "contain",
+   "options": [
+    "Pera",
+    "Mango",
+    "Aguacate (palta)",
+    "Arándano"
+   ],
+   "correct": 2,
+   "answer": "Aguacate (palta)",
+   "fact": "Sí, es una fruta: una baya con una sola semilla grande.",
+   "credit": "Foto: B.navez · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG"
+  },
+  {
+   "id": "fruits-coconut",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sliced_coconut_in_Vivah_Mandap%2C_Janakpur-September_22%2C_2016-IMG_7411.jpg/1280px-Sliced_coconut_in_Vivah_Mandap%2C_Janakpur-September_22%2C_2016-IMG_7411.jpg",
+   "fit": "cover",
+   "options": [
+    "Albaricoque (damasco)",
+    "Coco",
+    "Pera",
+    "Papaya"
+   ],
+   "correct": 1,
+   "answer": "Coco",
+   "fact": "Puede flotar por el mar y brotar en otra playa.",
+   "credit": "Foto: Bijay chaurasia · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Sliced_coconut_in_Vivah_Mandap,_Janakpur-September_22,_2016-IMG_7411.jpg"
+  },
+  {
+   "id": "fruits-papaya",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Papaya_-_longitudinal_section.jpg/1280px-Papaya_-_longitudinal_section.jpg",
+   "fit": "cover",
+   "options": [
+    "Mora",
+    "Albaricoque (damasco)",
+    "Granada",
+    "Papaya"
+   ],
+   "correct": 3,
+   "answer": "Papaya",
+   "fact": "Sus semillas negras se pueden comer y son picantes.",
+   "credit": "Foto: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Papaya_-_longitudinal_section.jpg"
+  }
+ ]
+}

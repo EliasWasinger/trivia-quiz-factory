@@ -1,0 +1,965 @@
+{
+ "id": "es-vowels-001",
+ "channel": "The Guess Gallery",
+ "theme": "vowels",
+ "format": "long",
+ "lang": "es",
+ "series": "País sin vocales",
+ "title": "¿Adivinas el país sin vocales? | 50 países",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Países",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Lector",
+   "Descifrador",
+   "Genio de la geografía"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "¿Adivinas el país sin vocales? | 50 países",
+  "shortTitle": "Adivina el país sin vocales en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
+  "hook": "¡Se fueron las vocales! ¿Puedes leer estos 50 países? Tienes 5 segundos por pregunta, y van de fácil a difícil. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #geografia",
+  "tags": [
+   "adivina el país",
+   "países sin vocales",
+   "quiz de países",
+   "quiz de geografía",
+   "juego de palabras",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el país sin vocales (español)"
+ },
+ "credits": [],
+ "questions": [
+  {
+   "id": "vowels-fr",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "FRNC",
+   "options": [
+    "Bélgica",
+    "Sudáfrica",
+    "Dominica",
+    "Francia"
+   ],
+   "correct": 3,
+   "answer": "Francia",
+   "fact": "Su frontera terrestre más larga no está en Europa: es con Brasil.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-us",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "STDS   NDS",
+   "options": [
+    "Sudán del Sur",
+    "Sri Lanka",
+    "Santa Lucía",
+    "Estados Unidos"
+   ],
+   "correct": 3,
+   "answer": "Estados Unidos",
+   "fact": "Solo Alaska mide más del doble que Texas.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-fi",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "FNLND",
+   "options": [
+    "Islandia",
+    "Afganistán",
+    "Finlandia",
+    "Filipinas"
+   ],
+   "correct": 2,
+   "answer": "Finlandia",
+   "fact": "La llaman la tierra de los mil lagos, pero tiene muchos más.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-au",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "STRL",
+   "options": [
+    "Senegal",
+    "Sudáfrica",
+    "Islandia",
+    "Australia"
+   ],
+   "correct": 3,
+   "answer": "Australia",
+   "fact": "Es el único país que ocupa un continente entero.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-gb",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "RN   ND",
+   "options": [
+    "Argentina",
+    "Reino Unido",
+    "RD del Congo",
+    "Cabo Verde"
+   ],
+   "correct": 1,
+   "answer": "Reino Unido",
+   "fact": "Ningún punto de Gran Bretaña está a mucho más de 110 km del mar.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-br",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "BRSL",
+   "options": [
+    "Brasil",
+    "Bielorrusia",
+    "Botsuana",
+    "Bulgaria"
+   ],
+   "correct": 0,
+   "answer": "Brasil",
+   "fact": "Limita con todos los países de Sudamérica, menos Chile y Ecuador.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-be",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "BLGC",
+   "options": [
+    "Botsuana",
+    "Bélgica",
+    "Bielorrusia",
+    "Burundi"
+   ],
+   "correct": 1,
+   "answer": "Bélgica",
+   "fact": "En Baarle, la frontera con los Países Bajos cruza casas y cafés.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ar",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "RGNTN",
+   "options": [
+    "Argentina",
+    "Afganistán",
+    "Reino Unido",
+    "Irlanda"
+   ],
+   "correct": 0,
+   "answer": "Argentina",
+   "fact": "Aquí está el Aconcagua, la montaña más alta fuera de Asia.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-pt",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "PRTGL",
+   "options": [
+    "Portugal",
+    "Guatemala",
+    "Palestina",
+    "Australia"
+   ],
+   "correct": 0,
+   "answer": "Portugal",
+   "fact": "Su frontera con España es una de las más antiguas de Europa.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-vn",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "VTNM",
+   "options": [
+    "Mauritania",
+    "Vietnam",
+    "Tailandia",
+    "Eslovenia"
+   ],
+   "correct": 1,
+   "answer": "Vietnam",
+   "fact": "En su parte más angosta mide solo unos 50 km.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-za",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "SDFRC",
+   "options": [
+    "Islandia",
+    "Eslovaquia",
+    "Surinam",
+    "Sudáfrica"
+   ],
+   "correct": 3,
+   "answer": "Sudáfrica",
+   "fact": "El hueco en su mapa es otro país: Lesoto.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-co",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "CLMB",
+   "options": [
+    "Camboya",
+    "Camerún",
+    "Zimbabue",
+    "Colombia"
+   ],
+   "correct": 3,
+   "answer": "Colombia",
+   "fact": "El único país de Sudamérica con costas en el Pacífico y en el Caribe.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-id",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "NDNS",
+   "options": [
+    "Indonesia",
+    "Andorra",
+    "Honduras",
+    "Islandia"
+   ],
+   "correct": 0,
+   "answer": "Indonesia",
+   "fact": "Es el país más grande formado solo por islas.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-az",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "ZRBYN",
+   "options": [
+    "Uzbekistán",
+    "Zimbabue",
+    "Azerbaiyán",
+    "Kirguistán"
+   ],
+   "correct": 2,
+   "answer": "Azerbaiyán",
+   "fact": "Una parte, Najicheván, está separada del resto por Armenia.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-af",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "FGNSTN",
+   "options": [
+    "Afganistán",
+    "Uzbekistán",
+    "Filipinas",
+    "Kazajistán"
+   ],
+   "correct": 0,
+   "answer": "Afganistán",
+   "fact": "Una franja angosta, el corredor de Wakhan, llega hasta China.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-bg",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "BLGR",
+   "options": [
+    "Bulgaria",
+    "Bangladés",
+    "Burundi",
+    "Bielorrusia"
+   ],
+   "correct": 0,
+   "answer": "Bulgaria",
+   "fact": "El Danubio forma casi toda su frontera norte.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-by",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "BLRRS",
+   "options": [
+    "Bélgica",
+    "Bielorrusia",
+    "Bangladés",
+    "Bulgaria"
+   ],
+   "correct": 1,
+   "answer": "Bielorrusia",
+   "fact": "Los bosques cubren cerca del 40 % del país.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-hu",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "HNGR",
+   "options": [
+    "Chipre",
+    "Hungría",
+    "Bulgaria",
+    "Andorra"
+   ],
+   "correct": 1,
+   "answer": "Hungría",
+   "fact": "El Balatón es el lago más grande de Europa Central.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-pk",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "PKSTN",
+   "options": [
+    "Palestina",
+    "Kazajistán",
+    "Kirguistán",
+    "Pakistán"
+   ],
+   "correct": 3,
+   "answer": "Pakistán",
+   "fact": "El K2, la segunda montaña más alta, está en su frontera con China.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-is",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "SLND",
+   "options": [
+    "Australia",
+    "Islandia",
+    "Eslovaquia",
+    "Surinam"
+   ],
+   "correct": 1,
+   "answer": "Islandia",
+   "fact": "Dos placas tectónicas la separan muy despacio.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-kr",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "CR   DL   SR",
+   "options": [
+    "Ciudad del Vaticano",
+    "Corea del Sur",
+    "Cabo Verde",
+    "Sudán del Sur"
+   ],
+   "correct": 1,
+   "answer": "Corea del Sur",
+   "fact": "Tiene una sola frontera terrestre, una de las más vigiladas del mundo.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-th",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "TLND",
+   "options": [
+    "Irlanda",
+    "Burundi",
+    "Tailandia",
+    "Finlandia"
+   ],
+   "correct": 2,
+   "answer": "Tailandia",
+   "fact": "El único país del sudeste asiático que nunca fue colonia europea.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-cz",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "RPBLC   CHC",
+   "options": [
+    "Corea del Sur",
+    "República Checa",
+    "Reino Unido",
+    "RD del Congo"
+   ],
+   "correct": 1,
+   "answer": "República Checa",
+   "fact": "Sus fronteras siguen montañas casi por todos lados.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-nz",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "NV   ZLND",
+   "options": [
+    "Cabo Verde",
+    "Nueva Zelanda",
+    "Antigua y Barbuda",
+    "El Salvador"
+   ],
+   "correct": 1,
+   "answer": "Nueva Zelanda",
+   "fact": "Ningún lugar del país está a mucho más de 120 km del mar.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-sa",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "RB   SDT",
+   "options": [
+    "Argentina",
+    "Arabia Saudita",
+    "Reino Unido",
+    "RD del Congo"
+   ],
+   "correct": 1,
+   "answer": "Arabia Saudita",
+   "fact": "Es el país más grande del mundo sin un río permanente.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-kz",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "KZJSTN",
+   "options": [
+    "Kazajistán",
+    "Kiribati",
+    "Tayikistán",
+    "Kirguistán"
+   ],
+   "correct": 0,
+   "answer": "Kazajistán",
+   "fact": "Es el país más grande sin salida al océano.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-bd",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "BNGLDS",
+   "options": [
+    "Bahamas",
+    "Bangladés",
+    "Barbados",
+    "Burkina Faso"
+   ],
+   "correct": 1,
+   "answer": "Bangladés",
+   "fact": "Casi todo el país está en el delta más grande del mundo.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ve",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "VNZL",
+   "options": [
+    "Venezuela",
+    "Eslovenia",
+    "Brasil",
+    "Senegal"
+   ],
+   "correct": 0,
+   "answer": "Venezuela",
+   "fact": "Aquí está el Salto Ángel, la cascada más alta del mundo.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-va",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "CDD   DL   VTCN",
+   "options": [
+    "Corea del Sur",
+    "Trinidad y Tobago",
+    "Ciudad del Vaticano",
+    "Macedonia del Norte"
+   ],
+   "correct": 2,
+   "answer": "Ciudad del Vaticano",
+   "fact": "Es el país más pequeño del mundo: cerca de medio kilómetro cuadrado.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ie",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "RLND",
+   "options": [
+    "Tailandia",
+    "Argentina",
+    "Reino Unido",
+    "Irlanda"
+   ],
+   "correct": 3,
+   "answer": "Irlanda",
+   "fact": "Comparte la isla con Irlanda del Norte, que es parte del Reino Unido.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-sk",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "SLVQ",
+   "options": [
+    "Eslovaquia",
+    "Sudáfrica",
+    "Senegal",
+    "Islandia"
+   ],
+   "correct": 0,
+   "answer": "Eslovaquia",
+   "fact": "Su capital, Bratislava, toca la frontera de otros dos países.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-cd",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "RD   DL   CNG",
+   "options": [
+    "RD del Congo",
+    "Reino Unido",
+    "Sudán del Sur",
+    "República Dominicana"
+   ],
+   "correct": 0,
+   "answer": "RD del Congo",
+   "fact": "Es el segundo país más grande de África, con una costa diminuta.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ph",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "FLPNS",
+   "options": [
+    "Francia",
+    "Bangladés",
+    "Filipinas",
+    "Bielorrusia"
+   ],
+   "correct": 2,
+   "answer": "Filipinas",
+   "fact": "Está formado por más de 7.000 islas.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ma",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "MRRCS",
+   "options": [
+    "Madagascar",
+    "Micronesia",
+    "Montenegro",
+    "Marruecos"
+   ],
+   "correct": 3,
+   "answer": "Marruecos",
+   "fact": "Solo unos 14 km de mar lo separan de España.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-lu",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "LXMBRG",
+   "options": [
+    "Luxemburgo",
+    "Liechtenstein",
+    "El Salvador",
+    "Portugal"
+   ],
+   "correct": 0,
+   "answer": "Luxemburgo",
+   "fact": "Es el único gran ducado del mundo.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-sg",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "SNGPR",
+   "options": [
+    "Eslovenia",
+    "Islandia",
+    "Singapur",
+    "Sudáfrica"
+   ],
+   "correct": 2,
+   "answer": "Singapur",
+   "fact": "Es una ciudad y un país al mismo tiempo.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-kh",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "CMBY",
+   "options": [
+    "Paraguay",
+    "Camboya",
+    "Comoras",
+    "Camerún"
+   ],
+   "correct": 1,
+   "answer": "Camboya",
+   "fact": "Su gran lago, el Tonlé Sap, crece varias veces en la temporada de lluvias.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ad",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "NDRR",
+   "options": [
+    "Andorra",
+    "Nicaragua",
+    "Indonesia",
+    "Nueva Zelanda"
+   ],
+   "correct": 0,
+   "answer": "Andorra",
+   "fact": "Está en los Pirineos, entre Francia y España.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-si",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "SLVN",
+   "options": [
+    "Eslovaquia",
+    "Eslovenia",
+    "Australia",
+    "Surinam"
+   ],
+   "correct": 1,
+   "answer": "Eslovenia",
+   "fact": "Su costa sobre el Adriático mide menos de 50 km.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-md",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "MLDV",
+   "options": [
+    "Myanmar",
+    "Mauritania",
+    "Moldavia",
+    "Mongolia"
+   ],
+   "correct": 2,
+   "answer": "Moldavia",
+   "fact": "Casi toca el mar Negro: tiene unos cientos de metros del Danubio.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-mk",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "MCDN   DL   NRT",
+   "options": [
+    "Trinidad y Tobago",
+    "RD del Congo",
+    "Macedonia del Norte",
+    "República Dominicana"
+   ],
+   "correct": 2,
+   "answer": "Macedonia del Norte",
+   "fact": "Cambió su nombre en 2019, después de un acuerdo con Grecia.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-cy",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "CHPR",
+   "options": [
+    "Hungría",
+    "Chipre",
+    "Comoras",
+    "Costa Rica"
+   ],
+   "correct": 1,
+   "answer": "Chipre",
+   "fact": "Es una isla del Mediterráneo, y su mapa aparece en su propia bandera.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-mn",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "MNGL",
+   "options": [
+    "Mongolia",
+    "Myanmar",
+    "Moldavia",
+    "Mauritania"
+   ],
+   "correct": 0,
+   "answer": "Mongolia",
+   "fact": "Es el país soberano con menos habitantes por kilómetro cuadrado.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-kg",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "KRGSTN",
+   "options": [
+    "Kazajistán",
+    "Kiribati",
+    "Uzbekistán",
+    "Kirguistán"
+   ],
+   "correct": 3,
+   "answer": "Kirguistán",
+   "fact": "Las montañas cubren la mayor parte del país.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-me",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "MNTNGR",
+   "options": [
+    "Montenegro",
+    "Madagascar",
+    "Myanmar",
+    "Marruecos"
+   ],
+   "correct": 0,
+   "answer": "Montenegro",
+   "fact": "Su nombre significa, tal cual, 'monte negro'.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-mg",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "MDGSCR",
+   "options": [
+    "Madagascar",
+    "Marruecos",
+    "Moldavia",
+    "Myanmar"
+   ],
+   "correct": 0,
+   "answer": "Madagascar",
+   "fact": "La mayoría de sus animales y plantas no vive en ningún otro lugar.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-tz",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "TNZN",
+   "options": [
+    "Tanzania",
+    "Argentina",
+    "Botsuana",
+    "Mauritania"
+   ],
+   "correct": 0,
+   "answer": "Tanzania",
+   "fact": "Aquí está el Kilimanjaro, la montaña más alta de África.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-zw",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "ZMBB",
+   "options": [
+    "Colombia",
+    "Zimbabue",
+    "Bahamas",
+    "Uzbekistán"
+   ],
+   "correct": 1,
+   "answer": "Zimbabue",
+   "fact": "Comparte con Zambia las cataratas Victoria.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-mm",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "MYNMR",
+   "options": [
+    "Marruecos",
+    "Mongolia",
+    "Myanmar",
+    "Madagascar"
+   ],
+   "correct": 2,
+   "answer": "Myanmar",
+   "fact": "También se la conoce como Birmania, su nombre anterior.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-jo",
+   "theme": "vowels",
+   "question": "¿A qué país le faltan las vocales?",
+   "fit": "contain",
+   "clue": "JRDN",
+   "options": [
+    "Argentina",
+    "Azerbaiyán",
+    "Camerún",
+    "Jordania"
+   ],
+   "correct": 3,
+   "answer": "Jordania",
+   "fact": "Aquí está Petra, la ciudad tallada en la roca.",
+   "credit": "",
+   "qa": "approved"
+  }
+ ]
+}

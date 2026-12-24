@@ -1,0 +1,188 @@
+{
+ "id": "es-fruits-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "fruits",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina la fruta",
+ "title": "Adivina 6 frutas | De las más fáciles a las más exóticas",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Frutas",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Curioso",
+   "Comprador",
+   "Jardinero",
+   "Maestro frutero"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina 6 frutas | De las más fáciles a las más exóticas",
+  "shortTitle": "Adivina la fruta en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
+  "hook": "¿Puedes nombrar 6 frutas, de las de todos los días a las más exóticas? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #adivinalafruta",
+  "tags": [
+   "adivina la fruta",
+   "quiz de frutas",
+   "frutas exóticas",
+   "trivia de frutas",
+   "quiz de comida",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina la fruta (español)"
+ },
+ "credits": [
+  "Banana (plátano): Foto: Wilfredo Rodríguez (Wilfredor) · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg)",
+  "Fresa (frutilla): Foto: CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Strawberries.JPG)",
+  "Piña (ananá): Foto: Markus Leupold-Löwenthal · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:AnanasComosusOnPlant.jpg)",
+  "Cereza: Foto: Benjamint444, edited by Fir0002 · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cherry_Stella444.jpg)",
+  "Frambuesa: Foto: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Raspberry_-_whole_(Rubus_idaeus).jpg)",
+  "Arándano: Foto: Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dish_of_blueberries.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "fruits-banana",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Cavendish_banana_from_Maracaibo.jpg/1280px-Cavendish_banana_from_Maracaibo.jpg",
+   "fit": "cover",
+   "options": [
+    "Sandía",
+    "Cereza",
+    "Banana (plátano)",
+    "Frambuesa"
+   ],
+   "correct": 2,
+   "answer": "Banana (plátano)",
+   "fact": "Para la botánica, la banana es una baya.",
+   "credit": "Foto: Wilfredo Rodríguez (Wilfredor) · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg"
+  },
+  {
+   "id": "fruits-strawberry",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Strawberries.JPG/1280px-Strawberries.JPG",
+   "fit": "cover",
+   "options": [
+    "Banana (plátano)",
+    "Frambuesa",
+    "Fresa (frutilla)",
+    "Sandía"
+   ],
+   "correct": 2,
+   "answer": "Fresa (frutilla)",
+   "fact": "Las 'semillas' de afuera son en realidad sus frutos.",
+   "credit": "Foto: CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Strawberries.JPG"
+  },
+  {
+   "id": "fruits-pineapple",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/AnanasComosusOnPlant.jpg/1280px-AnanasComosusOnPlant.jpg",
+   "fit": "cover",
+   "options": [
+    "Piña (ananá)",
+    "Sandía",
+    "Banana (plátano)",
+    "Kiwi"
+   ],
+   "correct": 0,
+   "answer": "Piña (ananá)",
+   "fact": "Se forma con muchas flores que se unen en una sola fruta.",
+   "credit": "Foto: Markus Leupold-Löwenthal · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:AnanasComosusOnPlant.jpg"
+  },
+  {
+   "id": "fruits-cherry",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cherry_Stella444.jpg",
+   "fit": "cover",
+   "options": [
+    "Cereza",
+    "Piña (ananá)",
+    "Sandía",
+    "Kiwi"
+   ],
+   "correct": 0,
+   "answer": "Cereza",
+   "fact": "Es de la misma familia que las rosas.",
+   "credit": "Foto: Benjamint444, edited by Fir0002 · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Cherry_Stella444.jpg"
+  },
+  {
+   "id": "fruits-raspberry",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Raspberry_-_whole_%28Rubus_idaeus%29.jpg/1280px-Raspberry_-_whole_%28Rubus_idaeus%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Kiwi",
+    "Arándano",
+    "Frambuesa",
+    "Cereza"
+   ],
+   "correct": 2,
+   "answer": "Frambuesa",
+   "fact": "Su centro hueco la distingue de la mora.",
+   "credit": "Foto: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Raspberry_-_whole_(Rubus_idaeus).jpg"
+  },
+  {
+   "id": "fruits-blueberry",
+   "theme": "fruits",
+   "question": "¿Qué fruta es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Dish_of_blueberries.jpg/1280px-Dish_of_blueberries.jpg",
+   "fit": "cover",
+   "options": [
+    "Frambuesa",
+    "Sandía",
+    "Arándano",
+    "Kiwi"
+   ],
+   "correct": 2,
+   "answer": "Arándano",
+   "fact": "Es originario de América del Norte.",
+   "credit": "Foto: Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Dish_of_blueberries.jpg"
+  }
+ ]
+}

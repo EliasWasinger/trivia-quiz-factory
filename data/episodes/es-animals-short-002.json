@@ -1,0 +1,188 @@
+{
+ "id": "es-animals-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "animals",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina el animal",
+ "title": "Adivina 6 animales en 5 segundos | Fácil, medio, difícil, imposible",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Animales",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Visitante",
+   "Explorador",
+   "Guardaparques",
+   "Zoólogo"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina 6 animales en 5 segundos | Fácil, medio, difícil, imposible",
+  "shortTitle": "Adivina el animal en 5 segundos #2 · ¿Aciertas todas? #Shorts",
+  "hook": "¿Puedes nombrar 6 animales con solo ver una foto? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #adivinaelanimal",
+  "tags": [
+   "adivina el animal",
+   "quiz de animales",
+   "animales",
+   "trivia de animales",
+   "adivina el animal en 3 segundos",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el animal (español)"
+ },
+ "credits": [
+  "Elefante africano: Foto: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg)",
+  "Avestruz: Foto: Gzen92 · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Autruche_d%27Afrique_(Struthio_camelus)_(2).jpg)",
+  "Guepardo: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg)",
+  "Zorro rojo: Foto: Uoaei1 · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Mallnitz_01.jpg)",
+  "Flamenco del Caribe: Foto: Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg)",
+  "Tortuga verde: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "animals-african-elephant",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/1280px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+   "fit": "cover",
+   "options": [
+    "Elefante africano",
+    "León",
+    "Oso polar",
+    "Panda gigante"
+   ],
+   "correct": 0,
+   "answer": "Elefante africano",
+   "fact": "El animal terrestre más grande que existe hoy.",
+   "credit": "Foto: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+   "id": "animals-ostrich",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Autruche_d%27Afrique_%28Struthio_camelus%29_%282%29.jpg/1280px-Autruche_d%27Afrique_%28Struthio_camelus%29_%282%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Avestruz",
+    "Flamenco del Caribe",
+    "Tucán toco",
+    "Emú"
+   ],
+   "correct": 0,
+   "answer": "Avestruz",
+   "fact": "El ave más grande, y la más rápida en dos patas.",
+   "credit": "Foto: Gzen92 · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Autruche_d%27Afrique_(Struthio_camelus)_(2).jpg"
+  },
+  {
+   "id": "animals-cheetah",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Cheetah_%28Acinonyx_jubatus%29_female_2.jpg/1280px-Cheetah_%28Acinonyx_jubatus%29_female_2.jpg",
+   "fit": "cover",
+   "options": [
+    "Gorila",
+    "Zorro rojo",
+    "Guepardo",
+    "Oso polar"
+   ],
+   "correct": 2,
+   "answer": "Guepardo",
+   "fact": "El animal más rápido en tierra.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg"
+  },
+  {
+   "id": "animals-red-fox",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vulpes_vulpes_Mallnitz_01.jpg/1280px-Vulpes_vulpes_Mallnitz_01.jpg",
+   "fit": "cover",
+   "options": [
+    "Hipopótamo",
+    "Gorila",
+    "Zorro rojo",
+    "Koala"
+   ],
+   "correct": 2,
+   "answer": "Zorro rojo",
+   "fact": "Puede oír a un ratón moverse bajo la nieve.",
+   "credit": "Foto: Uoaei1 · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Mallnitz_01.jpg"
+  },
+  {
+   "id": "animals-american-flamingo",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg/1280px-Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg",
+   "fit": "cover",
+   "options": [
+    "Guacamaya roja",
+    "Avestruz",
+    "Flamenco del Caribe",
+    "Águila calva"
+   ],
+   "correct": 2,
+   "answer": "Flamenco del Caribe",
+   "fact": "Su color rosado viene de lo que come.",
+   "credit": "Foto: Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg"
+  },
+  {
+   "id": "animals-green-sea-turtle",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/1280px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+   "fit": "cover",
+   "options": [
+    "Tortuga verde",
+    "Iguana verde",
+    "Cocodrilo del Nilo",
+    "Dragón de Komodo"
+   ],
+   "correct": 0,
+   "answer": "Tortuga verde",
+   "fact": "Las hembras vuelven a poner huevos a la zona donde nacieron.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
+  }
+ ]
+}

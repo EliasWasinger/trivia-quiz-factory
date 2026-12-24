@@ -1,0 +1,188 @@
+{
+ "id": "es-animals-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "animals",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina el animal",
+ "title": "Adivina 6 animales en 5 segundos | Fácil, medio, difícil, imposible",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Animales",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Visitante",
+   "Explorador",
+   "Guardaparques",
+   "Zoólogo"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina 6 animales en 5 segundos | Fácil, medio, difícil, imposible",
+  "shortTitle": "Adivina el animal en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
+  "hook": "¿Puedes nombrar 6 animales con solo ver una foto? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #adivinaelanimal",
+  "tags": [
+   "adivina el animal",
+   "quiz de animales",
+   "animales",
+   "trivia de animales",
+   "adivina el animal en 3 segundos",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el animal (español)"
+ },
+ "credits": [
+  "León: Foto: Sumit.pamnani at English Wikipedia · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg)",
+  "Tigre: Foto: Seemaleena · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Adult_male_Royal_Bengal_tiger.jpg)",
+  "Águila calva: Foto: Lewis Hulbert · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg)",
+  "Oso polar: Foto: Andreas Weith · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Polar_bear_(Ursus_maritimus)_in_the_drift_ice_region_north_of_Svalbard.jpg)",
+  "Koala: Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg)",
+  "Hipopótamo: Foto: Bernard DUPONT from FRANCE · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg)"
+ ],
+ "questions": [
+  {
+   "id": "animals-lion",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Lion_in_masai_mara.jpg/1280px-Lion_in_masai_mara.jpg",
+   "fit": "cover",
+   "options": [
+    "Jirafa",
+    "Koala",
+    "Tigre",
+    "León"
+   ],
+   "correct": 3,
+   "answer": "León",
+   "fact": "Las leonas son las que más cazan.",
+   "credit": "Foto: Sumit.pamnani at English Wikipedia · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg"
+  },
+  {
+   "id": "animals-tiger",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Adult_male_Royal_Bengal_tiger.jpg/1280px-Adult_male_Royal_Bengal_tiger.jpg",
+   "fit": "cover",
+   "options": [
+    "Oso polar",
+    "Panda gigante",
+    "Jirafa",
+    "Tigre"
+   ],
+   "correct": 3,
+   "answer": "Tigre",
+   "fact": "Sus rayas también están en la piel, no solo en el pelo.",
+   "credit": "Foto: Seemaleena · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Adult_male_Royal_Bengal_tiger.jpg"
+  },
+  {
+   "id": "animals-bald-eagle",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg/1280px-Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg",
+   "fit": "cover",
+   "options": [
+    "Emú",
+    "Guacamaya roja",
+    "Águila calva",
+    "Flamenco del Caribe"
+   ],
+   "correct": 2,
+   "answer": "Águila calva",
+   "fact": "No es calva: tiene la cabeza cubierta de plumas blancas.",
+   "credit": "Foto: Lewis Hulbert · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg"
+  },
+  {
+   "id": "animals-polar-bear",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Polar_bear_%28Ursus_maritimus%29_in_the_drift_ice_region_north_of_Svalbard.jpg/1280px-Polar_bear_%28Ursus_maritimus%29_in_the_drift_ice_region_north_of_Svalbard.jpg",
+   "fit": "cover",
+   "options": [
+    "Jirafa",
+    "Oso polar",
+    "Hipopótamo",
+    "Koala"
+   ],
+   "correct": 1,
+   "answer": "Oso polar",
+   "fact": "Debajo del pelo blanco, su piel es negra.",
+   "credit": "Foto: Andreas Weith · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Polar_bear_(Ursus_maritimus)_in_the_drift_ice_region_north_of_Svalbard.jpg"
+  },
+  {
+   "id": "animals-koala",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Koala_climbing_tree.jpg",
+   "fit": "cover",
+   "options": [
+    "Oso polar",
+    "Panda gigante",
+    "Koala",
+    "Tigre"
+   ],
+   "correct": 2,
+   "answer": "Koala",
+   "fact": "Sus huellas dactilares se parecen mucho a las humanas.",
+   "credit": "Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+  },
+  {
+   "id": "animals-hippopotamus",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hippo_%28Hippopotamus_amphibius%29_%2816485955207%29.jpg/1280px-Hippo_%28Hippopotamus_amphibius%29_%2816485955207%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Guepardo",
+    "Panda gigante",
+    "Hipopótamo",
+    "Zorro rojo"
+   ],
+   "correct": 2,
+   "answer": "Hipopótamo",
+   "fact": "Sus parientes vivos más cercanos son las ballenas y los delfines.",
+   "credit": "Foto: Bernard DUPONT from FRANCE · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg"
+  }
+ ]
+}

@@ -1,0 +1,1769 @@
+{
+ "id": "es-animals-001",
+ "channel": "The Guess Gallery",
+ "theme": "animals",
+ "format": "long",
+ "lang": "es",
+ "series": "Adivina el animal",
+ "title": "Adivina 85 animales en 3 segundos | Fácil, medio, difícil, imposible",
+ "created": "2026-12-24",
+ "test_only": false,
+ "guess": 3,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Animales",
+  "seconds": "3 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Visitante",
+   "Explorador",
+   "Guardaparques",
+   "Zoólogo"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina 85 animales en 3 segundos | Fácil, medio, difícil, imposible",
+  "shortTitle": "Adivina el animal en 3 segundos #1 · ¿Cuál te engaña? #Shorts",
+  "hook": "¿Puedes nombrar 85 animales con solo ver una foto? Tienes 3 segundos por pregunta, y van de fácil a difícil. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 20,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #adivinaelanimal",
+  "tags": [
+   "adivina el animal",
+   "quiz de animales",
+   "animales",
+   "trivia de animales",
+   "adivina el animal en 3 segundos",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el animal (español)"
+ },
+ "credits": [
+  "León: Foto: Sumit.pamnani at English Wikipedia · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg)",
+  "Elefante africano: Foto: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg)",
+  "Jirafa: Foto: John Walker · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Giraffen.jpg)",
+  "Tigre: Foto: Seemaleena · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Adult_male_Royal_Bengal_tiger.jpg)",
+  "Panda gigante: Foto: Jeff Kubina · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg)",
+  "Águila calva: Foto: Lewis Hulbert · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg)",
+  "Oso polar: Foto: Andreas Weith · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Polar_bear_(Ursus_maritimus)_in_the_drift_ice_region_north_of_Svalbard.jpg)",
+  "Koala: Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg)",
+  "Hipopótamo: Foto: Bernard DUPONT from FRANCE · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg)",
+  "Avestruz: Foto: Gzen92 · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Autruche_d%27Afrique_(Struthio_camelus)_(2).jpg)",
+  "Guepardo: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg)",
+  "Zorro rojo: Foto: Uoaei1 · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Mallnitz_01.jpg)",
+  "Flamenco del Caribe: Foto: Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg)",
+  "Gorila: Foto: Macinate · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gorille.jpg)",
+  "Tortuga verde: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg)",
+  "Mapache: Foto: Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg)",
+  "Búho nival: Foto: Bill Bouton from San Luis Obispo, CA, USA · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg)",
+  "Morsa: Foto: Nixette · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg)",
+  "Tucán toco: Foto: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg)",
+  "Suricata: Foto: Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta).jpg)",
+  "Emú: Foto: JJ Harrison (https://www.jjharrison.com.au/) · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg)",
+  "Guacamaya roja: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg)",
+  "Alce: Foto: Badzil · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Elk-telemark.jpg)",
+  "Frailecillo atlántico: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg)",
+  "Lémur de cola anillada: Foto: Alex Dunkel (Maky) · CC BY 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lemur_catta_001.jpg)",
+  "Cisne blanco: Foto: Geni · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mute_Swan_Emsworth2.JPG)",
+  "Cocodrilo del Nilo: Foto: Tim Muttoo · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus6.jpg)",
+  "Lechuza común: Foto: User:Alun Williams333 · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Tyto_alba_tylluan_wen_detail.jpg)",
+  "Facóquero: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Nolan_warthog_(Phacochoerus_africanus_africanus).jpg)",
+  "Cobra real: Foto: Max Tibby · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ophiophagus_hannah_381373252.jpg)",
+  "Panda rojo: Foto: Ajit Hota · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:RedPanda_SingalilaNationalPark_DFrame.jpg)",
+  "Dragón de Komodo: Foto: Midori · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Komodo_dragon_Varanus_komodoensis_Ragunan_Zoo_2.JPG)",
+  "Camello bactriano: Foto: J. Patrick Fischer · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:2011_Trampeltier_1528.JPG)",
+  "Martín pescador: Foto: Artemy Voikhansky · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Alcedo_Atthis.jpg)",
+  "Orangután: Foto: Ridwan0810 · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Orangutan_Kalimantan.jpg)",
+  "Camaleón pantera: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg)",
+  "Iguana verde: Foto: Rjcastillo · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Iguana_V.jpg)",
+  "Ornitorrinco: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg)",
+  "Rana de ojos rojos: Foto: Careyjamesbalboa (Carey James Balboa) · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Red_eyed_tree_frog_edit2.jpg)",
+  "Carpincho (capibara): Foto: Bernard DUPONT from FRANCE · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Capybaras_(Hydrochoerus_hydrachaeris)_female_and_young_suckling_..._(48427191032).jpg)",
+  "Piquero de patas azules: Foto: SantiagoGG · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Alcatraz_Patiazul.jpg)",
+  "Zorro fénec: Foto: Anass ERRIHANI · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Fennec_Fox_Peek.jpg)",
+  "Tortuga gigante de Galápagos: Foto: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Galapagos_Geochelone_nigra_porteri.jpg)",
+  "Demonio de Tasmania: Foto: JJ Harrison (https://www.jjharrison.com.au/) · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sarcophilus_harrisii_taranna.jpg)",
+  "Casuario: Foto: Summerdrought · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg)",
+  "Glotón: Foto: Zefram · CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gulo_gulo_2.jpg)",
+  "Tiburón blanco: Foto: Sharkdiver.com · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Carcharodon_carcharias.jpg)",
+  "Oso hormiguero gigante: Foto: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:037_Giant_anteater_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg)",
+  "Orca: Foto: Robert Pittman · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg)",
+  "Quokka: Foto: en:User:SeanMack · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Rottnest_Quokka_2004_SeanMcClean.jpg)",
+  "Picozapato: Foto: Olaf Oliviero Riemer · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_(Schuhschnabel_-_Shoebill)_-_Weltvogelpark_Walsrode_2011.jpg)",
+  "Mandril: Foto: ((brian)) from Sebastopol, CA, USA · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mandrill_at_san_francisco_zoo.jpg)",
+  "Pez payaso: Foto: Raimond Spekking · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Clownfisch_(Amphiprion_ocellaris).jpg)",
+  "Okapi: Foto: Charles Miller · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Okapia_johnstoni_-Marwell_Wildlife,_Hampshire,_England-8a.jpg)",
+  "Salamandra común: Foto: Michael Linnenbach · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Feuersalamander_portrait.jpg)",
+  "Grulla coronada: Foto: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Grulla_coronada_cuelligr%C3%ADs_(Balearica_regulorum),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_15.jpg)",
+  "Pájaro secretario: Foto: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Secretario_(Sagittarius_serpentarius),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_13.jpg)",
+  "Tapir malayo: Foto: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Malayan_Tapir.JPG)",
+  "Lagarto de gorguera: Foto: Miklos Schiberna · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Chlamydosaurus_kingii.jpg)",
+  "Águila arpía: Foto: Mdf · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Harpia-harpyja-001.jpg)",
+  "Caracal: Foto: Leo za1 · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Caracal_Caracal-001.jpg)",
+  "Gavial: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_female_head.jpg)",
+  "Cerdo hormiguero: Foto: Kelly Abram · CC BY 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Orycteropus_afer_175359469_(cropped).jpg)",
+  "Pez león: Foto: CC BY 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pterois_volitans_Manado-e_edit.jpg)",
+  "Aguará guazú (lobo de crin): Foto: Ferrarezi Jr. · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_(07).jpg)",
+  "Monstruo de Gila: Foto: Josh Olander · CC BY 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:AZ_Gila_Monster_01.jpg)",
+  "Diablo espinoso: Foto: User:Bäras · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Thornydevil02.jpg)",
+  "Berrendo: Foto: Thomas Wolf, www.foto-tw.de · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pronghorn_Yellowstone.jpg)",
+  "Dragón de mar foliáceo: Foto: CC BY-SA 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_Phycodurus_eques_2500px_PLW_edit.jpg)",
+  "Marabú: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Marabou_stork_(Leptoptilos_crumenifer)_head.jpg)",
+  "Pez luna: Foto: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mola_mola.jpg)",
+  "Cangrejo herradura: Foto: Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Limulus_polyphemus_(aq.).jpg)",
+  "Manatí: Foto: Galen Rathbun · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg)",
+  "Camarón mantis pavo real: Foto: Cédric Péneau · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_R%C3%A9union.jpg)",
+  "Narval: Foto: пресс-служба ПАО \"Газпром нефть\" · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg)",
+  "Antílope saiga: Foto: Andrey Giljov · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg)",
+  "Beluga: Foto: Carquinyol from Badalona, Catalunya · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Beluga_oceanografic.jpg)",
+  "Tuátara: Foto: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Tuatara_adult.jpg)",
+  "Mariposa monarca: Foto: Thomas Bresson · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Danaus_plexippus_(7).jpg)",
+  "Hoacín: Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_Rio_Napo.jpg)",
+  "Mariquita: Foto: CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:BIEDRONA.JPG)",
+  "Binturong: Foto: Jastrow · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Head_arctictis_binturong_JdP.jpg)",
+  "Mantis religiosa: Foto: Didier Descouens · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mantis_religiosa_MHNT_enti%C3%A8re.jpg)",
+  "Mariposa atlas: Foto: Quartl · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Attacus_atlas_qtl1.jpg)",
+  "Escarabajo hércules: Foto: Didier Descouens · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dynastes_hercules_ecuatorianus_MHNT.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "animals-lion",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Lion_in_masai_mara.jpg/1280px-Lion_in_masai_mara.jpg",
+   "fit": "cover",
+   "options": [
+    "León",
+    "Tigre",
+    "Panda gigante",
+    "Oso polar"
+   ],
+   "correct": 0,
+   "answer": "León",
+   "fact": "Las leonas son las que más cazan.",
+   "credit": "Foto: Sumit.pamnani at English Wikipedia · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg"
+  },
+  {
+   "id": "animals-african-elephant",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/1280px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+   "fit": "cover",
+   "options": [
+    "Jirafa",
+    "León",
+    "Tigre",
+    "Elefante africano"
+   ],
+   "correct": 3,
+   "answer": "Elefante africano",
+   "fact": "El animal terrestre más grande que existe hoy.",
+   "credit": "Foto: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+   "id": "animals-giraffe",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Giraffen.jpg/1280px-Giraffen.jpg",
+   "fit": "cover",
+   "options": [
+    "Tigre",
+    "Koala",
+    "Jirafa",
+    "Oso polar"
+   ],
+   "correct": 2,
+   "answer": "Jirafa",
+   "fact": "Tiene siete vértebras en el cuello, igual que tú.",
+   "credit": "Foto: John Walker · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Giraffen.jpg"
+  },
+  {
+   "id": "animals-tiger",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Adult_male_Royal_Bengal_tiger.jpg/1280px-Adult_male_Royal_Bengal_tiger.jpg",
+   "fit": "cover",
+   "options": [
+    "Jirafa",
+    "Tigre",
+    "Koala",
+    "Panda gigante"
+   ],
+   "correct": 1,
+   "answer": "Tigre",
+   "fact": "Sus rayas también están en la piel, no solo en el pelo.",
+   "credit": "Foto: Seemaleena · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Adult_male_Royal_Bengal_tiger.jpg"
+  },
+  {
+   "id": "animals-giant-panda",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Giant_Panda_2004-03-2.jpg/1280px-Giant_Panda_2004-03-2.jpg",
+   "fit": "cover",
+   "options": [
+    "Elefante africano",
+    "Panda gigante",
+    "Jirafa",
+    "Koala"
+   ],
+   "correct": 1,
+   "answer": "Panda gigante",
+   "fact": "Casi todo lo que come es bambú.",
+   "credit": "Foto: Jeff Kubina · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg"
+  },
+  {
+   "id": "animals-bald-eagle",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg/1280px-Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg",
+   "fit": "cover",
+   "options": [
+    "Águila calva",
+    "Búho nival",
+    "Avestruz",
+    "Tucán toco"
+   ],
+   "correct": 0,
+   "answer": "Águila calva",
+   "fact": "No es calva: tiene la cabeza cubierta de plumas blancas.",
+   "credit": "Foto: Lewis Hulbert · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg"
+  },
+  {
+   "id": "animals-polar-bear",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Polar_bear_%28Ursus_maritimus%29_in_the_drift_ice_region_north_of_Svalbard.jpg/1280px-Polar_bear_%28Ursus_maritimus%29_in_the_drift_ice_region_north_of_Svalbard.jpg",
+   "fit": "cover",
+   "options": [
+    "Oso polar",
+    "Panda gigante",
+    "Hipopótamo",
+    "Jirafa"
+   ],
+   "correct": 0,
+   "answer": "Oso polar",
+   "fact": "Debajo del pelo blanco, su piel es negra.",
+   "credit": "Foto: Andreas Weith · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Polar_bear_(Ursus_maritimus)_in_the_drift_ice_region_north_of_Svalbard.jpg"
+  },
+  {
+   "id": "animals-koala",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Koala_climbing_tree.jpg",
+   "fit": "cover",
+   "options": [
+    "Hipopótamo",
+    "Koala",
+    "Panda gigante",
+    "Oso polar"
+   ],
+   "correct": 1,
+   "answer": "Koala",
+   "fact": "Sus huellas dactilares se parecen mucho a las humanas.",
+   "credit": "Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+  },
+  {
+   "id": "animals-hippopotamus",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hippo_%28Hippopotamus_amphibius%29_%2816485955207%29.jpg/1280px-Hippo_%28Hippopotamus_amphibius%29_%2816485955207%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Hipopótamo",
+    "Guepardo",
+    "Zorro rojo",
+    "Panda gigante"
+   ],
+   "correct": 0,
+   "answer": "Hipopótamo",
+   "fact": "Sus parientes vivos más cercanos son las ballenas y los delfines.",
+   "credit": "Foto: Bernard DUPONT from FRANCE · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg"
+  },
+  {
+   "id": "animals-ostrich",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Autruche_d%27Afrique_%28Struthio_camelus%29_%282%29.jpg/1280px-Autruche_d%27Afrique_%28Struthio_camelus%29_%282%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Avestruz",
+    "Emú",
+    "Flamenco del Caribe",
+    "Guacamaya roja"
+   ],
+   "correct": 0,
+   "answer": "Avestruz",
+   "fact": "El ave más grande, y la más rápida en dos patas.",
+   "credit": "Foto: Gzen92 · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Autruche_d%27Afrique_(Struthio_camelus)_(2).jpg"
+  },
+  {
+   "id": "animals-cheetah",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Cheetah_%28Acinonyx_jubatus%29_female_2.jpg/1280px-Cheetah_%28Acinonyx_jubatus%29_female_2.jpg",
+   "fit": "cover",
+   "options": [
+    "Gorila",
+    "Mapache",
+    "Guepardo",
+    "Hipopótamo"
+   ],
+   "correct": 2,
+   "answer": "Guepardo",
+   "fact": "El animal más rápido en tierra.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg"
+  },
+  {
+   "id": "animals-red-fox",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vulpes_vulpes_Mallnitz_01.jpg/1280px-Vulpes_vulpes_Mallnitz_01.jpg",
+   "fit": "cover",
+   "options": [
+    "Hipopótamo",
+    "Guepardo",
+    "Mapache",
+    "Zorro rojo"
+   ],
+   "correct": 3,
+   "answer": "Zorro rojo",
+   "fact": "Puede oír a un ratón moverse bajo la nieve.",
+   "credit": "Foto: Uoaei1 · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Mallnitz_01.jpg"
+  },
+  {
+   "id": "animals-american-flamingo",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg/1280px-Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg",
+   "fit": "cover",
+   "options": [
+    "Búho nival",
+    "Flamenco del Caribe",
+    "Guacamaya roja",
+    "Tucán toco"
+   ],
+   "correct": 1,
+   "answer": "Flamenco del Caribe",
+   "fact": "Su color rosado viene de lo que come.",
+   "credit": "Foto: Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg"
+  },
+  {
+   "id": "animals-gorilla",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gorille.jpg/1280px-Gorille.jpg",
+   "fit": "cover",
+   "options": [
+    "Gorila",
+    "Hipopótamo",
+    "Mapache",
+    "Suricata"
+   ],
+   "correct": 0,
+   "answer": "Gorila",
+   "fact": "A los machos adultos se les llama espalda plateada.",
+   "credit": "Foto: Macinate · CC BY 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Gorille.jpg"
+  },
+  {
+   "id": "animals-green-sea-turtle",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/1280px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+   "fit": "cover",
+   "options": [
+    "Cobra real",
+    "Rana de ojos rojos",
+    "Cocodrilo del Nilo",
+    "Tortuga verde"
+   ],
+   "correct": 3,
+   "answer": "Tortuga verde",
+   "fact": "Las hembras vuelven a poner huevos a la zona donde nacieron.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
+  },
+  {
+   "id": "animals-raccoon",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Raccoon_in_Central_Park_%2835264%29.jpg/1280px-Raccoon_in_Central_Park_%2835264%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Gorila",
+    "Mapache",
+    "Hipopótamo",
+    "Morsa"
+   ],
+   "correct": 1,
+   "answer": "Mapache",
+   "fact": "Explora la comida sobre todo con el tacto de sus patas delanteras.",
+   "credit": "Foto: Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg"
+  },
+  {
+   "id": "animals-snowy-owl",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bubo_scandiacus_male_Muskegon.jpg",
+   "fit": "cover",
+   "options": [
+    "Flamenco del Caribe",
+    "Avestruz",
+    "Búho nival",
+    "Emú"
+   ],
+   "correct": 2,
+   "answer": "Búho nival",
+   "fact": "A diferencia de casi todos los búhos, suele cazar de día.",
+   "credit": "Foto: Bill Bouton from San Luis Obispo, CA, USA · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg"
+  },
+  {
+   "id": "animals-walrus",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg/1280px-Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg",
+   "fit": "cover",
+   "options": [
+    "Mapache",
+    "Guepardo",
+    "Morsa",
+    "Zorro rojo"
+   ],
+   "correct": 2,
+   "answer": "Morsa",
+   "fact": "Tanto los machos como las hembras tienen colmillos.",
+   "credit": "Foto: Nixette · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg"
+  },
+  {
+   "id": "animals-toco-toucan",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+   "fit": "cover",
+   "options": [
+    "Cisne blanco",
+    "Tucán toco",
+    "Frailecillo atlántico",
+    "Emú"
+   ],
+   "correct": 1,
+   "answer": "Tucán toco",
+   "fact": "Su pico enorme también lo ayuda a perder calor.",
+   "credit": "Foto: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+   "id": "animals-meerkat",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Meerkat_%28Suricata_suricatta%29.jpg/1280px-Meerkat_%28Suricata_suricatta%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Suricata",
+    "Zorro rojo",
+    "Alce",
+    "Gorila"
+   ],
+   "correct": 0,
+   "answer": "Suricata",
+   "fact": "Siempre hay una de guardia mientras las demás buscan comida.",
+   "credit": "Foto: Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta).jpg"
+  },
+  {
+   "id": "animals-emu",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Emu_1_-_Tidbinbilla.jpg/1280px-Emu_1_-_Tidbinbilla.jpg",
+   "fit": "cover",
+   "options": [
+    "Cisne blanco",
+    "Tucán toco",
+    "Emú",
+    "Frailecillo atlántico"
+   ],
+   "correct": 2,
+   "answer": "Emú",
+   "fact": "La segunda ave más alta del mundo.",
+   "credit": "Foto: JJ Harrison (https://www.jjharrison.com.au/) · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg"
+  },
+  {
+   "id": "animals-scarlet-macaw",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/1280px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg",
+   "fit": "cover",
+   "options": [
+    "Emú",
+    "Guacamaya roja",
+    "Cisne blanco",
+    "Tucán toco"
+   ],
+   "correct": 1,
+   "answer": "Guacamaya roja",
+   "fact": "El ave nacional de Honduras.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg"
+  },
+  {
+   "id": "animals-moose",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Elk-telemark.jpg/1280px-Elk-telemark.jpg",
+   "fit": "cover",
+   "options": [
+    "Suricata",
+    "Alce",
+    "Facóquero",
+    "Lémur de cola anillada"
+   ],
+   "correct": 1,
+   "answer": "Alce",
+   "fact": "El miembro más grande de la familia de los ciervos.",
+   "credit": "Foto: Badzil · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Elk-telemark.jpg"
+  },
+  {
+   "id": "animals-atlantic-puffin",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Puffin_%28Fratercula_arctica%29.jpg/1280px-Puffin_%28Fratercula_arctica%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Tucán toco",
+    "Búho nival",
+    "Guacamaya roja",
+    "Frailecillo atlántico"
+   ],
+   "correct": 3,
+   "answer": "Frailecillo atlántico",
+   "fact": "Su pico es más colorido en la época de cría.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
+  },
+  {
+   "id": "animals-ring-tailed-lemur",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lemur_catta_001.jpg/1280px-Lemur_catta_001.jpg",
+   "fit": "cover",
+   "options": [
+    "Lémur de cola anillada",
+    "Facóquero",
+    "Panda rojo",
+    "Morsa"
+   ],
+   "correct": 0,
+   "answer": "Lémur de cola anillada",
+   "fact": "En libertad, los lémures solo viven en Madagascar.",
+   "credit": "Foto: Alex Dunkel (Maky) · CC BY 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Lemur_catta_001.jpg"
+  },
+  {
+   "id": "animals-mute-swan",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/1280px-Mute_Swan_Emsworth2.JPG",
+   "fit": "cover",
+   "options": [
+    "Guacamaya roja",
+    "Cisne blanco",
+    "Frailecillo atlántico",
+    "Emú"
+   ],
+   "correct": 1,
+   "answer": "Cisne blanco",
+   "fact": "Una de las aves más pesadas que pueden volar.",
+   "credit": "Foto: Geni · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Mute_Swan_Emsworth2.JPG"
+  },
+  {
+   "id": "animals-nile-crocodile",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Crocodylus_niloticus6.jpg",
+   "fit": "cover",
+   "options": [
+    "Rana de ojos rojos",
+    "Cocodrilo del Nilo",
+    "Iguana verde",
+    "Dragón de Komodo"
+   ],
+   "correct": 1,
+   "answer": "Cocodrilo del Nilo",
+   "fact": "Lleva a sus crías recién nacidas con cuidado en la boca.",
+   "credit": "Foto: Tim Muttoo · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus6.jpg"
+  },
+  {
+   "id": "animals-barn-owl",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Tyto_alba_tylluan_wen_detail.jpg/1280px-Tyto_alba_tylluan_wen_detail.jpg",
+   "fit": "cover",
+   "options": [
+    "Frailecillo atlántico",
+    "Lechuza común",
+    "Guacamaya roja",
+    "Tucán toco"
+   ],
+   "correct": 1,
+   "answer": "Lechuza común",
+   "fact": "Su cara con forma de corazón funciona como una antena de sonido.",
+   "credit": "Foto: User:Alun Williams333 · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Tyto_alba_tylluan_wen_detail.jpg"
+  },
+  {
+   "id": "animals-warthog",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Nolan_warthog_%28Phacochoerus_africanus_africanus%29.jpg/1280px-Nolan_warthog_%28Phacochoerus_africanus_africanus%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Orangután",
+    "Facóquero",
+    "Camello bactriano",
+    "Lémur de cola anillada"
+   ],
+   "correct": 1,
+   "answer": "Facóquero",
+   "fact": "Suele arrodillarse sobre las patas delanteras para comer pasto.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Nolan_warthog_(Phacochoerus_africanus_africanus).jpg"
+  },
+  {
+   "id": "animals-king-cobra",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ophiophagus_hannah_381373252.jpg/1280px-Ophiophagus_hannah_381373252.jpg",
+   "fit": "cover",
+   "options": [
+    "Dragón de Komodo",
+    "Cobra real",
+    "Tortuga verde",
+    "Iguana verde"
+   ],
+   "correct": 1,
+   "answer": "Cobra real",
+   "fact": "La serpiente venenosa más larga del mundo.",
+   "credit": "Foto: Max Tibby · CC0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Ophiophagus_hannah_381373252.jpg"
+  },
+  {
+   "id": "animals-red-panda",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/RedPanda_SingalilaNationalPark_DFrame.jpg",
+   "fit": "cover",
+   "options": [
+    "Alce",
+    "Camello bactriano",
+    "Ornitorrinco",
+    "Panda rojo"
+   ],
+   "correct": 3,
+   "answer": "Panda rojo",
+   "fact": "Se describió antes que el panda gigante, y no son parientes cercanos.",
+   "credit": "Foto: Ajit Hota · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:RedPanda_SingalilaNationalPark_DFrame.jpg"
+  },
+  {
+   "id": "animals-komodo-dragon",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Komodo_dragon_Varanus_komodoensis_Ragunan_Zoo_2.JPG/1280px-Komodo_dragon_Varanus_komodoensis_Ragunan_Zoo_2.JPG",
+   "fit": "cover",
+   "options": [
+    "Tortuga gigante de Galápagos",
+    "Dragón de Komodo",
+    "Iguana verde",
+    "Cobra real"
+   ],
+   "correct": 1,
+   "answer": "Dragón de Komodo",
+   "fact": "El lagarto más grande que existe hoy.",
+   "credit": "Foto: Midori · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_Varanus_komodoensis_Ragunan_Zoo_2.JPG"
+  },
+  {
+   "id": "animals-bactrian-camel",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2011_Trampeltier_1528.JPG/1280px-2011_Trampeltier_1528.JPG",
+   "fit": "cover",
+   "options": [
+    "Orangután",
+    "Carpincho (capibara)",
+    "Panda rojo",
+    "Camello bactriano"
+   ],
+   "correct": 3,
+   "answer": "Camello bactriano",
+   "fact": "Tiene dos jorobas: el de una sola es el dromedario.",
+   "credit": "Foto: J. Patrick Fischer · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:2011_Trampeltier_1528.JPG"
+  },
+  {
+   "id": "animals-common-kingfisher",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Alcedo_Atthis.jpg/1280px-Alcedo_Atthis.jpg",
+   "fit": "cover",
+   "options": [
+    "Frailecillo atlántico",
+    "Martín pescador",
+    "Cisne blanco",
+    "Guacamaya roja"
+   ],
+   "correct": 1,
+   "answer": "Martín pescador",
+   "fact": "Sus plumas se ven azules por cómo dispersan la luz.",
+   "credit": "Foto: Artemy Voikhansky · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Alcedo_Atthis.jpg"
+  },
+  {
+   "id": "animals-orangutan",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Orangutan_Kalimantan.jpg/1280px-Orangutan_Kalimantan.jpg",
+   "fit": "cover",
+   "options": [
+    "Camello bactriano",
+    "Ornitorrinco",
+    "Orangután",
+    "Zorro fénec"
+   ],
+   "correct": 2,
+   "answer": "Orangután",
+   "fact": "Su nombre viene del malayo y significa 'persona del bosque'.",
+   "credit": "Foto: Ridwan0810 · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Orangutan_Kalimantan.jpg"
+  },
+  {
+   "id": "animals-panther-chameleon",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg/1280px-Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg",
+   "fit": "cover",
+   "options": [
+    "Tortuga gigante de Galápagos",
+    "Cobra real",
+    "Iguana verde",
+    "Camaleón pantera"
+   ],
+   "correct": 3,
+   "answer": "Camaleón pantera",
+   "fact": "Mueve cada ojo por separado.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg"
+  },
+  {
+   "id": "animals-green-iguana",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Iguana_V.jpg/1280px-Iguana_V.jpg",
+   "fit": "cover",
+   "options": [
+    "Rana de ojos rojos",
+    "Cobra real",
+    "Camaleón pantera",
+    "Iguana verde"
+   ],
+   "correct": 3,
+   "answer": "Iguana verde",
+   "fact": "Puede soltar la cola para escapar.",
+   "credit": "Foto: Rjcastillo · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Iguana_V.jpg"
+  },
+  {
+   "id": "animals-platypus",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg/1280px-Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg",
+   "fit": "cover",
+   "options": [
+    "Carpincho (capibara)",
+    "Panda rojo",
+    "Orangután",
+    "Ornitorrinco"
+   ],
+   "correct": 3,
+   "answer": "Ornitorrinco",
+   "fact": "Un mamífero que pone huevos, y los machos tienen espolones venenosos.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg"
+  },
+  {
+   "id": "animals-red-eyed-tree-frog",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Red_eyed_tree_frog_edit2.jpg/1280px-Red_eyed_tree_frog_edit2.jpg",
+   "fit": "cover",
+   "options": [
+    "Iguana verde",
+    "Tortuga gigante de Galápagos",
+    "Dragón de Komodo",
+    "Rana de ojos rojos"
+   ],
+   "correct": 3,
+   "answer": "Rana de ojos rojos",
+   "fact": "Muestra de golpe sus ojos rojos para asustar a quien la ataca.",
+   "credit": "Foto: Careyjamesbalboa (Carey James Balboa) · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Red_eyed_tree_frog_edit2.jpg"
+  },
+  {
+   "id": "animals-capybara",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Capybaras_%28Hydrochoerus_hydrachaeris%29_female_and_young_suckling_..._%2848427191032%29.jpg/1280px-Capybaras_%28Hydrochoerus_hydrachaeris%29_female_and_young_suckling_..._%2848427191032%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Demonio de Tasmania",
+    "Zorro fénec",
+    "Ornitorrinco",
+    "Carpincho (capibara)"
+   ],
+   "correct": 3,
+   "answer": "Carpincho (capibara)",
+   "fact": "El roedor más grande del mundo.",
+   "credit": "Foto: Bernard DUPONT from FRANCE · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Capybaras_(Hydrochoerus_hydrachaeris)_female_and_young_suckling_..._(48427191032).jpg"
+  },
+  {
+   "id": "animals-blue-footed-booby",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Alcatraz_Patiazul.jpg/1280px-Alcatraz_Patiazul.jpg",
+   "fit": "cover",
+   "options": [
+    "Casuario",
+    "Grulla coronada",
+    "Piquero de patas azules",
+    "Picozapato"
+   ],
+   "correct": 2,
+   "answer": "Piquero de patas azules",
+   "fact": "Los machos lucen sus patas azules en un baile.",
+   "credit": "Foto: SantiagoGG · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Alcatraz_Patiazul.jpg"
+  },
+  {
+   "id": "animals-fennec-fox",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Fennec_Fox_Peek.jpg/1280px-Fennec_Fox_Peek.jpg",
+   "fit": "cover",
+   "options": [
+    "Oso hormiguero gigante",
+    "Demonio de Tasmania",
+    "Zorro fénec",
+    "Carpincho (capibara)"
+   ],
+   "correct": 2,
+   "answer": "Zorro fénec",
+   "fact": "El zorro más pequeño: sus orejas lo ayudan a no pasar calor.",
+   "credit": "Foto: Anass ERRIHANI · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Peek.jpg"
+  },
+  {
+   "id": "animals-gal-pagos-tortoise",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Galapagos_Geochelone_nigra_porteri.jpg",
+   "fit": "cover",
+   "options": [
+    "Tortuga gigante de Galápagos",
+    "Iguana verde",
+    "Salamandra común",
+    "Dragón de Komodo"
+   ],
+   "correct": 0,
+   "answer": "Tortuga gigante de Galápagos",
+   "fact": "Puede vivir más de 100 años.",
+   "credit": "Foto: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Galapagos_Geochelone_nigra_porteri.jpg"
+  },
+  {
+   "id": "animals-tasmanian-devil",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sarcophilus_harrisii_taranna.jpg/1280px-Sarcophilus_harrisii_taranna.jpg",
+   "fit": "cover",
+   "options": [
+    "Oso hormiguero gigante",
+    "Demonio de Tasmania",
+    "Zorro fénec",
+    "Ornitorrinco"
+   ],
+   "correct": 1,
+   "answer": "Demonio de Tasmania",
+   "fact": "El marsupial carnívoro más grande que existe hoy.",
+   "credit": "Foto: JJ Harrison (https://www.jjharrison.com.au/) · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Sarcophilus_harrisii_taranna.jpg"
+  },
+  {
+   "id": "animals-southern-cassowary",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Southern_Cassowary_7071.jpg/1280px-Southern_Cassowary_7071.jpg",
+   "fit": "cover",
+   "options": [
+    "Picozapato",
+    "Piquero de patas azules",
+    "Grulla coronada",
+    "Casuario"
+   ],
+   "correct": 3,
+   "answer": "Casuario",
+   "fact": "Tiene una garra como una daga en cada pata.",
+   "credit": "Foto: Summerdrought · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg"
+  },
+  {
+   "id": "animals-wolverine",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gulo_gulo_2.jpg/1280px-Gulo_gulo_2.jpg",
+   "fit": "cover",
+   "options": [
+    "Quokka",
+    "Carpincho (capibara)",
+    "Glotón",
+    "Oso hormiguero gigante"
+   ],
+   "correct": 2,
+   "answer": "Glotón",
+   "fact": "Es el mayor de los mustélidos que viven en tierra.",
+   "credit": "Foto: Zefram · CC BY 2.5 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Gulo_gulo_2.jpg"
+  },
+  {
+   "id": "animals-great-white-shark",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Carcharodon_carcharias.jpg/1280px-Carcharodon_carcharias.jpg",
+   "fit": "cover",
+   "options": [
+    "Tiburón blanco",
+    "Orca",
+    "Cangrejo herradura",
+    "Pez payaso"
+   ],
+   "correct": 0,
+   "answer": "Tiburón blanco",
+   "fact": "Detecta los campos eléctricos mínimos de otros animales.",
+   "credit": "Foto: Sharkdiver.com · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Carcharodon_carcharias.jpg"
+  },
+  {
+   "id": "animals-giant-anteater",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/037_Giant_anteater_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-037_Giant_anteater_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+   "fit": "cover",
+   "options": [
+    "Demonio de Tasmania",
+    "Glotón",
+    "Oso hormiguero gigante",
+    "Mandril"
+   ],
+   "correct": 2,
+   "answer": "Oso hormiguero gigante",
+   "fact": "No tiene dientes, y su lengua mide unos 60 cm.",
+   "credit": "Foto: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:037_Giant_anteater_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+   "id": "animals-orca",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/1280px-Killerwhales_jumping.jpg",
+   "fit": "cover",
+   "options": [
+    "Dragón de mar foliáceo",
+    "Pez león",
+    "Orca",
+    "Cangrejo herradura"
+   ],
+   "correct": 2,
+   "answer": "Orca",
+   "fact": "La llamada 'ballena asesina' es en realidad el delfín más grande.",
+   "credit": "Foto: Robert Pittman · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg"
+  },
+  {
+   "id": "animals-quokka",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Rottnest_Quokka_2004_SeanMcClean.jpg/1280px-Rottnest_Quokka_2004_SeanMcClean.jpg",
+   "fit": "cover",
+   "options": [
+    "Mandril",
+    "Okapi",
+    "Quokka",
+    "Oso hormiguero gigante"
+   ],
+   "correct": 2,
+   "answer": "Quokka",
+   "fact": "Famoso por su sonrisa, vive sobre todo en una isla de Australia.",
+   "credit": "Foto: en:User:SeanMack · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Rottnest_Quokka_2004_SeanMcClean.jpg"
+  },
+  {
+   "id": "animals-shoebill",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Balaeniceps_rex_%28Schuhschnabel_-_Shoebill%29_-_Weltvogelpark_Walsrode_2011.jpg/1280px-Balaeniceps_rex_%28Schuhschnabel_-_Shoebill%29_-_Weltvogelpark_Walsrode_2011.jpg",
+   "fit": "cover",
+   "options": [
+    "Picozapato",
+    "Grulla coronada",
+    "Águila arpía",
+    "Casuario"
+   ],
+   "correct": 0,
+   "answer": "Picozapato",
+   "fact": "Su pico tiene, de verdad, la forma de un zueco.",
+   "credit": "Foto: Olaf Oliviero Riemer · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_(Schuhschnabel_-_Shoebill)_-_Weltvogelpark_Walsrode_2011.jpg"
+  },
+  {
+   "id": "animals-mandrill",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mandrill_at_san_francisco_zoo.jpg",
+   "fit": "cover",
+   "options": [
+    "Oso hormiguero gigante",
+    "Tapir malayo",
+    "Mandril",
+    "Quokka"
+   ],
+   "correct": 2,
+   "answer": "Mandril",
+   "fact": "El mono más grande del mundo.",
+   "credit": "Foto: ((brian)) from Sebastopol, CA, USA · CC BY 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Mandrill_at_san_francisco_zoo.jpg"
+  },
+  {
+   "id": "animals-clownfish",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Clownfisch_%28Amphiprion_ocellaris%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Orca",
+    "Dragón de mar foliáceo",
+    "Pez payaso",
+    "Cangrejo herradura"
+   ],
+   "correct": 2,
+   "answer": "Pez payaso",
+   "fact": "Todos nacen machos, y algunos después se vuelven hembras.",
+   "credit": "Foto: Raimond Spekking · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Clownfisch_(Amphiprion_ocellaris).jpg"
+  },
+  {
+   "id": "animals-okapi",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Okapia_johnstoni_-Marwell_Wildlife%2C_Hampshire%2C_England-8a.jpg",
+   "fit": "contain",
+   "options": [
+    "Tapir malayo",
+    "Okapi",
+    "Oso hormiguero gigante",
+    "Quokka"
+   ],
+   "correct": 1,
+   "answer": "Okapi",
+   "fact": "Su pariente más cercano es la jirafa, no la cebra.",
+   "credit": "Foto: Charles Miller · CC BY 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Okapia_johnstoni_-Marwell_Wildlife,_Hampshire,_England-8a.jpg"
+  },
+  {
+   "id": "animals-fire-salamander",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Feuersalamander_portrait.jpg/1280px-Feuersalamander_portrait.jpg",
+   "fit": "cover",
+   "options": [
+    "Lagarto de gorguera",
+    "Salamandra común",
+    "Diablo espinoso",
+    "Tortuga gigante de Galápagos"
+   ],
+   "correct": 1,
+   "answer": "Salamandra común",
+   "fact": "Sus colores avisan que es venenosa.",
+   "credit": "Foto: Michael Linnenbach · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Feuersalamander_portrait.jpg"
+  },
+  {
+   "id": "animals-grey-crowned-crane",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Grulla_coronada_cuelligr%C3%ADs_%28Balearica_regulorum%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_15.jpg/1280px-Grulla_coronada_cuelligr%C3%ADs_%28Balearica_regulorum%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_15.jpg",
+   "fit": "cover",
+   "options": [
+    "Grulla coronada",
+    "Casuario",
+    "Pájaro secretario",
+    "Piquero de patas azules"
+   ],
+   "correct": 0,
+   "answer": "Grulla coronada",
+   "fact": "Aparece en la bandera de Uganda.",
+   "credit": "Foto: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Grulla_coronada_cuelligr%C3%ADs_(Balearica_regulorum),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_15.jpg"
+  },
+  {
+   "id": "animals-secretary-bird",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Secretario_%28Sagittarius_serpentarius%29%2C_parque_nacional_de_Amboseli%2C_Kenia%2C_2024-05-23%2C_DD_13.jpg/1280px-Secretario_%28Sagittarius_serpentarius%29%2C_parque_nacional_de_Amboseli%2C_Kenia%2C_2024-05-23%2C_DD_13.jpg",
+   "fit": "cover",
+   "options": [
+    "Grulla coronada",
+    "Piquero de patas azules",
+    "Marabú",
+    "Pájaro secretario"
+   ],
+   "correct": 3,
+   "answer": "Pájaro secretario",
+   "fact": "Mata serpientes a pisotones.",
+   "credit": "Foto: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Secretario_(Sagittarius_serpentarius),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_13.jpg"
+  },
+  {
+   "id": "animals-malayan-tapir",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Malayan_Tapir.JPG/1280px-Malayan_Tapir.JPG",
+   "fit": "cover",
+   "options": [
+    "Cerdo hormiguero",
+    "Mandril",
+    "Tapir malayo",
+    "Caracal"
+   ],
+   "correct": 2,
+   "answer": "Tapir malayo",
+   "fact": "Sus crías nacen con rayas y manchas.",
+   "credit": "Foto: CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Malayan_Tapir.JPG"
+  },
+  {
+   "id": "animals-frilled-lizard",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Chlamydosaurus_kingii.jpg",
+   "fit": "cover",
+   "options": [
+    "Lagarto de gorguera",
+    "Diablo espinoso",
+    "Tuátara",
+    "Tortuga gigante de Galápagos"
+   ],
+   "correct": 0,
+   "answer": "Lagarto de gorguera",
+   "fact": "Abre su cuello y escapa corriendo en dos patas.",
+   "credit": "Foto: Miklos Schiberna · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Chlamydosaurus_kingii.jpg"
+  },
+  {
+   "id": "animals-harpy-eagle",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Harpia-harpyja-001.jpg/1280px-Harpia-harpyja-001.jpg",
+   "fit": "cover",
+   "options": [
+    "Casuario",
+    "Grulla coronada",
+    "Águila arpía",
+    "Pájaro secretario"
+   ],
+   "correct": 2,
+   "answer": "Águila arpía",
+   "fact": "Sus garras traseras pueden medir tanto como las de un oso grizzly.",
+   "credit": "Foto: Mdf · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Harpia-harpyja-001.jpg"
+  },
+  {
+   "id": "animals-caracal",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Caracal_Caracal-001.jpg/1280px-Caracal_Caracal-001.jpg",
+   "fit": "cover",
+   "options": [
+    "Aguará guazú (lobo de crin)",
+    "Caracal",
+    "Tapir malayo",
+    "Cerdo hormiguero"
+   ],
+   "correct": 1,
+   "answer": "Caracal",
+   "fact": "Puede saltar unos tres metros para atrapar un ave.",
+   "credit": "Foto: Leo za1 · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Caracal_Caracal-001.jpg"
+  },
+  {
+   "id": "animals-gharial",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Gharial_%28Gavialis_gangeticus%29_female_head.jpg/1280px-Gharial_%28Gavialis_gangeticus%29_female_head.jpg",
+   "fit": "cover",
+   "options": [
+    "Monstruo de Gila",
+    "Gavial",
+    "Tuátara",
+    "Salamandra común"
+   ],
+   "correct": 1,
+   "answer": "Gavial",
+   "fact": "Su hocico tan fino es perfecto para atrapar peces.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_female_head.jpg"
+  },
+  {
+   "id": "animals-aardvark",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Orycteropus_afer_175359469_%28cropped%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Caracal",
+    "Mandril",
+    "Cerdo hormiguero",
+    "Aguará guazú (lobo de crin)"
+   ],
+   "correct": 2,
+   "answer": "Cerdo hormiguero",
+   "fact": "Su nombre en afrikáans significa 'cerdo de tierra'.",
+   "credit": "Foto: Kelly Abram · CC BY 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Orycteropus_afer_175359469_(cropped).jpg"
+  },
+  {
+   "id": "animals-lionfish",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Pterois_volitans_Manado-e_edit.jpg/1280px-Pterois_volitans_Manado-e_edit.jpg",
+   "fit": "cover",
+   "options": [
+    "Manatí",
+    "Pez luna",
+    "Camarón mantis pavo real",
+    "Pez león"
+   ],
+   "correct": 3,
+   "answer": "Pez león",
+   "fact": "Sus largas espinas son venenosas.",
+   "credit": "Foto: CC BY 2.5 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Pterois_volitans_Manado-e_edit.jpg"
+  },
+  {
+   "id": "animals-maned-wolf",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_%2807%29.jpg/1280px-Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_%2807%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Aguará guazú (lobo de crin)",
+    "Tapir malayo",
+    "Caracal",
+    "Okapi"
+   ],
+   "correct": 0,
+   "answer": "Aguará guazú (lobo de crin)",
+   "fact": "No es un lobo ni un zorro, y tiene las patas larguísimas.",
+   "credit": "Foto: Ferrarezi Jr. · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_(07).jpg"
+  },
+  {
+   "id": "animals-gila-monster",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/AZ_Gila_Monster_01.jpg/1280px-AZ_Gila_Monster_01.jpg",
+   "fit": "cover",
+   "options": [
+    "Gavial",
+    "Tuátara",
+    "Monstruo de Gila",
+    "Salamandra común"
+   ],
+   "correct": 2,
+   "answer": "Monstruo de Gila",
+   "fact": "Uno de los pocos lagartos venenosos.",
+   "credit": "Foto: Josh Olander · CC BY 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:AZ_Gila_Monster_01.jpg"
+  },
+  {
+   "id": "animals-thorny-devil",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Thornydevil02.jpg",
+   "fit": "cover",
+   "options": [
+    "Tortuga gigante de Galápagos",
+    "Diablo espinoso",
+    "Monstruo de Gila",
+    "Lagarto de gorguera"
+   ],
+   "correct": 1,
+   "answer": "Diablo espinoso",
+   "fact": "Bebe agua por pequeños canales que tiene en la piel.",
+   "credit": "Foto: User:Bäras · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Thornydevil02.jpg"
+  },
+  {
+   "id": "animals-pronghorn",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Pronghorn_Yellowstone.jpg/1280px-Pronghorn_Yellowstone.jpg",
+   "fit": "cover",
+   "options": [
+    "Binturong",
+    "Caracal",
+    "Antílope saiga",
+    "Berrendo"
+   ],
+   "correct": 3,
+   "answer": "Berrendo",
+   "fact": "El animal terrestre más rápido de América.",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Pronghorn_Yellowstone.jpg"
+  },
+  {
+   "id": "animals-leafy-seadragon",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Leafy_Seadragon_Phycodurus_eques_2500px_PLW_edit.jpg/1280px-Leafy_Seadragon_Phycodurus_eques_2500px_PLW_edit.jpg",
+   "fit": "cover",
+   "options": [
+    "Pez luna",
+    "Dragón de mar foliáceo",
+    "Pez león",
+    "Cangrejo herradura"
+   ],
+   "correct": 1,
+   "answer": "Dragón de mar foliáceo",
+   "fact": "Los machos llevan los huevos.",
+   "credit": "Foto: CC BY-SA 2.5 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_Phycodurus_eques_2500px_PLW_edit.jpg"
+  },
+  {
+   "id": "animals-marabou-stork",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Marabou_stork_%28Leptoptilos_crumenifer%29_head.jpg/1280px-Marabou_stork_%28Leptoptilos_crumenifer%29_head.jpg",
+   "fit": "cover",
+   "options": [
+    "Casuario",
+    "Pájaro secretario",
+    "Marabú",
+    "Águila arpía"
+   ],
+   "correct": 2,
+   "answer": "Marabú",
+   "fact": "Tiene una de las mayores envergaduras entre las aves terrestres.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Marabou_stork_(Leptoptilos_crumenifer)_head.jpg"
+  },
+  {
+   "id": "animals-ocean-sunfish",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mola_mola.jpg/1280px-Mola_mola.jpg",
+   "fit": "cover",
+   "options": [
+    "Cangrejo herradura",
+    "Pez luna",
+    "Camarón mantis pavo real",
+    "Beluga"
+   ],
+   "correct": 1,
+   "answer": "Pez luna",
+   "fact": "Uno de los peces óseos más pesados del mundo.",
+   "credit": "Foto: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Mola_mola.jpg"
+  },
+  {
+   "id": "animals-horseshoe-crab",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Limulus_polyphemus_%28aq.%29.jpg/1280px-Limulus_polyphemus_%28aq.%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Narval",
+    "Manatí",
+    "Cangrejo herradura",
+    "Dragón de mar foliáceo"
+   ],
+   "correct": 2,
+   "answer": "Cangrejo herradura",
+   "fact": "Tiene sangre azul, y es más cercano a las arañas que a los cangrejos.",
+   "credit": "Foto: Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Limulus_polyphemus_(aq.).jpg"
+  },
+  {
+   "id": "animals-manatee",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/1280px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+   "fit": "cover",
+   "options": [
+    "Dragón de mar foliáceo",
+    "Manatí",
+    "Narval",
+    "Beluga"
+   ],
+   "correct": 1,
+   "answer": "Manatí",
+   "fact": "Entre sus parientes vivos más cercanos están los elefantes.",
+   "credit": "Foto: Galen Rathbun · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg"
+  },
+  {
+   "id": "animals-peacock-mantis-shrimp",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Odontodactylus_scyllarus_R%C3%A9union.jpg/1280px-Odontodactylus_scyllarus_R%C3%A9union.jpg",
+   "fit": "cover",
+   "options": [
+    "Beluga",
+    "Cangrejo herradura",
+    "Camarón mantis pavo real",
+    "Pez luna"
+   ],
+   "correct": 2,
+   "answer": "Camarón mantis pavo real",
+   "fact": "Su golpe es uno de los movimientos más rápidos del mundo animal.",
+   "credit": "Foto: Cédric Péneau · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_R%C3%A9union.jpg"
+  },
+  {
+   "id": "animals-narwhal",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg/1280px-%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+   "fit": "cover",
+   "options": [
+    "Camarón mantis pavo real",
+    "Pez luna",
+    "Narval",
+    "Manatí"
+   ],
+   "correct": 2,
+   "answer": "Narval",
+   "fact": "Su 'cuerno' es en realidad un diente larguísimo.",
+   "credit": "Foto: пресс-служба ПАО \"Газпром нефть\" · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg"
+  },
+  {
+   "id": "animals-saiga-antelope",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg/1280px-Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg",
+   "fit": "cover",
+   "options": [
+    "Binturong",
+    "Tapir malayo",
+    "Antílope saiga",
+    "Cerdo hormiguero"
+   ],
+   "correct": 2,
+   "answer": "Antílope saiga",
+   "fact": "Su extraña nariz calienta el aire frío y filtra el polvo.",
+   "credit": "Foto: Andrey Giljov · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg"
+  },
+  {
+   "id": "animals-beluga-whale",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Beluga_oceanografic.jpg/1280px-Beluga_oceanografic.jpg",
+   "fit": "cover",
+   "options": [
+    "Manatí",
+    "Dragón de mar foliáceo",
+    "Camarón mantis pavo real",
+    "Beluga"
+   ],
+   "correct": 3,
+   "answer": "Beluga",
+   "fact": "Hace tantos sonidos que los marineros la llamaban canario del mar.",
+   "credit": "Foto: Carquinyol from Badalona, Catalunya · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Beluga_oceanografic.jpg"
+  },
+  {
+   "id": "animals-tuatara",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Tuatara_adult.jpg",
+   "fit": "cover",
+   "options": [
+    "Tortuga gigante de Galápagos",
+    "Diablo espinoso",
+    "Tuátara",
+    "Gavial"
+   ],
+   "correct": 2,
+   "answer": "Tuátara",
+   "fact": "Parece un lagarto, pero es de un grupo mucho más antiguo.",
+   "credit": "Foto: CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Tuatara_adult.jpg"
+  },
+  {
+   "id": "animals-monarch-butterfly",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Danaus_plexippus_%287%29.jpg/1280px-Danaus_plexippus_%287%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Mantis religiosa",
+    "Mariquita",
+    "Escarabajo hércules",
+    "Mariposa monarca"
+   ],
+   "correct": 3,
+   "answer": "Mariposa monarca",
+   "fact": "Algunas vuelan miles de kilómetros para pasar el invierno en México.",
+   "credit": "Foto: Thomas Bresson · CC BY 2.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Danaus_plexippus_(7).jpg"
+  },
+  {
+   "id": "animals-hoatzin",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg/1280px-Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg",
+   "fit": "contain",
+   "options": [
+    "Hoacín",
+    "Picozapato",
+    "Casuario",
+    "Pájaro secretario"
+   ],
+   "correct": 0,
+   "answer": "Hoacín",
+   "fact": "Sus polluelos tienen garras en las alas.",
+   "credit": "Foto: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_Rio_Napo.jpg"
+  },
+  {
+   "id": "animals-ladybug",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/BIEDRONA.JPG",
+   "fit": "cover",
+   "options": [
+    "Mariquita",
+    "Mantis religiosa",
+    "Escarabajo hércules",
+    "Mariposa atlas"
+   ],
+   "correct": 0,
+   "answer": "Mariquita",
+   "fact": "Sus colores vivos avisan a las aves que sabe mal.",
+   "credit": "Foto: CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:BIEDRONA.JPG"
+  },
+  {
+   "id": "animals-binturong",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Head_arctictis_binturong_JdP.jpg/1280px-Head_arctictis_binturong_JdP.jpg",
+   "fit": "cover",
+   "options": [
+    "Tapir malayo",
+    "Binturong",
+    "Berrendo",
+    "Caracal"
+   ],
+   "correct": 1,
+   "answer": "Binturong",
+   "fact": "Dicen que huele a palomitas de maíz con manteca.",
+   "credit": "Foto: Jastrow · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Head_arctictis_binturong_JdP.jpg"
+  },
+  {
+   "id": "animals-praying-mantis",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mantis_religiosa_MHNT_enti%C3%A8re.jpg/1280px-Mantis_religiosa_MHNT_enti%C3%A8re.jpg",
+   "fit": "cover",
+   "options": [
+    "Mariposa monarca",
+    "Mariquita",
+    "Escarabajo hércules",
+    "Mantis religiosa"
+   ],
+   "correct": 3,
+   "answer": "Mantis religiosa",
+   "fact": "Puede girar la cabeza para mirar hacia atrás.",
+   "credit": "Foto: Didier Descouens · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Mantis_religiosa_MHNT_enti%C3%A8re.jpg"
+  },
+  {
+   "id": "animals-atlas-moth",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Attacus_atlas_qtl1.jpg/1280px-Attacus_atlas_qtl1.jpg",
+   "fit": "cover",
+   "options": [
+    "Mariquita",
+    "Escarabajo hércules",
+    "Mariposa monarca",
+    "Mariposa atlas"
+   ],
+   "correct": 3,
+   "answer": "Mariposa atlas",
+   "fact": "De adulta no tiene una boca que funcione, y nunca come.",
+   "credit": "Foto: Quartl · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Attacus_atlas_qtl1.jpg"
+  },
+  {
+   "id": "animals-hercules-beetle",
+   "theme": "animals",
+   "question": "¿Qué animal es?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Dynastes_hercules_ecuatorianus_MHNT.jpg/1280px-Dynastes_hercules_ecuatorianus_MHNT.jpg",
+   "fit": "cover",
+   "options": [
+    "Escarabajo hércules",
+    "Mantis religiosa",
+    "Mariquita",
+    "Mariposa monarca"
+   ],
+   "correct": 0,
+   "answer": "Escarabajo hércules",
+   "fact": "Con el cuerno, es uno de los escarabajos más largos del mundo.",
+   "credit": "Foto: Didier Descouens · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Dynastes_hercules_ecuatorianus_MHNT.jpg"
+  }
+ ]
+}
