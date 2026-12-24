@@ -1,7 +1,7 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-24T18:30:20.982Z",
+ "updated": "2026-12-24T18:41:54.726Z",
  "published_today": [
   {
    "title": "Guess the Flag in 5 Seconds · 6 flags · Easy #Shorts",
@@ -48,11 +48,16 @@
    "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
    "url": "https://youtu.be/vB8-UcETRvc",
    "publish_at": "2026-12-25T11:00:00.000Z"
+  },
+  {
+   "title": "Guess the Country by Its Shape | 40 Countries Quiz",
+   "url": "https://youtu.be/verQen1xjNA",
+   "publish_at": "2026-12-25T15:00:00.000Z"
   }
  ],
- "uploaded_total": 37,
+ "uploaded_total": 38,
  "pending": {
-  "long": 1,
+  "long": 0,
   "short": 6
  },
  "thumbnails_pending": 0,
@@ -77,11 +82,5 @@
    "rejected": 16
   }
  },
- "notes": [
-  "Queued new episode countries-short-006 (short).",
-  "Queued new episode flags-short-006 (short).",
-  "Queued new episode countries-asia-short-001 (short).",
-  "Queued new episode flags-asia-short-001 (short).",
-  "Error on countries-002 (long): fetch failed"
- ]
+ "notes": []
 }
