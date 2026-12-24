@@ -1,0 +1,130 @@
+{
+ "id": "flags-medium-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "series": "Guess the Flag · Medium",
+ "title": "Guess the Flag Quiz · Medium Level (2/4) | Can You Name These 6 Flags?",
+ "level": "medium",
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Serbia: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg)",
+  "Saudi Arabia: Flag: The Shura Council · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg)",
+  "Iraq: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg)",
+  "Kazakhstan: Flag: Shaken Niyazbekop · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg)",
+  "Ethiopia: Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg)",
+  "Bangladesh: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-rs",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/1920px-Flag_of_Serbia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Serbia",
+    "Portugal",
+    "Italy",
+    "Albania"
+   ],
+   "correct": 0,
+   "answer": "Serbia",
+   "fact": "Its capital is Belgrade.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sa",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/1920px-Flag_of_Saudi_Arabia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iraq",
+    "Turkey",
+    "Saudi Arabia",
+    "Georgia"
+   ],
+   "correct": 2,
+   "answer": "Saudi Arabia",
+   "fact": "Its capital is Riyadh.",
+   "credit": "Flag: The Shura Council · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-iq",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/1920px-Flag_of_Iraq.svg.png",
+   "fit": "contain",
+   "options": [
+    "United Arab Emirates",
+    "Iraq",
+    "Jordan",
+    "Israel"
+   ],
+   "correct": 1,
+   "answer": "Iraq",
+   "fact": "Its capital is Baghdad.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-kz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/1920px-Flag_of_Kazakhstan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Kazakhstan",
+    "Uzbekistan",
+    "Turkmenistan",
+    "Tajikistan"
+   ],
+   "correct": 0,
+   "answer": "Kazakhstan",
+   "fact": "Its capital is Astana.",
+   "credit": "Flag: Shaken Niyazbekop · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-et",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/1920px-Flag_of_Ethiopia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eritrea",
+    "Burundi",
+    "Mozambique",
+    "Ethiopia"
+   ],
+   "correct": 3,
+   "answer": "Ethiopia",
+   "fact": "Its capital is Addis Ababa.",
+   "credit": "Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bd",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/1920px-Flag_of_Bangladesh.svg.png",
+   "fit": "contain",
+   "options": [
+    "India",
+    "Bangladesh",
+    "Sri Lanka",
+    "Bhutan"
+   ],
+   "correct": 1,
+   "answer": "Bangladesh",
+   "fact": "Its capital is Dhaka.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

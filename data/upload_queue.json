@@ -96,7 +96,7 @@
    }
   ],
   "long_plan_next": 4,
-  "short_plan_next": 9,
+  "short_plan_next": 12,
   "boost": {
    "until": "2026-12-21",
    "long_per_run": 2,
@@ -122,25 +122,19 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/countries-europe-short-001.json",
-   "format": "short",
-   "added": "2026-12-23",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/flags-europe-short-001.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/countries-002.json",
    "format": "long",
    "added": "2026-12-24",
    "auto": true
   },
   {
-   "episode": "data/episodes/countries-short-005.json",
+   "episode": "data/episodes/countries-easy-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/flags-medium-short-001.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
@@ -482,6 +476,54 @@
    "uploaded_at": "2026-12-24T17:17:56.845Z",
    "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
    "date": "2026-12-24"
+  },
+  {
+   "episode": "data/episodes/countries-europe-short-001.json",
+   "format": "short",
+   "added": "2026-12-23",
+   "auto": true,
+   "video_id": "n8SZ33jk2aA",
+   "publish_at": "2026-12-24T19:30:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-24T18:15:51.303Z",
+   "title": "Guess the Country in 5 Seconds · 6 countries · Europe #Shorts",
+   "date": "2026-12-24"
+  },
+  {
+   "episode": "data/episodes/flags-europe-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "zFm33RjWXHU",
+   "publish_at": "2026-12-24T22:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-24T18:16:38.360Z",
+   "title": "Guess the Flag in 5 Seconds · 6 flags · Europe #Shorts",
+   "date": "2026-12-24"
+  },
+  {
+   "episode": "data/episodes/countries-short-005.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "26OOmr-vn8U",
+   "publish_at": "2026-12-25T00:30:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-24T18:17:24.062Z",
+   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "date": "2026-12-24"
+  },
+  {
+   "episode": "data/episodes/flags-short-005.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "vB8-UcETRvc",
+   "publish_at": "2026-12-25T11:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-24T18:18:10.146Z",
+   "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
+   "date": "2026-12-24"
   }
  ],
  "paused": [
@@ -575,5 +617,6 @@
    "added": "2026-12-19",
    "season": "xmas"
   }
- ]
+ ],
+ "problems": []
 }

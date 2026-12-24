@@ -1,0 +1,154 @@
+{
+ "id": "countries-easy-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "series": "Guess the Country · Easy",
+ "title": "Guess the Country by Its Shape · Easy Level (1/4) | Can You Name These 6 Countries?",
+ "level": "easy",
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Indonesia: Map data: Natural Earth · public domain",
+  "Croatia: Map data: Natural Earth · public domain",
+  "Pakistan: Map data: Natural Earth · public domain",
+  "Armenia: Map data: Natural Earth · public domain",
+  "Thailand: Map data: Natural Earth · public domain",
+  "New Zealand: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "country-id",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/id-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/id-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Laos",
+    "Brunei",
+    "Indonesia",
+    "Malaysia"
+   ],
+   "correct": 2,
+   "answer": "Indonesia",
+   "fact": "About 275 million people live in Indonesia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-hr",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/hr-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/hr-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Portugal",
+    "Croatia",
+    "Slovenia",
+    "Italy"
+   ],
+   "correct": 1,
+   "answer": "Croatia",
+   "fact": "About 4 million people live in Croatia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-pk",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/pk-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/pk-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Bhutan",
+    "India",
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "correct": 3,
+   "answer": "Pakistan",
+   "fact": "About 255 million people live in Pakistan.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-am",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/am-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/am-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Yemen",
+    "Armenia",
+    "Jordan",
+    "Lebanon"
+   ],
+   "correct": 1,
+   "answer": "Armenia",
+   "fact": "About 3 million people live in Armenia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-th",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/th-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/th-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Thailand",
+    "Malaysia",
+    "Brunei",
+    "Timor-Leste"
+   ],
+   "correct": 0,
+   "answer": "Thailand",
+   "fact": "About 66 million people live in Thailand.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-nz",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/nz-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/nz-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "New Zealand",
+    "Tonga",
+    "Tuvalu",
+    "Australia"
+   ],
+   "correct": 0,
+   "answer": "New Zealand",
+   "fact": "About 5 million people live in New Zealand.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

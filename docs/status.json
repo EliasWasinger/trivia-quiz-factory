@@ -1,14 +1,8 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-24T17:17:57.580Z",
+ "updated": "2026-12-24T18:18:10.736Z",
  "published_today": [
-  {
-   "title": "Guess the Country in 5 Seconds · 6 countries · Easy #Shorts",
-   "url": "https://youtu.be/_uZRsuF8FdY",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Guess the Flag in 5 Seconds · 6 flags · Easy #Shorts",
    "url": "https://youtu.be/qJ0ZJm89kzo",
@@ -34,10 +28,32 @@
    "format": "short"
   }
  ],
- "uploaded_total": 33,
+ "scheduled_next": [
+  {
+   "title": "Guess the Country in 5 Seconds · 6 countries · Europe #Shorts",
+   "url": "https://youtu.be/n8SZ33jk2aA",
+   "publish_at": "2026-12-24T19:30:00.000Z"
+  },
+  {
+   "title": "Guess the Flag in 5 Seconds · 6 flags · Europe #Shorts",
+   "url": "https://youtu.be/zFm33RjWXHU",
+   "publish_at": "2026-12-24T22:00:00.000Z"
+  },
+  {
+   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "url": "https://youtu.be/26OOmr-vn8U",
+   "publish_at": "2026-12-25T00:30:00.000Z"
+  },
+  {
+   "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
+   "url": "https://youtu.be/vB8-UcETRvc",
+   "publish_at": "2026-12-25T11:00:00.000Z"
+  }
+ ],
+ "uploaded_total": 37,
  "pending": {
   "long": 1,
-  "short": 3
+  "short": 2
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -62,7 +78,9 @@
   }
  },
  "notes": [
-  "Queued new episode countries-002 (long).",
-  "Queued new episode countries-short-005 (short)."
+  "Queued new episode flags-short-005 (short).",
+  "Queued new episode countries-easy-short-002 (short).",
+  "Queued new episode flags-medium-short-001 (short).",
+  "Error on countries-002 (long): fetch failed"
  ]
 }

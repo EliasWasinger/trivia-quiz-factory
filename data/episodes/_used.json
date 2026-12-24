@@ -172,7 +172,13 @@
   "country-za",
   "country-co",
   "country-af",
-  "country-az"
+  "country-az",
+  "country-id",
+  "country-hr",
+  "country-pk",
+  "country-am",
+  "country-th",
+  "country-nz"
  ],
  "food": [],
  "celebs": [],
@@ -301,7 +307,19 @@
   "flag-by",
   "flag-hr",
   "flag-cz",
-  "flag-ee"
+  "flag-ee",
+  "flag-pt",
+  "flag-vn",
+  "flag-co",
+  "flag-id",
+  "flag-az",
+  "flag-hu",
+  "flag-rs",
+  "flag-sa",
+  "flag-iq",
+  "flag-kz",
+  "flag-et",
+  "flag-bd"
  ],
  "capitals": [
   "capital-tr",
