@@ -1,14 +1,8 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-24T18:41:54.726Z",
+ "updated": "2026-12-24T22:50:05.308Z",
  "published_today": [
-  {
-   "title": "Guess the Flag in 5 Seconds · 6 flags · Easy #Shorts",
-   "url": "https://youtu.be/qJ0ZJm89kzo",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Flags of Europe Quiz | Can You Name All 40?",
    "url": "https://youtu.be/p0IHYdtaaIA",
@@ -26,19 +20,21 @@
    "url": "https://youtu.be/vtPJvVPXQy8",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Guess the Country in 5 Seconds · 6 countries · Europe #Shorts",
    "url": "https://youtu.be/n8SZ33jk2aA",
-   "publish_at": "2026-12-24T19:30:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Guess the Flag in 5 Seconds · 6 flags · Europe #Shorts",
    "url": "https://youtu.be/zFm33RjWXHU",
-   "publish_at": "2026-12-24T22:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
    "url": "https://youtu.be/26OOmr-vn8U",
@@ -50,15 +46,20 @@
    "publish_at": "2026-12-25T11:00:00.000Z"
   },
   {
+   "title": "Guess the Animal in 5 Seconds #1 · Which One Tricks You? #Shorts",
+   "url": "https://youtu.be/LnQqVPLcKbo",
+   "publish_at": "2026-12-25T13:00:00.000Z"
+  },
+  {
    "title": "Guess the Country by Its Shape | 40 Countries Quiz",
    "url": "https://youtu.be/verQen1xjNA",
    "publish_at": "2026-12-25T15:00:00.000Z"
   }
  ],
- "uploaded_total": 38,
+ "uploaded_total": 39,
  "pending": {
-  "long": 0,
-  "short": 6
+  "long": 8,
+  "short": 27
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -68,6 +69,14 @@
   },
   "countries": {
    "approved": 196
+  },
+  "animals": {
+   "approved": 85,
+   "rejected": 5
+  },
+  "fruits": {
+   "approved": 35,
+   "rejected": 2
   },
   "food": {
    "pending": 87,
