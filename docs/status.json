@@ -1,7 +1,7 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-24T18:18:10.736Z",
+ "updated": "2026-12-24T18:30:20.982Z",
  "published_today": [
   {
    "title": "Guess the Flag in 5 Seconds · 6 flags · Easy #Shorts",
@@ -53,7 +53,7 @@
  "uploaded_total": 37,
  "pending": {
   "long": 1,
-  "short": 2
+  "short": 6
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -78,9 +78,10 @@
   }
  },
  "notes": [
-  "Queued new episode flags-short-005 (short).",
-  "Queued new episode countries-easy-short-002 (short).",
-  "Queued new episode flags-medium-short-001 (short).",
+  "Queued new episode countries-short-006 (short).",
+  "Queued new episode flags-short-006 (short).",
+  "Queued new episode countries-asia-short-001 (short).",
+  "Queued new episode flags-asia-short-001 (short).",
   "Error on countries-002 (long): fetch failed"
  ]
 }

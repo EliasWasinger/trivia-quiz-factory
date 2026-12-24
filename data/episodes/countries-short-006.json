@@ -1,0 +1,154 @@
+{
+ "id": "countries-short-006",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "series": "Guess the Country",
+ "title": "Guess the Country by Its Shape | 6 Countries Quiz",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "South Korea: Map data: Natural Earth · public domain",
+  "Iceland: Map data: Natural Earth · public domain",
+  "Czech Republic: Map data: Natural Earth · public domain",
+  "Saudi Arabia: Map data: Natural Earth · public domain",
+  "Nigeria: Map data: Natural Earth · public domain",
+  "Georgia: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "country-kr",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/kr-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/kr-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "China",
+    "Japan",
+    "South Korea",
+    "Taiwan"
+   ],
+   "correct": 2,
+   "answer": "South Korea",
+   "fact": "About 51 million people live in South Korea.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-is",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/is-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/is-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Latvia",
+    "Ireland",
+    "Lithuania",
+    "Iceland"
+   ],
+   "correct": 3,
+   "answer": "Iceland",
+   "fact": "About 364,260 people live in Iceland.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-cz",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/cz-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/cz-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Ukraine",
+    "Russia",
+    "Hungary",
+    "Czech Republic"
+   ],
+   "correct": 3,
+   "answer": "Czech Republic",
+   "fact": "About 11 million people live in Czech Republic.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-sa",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/sa-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/sa-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Saudi Arabia",
+    "Lebanon",
+    "Turkey",
+    "Georgia"
+   ],
+   "correct": 0,
+   "answer": "Saudi Arabia",
+   "fact": "About 33 million people live in Saudi Arabia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ng",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ng-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ng-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Mauritania",
+    "Togo",
+    "Ivory Coast",
+    "Nigeria"
+   ],
+   "correct": 3,
+   "answer": "Nigeria",
+   "fact": "About 211 million people live in Nigeria.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ge",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ge-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ge-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Georgia",
+    "Yemen",
+    "Turkey",
+    "Israel"
+   ],
+   "correct": 0,
+   "answer": "Georgia",
+   "fact": "About 4 million people live in Georgia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

@@ -96,7 +96,7 @@
    }
   ],
   "long_plan_next": 4,
-  "short_plan_next": 12,
+  "short_plan_next": 0,
   "boost": {
    "until": "2026-12-21",
    "long_per_run": 2,
@@ -135,6 +135,30 @@
   },
   {
    "episode": "data/episodes/flags-medium-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/countries-short-006.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/flags-short-006.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/countries-asia-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/flags-asia-short-001.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true

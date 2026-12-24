@@ -1,0 +1,154 @@
+{
+ "id": "countries-asia-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "series": "Guess the Country · Asia",
+ "title": "Countries of Asia Quiz | Can You Name All 6?",
+ "level": null,
+ "region": "Asia",
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Iraq: Map data: Natural Earth · public domain",
+  "Kazakhstan: Map data: Natural Earth · public domain",
+  "Malaysia: Map data: Natural Earth · public domain",
+  "Singapore: Map data: Natural Earth · public domain",
+  "Cambodia: Map data: Natural Earth · public domain",
+  "Lebanon: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "country-iq",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/iq-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/iq-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Iraq",
+    "Syria",
+    "Yemen",
+    "Lebanon"
+   ],
+   "correct": 0,
+   "answer": "Iraq",
+   "fact": "About 38 million people live in Iraq.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-kz",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/kz-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/kz-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Tajikistan",
+    "Kazakhstan",
+    "Kyrgyzstan",
+    "Uzbekistan"
+   ],
+   "correct": 1,
+   "answer": "Kazakhstan",
+   "fact": "About 20 million people live in Kazakhstan.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-my",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/my-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/my-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Malaysia",
+    "Cambodia",
+    "Timor-Leste",
+    "Myanmar"
+   ],
+   "correct": 0,
+   "answer": "Malaysia",
+   "fact": "About 34 million people live in Malaysia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-sg",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/sg-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/sg-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Timor-Leste",
+    "Singapore",
+    "Malaysia",
+    "Cambodia"
+   ],
+   "correct": 1,
+   "answer": "Singapore",
+   "fact": "About 6 million people live in Singapore.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-kh",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/kh-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/kh-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Cambodia",
+    "Indonesia",
+    "Vietnam",
+    "Brunei"
+   ],
+   "correct": 0,
+   "answer": "Cambodia",
+   "fact": "About 17 million people live in Cambodia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-lb",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/lb-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/lb-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Iraq",
+    "Turkey",
+    "Lebanon",
+    "Armenia"
+   ],
+   "correct": 2,
+   "answer": "Lebanon",
+   "fact": "About 6 million people live in Lebanon.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

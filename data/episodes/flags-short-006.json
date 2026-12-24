@@ -1,0 +1,130 @@
+{
+ "id": "flags-short-006",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "series": "Guess the Flag",
+ "title": "Guess the Flag Quiz | Can You Name All 6 Flags?",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Afghanistan: Flag: Original: Taliban Vector: Lexicon · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg)",
+  "Armenia: Flag: Original: Stepan Malkhasyants Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg)",
+  "South Korea: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg)",
+  "Thailand: Flag: Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg)",
+  "New Zealand: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg)",
+  "Lithuania: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-af",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_the_Taliban.svg/1920px-Flag_of_the_Taliban.svg.png",
+   "fit": "contain",
+   "options": [
+    "Maldives",
+    "Iran",
+    "Afghanistan",
+    "Bangladesh"
+   ],
+   "correct": 2,
+   "answer": "Afghanistan",
+   "fact": "Its capital is Kabul.",
+   "credit": "Flag: Original: Taliban Vector: Lexicon · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-am",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_Armenia.svg/1920px-Flag_of_Armenia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Armenia",
+    "Turkey",
+    "Jordan",
+    "Cyprus"
+   ],
+   "correct": 0,
+   "answer": "Armenia",
+   "fact": "Its capital is Yerevan.",
+   "credit": "Flag: Original: Stepan Malkhasyants Vector: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-kr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/1920px-Flag_of_South_Korea.svg.png",
+   "fit": "contain",
+   "options": [
+    "North Korea",
+    "South Korea",
+    "Mongolia",
+    "Taiwan"
+   ],
+   "correct": 1,
+   "answer": "South Korea",
+   "fact": "Its capital is Seoul.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-th",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/1920px-Flag_of_Thailand.svg.png",
+   "fit": "contain",
+   "options": [
+    "Brunei",
+    "Cambodia",
+    "Vietnam",
+    "Thailand"
+   ],
+   "correct": 3,
+   "answer": "Thailand",
+   "fact": "Its capital is Bangkok.",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-nz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/1920px-Flag_of_New_Zealand.svg.png",
+   "fit": "contain",
+   "options": [
+    "Fiji",
+    "Samoa",
+    "New Zealand",
+    "Solomon Islands"
+   ],
+   "correct": 2,
+   "answer": "New Zealand",
+   "fact": "Its capital is Wellington.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lt",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/1920px-Flag_of_Lithuania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Lithuania",
+    "Finland",
+    "Latvia",
+    "Iceland"
+   ],
+   "correct": 0,
+   "answer": "Lithuania",
+   "fact": "Its capital is Vilnius.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

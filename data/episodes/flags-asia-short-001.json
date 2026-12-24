@@ -1,0 +1,130 @@
+{
+ "id": "flags-asia-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "series": "Guess the Flag · Asia",
+ "title": "Flags of Asia Quiz | Can You Name All 6?",
+ "level": null,
+ "region": "Asia",
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Pakistan: Flag: User:Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg)",
+  "Georgia: Flag: Last update by MapGrid SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg)",
+  "Malaysia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg)",
+  "Syria: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg)",
+  "Singapore: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg)",
+  "Lebanon: Flag: Henri Pharaon · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-pk",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/1920px-Flag_of_Pakistan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Nepal",
+    "Pakistan",
+    "India",
+    "Iran"
+   ],
+   "correct": 1,
+   "answer": "Pakistan",
+   "fact": "Its capital is Islamabad.",
+   "credit": "Flag: User:Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ge",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Georgia.svg/1920px-Flag_of_Georgia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Georgia",
+    "Turkey",
+    "Israel",
+    "United Arab Emirates"
+   ],
+   "correct": 0,
+   "answer": "Georgia",
+   "fact": "Its capital is Tbilisi.",
+   "credit": "Flag: Last update by MapGrid SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-my",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/1920px-Flag_of_Malaysia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Brunei",
+    "Malaysia",
+    "Timor-Leste",
+    "Singapore"
+   ],
+   "correct": 1,
+   "answer": "Malaysia",
+   "fact": "Its capital is Kuala Lumpur.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sy",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/1920px-Flag_of_Syria_%282025-%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Azerbaijan",
+    "Syria",
+    "United Arab Emirates",
+    "Iraq"
+   ],
+   "correct": 1,
+   "answer": "Syria",
+   "fact": "Its capital is Damascus.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/1920px-Flag_of_Singapore.svg.png",
+   "fit": "contain",
+   "options": [
+    "Myanmar",
+    "Singapore",
+    "Cambodia",
+    "Thailand"
+   ],
+   "correct": 1,
+   "answer": "Singapore",
+   "fact": "Its capital is Singapore.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lb",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Flag_of_Lebanon.svg/1920px-Flag_of_Lebanon.svg.png",
+   "fit": "contain",
+   "options": [
+    "Cyprus",
+    "Georgia",
+    "Lebanon",
+    "Azerbaijan"
+   ],
+   "correct": 2,
+   "answer": "Lebanon",
+   "fact": "Its capital is Beirut.",
+   "credit": "Flag: Henri Pharaon · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}
