@@ -1,0 +1,936 @@
+{
+ "id": "countries-002",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "long",
+ "series": "Guess the Country",
+ "title": "Guess the Country by Its Shape | 40 Countries Quiz",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Australia: Map data: Natural Earth · public domain",
+  "Portugal: Map data: Natural Earth · public domain",
+  "Estonia: Map data: Natural Earth · public domain",
+  "Lithuania: Map data: Natural Earth · public domain",
+  "Serbia: Map data: Natural Earth · public domain",
+  "Saudi Arabia: Map data: Natural Earth · public domain",
+  "Nigeria: Map data: Natural Earth · public domain",
+  "Georgia: Map data: Natural Earth · public domain",
+  "Kazakhstan: Map data: Natural Earth · public domain",
+  "Ethiopia: Map data: Natural Earth · public domain",
+  "Bangladesh: Map data: Natural Earth · public domain",
+  "Venezuela: Map data: Natural Earth · public domain",
+  "Slovakia: Map data: Natural Earth · public domain",
+  "Syria: Map data: Natural Earth · public domain",
+  "Kenya: Map data: Natural Earth · public domain",
+  "Sudan: Map data: Natural Earth · public domain",
+  "DR Congo: Map data: Natural Earth · public domain",
+  "Morocco: Map data: Natural Earth · public domain",
+  "Luxembourg: Map data: Natural Earth · public domain",
+  "Peru: Map data: Natural Earth · public domain",
+  "Andorra: Map data: Natural Earth · public domain",
+  "Cambodia: Map data: Natural Earth · public domain",
+  "Singapore: Map data: Natural Earth · public domain",
+  "Slovenia: Map data: Natural Earth · public domain",
+  "Lebanon: Map data: Natural Earth · public domain",
+  "Tunisia: Map data: Natural Earth · public domain",
+  "North Macedonia: Map data: Natural Earth · public domain",
+  "Somalia: Map data: Natural Earth · public domain",
+  "Angola: Map data: Natural Earth · public domain",
+  "Nepal: Map data: Natural Earth · public domain",
+  "Uruguay: Map data: Natural Earth · public domain",
+  "Mongolia: Map data: Natural Earth · public domain",
+  "Montenegro: Map data: Natural Earth · public domain",
+  "Monaco: Map data: Natural Earth · public domain",
+  "Madagascar: Map data: Natural Earth · public domain",
+  "Tanzania: Map data: Natural Earth · public domain",
+  "Zimbabwe: Map data: Natural Earth · public domain",
+  "Namibia: Map data: Natural Earth · public domain",
+  "Taiwan: Map data: Natural Earth · public domain",
+  "Ecuador: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "country-au",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/au-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/au-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Tuvalu",
+    "Australia",
+    "Fiji",
+    "New Zealand"
+   ],
+   "correct": 1,
+   "answer": "Australia",
+   "fact": "About 28 million people live in Australia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-pt",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/pt-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/pt-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "North Macedonia",
+    "Malta",
+    "Portugal",
+    "Albania"
+   ],
+   "correct": 2,
+   "answer": "Portugal",
+   "fact": "About 10 million people live in Portugal.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ee",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ee-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ee-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Iceland",
+    "Norway",
+    "Sweden",
+    "Estonia"
+   ],
+   "correct": 3,
+   "answer": "Estonia",
+   "fact": "About 1 million people live in Estonia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-lt",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/lt-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/lt-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Norway",
+    "Latvia",
+    "United Kingdom",
+    "Lithuania"
+   ],
+   "correct": 3,
+   "answer": "Lithuania",
+   "fact": "About 3 million people live in Lithuania.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-rs",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/rs-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/rs-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Italy",
+    "Greece",
+    "Spain",
+    "Serbia"
+   ],
+   "correct": 3,
+   "answer": "Serbia",
+   "fact": "About 7 million people live in Serbia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-sa",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/sa-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/sa-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Turkey",
+    "Yemen",
+    "United Arab Emirates",
+    "Saudi Arabia"
+   ],
+   "correct": 3,
+   "answer": "Saudi Arabia",
+   "fact": "About 33 million people live in Saudi Arabia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ng",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ng-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ng-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Benin",
+    "Mali",
+    "Nigeria",
+    "Mauritania"
+   ],
+   "correct": 2,
+   "answer": "Nigeria",
+   "fact": "About 211 million people live in Nigeria.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ge",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ge-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ge-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Armenia",
+    "Azerbaijan",
+    "Iraq",
+    "Georgia"
+   ],
+   "correct": 3,
+   "answer": "Georgia",
+   "fact": "About 4 million people live in Georgia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-kz",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/kz-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/kz-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Kyrgyzstan",
+    "Kazakhstan",
+    "Tajikistan",
+    "Uzbekistan"
+   ],
+   "correct": 1,
+   "answer": "Kazakhstan",
+   "fact": "About 20 million people live in Kazakhstan.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-et",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/et-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/et-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Ethiopia",
+    "Rwanda",
+    "Zambia",
+    "Mozambique"
+   ],
+   "correct": 0,
+   "answer": "Ethiopia",
+   "fact": "About 129 million people live in Ethiopia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-bd",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/bd-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/bd-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Iran",
+    "Nepal",
+    "Bhutan",
+    "Bangladesh"
+   ],
+   "correct": 3,
+   "answer": "Bangladesh",
+   "fact": "About 171 million people live in Bangladesh.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ve",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ve-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ve-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Venezuela",
+    "Peru",
+    "Uruguay",
+    "Paraguay"
+   ],
+   "correct": 0,
+   "answer": "Venezuela",
+   "fact": "About 31 million people live in Venezuela.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-sk",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/sk-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/sk-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Slovakia",
+    "Czech Republic",
+    "Bulgaria",
+    "Belarus"
+   ],
+   "correct": 0,
+   "answer": "Slovakia",
+   "fact": "About 5 million people live in Slovakia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-sy",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/sy-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/sy-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Syria",
+    "Georgia",
+    "Armenia",
+    "United Arab Emirates"
+   ],
+   "correct": 0,
+   "answer": "Syria",
+   "fact": "About 24 million people live in Syria.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ke",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ke-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ke-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Kenya",
+    "Zimbabwe",
+    "Mozambique",
+    "Rwanda"
+   ],
+   "correct": 0,
+   "answer": "Kenya",
+   "fact": "About 48 million people live in Kenya.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-sd",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/sd-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/sd-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Egypt",
+    "Sudan",
+    "Morocco",
+    "Tunisia"
+   ],
+   "correct": 1,
+   "answer": "Sudan",
+   "fact": "About 41 million people live in Sudan.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-cd",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/cd-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/cd-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "DR Congo",
+    "Equatorial Guinea",
+    "São Tomé and Príncipe",
+    "Congo"
+   ],
+   "correct": 0,
+   "answer": "DR Congo",
+   "fact": "About 106 million people live in DR Congo.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ma",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ma-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ma-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Algeria",
+    "Morocco",
+    "Egypt",
+    "Sudan"
+   ],
+   "correct": 1,
+   "answer": "Morocco",
+   "fact": "About 37 million people live in Morocco.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-lu",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/lu-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/lu-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "France",
+    "Belgium",
+    "Austria",
+    "Luxembourg"
+   ],
+   "correct": 3,
+   "answer": "Luxembourg",
+   "fact": "About 690,959 people live in Luxembourg.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-pe",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/pe-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/pe-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Peru",
+    "Chile",
+    "Argentina",
+    "Ecuador"
+   ],
+   "correct": 0,
+   "answer": "Peru",
+   "fact": "About 34 million people live in Peru.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ad",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ad-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ad-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Slovenia",
+    "Vatican City",
+    "Portugal",
+    "Andorra"
+   ],
+   "correct": 3,
+   "answer": "Andorra",
+   "fact": "About 89,752 people live in Andorra.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-kh",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/kh-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/kh-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Timor-Leste",
+    "Myanmar",
+    "Laos",
+    "Cambodia"
+   ],
+   "correct": 3,
+   "answer": "Cambodia",
+   "fact": "About 17 million people live in Cambodia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-sg",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/sg-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/sg-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Thailand",
+    "Singapore",
+    "Timor-Leste",
+    "Brunei"
+   ],
+   "correct": 1,
+   "answer": "Singapore",
+   "fact": "About 6 million people live in Singapore.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-si",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/si-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/si-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Croatia",
+    "Portugal",
+    "Spain",
+    "Slovenia"
+   ],
+   "correct": 3,
+   "answer": "Slovenia",
+   "fact": "About 2 million people live in Slovenia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-lb",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/lb-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/lb-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "United Arab Emirates",
+    "Lebanon",
+    "Israel",
+    "Georgia"
+   ],
+   "correct": 1,
+   "answer": "Lebanon",
+   "fact": "About 6 million people live in Lebanon.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-tn",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/tn-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/tn-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Algeria",
+    "Morocco",
+    "Tunisia",
+    "Sudan"
+   ],
+   "correct": 2,
+   "answer": "Tunisia",
+   "fact": "About 12 million people live in Tunisia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-mk",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/mk-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/mk-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "North Macedonia",
+    "Serbia",
+    "Portugal",
+    "Slovenia"
+   ],
+   "correct": 0,
+   "answer": "North Macedonia",
+   "fact": "About 2 million people live in North Macedonia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-so",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/so-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/so-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Somalia",
+    "Uganda",
+    "Eritrea",
+    "Djibouti"
+   ],
+   "correct": 0,
+   "answer": "Somalia",
+   "fact": "About 11 million people live in Somalia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ao",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ao-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ao-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "São Tomé and Príncipe",
+    "Congo",
+    "Angola",
+    "Gabon"
+   ],
+   "correct": 2,
+   "answer": "Angola",
+   "fact": "About 37 million people live in Angola.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-np",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/np-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/np-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Bangladesh",
+    "Nepal",
+    "Iran",
+    "India"
+   ],
+   "correct": 1,
+   "answer": "Nepal",
+   "fact": "About 29 million people live in Nepal.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-uy",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/uy-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/uy-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Peru",
+    "Suriname",
+    "Bolivia",
+    "Uruguay"
+   ],
+   "correct": 3,
+   "answer": "Uruguay",
+   "fact": "About 3 million people live in Uruguay.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-mn",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/mn-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/mn-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "South Korea",
+    "Japan",
+    "Mongolia",
+    "China"
+   ],
+   "correct": 2,
+   "answer": "Mongolia",
+   "fact": "About 3 million people live in Mongolia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-me",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/me-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/me-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Croatia",
+    "Montenegro",
+    "Italy",
+    "Spain"
+   ],
+   "correct": 1,
+   "answer": "Montenegro",
+   "fact": "About 617,213 people live in Montenegro.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-mc",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/mc-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/mc-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Luxembourg",
+    "Austria",
+    "France",
+    "Monaco"
+   ],
+   "correct": 3,
+   "answer": "Monaco",
+   "fact": "About 38,857 people live in Monaco.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-mg",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/mg-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/mg-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Eritrea",
+    "Zambia",
+    "Madagascar",
+    "Burundi"
+   ],
+   "correct": 2,
+   "answer": "Madagascar",
+   "fact": "About 32 million people live in Madagascar.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-tz",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/tz-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/tz-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Tanzania",
+    "Uganda",
+    "Zimbabwe",
+    "Zambia"
+   ],
+   "correct": 0,
+   "answer": "Tanzania",
+   "fact": "About 57 million people live in Tanzania.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-zw",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/zw-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/zw-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Zambia",
+    "Rwanda",
+    "Zimbabwe",
+    "Burundi"
+   ],
+   "correct": 2,
+   "answer": "Zimbabwe",
+   "fact": "About 15 million people live in Zimbabwe.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-na",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/na-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/na-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Lesotho",
+    "Eswatini",
+    "Botswana",
+    "Namibia"
+   ],
+   "correct": 3,
+   "answer": "Namibia",
+   "fact": "About 3 million people live in Namibia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-tw",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/tw-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/tw-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Taiwan",
+    "China",
+    "South Korea",
+    "Mongolia"
+   ],
+   "correct": 0,
+   "answer": "Taiwan",
+   "fact": "About 23 million people live in Taiwan.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ec",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ec-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ec-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Argentina",
+    "Peru",
+    "Venezuela",
+    "Ecuador"
+   ],
+   "correct": 3,
+   "answer": "Ecuador",
+   "fact": "About 17 million people live in Ecuador.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

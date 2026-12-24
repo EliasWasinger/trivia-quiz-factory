@@ -1,0 +1,154 @@
+{
+ "id": "countries-short-005",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "series": "Guess the Country",
+ "title": "Guess the Country by Its Shape | 6 Countries Quiz",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Argentina: Map data: Natural Earth · public domain",
+  "Vietnam: Map data: Natural Earth · public domain",
+  "South Africa: Map data: Natural Earth · public domain",
+  "Colombia: Map data: Natural Earth · public domain",
+  "Afghanistan: Map data: Natural Earth · public domain",
+  "Azerbaijan: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "country-ar",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ar-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ar-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Ecuador",
+    "Peru",
+    "Argentina",
+    "Bolivia"
+   ],
+   "correct": 2,
+   "answer": "Argentina",
+   "fact": "About 47 million people live in Argentina.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-vn",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/vn-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/vn-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Vietnam",
+    "Thailand",
+    "Indonesia",
+    "Malaysia"
+   ],
+   "correct": 0,
+   "answer": "Vietnam",
+   "fact": "About 96 million people live in Vietnam.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-za",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/za-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/za-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Eswatini",
+    "Namibia",
+    "South Africa",
+    "Lesotho"
+   ],
+   "correct": 2,
+   "answer": "South Africa",
+   "fact": "About 62 million people live in South Africa.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-co",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/co-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/co-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Suriname",
+    "Bolivia",
+    "Ecuador",
+    "Colombia"
+   ],
+   "correct": 3,
+   "answer": "Colombia",
+   "fact": "About 52 million people live in Colombia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-af",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/af-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/af-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Bangladesh",
+    "Afghanistan",
+    "Nepal",
+    "Bhutan"
+   ],
+   "correct": 1,
+   "answer": "Afghanistan",
+   "fact": "About 41 million people live in Afghanistan.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-az",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/az-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/az-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Azerbaijan",
+    "Lebanon",
+    "Armenia",
+    "Yemen"
+   ],
+   "correct": 0,
+   "answer": "Azerbaijan",
+   "fact": "About 10 million people live in Azerbaijan.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

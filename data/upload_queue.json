@@ -95,8 +95,8 @@
     "region": "Asia"
    }
   ],
-  "long_plan_next": 3,
-  "short_plan_next": 8,
+  "long_plan_next": 4,
+  "short_plan_next": 9,
   "boost": {
    "until": "2026-12-21",
    "long_per_run": 2,
@@ -108,12 +108,6 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/flags-short-004.json",
-   "format": "short",
-   "added": "2026-12-23",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/countries-europe-short-001.json",
    "format": "short",
    "added": "2026-12-23",
@@ -121,6 +115,18 @@
   },
   {
    "episode": "data/episodes/flags-europe-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/countries-002.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/countries-short-005.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
@@ -450,6 +456,17 @@
    "privacy": "public",
    "uploaded_at": "2026-12-24T02:44:22.736Z",
    "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
+   "date": "2026-12-24"
+  },
+  {
+   "episode": "data/episodes/flags-short-004.json",
+   "format": "short",
+   "added": "2026-12-23",
+   "auto": true,
+   "video_id": "vtPJvVPXQy8",
+   "privacy": "public",
+   "uploaded_at": "2026-12-24T17:17:56.845Z",
+   "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
    "date": "2026-12-24"
   }
  ],

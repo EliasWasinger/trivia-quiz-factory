@@ -1,7 +1,7 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-24T02:44:23.433Z",
+ "updated": "2026-12-24T17:17:57.580Z",
  "published_today": [
   {
    "title": "Guess the Country in 5 Seconds · 6 countries · Easy #Shorts",
@@ -26,11 +26,17 @@
    "url": "https://youtu.be/ry4PCfgNVGk",
    "privacy": "public",
    "format": "short"
+  },
+  {
+   "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
+   "url": "https://youtu.be/vtPJvVPXQy8",
+   "privacy": "public",
+   "format": "short"
   }
  ],
- "uploaded_total": 32,
+ "uploaded_total": 33,
  "pending": {
-  "long": 0,
+  "long": 1,
   "short": 3
  },
  "thumbnails_pending": 0,
@@ -56,6 +62,7 @@
   }
  },
  "notes": [
-  "Queued new episode flags-europe-short-001 (short)."
+  "Queued new episode countries-002 (long).",
+  "Queued new episode countries-short-005 (short)."
  ]
 }
