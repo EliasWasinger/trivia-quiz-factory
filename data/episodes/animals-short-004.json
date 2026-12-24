@@ -1,0 +1,130 @@
+{
+ "id": "animals-short-004",
+ "channel": "The Guess Gallery",
+ "theme": "animals",
+ "format": "short",
+ "series": "Guess the Animal",
+ "title": "Guess 6 Animals | Easy, Medium, Hard, Impossible",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Walrus: Photo: Nixette · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg)",
+  "Scarlet Macaw: Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg)",
+  "Atlantic Puffin: Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg)",
+  "Ring-tailed Lemur: Photo: Alex Dunkel (Maky) · CC BY 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lemur_catta_001.jpg)",
+  "Mute Swan: Photo: Geni · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mute_Swan_Emsworth2.JPG)",
+  "Nile Crocodile: Photo: Tim Muttoo · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus6.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "animals-walrus",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg/1280px-Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg",
+   "fit": "cover",
+   "options": [
+    "Moose",
+    "Cheetah",
+    "Red Fox",
+    "Walrus"
+   ],
+   "correct": 3,
+   "answer": "Walrus",
+   "fact": "Both males and females have tusks.",
+   "credit": "Photo: Nixette · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-scarlet-macaw",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/1280px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg",
+   "fit": "cover",
+   "options": [
+    "Mute Swan",
+    "Atlantic Puffin",
+    "Scarlet Macaw",
+    "Barn Owl"
+   ],
+   "correct": 2,
+   "answer": "Scarlet Macaw",
+   "fact": "The national bird of Honduras.",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-atlantic-puffin",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Puffin_%28Fratercula_arctica%29.jpg/1280px-Puffin_%28Fratercula_arctica%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Mute Swan",
+    "Toco Toucan",
+    "Emu",
+    "Atlantic Puffin"
+   ],
+   "correct": 3,
+   "answer": "Atlantic Puffin",
+   "fact": "Its beak is brightest in the breeding season.",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-ring-tailed-lemur",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lemur_catta_001.jpg/1280px-Lemur_catta_001.jpg",
+   "fit": "cover",
+   "options": [
+    "Walrus",
+    "Red Panda",
+    "Ring-tailed Lemur",
+    "Warthog"
+   ],
+   "correct": 2,
+   "answer": "Ring-tailed Lemur",
+   "fact": "In the wild, lemurs live only on Madagascar.",
+   "credit": "Photo: Alex Dunkel (Maky) · CC BY 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-mute-swan",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/1280px-Mute_Swan_Emsworth2.JPG",
+   "fit": "cover",
+   "options": [
+    "Mute Swan",
+    "Common Kingfisher",
+    "Emu",
+    "Toco Toucan"
+   ],
+   "correct": 0,
+   "answer": "Mute Swan",
+   "fact": "One of the heaviest birds that can fly.",
+   "credit": "Photo: Geni · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-nile-crocodile",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Crocodylus_niloticus6.jpg",
+   "fit": "cover",
+   "options": [
+    "Nile Crocodile",
+    "Red-eyed Tree Frog",
+    "Panther Chameleon",
+    "Green Iguana"
+   ],
+   "correct": 0,
+   "answer": "Nile Crocodile",
+   "fact": "It carries its newborn babies gently in its mouth.",
+   "credit": "Photo: Tim Muttoo · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

@@ -1,0 +1,2166 @@
+{
+ "theme": "animals",
+ "generated": "2026-12-24",
+ "items": [
+  {
+   "id": "animals-lion",
+   "theme": "animals",
+   "answer": {
+    "en": "Lion"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 999,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Lion_in_masai_mara.jpg/1280px-Lion_in_masai_mara.jpg",
+   "fit": "cover",
+   "credit": "Photo: Sumit.pamnani at English Wikipedia · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q140",
+    "commons": "https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg"
+   },
+   "fact": "Female lions do most of the hunting.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-african-elephant",
+   "theme": "animals",
+   "answer": {
+    "en": "African Elephant"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 998,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/1280px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+   "fit": "cover",
+   "credit": "Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q36557",
+    "commons": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "fact": "The largest land animal alive today.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-giraffe",
+   "theme": "animals",
+   "answer": {
+    "en": "Giraffe"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 997,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Giraffen.jpg/1280px-Giraffen.jpg",
+   "fit": "cover",
+   "credit": "Photo: John Walker · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q862089",
+    "commons": "https://commons.wikimedia.org/wiki/File:Giraffen.jpg"
+   },
+   "fact": "A giraffe has seven neck bones, just like you.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-tiger",
+   "theme": "animals",
+   "answer": {
+    "en": "Tiger"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 996,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Adult_male_Royal_Bengal_tiger.jpg/1280px-Adult_male_Royal_Bengal_tiger.jpg",
+   "fit": "cover",
+   "credit": "Photo: Seemaleena · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q19939",
+    "commons": "https://commons.wikimedia.org/wiki/File:Adult_male_Royal_Bengal_tiger.jpg"
+   },
+   "fact": "Its stripes are on the skin too, not only on the fur.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-giant-panda",
+   "theme": "animals",
+   "answer": {
+    "en": "Giant Panda"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 995,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Giant_Panda_2004-03-2.jpg/1280px-Giant_Panda_2004-03-2.jpg",
+   "fit": "cover",
+   "credit": "Photo: Jeff Kubina · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q33602",
+    "commons": "https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg"
+   },
+   "fact": "Bamboo makes up almost all of its food.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-red-kangaroo",
+   "theme": "animals",
+   "answer": {
+    "en": "Red Kangaroo"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 994,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Red_kangaroo_-_melbourne_zoo.jpg/1280px-Red_kangaroo_-_melbourne_zoo.jpg",
+   "fit": "cover",
+   "credit": "Photo: GFDL 1.2 · Wikimedia Commons",
+   "license": "GFDL 1.2",
+   "source": {
+    "wikidata": "Q104831614",
+    "commons": "https://commons.wikimedia.org/wiki/File:Red_kangaroo_-_melbourne_zoo.jpg"
+   },
+   "fact": "The largest marsupial in the world.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "license: GFDL 1.2"
+   }
+  },
+  {
+   "id": "animals-bald-eagle",
+   "theme": "animals",
+   "answer": {
+    "en": "Bald Eagle"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 993,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg/1280px-Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg",
+   "fit": "cover",
+   "credit": "Photo: Lewis Hulbert · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q127216",
+    "commons": "https://commons.wikimedia.org/wiki/File:Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg"
+   },
+   "fact": "It is not bald: its head is covered in white feathers.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-polar-bear",
+   "theme": "animals",
+   "answer": {
+    "en": "Polar Bear"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 992,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Polar_bear_%28Ursus_maritimus%29_in_the_drift_ice_region_north_of_Svalbard.jpg/1280px-Polar_bear_%28Ursus_maritimus%29_in_the_drift_ice_region_north_of_Svalbard.jpg",
+   "fit": "cover",
+   "credit": "Photo: Andreas Weith · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q33609",
+    "commons": "https://commons.wikimedia.org/wiki/File:Polar_bear_(Ursus_maritimus)_in_the_drift_ice_region_north_of_Svalbard.jpg"
+   },
+   "fact": "Under the white fur, its skin is black.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-koala",
+   "theme": "animals",
+   "answer": {
+    "en": "Koala"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 991,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Koala_climbing_tree.jpg",
+   "fit": "cover",
+   "credit": "Photo: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q36101",
+    "commons": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+   },
+   "fact": "Its fingerprints look remarkably like human ones.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-emperor-penguin",
+   "theme": "animals",
+   "answer": {
+    "en": "Emperor Penguin"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 990,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg",
+   "fit": "contain",
+   "credit": "Photo: Ian Duffy from UK · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q161829",
+    "commons": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg"
+   },
+   "fact": "The males keep the egg warm on their feet through the Antarctic winter.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small"
+   }
+  },
+  {
+   "id": "animals-hippopotamus",
+   "theme": "animals",
+   "answer": {
+    "en": "Hippopotamus"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 989,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hippo_%28Hippopotamus_amphibius%29_%2816485955207%29.jpg/1280px-Hippo_%28Hippopotamus_amphibius%29_%2816485955207%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Bernard DUPONT from FRANCE · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q34505",
+    "commons": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg"
+   },
+   "fact": "Its closest living relatives are whales and dolphins.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-ostrich",
+   "theme": "animals",
+   "answer": {
+    "en": "Ostrich"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 988,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Autruche_d%27Afrique_%28Struthio_camelus%29_%282%29.jpg/1280px-Autruche_d%27Afrique_%28Struthio_camelus%29_%282%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Gzen92 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q17592",
+    "commons": "https://commons.wikimedia.org/wiki/File:Autruche_d%27Afrique_(Struthio_camelus)_(2).jpg"
+   },
+   "fact": "The largest bird, and the fastest on two legs.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-cheetah",
+   "theme": "animals",
+   "answer": {
+    "en": "Cheetah"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 987,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Cheetah_%28Acinonyx_jubatus%29_female_2.jpg/1280px-Cheetah_%28Acinonyx_jubatus%29_female_2.jpg",
+   "fit": "cover",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q23907",
+    "commons": "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg"
+   },
+   "fact": "The fastest animal on land.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-red-fox",
+   "theme": "animals",
+   "answer": {
+    "en": "Red Fox"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 986,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vulpes_vulpes_Mallnitz_01.jpg/1280px-Vulpes_vulpes_Mallnitz_01.jpg",
+   "fit": "cover",
+   "credit": "Photo: Uoaei1 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q8332",
+    "commons": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Mallnitz_01.jpg"
+   },
+   "fact": "It can hear a mouse moving under the snow.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-american-flamingo",
+   "theme": "animals",
+   "answer": {
+    "en": "American Flamingo"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 985,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg/1280px-Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg",
+   "fit": "cover",
+   "credit": "Photo: Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons",
+   "license": "CC0",
+   "source": {
+    "wikidata": "Q208004",
+    "commons": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg"
+   },
+   "fact": "Its pink colour comes from its food.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-gorilla",
+   "theme": "animals",
+   "answer": {
+    "en": "Gorilla"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 984,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gorille.jpg/1280px-Gorille.jpg",
+   "fit": "cover",
+   "credit": "Photo: Macinate · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q737838",
+    "commons": "https://commons.wikimedia.org/wiki/File:Gorille.jpg"
+   },
+   "fact": "Adult males are called silverbacks, for the grey hair on their backs.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-green-sea-turtle",
+   "theme": "animals",
+   "answer": {
+    "en": "Green Sea Turtle"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 983,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/1280px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+   "fit": "cover",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q199458",
+    "commons": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
+   },
+   "fact": "Females return to the area where they were born to lay their eggs.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-raccoon",
+   "theme": "animals",
+   "answer": {
+    "en": "Raccoon"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 982,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Raccoon_in_Central_Park_%2835264%29.jpg/1280px-Raccoon_in_Central_Park_%2835264%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q121439",
+    "commons": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg"
+   },
+   "fact": "It explores its food mostly by touch, with very sensitive front paws.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-snowy-owl",
+   "theme": "animals",
+   "answer": {
+    "en": "Snowy Owl"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 981,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bubo_scandiacus_male_Muskegon.jpg",
+   "fit": "cover",
+   "credit": "Photo: Bill Bouton from San Luis Obispo, CA, USA · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q170177",
+    "commons": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg"
+   },
+   "fact": "Unlike most owls, it often hunts by day.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-walrus",
+   "theme": "animals",
+   "answer": {
+    "en": "Walrus"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 980,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg/1280px-Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg",
+   "fit": "cover",
+   "credit": "Photo: Nixette · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q40994",
+    "commons": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg"
+   },
+   "fact": "Both males and females have tusks.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-toco-toucan",
+   "theme": "animals",
+   "answer": {
+    "en": "Toco Toucan"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 979,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+   "fit": "cover",
+   "credit": "Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q376038",
+    "commons": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "fact": "Its huge beak also helps it lose heat.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-meerkat",
+   "theme": "animals",
+   "answer": {
+    "en": "Meerkat"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 978,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Meerkat_%28Suricata_suricatta%29.jpg/1280px-Meerkat_%28Suricata_suricatta%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q134015",
+    "commons": "https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta).jpg"
+   },
+   "fact": "One of the group always stands guard while the others look for food.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-emu",
+   "theme": "animals",
+   "answer": {
+    "en": "Emu"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 977,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Emu_1_-_Tidbinbilla.jpg/1280px-Emu_1_-_Tidbinbilla.jpg",
+   "fit": "cover",
+   "credit": "Photo: JJ Harrison (https://www.jjharrison.com.au/) · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q93208",
+    "commons": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg"
+   },
+   "fact": "The second tallest bird in the world.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-scarlet-macaw",
+   "theme": "animals",
+   "answer": {
+    "en": "Scarlet Macaw"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 976,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/1280px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg",
+   "fit": "cover",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q243761",
+    "commons": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg"
+   },
+   "fact": "The national bird of Honduras.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-moose",
+   "theme": "animals",
+   "answer": {
+    "en": "Moose"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 975,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Elk-telemark.jpg/1280px-Elk-telemark.jpg",
+   "fit": "cover",
+   "credit": "Photo: Badzil · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q35517",
+    "commons": "https://commons.wikimedia.org/wiki/File:Elk-telemark.jpg"
+   },
+   "fact": "The largest member of the deer family.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-atlantic-puffin",
+   "theme": "animals",
+   "answer": {
+    "en": "Atlantic Puffin"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 974,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Puffin_%28Fratercula_arctica%29.jpg/1280px-Puffin_%28Fratercula_arctica%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q26685",
+    "commons": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
+   },
+   "fact": "Its beak is brightest in the breeding season.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-ring-tailed-lemur",
+   "theme": "animals",
+   "answer": {
+    "en": "Ring-tailed Lemur"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 973,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lemur_catta_001.jpg/1280px-Lemur_catta_001.jpg",
+   "fit": "cover",
+   "credit": "Photo: Alex Dunkel (Maky) · CC BY 3.0 · Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "source": {
+    "wikidata": "Q185385",
+    "commons": "https://commons.wikimedia.org/wiki/File:Lemur_catta_001.jpg"
+   },
+   "fact": "In the wild, lemurs live only on Madagascar.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-mute-swan",
+   "theme": "animals",
+   "answer": {
+    "en": "Mute Swan"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 972,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/1280px-Mute_Swan_Emsworth2.JPG",
+   "fit": "cover",
+   "credit": "Photo: Geni · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q25402",
+    "commons": "https://commons.wikimedia.org/wiki/File:Mute_Swan_Emsworth2.JPG"
+   },
+   "fact": "One of the heaviest birds that can fly.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-nile-crocodile",
+   "theme": "animals",
+   "answer": {
+    "en": "Nile Crocodile"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 971,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Crocodylus_niloticus6.jpg",
+   "fit": "cover",
+   "credit": "Photo: Tim Muttoo · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q168745",
+    "commons": "https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus6.jpg"
+   },
+   "fact": "It carries its newborn babies gently in its mouth.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-barn-owl",
+   "theme": "animals",
+   "answer": {
+    "en": "Barn Owl"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 970,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Tyto_alba_tylluan_wen_detail.jpg/1280px-Tyto_alba_tylluan_wen_detail.jpg",
+   "fit": "cover",
+   "credit": "Photo: User:Alun Williams333 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q25317",
+    "commons": "https://commons.wikimedia.org/wiki/File:Tyto_alba_tylluan_wen_detail.jpg"
+   },
+   "fact": "Its heart-shaped face works like a dish that collects sound.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-warthog",
+   "theme": "animals",
+   "answer": {
+    "en": "Warthog"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 969,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Nolan_warthog_%28Phacochoerus_africanus_africanus%29.jpg/1280px-Nolan_warthog_%28Phacochoerus_africanus_africanus%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q183255",
+    "commons": "https://commons.wikimedia.org/wiki/File:Nolan_warthog_(Phacochoerus_africanus_africanus).jpg"
+   },
+   "fact": "It often kneels on its front legs to graze.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-king-cobra",
+   "theme": "animals",
+   "answer": {
+    "en": "King Cobra"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 968,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ophiophagus_hannah_381373252.jpg/1280px-Ophiophagus_hannah_381373252.jpg",
+   "fit": "cover",
+   "credit": "Photo: Max Tibby · CC0 · Wikimedia Commons",
+   "license": "CC0",
+   "source": {
+    "wikidata": "Q48186",
+    "commons": "https://commons.wikimedia.org/wiki/File:Ophiophagus_hannah_381373252.jpg"
+   },
+   "fact": "The longest venomous snake in the world.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-red-panda",
+   "theme": "animals",
+   "answer": {
+    "en": "Red Panda"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 967,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/RedPanda_SingalilaNationalPark_DFrame.jpg",
+   "fit": "cover",
+   "credit": "Photo: Ajit Hota · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q41960",
+    "commons": "https://commons.wikimedia.org/wiki/File:RedPanda_SingalilaNationalPark_DFrame.jpg"
+   },
+   "fact": "It was described before the giant panda, which it is not closely related to.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-komodo-dragon",
+   "theme": "animals",
+   "answer": {
+    "en": "Komodo Dragon"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 966,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Komodo_dragon_Varanus_komodoensis_Ragunan_Zoo_2.JPG/1280px-Komodo_dragon_Varanus_komodoensis_Ragunan_Zoo_2.JPG",
+   "fit": "cover",
+   "credit": "Photo: Midori · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q4504",
+    "commons": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_Varanus_komodoensis_Ragunan_Zoo_2.JPG"
+   },
+   "fact": "The largest lizard alive today.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-bactrian-camel",
+   "theme": "animals",
+   "answer": {
+    "en": "Bactrian Camel"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 965,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2011_Trampeltier_1528.JPG/1280px-2011_Trampeltier_1528.JPG",
+   "fit": "cover",
+   "credit": "Photo: J. Patrick Fischer · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q132922",
+    "commons": "https://commons.wikimedia.org/wiki/File:2011_Trampeltier_1528.JPG"
+   },
+   "fact": "Two humps: the one-humped camel is the dromedary.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-common-kingfisher",
+   "theme": "animals",
+   "answer": {
+    "en": "Common Kingfisher"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 964,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Alcedo_Atthis.jpg/1280px-Alcedo_Atthis.jpg",
+   "fit": "cover",
+   "credit": "Photo: Artemy Voikhansky · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q79915",
+    "commons": "https://commons.wikimedia.org/wiki/File:Alcedo_Atthis.jpg"
+   },
+   "fact": "Its feathers look blue because of how they scatter light.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-orangutan",
+   "theme": "animals",
+   "answer": {
+    "en": "Orangutan"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 963,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Orangutan_Kalimantan.jpg/1280px-Orangutan_Kalimantan.jpg",
+   "fit": "cover",
+   "credit": "Photo: Ridwan0810 · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q599672",
+    "commons": "https://commons.wikimedia.org/wiki/File:Orangutan_Kalimantan.jpg"
+   },
+   "fact": "Its name comes from Malay words meaning 'person of the forest'.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-panther-chameleon",
+   "theme": "animals",
+   "answer": {
+    "en": "Panther Chameleon"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 962,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg/1280px-Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg",
+   "fit": "cover",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q838578",
+    "commons": "https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg"
+   },
+   "fact": "Its two eyes move independently.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-green-iguana",
+   "theme": "animals",
+   "answer": {
+    "en": "Green Iguana"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 961,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Iguana_V.jpg/1280px-Iguana_V.jpg",
+   "fit": "cover",
+   "credit": "Photo: Rjcastillo · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q215376",
+    "commons": "https://commons.wikimedia.org/wiki/File:Iguana_V.jpg"
+   },
+   "fact": "It can drop its tail to escape.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-platypus",
+   "theme": "animals",
+   "answer": {
+    "en": "Platypus"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 960,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg/1280px-Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg",
+   "fit": "cover",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q15343",
+    "commons": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg"
+   },
+   "fact": "A mammal that lays eggs, and the males have venomous spurs.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-red-eyed-tree-frog",
+   "theme": "animals",
+   "answer": {
+    "en": "Red-eyed Tree Frog"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 959,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Red_eyed_tree_frog_edit2.jpg/1280px-Red_eyed_tree_frog_edit2.jpg",
+   "fit": "cover",
+   "credit": "Photo: Careyjamesbalboa (Carey James Balboa) · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q337616",
+    "commons": "https://commons.wikimedia.org/wiki/File:Red_eyed_tree_frog_edit2.jpg"
+   },
+   "fact": "It flashes its red eyes to startle hunters.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-capybara",
+   "theme": "animals",
+   "answer": {
+    "en": "Capybara"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 958,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Capybaras_%28Hydrochoerus_hydrachaeris%29_female_and_young_suckling_..._%2848427191032%29.jpg/1280px-Capybaras_%28Hydrochoerus_hydrachaeris%29_female_and_young_suckling_..._%2848427191032%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Bernard DUPONT from FRANCE · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q131538",
+    "commons": "https://commons.wikimedia.org/wiki/File:Capybaras_(Hydrochoerus_hydrachaeris)_female_and_young_suckling_..._(48427191032).jpg"
+   },
+   "fact": "The largest rodent in the world.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-axolotl",
+   "theme": "animals",
+   "answer": {
+    "en": "Axolotl"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 957,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Axolotl_Wild_Type.jpg/1280px-Axolotl_Wild_Type.jpg",
+   "fit": "cover",
+   "credit": "Photo: Mariblubb · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q22718",
+    "commons": "https://commons.wikimedia.org/wiki/File:Axolotl_Wild_Type.jpg"
+   },
+   "fact": "It can grow back a lost leg.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "photo failed the visual check"
+   }
+  },
+  {
+   "id": "animals-snow-leopard",
+   "theme": "animals",
+   "answer": {
+    "en": "Snow Leopard"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 956,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Uncia_uncia.jpg",
+   "fit": "contain",
+   "credit": "Photo: Bernard Landgraf · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q30197",
+    "commons": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg"
+   },
+   "fact": "It cannot roar like the other big cats.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small"
+   }
+  },
+  {
+   "id": "animals-blue-footed-booby",
+   "theme": "animals",
+   "answer": {
+    "en": "Blue-footed Booby"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 955,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Alcatraz_Patiazul.jpg/1280px-Alcatraz_Patiazul.jpg",
+   "fit": "cover",
+   "credit": "Photo: SantiagoGG · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q457267",
+    "commons": "https://commons.wikimedia.org/wiki/File:Alcatraz_Patiazul.jpg"
+   },
+   "fact": "Males show off their blue feet in a dance.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-fennec-fox",
+   "theme": "animals",
+   "answer": {
+    "en": "Fennec Fox"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 954,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Fennec_Fox_Peek.jpg/1280px-Fennec_Fox_Peek.jpg",
+   "fit": "cover",
+   "credit": "Photo: Anass ERRIHANI · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q131564",
+    "commons": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Peek.jpg"
+   },
+   "fact": "The smallest fox, with ears that help it stay cool.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-gal-pagos-tortoise",
+   "theme": "animals",
+   "answer": {
+    "en": "Galápagos Tortoise"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 953,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Galapagos_Geochelone_nigra_porteri.jpg",
+   "fit": "cover",
+   "credit": "Photo: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q20014035",
+    "commons": "https://commons.wikimedia.org/wiki/File:Galapagos_Geochelone_nigra_porteri.jpg"
+   },
+   "fact": "It can live for more than 100 years.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-tasmanian-devil",
+   "theme": "animals",
+   "answer": {
+    "en": "Tasmanian Devil"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 952,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sarcophilus_harrisii_taranna.jpg/1280px-Sarcophilus_harrisii_taranna.jpg",
+   "fit": "cover",
+   "credit": "Photo: JJ Harrison (https://www.jjharrison.com.au/) · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q134964",
+    "commons": "https://commons.wikimedia.org/wiki/File:Sarcophilus_harrisii_taranna.jpg"
+   },
+   "fact": "The largest meat-eating marsupial alive today.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-southern-cassowary",
+   "theme": "animals",
+   "answer": {
+    "en": "Southern Cassowary"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 951,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Southern_Cassowary_7071.jpg/1280px-Southern_Cassowary_7071.jpg",
+   "fit": "cover",
+   "credit": "Photo: Summerdrought · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q375790",
+    "commons": "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg"
+   },
+   "fact": "It has a dagger-like claw on each foot.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-wolverine",
+   "theme": "animals",
+   "answer": {
+    "en": "Wolverine"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 950,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gulo_gulo_2.jpg/1280px-Gulo_gulo_2.jpg",
+   "fit": "cover",
+   "credit": "Photo: Zefram · CC BY 2.5 · Wikimedia Commons",
+   "license": "CC BY 2.5",
+   "source": {
+    "wikidata": "Q14334",
+    "commons": "https://commons.wikimedia.org/wiki/File:Gulo_gulo_2.jpg"
+   },
+   "fact": "It is the largest land-living member of the weasel family.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-great-white-shark",
+   "theme": "animals",
+   "answer": {
+    "en": "Great White Shark"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 949,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Carcharodon_carcharias.jpg/1280px-Carcharodon_carcharias.jpg",
+   "fit": "cover",
+   "credit": "Photo: Sharkdiver.com · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q129026",
+    "commons": "https://commons.wikimedia.org/wiki/File:Carcharodon_carcharias.jpg"
+   },
+   "fact": "It can detect the tiny electric fields of other animals.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-giant-anteater",
+   "theme": "animals",
+   "answer": {
+    "en": "Giant Anteater"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 948,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/037_Giant_anteater_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-037_Giant_anteater_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+   "fit": "cover",
+   "credit": "Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q203033",
+    "commons": "https://commons.wikimedia.org/wiki/File:037_Giant_anteater_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "fact": "It has no teeth, and a tongue about 60 cm long.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-orca",
+   "theme": "animals",
+   "answer": {
+    "en": "Orca"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 947,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/1280px-Killerwhales_jumping.jpg",
+   "fit": "cover",
+   "credit": "Photo: Robert Pittman · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q26843",
+    "commons": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg"
+   },
+   "fact": "The 'killer whale' is really the largest dolphin.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-quokka",
+   "theme": "animals",
+   "answer": {
+    "en": "Quokka"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 946,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Rottnest_Quokka_2004_SeanMcClean.jpg/1280px-Rottnest_Quokka_2004_SeanMcClean.jpg",
+   "fit": "cover",
+   "credit": "Photo: en:User:SeanMack · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q726151",
+    "commons": "https://commons.wikimedia.org/wiki/File:Rottnest_Quokka_2004_SeanMcClean.jpg"
+   },
+   "fact": "Famous for its smile, it lives mostly on one Australian island.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-shoebill",
+   "theme": "animals",
+   "answer": {
+    "en": "Shoebill"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 945,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Balaeniceps_rex_%28Schuhschnabel_-_Shoebill%29_-_Weltvogelpark_Walsrode_2011.jpg/1280px-Balaeniceps_rex_%28Schuhschnabel_-_Shoebill%29_-_Weltvogelpark_Walsrode_2011.jpg",
+   "fit": "cover",
+   "credit": "Photo: Olaf Oliviero Riemer · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q18700",
+    "commons": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_(Schuhschnabel_-_Shoebill)_-_Weltvogelpark_Walsrode_2011.jpg"
+   },
+   "fact": "Its beak really is shaped like a wooden shoe.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-mandrill",
+   "theme": "animals",
+   "answer": {
+    "en": "Mandrill"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 944,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mandrill_at_san_francisco_zoo.jpg",
+   "fit": "cover",
+   "credit": "Photo: ((brian)) from Sebastopol, CA, USA · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q189868",
+    "commons": "https://commons.wikimedia.org/wiki/File:Mandrill_at_san_francisco_zoo.jpg"
+   },
+   "fact": "The largest monkey in the world.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-clownfish",
+   "theme": "animals",
+   "answer": {
+    "en": "Clownfish"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 943,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Clownfisch_%28Amphiprion_ocellaris%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Raimond Spekking · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q1126155",
+    "commons": "https://commons.wikimedia.org/wiki/File:Clownfisch_(Amphiprion_ocellaris).jpg"
+   },
+   "fact": "All of them are born male, and some later become female.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-okapi",
+   "theme": "animals",
+   "answer": {
+    "en": "Okapi"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 942,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Okapia_johnstoni_-Marwell_Wildlife%2C_Hampshire%2C_England-8a.jpg",
+   "fit": "contain",
+   "credit": "Photo: Charles Miller · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q82037",
+    "commons": "https://commons.wikimedia.org/wiki/File:Okapia_johnstoni_-Marwell_Wildlife,_Hampshire,_England-8a.jpg"
+   },
+   "fact": "Its closest relative is the giraffe, not the zebra.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-fire-salamander",
+   "theme": "animals",
+   "answer": {
+    "en": "Fire Salamander"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 941,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Feuersalamander_portrait.jpg/1280px-Feuersalamander_portrait.jpg",
+   "fit": "cover",
+   "credit": "Photo: Michael Linnenbach · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q26395",
+    "commons": "https://commons.wikimedia.org/wiki/File:Feuersalamander_portrait.jpg"
+   },
+   "fact": "Its bright pattern warns that it is poisonous.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-grey-crowned-crane",
+   "theme": "animals",
+   "answer": {
+    "en": "Grey Crowned Crane"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 940,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Grulla_coronada_cuelligr%C3%ADs_%28Balearica_regulorum%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_15.jpg/1280px-Grulla_coronada_cuelligr%C3%ADs_%28Balearica_regulorum%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_15.jpg",
+   "fit": "cover",
+   "credit": "Photo: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q335992",
+    "commons": "https://commons.wikimedia.org/wiki/File:Grulla_coronada_cuelligr%C3%ADs_(Balearica_regulorum),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_15.jpg"
+   },
+   "fact": "It appears on the flag of Uganda.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-secretary-bird",
+   "theme": "animals",
+   "answer": {
+    "en": "Secretary Bird"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 939,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Secretario_%28Sagittarius_serpentarius%29%2C_parque_nacional_de_Amboseli%2C_Kenia%2C_2024-05-23%2C_DD_13.jpg/1280px-Secretario_%28Sagittarius_serpentarius%29%2C_parque_nacional_de_Amboseli%2C_Kenia%2C_2024-05-23%2C_DD_13.jpg",
+   "fit": "cover",
+   "credit": "Photo: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q168748",
+    "commons": "https://commons.wikimedia.org/wiki/File:Secretario_(Sagittarius_serpentarius),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_13.jpg"
+   },
+   "fact": "It kills snakes by stamping on them.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-malayan-tapir",
+   "theme": "animals",
+   "answer": {
+    "en": "Malayan Tapir"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 938,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Malayan_Tapir.JPG/1280px-Malayan_Tapir.JPG",
+   "fit": "cover",
+   "credit": "Photo: CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q192710",
+    "commons": "https://commons.wikimedia.org/wiki/File:Malayan_Tapir.JPG"
+   },
+   "fact": "Its babies are born with stripes and spots.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-frilled-lizard",
+   "theme": "animals",
+   "answer": {
+    "en": "Frilled Lizard"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 937,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Chlamydosaurus_kingii.jpg",
+   "fit": "cover",
+   "credit": "Photo: Miklos Schiberna · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q501566",
+    "commons": "https://commons.wikimedia.org/wiki/File:Chlamydosaurus_kingii.jpg"
+   },
+   "fact": "It opens its frill and runs away on two legs.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-harpy-eagle",
+   "theme": "animals",
+   "answer": {
+    "en": "Harpy Eagle"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 936,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Harpia-harpyja-001.jpg/1280px-Harpia-harpyja-001.jpg",
+   "fit": "cover",
+   "credit": "Photo: Mdf · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q53745",
+    "commons": "https://commons.wikimedia.org/wiki/File:Harpia-harpyja-001.jpg"
+   },
+   "fact": "Its rear talons can be as long as a grizzly bear's claws.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-caracal",
+   "theme": "animals",
+   "answer": {
+    "en": "Caracal"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 934,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Caracal_Caracal-001.jpg/1280px-Caracal_Caracal-001.jpg",
+   "fit": "cover",
+   "credit": "Photo: Leo za1 · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q30847",
+    "commons": "https://commons.wikimedia.org/wiki/File:Caracal_Caracal-001.jpg"
+   },
+   "fact": "It can leap about three metres high to catch a bird.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-gharial",
+   "theme": "animals",
+   "answer": {
+    "en": "Gharial"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 933,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Gharial_%28Gavialis_gangeticus%29_female_head.jpg/1280px-Gharial_%28Gavialis_gangeticus%29_female_head.jpg",
+   "fit": "cover",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q17134",
+    "commons": "https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_female_head.jpg"
+   },
+   "fact": "Its very narrow snout is perfect for catching fish.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-aardvark",
+   "theme": "animals",
+   "answer": {
+    "en": "Aardvark"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 932,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Orycteropus_afer_175359469_%28cropped%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Kelly Abram · CC BY 4.0 · Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "source": {
+    "wikidata": "Q46212",
+    "commons": "https://commons.wikimedia.org/wiki/File:Orycteropus_afer_175359469_(cropped).jpg"
+   },
+   "fact": "Its name means 'earth pig' in Afrikaans.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-lionfish",
+   "theme": "animals",
+   "answer": {
+    "en": "Lionfish"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 931,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Pterois_volitans_Manado-e_edit.jpg/1280px-Pterois_volitans_Manado-e_edit.jpg",
+   "fit": "cover",
+   "credit": "Photo: CC BY 2.5 · Wikimedia Commons",
+   "license": "CC BY 2.5",
+   "source": {
+    "wikidata": "Q824672",
+    "commons": "https://commons.wikimedia.org/wiki/File:Pterois_volitans_Manado-e_edit.jpg"
+   },
+   "fact": "Its long spines are venomous.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-maned-wolf",
+   "theme": "animals",
+   "answer": {
+    "en": "Maned Wolf"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 930,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_%2807%29.jpg/1280px-Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_%2807%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Ferrarezi Jr. · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q184389",
+    "commons": "https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_(07).jpg"
+   },
+   "fact": "It is neither a wolf nor a fox, and its legs are extra long.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-gila-monster",
+   "theme": "animals",
+   "answer": {
+    "en": "Gila Monster"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 929,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/AZ_Gila_Monster_01.jpg/1280px-AZ_Gila_Monster_01.jpg",
+   "fit": "cover",
+   "credit": "Photo: Josh Olander · CC BY 4.0 · Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "source": {
+    "wikidata": "Q207058",
+    "commons": "https://commons.wikimedia.org/wiki/File:AZ_Gila_Monster_01.jpg"
+   },
+   "fact": "One of the few venomous lizards.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-kakapo",
+   "theme": "animals",
+   "answer": {
+    "en": "Kakapo"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 928,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sirocco_full_length_portrait.jpg",
+   "fit": "contain",
+   "credit": "Photo: Department of Conservation · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q179959",
+    "commons": "https://commons.wikimedia.org/wiki/File:Sirocco_full_length_portrait.jpg"
+   },
+   "fact": "The heaviest parrot, and the only one that cannot fly.",
+   "qa": {
+    "status": "rejected",
+    "by": "auto",
+    "notes": "too small"
+   }
+  },
+  {
+   "id": "animals-thorny-devil",
+   "theme": "animals",
+   "answer": {
+    "en": "Thorny Devil"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 927,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Thornydevil02.jpg",
+   "fit": "cover",
+   "credit": "Photo: User:Bäras · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q320665",
+    "commons": "https://commons.wikimedia.org/wiki/File:Thornydevil02.jpg"
+   },
+   "fact": "It drinks through tiny channels in its skin.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-pronghorn",
+   "theme": "animals",
+   "answer": {
+    "en": "Pronghorn"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 926,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Pronghorn_Yellowstone.jpg/1280px-Pronghorn_Yellowstone.jpg",
+   "fit": "cover",
+   "credit": "Photo: Thomas Wolf, www.foto-tw.de · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q187943",
+    "commons": "https://commons.wikimedia.org/wiki/File:Pronghorn_Yellowstone.jpg"
+   },
+   "fact": "The fastest land animal in the Americas.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-leafy-seadragon",
+   "theme": "animals",
+   "answer": {
+    "en": "Leafy Seadragon"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 925,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Leafy_Seadragon_Phycodurus_eques_2500px_PLW_edit.jpg/1280px-Leafy_Seadragon_Phycodurus_eques_2500px_PLW_edit.jpg",
+   "fit": "cover",
+   "credit": "Photo: CC BY-SA 2.5 · Wikimedia Commons",
+   "license": "CC BY-SA 2.5",
+   "source": {
+    "wikidata": "Q501644",
+    "commons": "https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_Phycodurus_eques_2500px_PLW_edit.jpg"
+   },
+   "fact": "The males carry the eggs.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-marabou-stork",
+   "theme": "animals",
+   "answer": {
+    "en": "Marabou Stork"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 924,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Marabou_stork_%28Leptoptilos_crumenifer%29_head.jpg/1280px-Marabou_stork_%28Leptoptilos_crumenifer%29_head.jpg",
+   "fit": "cover",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q512737",
+    "commons": "https://commons.wikimedia.org/wiki/File:Marabou_stork_(Leptoptilos_crumenifer)_head.jpg"
+   },
+   "fact": "It has one of the largest wingspans of any land bird.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-ocean-sunfish",
+   "theme": "animals",
+   "answer": {
+    "en": "Ocean Sunfish"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 923,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mola_mola.jpg/1280px-Mola_mola.jpg",
+   "fit": "cover",
+   "credit": "Photo: Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q192285",
+    "commons": "https://commons.wikimedia.org/wiki/File:Mola_mola.jpg"
+   },
+   "fact": "One of the heaviest bony fish in the world.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-horseshoe-crab",
+   "theme": "animals",
+   "answer": {
+    "en": "Horseshoe Crab"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 922,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Limulus_polyphemus_%28aq.%29.jpg/1280px-Limulus_polyphemus_%28aq.%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q1133152",
+    "commons": "https://commons.wikimedia.org/wiki/File:Limulus_polyphemus_(aq.).jpg"
+   },
+   "fact": "It has blue blood, and it is closer to spiders than to crabs.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-manatee",
+   "theme": "animals",
+   "answer": {
+    "en": "Manatee"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 921,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/1280px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+   "fit": "cover",
+   "credit": "Photo: Galen Rathbun · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q40261",
+    "commons": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg"
+   },
+   "fact": "Its closest living relatives include elephants.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-peacock-mantis-shrimp",
+   "theme": "animals",
+   "answer": {
+    "en": "Peacock Mantis Shrimp"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 920,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Odontodactylus_scyllarus_R%C3%A9union.jpg/1280px-Odontodactylus_scyllarus_R%C3%A9union.jpg",
+   "fit": "cover",
+   "credit": "Photo: Cédric Péneau · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q43735",
+    "commons": "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_R%C3%A9union.jpg"
+   },
+   "fact": "Its punch is one of the fastest movements in the animal world.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-narwhal",
+   "theme": "animals",
+   "answer": {
+    "en": "Narwhal"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 919,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg/1280px-%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+   "fit": "cover",
+   "credit": "Photo: пресс-служба ПАО \"Газпром нефть\" · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q159426",
+    "commons": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg"
+   },
+   "fact": "Its 'horn' is really a very long tooth.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-saiga-antelope",
+   "theme": "animals",
+   "answer": {
+    "en": "Saiga Antelope"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 918,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg/1280px-Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg",
+   "fit": "cover",
+   "credit": "Photo: Andrey Giljov · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q126683",
+    "commons": "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg"
+   },
+   "fact": "Its strange nose warms cold air and filters dust.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-beluga-whale",
+   "theme": "animals",
+   "answer": {
+    "en": "Beluga Whale"
+   },
+   "group": "Sea animals",
+   "region": null,
+   "popularity": 917,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Beluga_oceanografic.jpg/1280px-Beluga_oceanografic.jpg",
+   "fit": "cover",
+   "credit": "Photo: Carquinyol from Badalona, Catalunya · CC BY-SA 2.0 · Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "source": {
+    "wikidata": "Q132072",
+    "commons": "https://commons.wikimedia.org/wiki/File:Beluga_oceanografic.jpg"
+   },
+   "fact": "It is so talkative that sailors called it the canary of the sea.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-tuatara",
+   "theme": "animals",
+   "answer": {
+    "en": "Tuatara"
+   },
+   "group": "Reptiles and amphibians",
+   "region": null,
+   "popularity": 916,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Tuatara_adult.jpg",
+   "fit": "cover",
+   "credit": "Photo: CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q163283",
+    "commons": "https://commons.wikimedia.org/wiki/File:Tuatara_adult.jpg"
+   },
+   "fact": "It looks like a lizard, but it belongs to a much older group.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-monarch-butterfly",
+   "theme": "animals",
+   "answer": {
+    "en": "Monarch Butterfly"
+   },
+   "group": "Insects and spiders",
+   "region": null,
+   "popularity": 915,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Danaus_plexippus_%287%29.jpg/1280px-Danaus_plexippus_%287%29.jpg",
+   "fit": "cover",
+   "credit": "Photo: Thomas Bresson · CC BY 2.0 · Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "source": {
+    "wikidata": "Q212398",
+    "commons": "https://commons.wikimedia.org/wiki/File:Danaus_plexippus_(7).jpg"
+   },
+   "fact": "Some fly thousands of kilometres to spend the winter in Mexico.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-hoatzin",
+   "theme": "animals",
+   "answer": {
+    "en": "Hoatzin"
+   },
+   "group": "Birds",
+   "region": null,
+   "popularity": 914,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg/1280px-Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg",
+   "fit": "contain",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q188660",
+    "commons": "https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_Rio_Napo.jpg"
+   },
+   "fact": "Its chicks have claws on their wings.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-ladybug",
+   "theme": "animals",
+   "answer": {
+    "en": "Ladybug"
+   },
+   "group": "Insects and spiders",
+   "region": null,
+   "popularity": 913,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/BIEDRONA.JPG",
+   "fit": "cover",
+   "credit": "Photo: CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q159543",
+    "commons": "https://commons.wikimedia.org/wiki/File:BIEDRONA.JPG"
+   },
+   "fact": "Its bright colours warn birds that it tastes bad.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-binturong",
+   "theme": "animals",
+   "answer": {
+    "en": "Binturong"
+   },
+   "group": "Mammals",
+   "region": null,
+   "popularity": 912,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Head_arctictis_binturong_JdP.jpg/1280px-Head_arctictis_binturong_JdP.jpg",
+   "fit": "cover",
+   "credit": "Photo: Jastrow · Public domain · Wikimedia Commons",
+   "license": "Public domain",
+   "source": {
+    "wikidata": "Q213141",
+    "commons": "https://commons.wikimedia.org/wiki/File:Head_arctictis_binturong_JdP.jpg"
+   },
+   "fact": "Its smell is often compared to buttered popcorn.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-praying-mantis",
+   "theme": "animals",
+   "answer": {
+    "en": "Praying Mantis"
+   },
+   "group": "Insects and spiders",
+   "region": null,
+   "popularity": 911,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mantis_religiosa_MHNT_enti%C3%A8re.jpg/1280px-Mantis_religiosa_MHNT_enti%C3%A8re.jpg",
+   "fit": "cover",
+   "credit": "Photo: Didier Descouens · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q268319",
+    "commons": "https://commons.wikimedia.org/wiki/File:Mantis_religiosa_MHNT_enti%C3%A8re.jpg"
+   },
+   "fact": "It can turn its head to look behind.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-atlas-moth",
+   "theme": "animals",
+   "answer": {
+    "en": "Atlas Moth"
+   },
+   "group": "Insects and spiders",
+   "region": null,
+   "popularity": 910,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Attacus_atlas_qtl1.jpg/1280px-Attacus_atlas_qtl1.jpg",
+   "fit": "cover",
+   "credit": "Photo: Quartl · CC BY-SA 3.0 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": {
+    "wikidata": "Q167435",
+    "commons": "https://commons.wikimedia.org/wiki/File:Attacus_atlas_qtl1.jpg"
+   },
+   "fact": "The adult has no working mouth, and never eats.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  },
+  {
+   "id": "animals-hercules-beetle",
+   "theme": "animals",
+   "answer": {
+    "en": "Hercules Beetle"
+   },
+   "group": "Insects and spiders",
+   "region": null,
+   "popularity": 909,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Dynastes_hercules_ecuatorianus_MHNT.jpg/1280px-Dynastes_hercules_ecuatorianus_MHNT.jpg",
+   "fit": "cover",
+   "credit": "Photo: Didier Descouens · CC BY-SA 4.0 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "wikidata": "Q503799",
+    "commons": "https://commons.wikimedia.org/wiki/File:Dynastes_hercules_ecuatorianus_MHNT.jpg"
+   },
+   "fact": "With its horn, it is among the longest beetles in the world.",
+   "qa": {
+    "status": "approved",
+    "by": "auto",
+    "notes": "photo checked by eye"
+   }
+  }
+ ]
+}

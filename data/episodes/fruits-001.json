@@ -1,0 +1,681 @@
+{
+ "id": "fruits-001",
+ "channel": "The Guess Gallery",
+ "theme": "fruits",
+ "format": "long",
+ "series": "Guess the Fruit",
+ "title": "Guess 35 Fruits | From Easy to Exotic",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Banana: Photo: Wilfredo Rodríguez (Wilfredor) · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg)",
+  "Strawberry: Photo: CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Strawberries.JPG)",
+  "Pineapple: Photo: Markus Leupold-Löwenthal · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:AnanasComosusOnPlant.jpg)",
+  "Watermelon: Photo: Harsha K R · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sliced_Watermelon.jpg)",
+  "Kiwi: Photo: Luc Viatour · CC BY-SA 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour.jpg)",
+  "Cherry: Photo: Benjamint444, edited by Fir0002 · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cherry_Stella444.jpg)",
+  "Raspberry: Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Raspberry_-_whole_(Rubus_idaeus).jpg)",
+  "Blueberry: Photo: Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dish_of_blueberries.jpg)",
+  "Pear: Photo: Bahnmoeller · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Clairgeaus_Butterbirne.jpg)",
+  "Mango: Photo: W.A. Djatmiko (Wie146) · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mangga_aneka_071019-0835_tmo.jpg)",
+  "Avocado: Photo: B.navez · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG)",
+  "Coconut: Photo: Bijay chaurasia · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sliced_coconut_in_Vivah_Mandap,_Janakpur-September_22,_2016-IMG_7411.jpg)",
+  "Pomegranate: Photo: Usien · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:030_Granatapfel.JPG)",
+  "Papaya: Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Papaya_-_longitudinal_section.jpg)",
+  "Apricot: Photo: Fir0002 · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Apricots.jpg)",
+  "Common Fig: Photo: Alessandro Antonelli · CC BY 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Fichi_sulla_pianta.jpg)",
+  "Blackberry: Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Blackberry_(Rubus_fruticosus).jpg)",
+  "Passion Fruit: Photo: Alexander Klink · CC BY 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Passiflora_Edulis_Closed_Fruit.jpg)",
+  "Lychee: Photo: Peggy Greb, USDA ARS · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:ARS_Litchi_chinensis.jpg)",
+  "Star Fruit: Photo: K-MUS · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Carambolas765pt.jpg)",
+  "Persimmon: Photo: Herr stahlhoefer · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Caqui_254.jpg)",
+  "Rambutan: Photo: Tu7uh · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Rambutan_masak_didahan.JPG)",
+  "Durian: Photo: Kalai · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Durian.jpg)",
+  "Jackfruit: Photo: Adityamadhav83 · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:(Artocarpus_heterophyllus)_Jack_fruits_on_Simhachalam_Hills_01.jpg)",
+  "Kumquat: Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kumquat_from_Spain.jpg)",
+  "Mangosteen: Photo: مانفی · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mangosteen1.jpg)",
+  "Physalis: Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Physalis_peruviana_calix_open_close-up.jpg)",
+  "Tamarind: Photo: Politikaner · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Naschmarkt_Wien_2009_PD_20091008_041.JPG)",
+  "Buddha's Hand: Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Buddhas-Hand-Zitrone_02.jpg)",
+  "Cherimoya: Photo: Hannes Grobe 21:31, 5 November 2006 (UTC) · CC BY-SA 2.5 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cherimoya_tree_hg.jpg)",
+  "Horned Melon: Photo: Joseolgon · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Chifrudo.JPG)",
+  "Prickly Pear: Photo: Thorsten Bachner · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Frucht_des_Feigenkaktus.JPG)",
+  "Longan: Photo: Dinkun Chen · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dimocarpus_longan_(2).jpg)",
+  "Salak: Photo: Crisco 1492 · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Salak_(Salacca_zalacca),_2015-05-17.jpg)",
+  "Ackee: Photo: Jerome Walker · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ackee_001.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "fruits-banana",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Cavendish_banana_from_Maracaibo.jpg/1280px-Cavendish_banana_from_Maracaibo.jpg",
+   "fit": "cover",
+   "options": [
+    "Raspberry",
+    "Pineapple",
+    "Banana",
+    "Kiwi"
+   ],
+   "correct": 2,
+   "answer": "Banana",
+   "fact": "Botanically, a banana is a berry.",
+   "credit": "Photo: Wilfredo Rodríguez (Wilfredor) · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-strawberry",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Strawberries.JPG/1280px-Strawberries.JPG",
+   "fit": "cover",
+   "options": [
+    "Banana",
+    "Cherry",
+    "Raspberry",
+    "Strawberry"
+   ],
+   "correct": 3,
+   "answer": "Strawberry",
+   "fact": "The 'seeds' on the outside are really its tiny fruits.",
+   "credit": "Photo: CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-pineapple",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/AnanasComosusOnPlant.jpg/1280px-AnanasComosusOnPlant.jpg",
+   "fit": "cover",
+   "options": [
+    "Kiwi",
+    "Strawberry",
+    "Cherry",
+    "Pineapple"
+   ],
+   "correct": 3,
+   "answer": "Pineapple",
+   "fact": "One pineapple forms from many flowers that join together.",
+   "credit": "Photo: Markus Leupold-Löwenthal · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-watermelon",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sliced_Watermelon.jpg/1280px-Sliced_Watermelon.jpg",
+   "fit": "cover",
+   "options": [
+    "Cherry",
+    "Watermelon",
+    "Kiwi",
+    "Raspberry"
+   ],
+   "correct": 1,
+   "answer": "Watermelon",
+   "fact": "It is more than 90% water.",
+   "credit": "Photo: Harsha K R · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-kiwi",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg/1280px-Kiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg",
+   "fit": "cover",
+   "options": [
+    "Cherry",
+    "Raspberry",
+    "Pineapple",
+    "Kiwi"
+   ],
+   "correct": 3,
+   "answer": "Kiwi",
+   "fact": "It comes from China, and used to be called Chinese gooseberry.",
+   "credit": "Photo: Luc Viatour · CC BY-SA 2.5 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-cherry",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cherry_Stella444.jpg",
+   "fit": "cover",
+   "options": [
+    "Raspberry",
+    "Cherry",
+    "Watermelon",
+    "Kiwi"
+   ],
+   "correct": 1,
+   "answer": "Cherry",
+   "fact": "It belongs to the same family as roses.",
+   "credit": "Photo: Benjamint444, edited by Fir0002 · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-raspberry",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Raspberry_-_whole_%28Rubus_idaeus%29.jpg/1280px-Raspberry_-_whole_%28Rubus_idaeus%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Cherry",
+    "Watermelon",
+    "Blueberry",
+    "Raspberry"
+   ],
+   "correct": 3,
+   "answer": "Raspberry",
+   "fact": "Its hollow centre is what sets it apart from a blackberry.",
+   "credit": "Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-blueberry",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Dish_of_blueberries.jpg/1280px-Dish_of_blueberries.jpg",
+   "fit": "cover",
+   "options": [
+    "Watermelon",
+    "Raspberry",
+    "Blueberry",
+    "Mango"
+   ],
+   "correct": 2,
+   "answer": "Blueberry",
+   "fact": "It is native to North America.",
+   "credit": "Photo: Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-pear",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Clairgeaus_Butterbirne.jpg/1280px-Clairgeaus_Butterbirne.jpg",
+   "fit": "cover",
+   "options": [
+    "Pear",
+    "Coconut",
+    "Blueberry",
+    "Raspberry"
+   ],
+   "correct": 0,
+   "answer": "Pear",
+   "fact": "It ripens best after it has been picked.",
+   "credit": "Photo: Bahnmoeller · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-mango",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Mangga_aneka_071019-0835_tmo.jpg",
+   "fit": "cover",
+   "options": [
+    "Coconut",
+    "Pear",
+    "Pomegranate",
+    "Mango"
+   ],
+   "correct": 3,
+   "answer": "Mango",
+   "fact": "It is the national fruit of India.",
+   "credit": "Photo: W.A. Djatmiko (Wie146) · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-avocado",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Persea_americana_fruit_2.JPG/1280px-Persea_americana_fruit_2.JPG",
+   "fit": "contain",
+   "options": [
+    "Papaya",
+    "Pear",
+    "Coconut",
+    "Avocado"
+   ],
+   "correct": 3,
+   "answer": "Avocado",
+   "fact": "Yes, it is a fruit: a berry with one big seed.",
+   "credit": "Photo: B.navez · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-coconut",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sliced_coconut_in_Vivah_Mandap%2C_Janakpur-September_22%2C_2016-IMG_7411.jpg/1280px-Sliced_coconut_in_Vivah_Mandap%2C_Janakpur-September_22%2C_2016-IMG_7411.jpg",
+   "fit": "cover",
+   "options": [
+    "Pomegranate",
+    "Coconut",
+    "Apricot",
+    "Papaya"
+   ],
+   "correct": 1,
+   "answer": "Coconut",
+   "fact": "It can float across the sea and sprout on another beach.",
+   "credit": "Photo: Bijay chaurasia · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-pomegranate",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/030_Granatapfel.JPG/1280px-030_Granatapfel.JPG",
+   "fit": "cover",
+   "options": [
+    "Coconut",
+    "Pomegranate",
+    "Papaya",
+    "Mango"
+   ],
+   "correct": 1,
+   "answer": "Pomegranate",
+   "fact": "One fruit can hold hundreds of seeds.",
+   "credit": "Photo: Usien · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-papaya",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Papaya_-_longitudinal_section.jpg/1280px-Papaya_-_longitudinal_section.jpg",
+   "fit": "cover",
+   "options": [
+    "Common Fig",
+    "Coconut",
+    "Blackberry",
+    "Papaya"
+   ],
+   "correct": 3,
+   "answer": "Papaya",
+   "fact": "Its black seeds are edible and taste peppery.",
+   "credit": "Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-apricot",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Apricots.jpg",
+   "fit": "cover",
+   "options": [
+    "Avocado",
+    "Blackberry",
+    "Apricot",
+    "Coconut"
+   ],
+   "correct": 2,
+   "answer": "Apricot",
+   "fact": "It is a close relative of the plum and the peach.",
+   "credit": "Photo: Fir0002 · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-common-fig",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fichi_sulla_pianta.jpg/1280px-Fichi_sulla_pianta.jpg",
+   "fit": "cover",
+   "options": [
+    "Apricot",
+    "Papaya",
+    "Common Fig",
+    "Coconut"
+   ],
+   "correct": 2,
+   "answer": "Common Fig",
+   "fact": "A fig is really a cluster of flowers turned inside out.",
+   "credit": "Photo: Alessandro Antonelli · CC BY 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-blackberry",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Blackberry_%28Rubus_fruticosus%29.jpg/1280px-Blackberry_%28Rubus_fruticosus%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Blackberry",
+    "Avocado",
+    "Common Fig",
+    "Pomegranate"
+   ],
+   "correct": 0,
+   "answer": "Blackberry",
+   "fact": "It is not a true berry, but a cluster of tiny fruits.",
+   "credit": "Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-passion-fruit",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Passiflora_Edulis_Closed_Fruit.jpg/1280px-Passiflora_Edulis_Closed_Fruit.jpg",
+   "fit": "cover",
+   "options": [
+    "Lychee",
+    "Durian",
+    "Passion Fruit",
+    "Persimmon"
+   ],
+   "correct": 2,
+   "answer": "Passion Fruit",
+   "fact": "It is named after its flower.",
+   "credit": "Photo: Alexander Klink · CC BY 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-lychee",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/ARS_Litchi_chinensis.jpg/1280px-ARS_Litchi_chinensis.jpg",
+   "fit": "cover",
+   "options": [
+    "Jackfruit",
+    "Durian",
+    "Lychee",
+    "Star Fruit"
+   ],
+   "correct": 2,
+   "answer": "Lychee",
+   "fact": "It has been grown in China for many centuries.",
+   "credit": "Photo: Peggy Greb, USDA ARS · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-star-fruit",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Carambolas765pt.jpg/1280px-Carambolas765pt.jpg",
+   "fit": "cover",
+   "options": [
+    "Rambutan",
+    "Persimmon",
+    "Durian",
+    "Star Fruit"
+   ],
+   "correct": 3,
+   "answer": "Star Fruit",
+   "fact": "Cut it across and every slice is a star.",
+   "credit": "Photo: K-MUS · CC0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-persimmon",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Caqui_254.jpg/1280px-Caqui_254.jpg",
+   "fit": "cover",
+   "options": [
+    "Durian",
+    "Lychee",
+    "Passion Fruit",
+    "Persimmon"
+   ],
+   "correct": 3,
+   "answer": "Persimmon",
+   "fact": "Some kinds are very bitter until they are fully ripe.",
+   "credit": "Photo: Herr stahlhoefer · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-rambutan",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Rambutan_masak_didahan.JPG/1280px-Rambutan_masak_didahan.JPG",
+   "fit": "cover",
+   "options": [
+    "Rambutan",
+    "Lychee",
+    "Persimmon",
+    "Passion Fruit"
+   ],
+   "correct": 0,
+   "answer": "Rambutan",
+   "fact": "Its name comes from the Malay word for hair.",
+   "credit": "Photo: Tu7uh · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-durian",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Durian.jpg/1280px-Durian.jpg",
+   "fit": "cover",
+   "options": [
+    "Lychee",
+    "Persimmon",
+    "Durian",
+    "Star Fruit"
+   ],
+   "correct": 2,
+   "answer": "Durian",
+   "fact": "Its smell is so strong that many hotels do not allow it.",
+   "credit": "Photo: Kalai · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-jackfruit",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/%28Artocarpus_heterophyllus%29_Jack_fruits_on_Simhachalam_Hills_01.jpg/1280px-%28Artocarpus_heterophyllus%29_Jack_fruits_on_Simhachalam_Hills_01.jpg",
+   "fit": "cover",
+   "options": [
+    "Star Fruit",
+    "Jackfruit",
+    "Mangosteen",
+    "Kumquat"
+   ],
+   "correct": 1,
+   "answer": "Jackfruit",
+   "fact": "The largest fruit that grows on a tree.",
+   "credit": "Photo: Adityamadhav83 · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-kumquat",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Kumquat_from_Spain.jpg/1280px-Kumquat_from_Spain.jpg",
+   "fit": "cover",
+   "options": [
+    "Jackfruit",
+    "Kumquat",
+    "Tamarind",
+    "Rambutan"
+   ],
+   "correct": 1,
+   "answer": "Kumquat",
+   "fact": "You can eat it whole, with the peel.",
+   "credit": "Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-mangosteen",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mangosteen1.jpg/1280px-Mangosteen1.jpg",
+   "fit": "cover",
+   "options": [
+    "Tamarind",
+    "Mangosteen",
+    "Jackfruit",
+    "Kumquat"
+   ],
+   "correct": 1,
+   "answer": "Mangosteen",
+   "fact": "Inside the purple shell are soft white segments.",
+   "credit": "Photo: مانفی · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-physalis",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Physalis_peruviana_calix_open_close-up.jpg/1280px-Physalis_peruviana_calix_open_close-up.jpg",
+   "fit": "cover",
+   "options": [
+    "Buddha's Hand",
+    "Jackfruit",
+    "Tamarind",
+    "Physalis"
+   ],
+   "correct": 3,
+   "answer": "Physalis",
+   "fact": "It grows inside its own paper lantern.",
+   "credit": "Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-tamarind",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Naschmarkt_Wien_2009_PD_20091008_041.JPG/1280px-Naschmarkt_Wien_2009_PD_20091008_041.JPG",
+   "fit": "cover",
+   "options": [
+    "Mangosteen",
+    "Buddha's Hand",
+    "Tamarind",
+    "Horned Melon"
+   ],
+   "correct": 2,
+   "answer": "Tamarind",
+   "fact": "The sweet and sour pulp grows inside a brown pod.",
+   "credit": "Photo: Politikaner · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-buddha-s-hand",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Buddhas-Hand-Zitrone_02.jpg/1280px-Buddhas-Hand-Zitrone_02.jpg",
+   "fit": "cover",
+   "options": [
+    "Buddha's Hand",
+    "Mangosteen",
+    "Physalis",
+    "Cherimoya"
+   ],
+   "correct": 0,
+   "answer": "Buddha's Hand",
+   "fact": "A citrus fruit with 'fingers', and often no juice at all.",
+   "credit": "Photo: Burkhard Mücke · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-cherimoya",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cherimoya_tree_hg.jpg/1280px-Cherimoya_tree_hg.jpg",
+   "fit": "cover",
+   "options": [
+    "Buddha's Hand",
+    "Physalis",
+    "Cherimoya",
+    "Longan"
+   ],
+   "correct": 2,
+   "answer": "Cherimoya",
+   "fact": "Mark Twain called it the most delicious fruit known to men.",
+   "credit": "Photo: Hannes Grobe 21:31, 5 November 2006 (UTC) · CC BY-SA 2.5 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-horned-melon",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Chifrudo.JPG/1280px-Chifrudo.JPG",
+   "fit": "cover",
+   "options": [
+    "Tamarind",
+    "Horned Melon",
+    "Salak",
+    "Longan"
+   ],
+   "correct": 1,
+   "answer": "Horned Melon",
+   "fact": "Also called kiwano, it comes from Africa.",
+   "credit": "Photo: Joseolgon · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-prickly-pear",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Frucht_des_Feigenkaktus.JPG/1280px-Frucht_des_Feigenkaktus.JPG",
+   "fit": "cover",
+   "options": [
+    "Cherimoya",
+    "Prickly Pear",
+    "Horned Melon",
+    "Salak"
+   ],
+   "correct": 1,
+   "answer": "Prickly Pear",
+   "fact": "It is the fruit of a cactus.",
+   "credit": "Photo: Thorsten Bachner · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-longan",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Dimocarpus_longan_%282%29.jpg/1280px-Dimocarpus_longan_%282%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Buddha's Hand",
+    "Horned Melon",
+    "Longan",
+    "Ackee"
+   ],
+   "correct": 2,
+   "answer": "Longan",
+   "fact": "Its name means 'dragon eye' in Chinese.",
+   "credit": "Photo: Dinkun Chen · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-salak",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Salak_%28Salacca_zalacca%29%2C_2015-05-17.jpg/1280px-Salak_%28Salacca_zalacca%29%2C_2015-05-17.jpg",
+   "fit": "cover",
+   "options": [
+    "Prickly Pear",
+    "Horned Melon",
+    "Ackee",
+    "Salak"
+   ],
+   "correct": 3,
+   "answer": "Salak",
+   "fact": "Its skin looks just like the skin of a snake.",
+   "credit": "Photo: Crisco 1492 · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-ackee",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ackee_001.jpg/1280px-Ackee_001.jpg",
+   "fit": "cover",
+   "options": [
+    "Ackee",
+    "Buddha's Hand",
+    "Longan",
+    "Cherimoya"
+   ],
+   "correct": 0,
+   "answer": "Ackee",
+   "fact": "The national fruit of Jamaica.",
+   "credit": "Photo: Jerome Walker · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

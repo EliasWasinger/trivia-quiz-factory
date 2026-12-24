@@ -1,0 +1,3722 @@
+{
+ "id": "flags-004",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "long",
+ "series": "Guess the Flag",
+ "title": "Guess 195 Flags of the World in 3 Seconds | Easy to Impossible",
+ "level": null,
+ "region": null,
+ "guess": 3,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Turkey: Flag: David Benbennick (original author) · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg)",
+  "France: Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_France.svg)",
+  "United States: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg)",
+  "Russia: Flag: Peter the Great · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg)",
+  "Japan: Flag: Various · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg)",
+  "Italy: Flag: See below. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg)",
+  "Germany: Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg)",
+  "India: Flag: Government of India · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_India.svg)",
+  "China: Flag: Zeng Liansong · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg)",
+  "Mexico: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg)",
+  "Finland: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg)",
+  "Australia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg)",
+  "Canada: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg)",
+  "United Kingdom: Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg)",
+  "Spain: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg)",
+  "Norway: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg)",
+  "Egypt: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg)",
+  "Poland: Flag: See below. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg)",
+  "Ukraine: Flag: Government of Ukraine · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg)",
+  "Albania: Flag: Sadik Kaceli · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg)",
+  "Brazil: Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg)",
+  "Switzerland: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg)",
+  "Belgium: Flag: Dbenbenn and others · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg)",
+  "Chile: Flag: See file history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg)",
+  "Israel: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg)",
+  "Iran: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg)",
+  "Greece: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg)",
+  "Algeria: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg)",
+  "Portugal: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg)",
+  "Argentina: Flag: Manuel Belgrano · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg)",
+  "Austria: Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg)",
+  "Vietnam: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg)",
+  "Sweden: Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg)",
+  "South Africa: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg)",
+  "Colombia: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg)",
+  "Indonesia: Flag: Jayakatwang · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg)",
+  "Azerbaijan: Flag: SKopp and others · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg)",
+  "Afghanistan: Flag: Original: Taliban Vector: Lexicon · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg)",
+  "Bulgaria: Flag: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg)",
+  "Belarus: Flag: Nikolai Gusev · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg)",
+  "Pakistan: Flag: User:Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg)",
+  "Hungary: Flag: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg)",
+  "Croatia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg)",
+  "Armenia: Flag: Original: Stepan Malkhasyants Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg)",
+  "Iceland: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg)",
+  "Thailand: Flag: Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg)",
+  "South Korea: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg)",
+  "Czech Republic: Flag: Jaroslav Kursa · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg)",
+  "New Zealand: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg)",
+  "Estonia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg)",
+  "Lithuania: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg)",
+  "Saudi Arabia: Flag: The Shura Council · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg)",
+  "Serbia: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg)",
+  "Kazakhstan: Flag: Shaken Niyazbekop · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg)",
+  "Nigeria: Flag: Jon Harald Søby. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg)",
+  "Iraq: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg)",
+  "Georgia: Flag: Last update by MapGrid SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg)",
+  "Ethiopia: Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg)",
+  "Bangladesh: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg)",
+  "Romania: Flag: AdiJapan · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg)",
+  "Venezuela: Flag: Various, see File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg)",
+  "Vatican City: Flag: Goran_tek-en · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_(2023%E2%80%93present).svg)",
+  "Ireland: Flag: Éire · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg)",
+  "Malaysia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg)",
+  "Bosnia and Herzegovina: Flag: Mladen Kolobarić · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bosnia_and_Herzegovina.svg)",
+  "Slovakia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg)",
+  "Kenya: Flag: User:Pumbaa80 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg)",
+  "Syria: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg)",
+  "Sudan: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg)",
+  "DR Congo: Flag: Nightstallion · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg)",
+  "Latvia: Flag: Original: Ansis Cīrulis Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg)",
+  "Philippines: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg)",
+  "Morocco: Flag: Denelson83, Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg)",
+  "Luxembourg: Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg)",
+  "Libya: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg)",
+  "Singapore: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg)",
+  "Cambodia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg)",
+  "Peru: Flag: David Benbennick · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg)",
+  "Andorra: Flag: Original: Napoleon III Vector: HansenBCN · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Andorra.svg)",
+  "Slovenia: Flag: Original: Marko Pogačnik Vector: Achim1999 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg)",
+  "Moldova: Flag: Gheorghe Vrabie · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg)",
+  "Lebanon: Flag: Henri Pharaon · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg)",
+  "Tunisia: Flag: Various Wikimedia Commons' contributors · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg)",
+  "Cyprus: Flag: İsmet Güney, SVG by User:Vzb83~commonswiki · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg)",
+  "North Macedonia: Flag: User:SKopp, redrawn by User:Gabbe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg)",
+  "Ghana: Flag: Theodosia Okoh · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg)",
+  "Somalia: Flag: see upload history · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg)",
+  "Angola: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg)",
+  "Malta: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg)",
+  "Uruguay: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg)",
+  "Nepal: Flag: Drawn by Pumbaa80, Achim1999 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg)",
+  "Mongolia: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg)",
+  "Montenegro: Flag: B1mbo, Froztbyte, Great Brightstar · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg)",
+  "Kyrgyzstan: Flag: Shakiev N.T., Primov U.B. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg)",
+  "Monaco: Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg)",
+  "Madagascar: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg)",
+  "Tanzania: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg)",
+  "Zimbabwe: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg)",
+  "Chad: Flag: SKopp &amp; others (see upload log) · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg)",
+  "United Arab Emirates: Flag: Abdulla Mohammed Al Maainah · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Emirates.svg)",
+  "Yemen: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg)",
+  "Myanmar: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg)",
+  "Laos: Flag: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg)",
+  "Ecuador: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg)",
+  "Taiwan: Flag: Sun Yat-sen · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg)",
+  "Namibia: Flag: SVG by Vzb83~commonswiki et al. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg)",
+  "Jordan: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg)",
+  "Botswana: Flag: SKopp, Gabbe, Madden · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg)",
+  "Liechtenstein: Flag: Mnmazur and others · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg)",
+  "Bolivia: Flag: See file history' below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bolivia.svg)",
+  "Cameroon: Flag: (of code) -xfi- · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg)",
+  "North Korea: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea_(2026%E2%80%93present).svg)",
+  "Ivory Coast: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_C%C3%B4te_d%27Ivoire.svg)",
+  "San Marino: Flag: Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg)",
+  "Mali: Flag: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mali.svg)",
+  "Cuba: Flag: Miguel Teurbe Tolón and Narciso López · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg)",
+  "Uganda: Flag: tobias · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg)",
+  "Paraguay: Flag: Republica del Paraguay · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay.svg)",
+  "Sri Lanka: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg)",
+  "Uzbekistan: Flag: Farhod Yoʻldoshev · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Uzbekistan.svg)",
+  "Eritrea: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg)",
+  "Zambia: Flag: Gabriel Ellison · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg)",
+  "Senegal: Flag: Original upload by Nightstallion · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg)",
+  "Burkina Faso: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg)",
+  "Tajikistan: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg)",
+  "Benin: Flag: Drawn by User:SKopp, rewritten by User:Gabbe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Benin.svg)",
+  "Mauritania: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg)",
+  "Bahrain: Flag: Source: Drawn by SKopp, rewritten by Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg)",
+  "Kuwait: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kuwait.svg)",
+  "Bhutan: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg)",
+  "Burundi: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg)",
+  "Rwanda: Flag: Original: Unknown Vector: Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg)",
+  "Panama: Flag: Zscout370 et al. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg)",
+  "Mozambique: Flag: FRELIMO · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg)",
+  "Costa Rica: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg)",
+  "Guinea: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg)",
+  "Guinea-Bissau: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg)",
+  "Niger: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Niger.svg)",
+  "Central African Republic: Flag: Barthélemy Boganda · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Central_African_Republic.svg)",
+  "Togo: Flag: Sangjinhwa · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Togo_(3-2).svg)",
+  "Honduras: Flag: Kes47 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Honduras_(1949%E2%80%932022,_2026%E2%80%93present).svg)",
+  "Gambia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg)",
+  "Djibouti: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg)",
+  "Congo: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg)",
+  "Turkmenistan: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Turkmenistan.svg)",
+  "Brunei: Flag: Nightstallion · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Brunei.svg)",
+  "Malawi: Flag: Original: Unknown author Vector: Achim1999 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Malawi.svg)",
+  "Gabon: Flag: Léon Augé and Pierre Claver Eyeghe · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Gabon.svg)",
+  "Cape Verde: Flag: Original: Pedro Gregório Vector: SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde_(10-17).svg)",
+  "Haiti: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg)",
+  "Sierra Leone: Flag: Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg)",
+  "Timor-Leste: Flag: See File history, below, for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg)",
+  "Liberia: Flag: Government of Liberia · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Liberia.svg)",
+  "Qatar: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg)",
+  "Maldives: Flag: See File history, below, for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg)",
+  "El Salvador: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg)",
+  "Papua New Guinea: Flag: User:Nightstallion · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg)",
+  "Suriname: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg)",
+  "Guyana: Flag: Whitney Smith · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg)",
+  "Eswatini: Flag: Sobhuza II · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg)",
+  "Mauritius: Flag: Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Mauritius.svg)",
+  "Equatorial Guinea: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Equatorial_Guinea.svg)",
+  "Kosovo: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kosovo.svg)",
+  "Comoros: Flag: Original: Comoros; Vector: see file history · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Comoros.svg)",
+  "Nicaragua: Flag: C records · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg)",
+  "Lesotho: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lesotho.svg)",
+  "South Sudan: Flag: Achim1999 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg)",
+  "Guatemala: Flag: K21edgo · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg)",
+  "Jamaica: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg)",
+  "Belize: Flag: Caleb Moore · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Belize.svg)",
+  "Dominican Republic: Flag: Juan Pablo Duarte · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg)",
+  "Fiji: Flag: Tessa Mackenzie · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg)",
+  "Bahamas: Flag: Government of Bahamas · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg)",
+  "Barbados: Flag: User:Denelson83 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg)",
+  "Seychelles: Flag: User:Vxb83 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg)",
+  "São Tomé and Príncipe: Flag: See File history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg)",
+  "Dominica: Flag: Alwin Bully · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg)",
+  "Antigua and Barbuda: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg)",
+  "Vanuatu: Flag: Kalontas Mahlon · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg)",
+  "Nauru: Flag: User:Skimel · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Nauru.svg)",
+  "Samoa: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg)",
+  "Tonga: Flag: Uelingatoni Ngu Tupoumalohi · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg)",
+  "Palau: Flag: Original: John Blau Skebong Vector: Nightstallion · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Palau.svg)",
+  "Tuvalu: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg)",
+  "Grenada: Flag: See file history below for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg)",
+  "Kiribati: Flag: User:Hanzlan · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg)",
+  "Trinidad and Tobago: Flag: See File history, below, for details. · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg)",
+  "Solomon Islands: Flag: User:SKopp · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg)",
+  "Saint Kitts and Nevis: Flag: Edrice Lewis · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg)",
+  "Marshall Islands: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Marshall_Islands.svg)",
+  "Saint Vincent and the Grenadines: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg)",
+  "Saint Lucia: Flag: Dunstan St Omer · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg)",
+  "Palestine: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg)",
+  "Micronesia: Flag: Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Federated_States_of_Micronesia.svg)",
+  "Netherlands: Flag: Zscout370 · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-tr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/1920px-Flag_of_Turkey.svg.png",
+   "fit": "contain",
+   "options": [
+    "Turkey",
+    "Israel",
+    "United Arab Emirates",
+    "Armenia"
+   ],
+   "correct": 0,
+   "answer": "Turkey",
+   "fact": "The star and crescent also flew over the Ottoman Empire.",
+   "credit": "Flag: David Benbennick (original author) · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-fr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/1920px-Flag_of_France.svg.png",
+   "fit": "contain",
+   "options": [
+    "Luxembourg",
+    "France",
+    "Monaco",
+    "Switzerland"
+   ],
+   "correct": 1,
+   "answer": "France",
+   "fact": "Blue and red are the colours of Paris; white was the colour of the king.",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-us",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/1920px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "United States",
+    "Mexico",
+    "Costa Rica",
+    "Canada"
+   ],
+   "correct": 0,
+   "answer": "United States",
+   "fact": "The 50-star design began as a high school project by Robert Heft.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ru",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/1920px-Flag_of_Russia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Hungary",
+    "Romania",
+    "Belarus",
+    "Russia"
+   ],
+   "correct": 3,
+   "answer": "Russia",
+   "fact": "Russia brought this flag back in 1991, after the Soviet Union ended.",
+   "credit": "Flag: Peter the Great · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-jp",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/1920px-Flag_of_Japan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Taiwan",
+    "North Korea",
+    "China",
+    "Japan"
+   ],
+   "correct": 3,
+   "answer": "Japan",
+   "fact": "The red disc is the sun, and the flag is called the Hinomaru.",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-it",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/1920px-Flag_of_Italy.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bosnia and Herzegovina",
+    "Spain",
+    "Italy",
+    "Portugal"
+   ],
+   "correct": 2,
+   "answer": "Italy",
+   "fact": "The Italian tricolour was first adopted in 1797, in Reggio Emilia.",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-de",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/1920px-Flag_of_Germany.svg.png",
+   "fit": "contain",
+   "options": [
+    "Netherlands",
+    "Germany",
+    "Belgium",
+    "Luxembourg"
+   ],
+   "correct": 1,
+   "answer": "Germany",
+   "fact": "Black, red and gold became the national colours in the 1848 revolution.",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-in",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/1920px-Flag_of_India.svg.png",
+   "fit": "contain",
+   "options": [
+    "India",
+    "Bangladesh",
+    "Sri Lanka",
+    "Pakistan"
+   ],
+   "correct": 0,
+   "answer": "India",
+   "fact": "The wheel in the middle, the Ashoka Chakra, has 24 spokes.",
+   "credit": "Flag: Government of India · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cn",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/1920px-Flag_of_the_People%27s_Republic_of_China.svg.png",
+   "fit": "contain",
+   "options": [
+    "China",
+    "North Korea",
+    "Mongolia",
+    "Taiwan"
+   ],
+   "correct": 0,
+   "answer": "China",
+   "fact": "The four small stars each point at the centre of the big one.",
+   "credit": "Flag: Zeng Liansong · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mx",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/1920px-Flag_of_Mexico.svg.png",
+   "fit": "contain",
+   "options": [
+    "El Salvador",
+    "Costa Rica",
+    "Guatemala",
+    "Mexico"
+   ],
+   "correct": 3,
+   "answer": "Mexico",
+   "fact": "The eagle eating a snake comes from the legend of how Tenochtitlan was founded.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-fi",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/1920px-Flag_of_Finland.svg.png",
+   "fit": "contain",
+   "options": [
+    "United Kingdom",
+    "Estonia",
+    "Finland",
+    "Norway"
+   ],
+   "correct": 2,
+   "answer": "Finland",
+   "fact": "The blue stands for Finland's lakes and the white for its snow.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-au",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/1920px-Flag_of_Australia_%28converted%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "New Zealand",
+    "Australia",
+    "Solomon Islands",
+    "Fiji"
+   ],
+   "correct": 1,
+   "answer": "Australia",
+   "fact": "The big star has seven points: six for the states and one for the territories.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ca",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/1920px-Flag_of_Canada_%28Pantone%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Canada",
+    "Haiti",
+    "United States",
+    "Belize"
+   ],
+   "correct": 0,
+   "answer": "Canada",
+   "fact": "The maple leaf flag dates only from 1965.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gb",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/1920px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Lithuania",
+    "Latvia",
+    "United Kingdom",
+    "Sweden"
+   ],
+   "correct": 2,
+   "answer": "United Kingdom",
+   "fact": "It joins three crosses: Saint George, Saint Andrew and Saint Patrick.",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-es",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1920px-Flag_of_Spain.svg.png",
+   "fit": "contain",
+   "options": [
+    "Slovenia",
+    "Albania",
+    "Spain",
+    "Malta"
+   ],
+   "correct": 2,
+   "answer": "Spain",
+   "fact": "The two pillars in the arms are the Pillars of Hercules, at Gibraltar.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-no",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/1920px-Flag_of_Norway.svg.png",
+   "fit": "contain",
+   "options": [
+    "Norway",
+    "Estonia",
+    "Lithuania",
+    "Finland"
+   ],
+   "correct": 0,
+   "answer": "Norway",
+   "fact": "Look closely: the flags of France, Poland and Finland all hide inside it.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-eg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sudan",
+    "Tunisia",
+    "Algeria",
+    "Egypt"
+   ],
+   "correct": 3,
+   "answer": "Egypt",
+   "fact": "The golden bird in the centre is the Eagle of Saladin.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-pl",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/1920px-Flag_of_Poland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Romania",
+    "Slovakia",
+    "Poland",
+    "Czech Republic"
+   ],
+   "correct": 2,
+   "answer": "Poland",
+   "fact": "Turn it upside down and you get the flag of Monaco or Indonesia.",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ua",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/1920px-Flag_of_Ukraine.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ukraine",
+    "Moldova",
+    "Russia",
+    "Slovakia"
+   ],
+   "correct": 0,
+   "answer": "Ukraine",
+   "fact": "It is often read as a blue sky over fields of yellow wheat.",
+   "credit": "Flag: Government of Ukraine · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-al",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/1920px-Flag_of_Albania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Greece",
+    "Albania",
+    "Vatican City",
+    "North Macedonia"
+   ],
+   "correct": 1,
+   "answer": "Albania",
+   "fact": "Albanians call their country Shqipëria, often explained as 'land of the eagles'.",
+   "credit": "Flag: Sadik Kaceli · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-br",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/1920px-Flag_of_Brazil.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ecuador",
+    "Chile",
+    "Brazil",
+    "Argentina"
+   ],
+   "correct": 2,
+   "answer": "Brazil",
+   "fact": "Its 27 stars show the sky over Rio de Janeiro on 15 November 1889.",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ch",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/1920px-Flag_of_Switzerland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Liechtenstein",
+    "Switzerland",
+    "Monaco",
+    "France"
+   ],
+   "correct": 1,
+   "answer": "Switzerland",
+   "fact": "Only two sovereign states use a square flag: Switzerland and Vatican City.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-be",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/1920px-Flag_of_Belgium.svg.png",
+   "fit": "contain",
+   "options": [
+    "Switzerland",
+    "Liechtenstein",
+    "Germany",
+    "Belgium"
+   ],
+   "correct": 3,
+   "answer": "Belgium",
+   "fact": "Its official proportions are 13 to 15, so it is almost square.",
+   "credit": "Flag: Dbenbenn and others · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cl",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/1920px-Flag_of_Chile.svg.png",
+   "fit": "contain",
+   "options": [
+    "Colombia",
+    "Chile",
+    "Bolivia",
+    "Peru"
+   ],
+   "correct": 1,
+   "answer": "Chile",
+   "fact": "Its nickname is La Estrella Solitaria: the Lone Star.",
+   "credit": "Flag: See file history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-il",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/1920px-Flag_of_Israel.svg.png",
+   "fit": "contain",
+   "options": [
+    "Saudi Arabia",
+    "Cyprus",
+    "Iraq",
+    "Israel"
+   ],
+   "correct": 3,
+   "answer": "Israel",
+   "fact": "The two blue stripes recall the tallit, the Jewish prayer shawl.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ir",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/1920px-Flag_of_Iran.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iran",
+    "Afghanistan",
+    "Bhutan",
+    "Nepal"
+   ],
+   "correct": 0,
+   "answer": "Iran",
+   "fact": "'God is great' is written 22 times along the edges of the stripes.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/1920px-Flag_of_Greece.svg.png",
+   "fit": "contain",
+   "options": [
+    "Slovenia",
+    "Albania",
+    "Greece",
+    "Malta"
+   ],
+   "correct": 2,
+   "answer": "Greece",
+   "fact": "The nine stripes are often linked to the nine syllables of 'Freedom or Death' in Greek.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-dz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/1920px-Flag_of_Algeria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Algeria",
+    "Egypt",
+    "Tunisia",
+    "Morocco"
+   ],
+   "correct": 0,
+   "answer": "Algeria",
+   "fact": "Its capital is Algiers.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-pt",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/1920px-Flag_of_Portugal_%28official%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Portugal",
+    "Serbia",
+    "Andorra",
+    "Spain"
+   ],
+   "correct": 0,
+   "answer": "Portugal",
+   "fact": "Behind the shield is an armillary sphere, a navigation tool from the age of explorers.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ar",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/1920px-Flag_of_Argentina.svg.png",
+   "fit": "contain",
+   "options": [
+    "Brazil",
+    "Ecuador",
+    "Argentina",
+    "Suriname"
+   ],
+   "correct": 2,
+   "answer": "Argentina",
+   "fact": "The golden face is the Sun of May, named after the May Revolution of 1810.",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-at",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/1920px-Flag_of_Austria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Liechtenstein",
+    "France",
+    "Austria",
+    "Monaco"
+   ],
+   "correct": 2,
+   "answer": "Austria",
+   "fact": "One of the oldest flag designs still in use, known since the 13th century.",
+   "credit": "Flag: Bundesministerium für Landesverteidigung · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-vn",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Vietnam.svg/1920px-Flag_of_Vietnam.svg.png",
+   "fit": "contain",
+   "options": [
+    "Malaysia",
+    "Myanmar",
+    "Timor-Leste",
+    "Vietnam"
+   ],
+   "correct": 3,
+   "answer": "Vietnam",
+   "fact": "The five points stand for workers, farmers, soldiers, intellectuals and traders.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-se",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/1920px-Flag_of_Sweden.svg.png",
+   "fit": "contain",
+   "options": [
+    "Estonia",
+    "United Kingdom",
+    "Sweden",
+    "Lithuania"
+   ],
+   "correct": 2,
+   "answer": "Sweden",
+   "fact": "The yellow cross on blue matches the colours of the Swedish coat of arms.",
+   "credit": "Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-za",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/1920px-Flag_of_South_Africa.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eswatini",
+    "Namibia",
+    "Lesotho",
+    "South Africa"
+   ],
+   "correct": 3,
+   "answer": "South Africa",
+   "fact": "It was designed in 1994 as a temporary flag, and people decided to keep it.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-co",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/1920px-Flag_of_Colombia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guyana",
+    "Colombia",
+    "Bolivia",
+    "Brazil"
+   ],
+   "correct": 1,
+   "answer": "Colombia",
+   "fact": "Yellow takes up half of the flag, twice as much as each other colour.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-id",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/1920px-Flag_of_Indonesia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Vietnam",
+    "Indonesia",
+    "Malaysia",
+    "Singapore"
+   ],
+   "correct": 1,
+   "answer": "Indonesia",
+   "fact": "It is nearly identical to Monaco's flag; only the proportions differ.",
+   "credit": "Flag: Jayakatwang · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-az",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Azerbaijan.svg/1920px-Flag_of_Azerbaijan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Israel",
+    "Azerbaijan",
+    "Cyprus",
+    "Georgia"
+   ],
+   "correct": 1,
+   "answer": "Azerbaijan",
+   "fact": "Its capital is Baku.",
+   "credit": "Flag: SKopp and others · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-af",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_the_Taliban.svg/1920px-Flag_of_the_Taliban.svg.png",
+   "fit": "contain",
+   "options": [
+    "Afghanistan",
+    "Pakistan",
+    "Nepal",
+    "Maldives"
+   ],
+   "correct": 0,
+   "answer": "Afghanistan",
+   "fact": "Afghanistan has changed its flag more often than almost any other country since 1900.",
+   "credit": "Flag: Original: Taliban Vector: Lexicon · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/1920px-Flag_of_Bulgaria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Czech Republic",
+    "Belarus",
+    "Slovakia",
+    "Bulgaria"
+   ],
+   "correct": 3,
+   "answer": "Bulgaria",
+   "fact": "It is the Slavic tricolour with green in place of blue.",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-by",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/1920px-Flag_of_Belarus.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belarus",
+    "Czech Republic",
+    "Bulgaria",
+    "Moldova"
+   ],
+   "correct": 0,
+   "answer": "Belarus",
+   "fact": "The red pattern at the hoist copies a traditional woven textile.",
+   "credit": "Flag: Nikolai Gusev · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-pk",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/1920px-Flag_of_Pakistan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Nepal",
+    "Iran",
+    "Pakistan",
+    "Bhutan"
+   ],
+   "correct": 2,
+   "answer": "Pakistan",
+   "fact": "The white stripe stands for the country's religious minorities.",
+   "credit": "Flag: User:Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-hu",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/1920px-Flag_of_Hungary.svg.png",
+   "fit": "contain",
+   "options": [
+    "Czech Republic",
+    "Hungary",
+    "Ukraine",
+    "Russia"
+   ],
+   "correct": 1,
+   "answer": "Hungary",
+   "fact": "It has the same three colours as Italy, but lying down.",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-hr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/1920px-Flag_of_Croatia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bosnia and Herzegovina",
+    "North Macedonia",
+    "Croatia",
+    "Serbia"
+   ],
+   "correct": 2,
+   "answer": "Croatia",
+   "fact": "The red and white chessboard is called the šahovnica.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-am",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_Armenia.svg/1920px-Flag_of_Armenia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Cyprus",
+    "Armenia",
+    "Jordan",
+    "Iraq"
+   ],
+   "correct": 1,
+   "answer": "Armenia",
+   "fact": "The third stripe is officially called apricot, not orange.",
+   "credit": "Flag: Original: Stepan Malkhasyants Vector: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-is",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/1920px-Flag_of_Iceland.svg.png",
+   "fit": "contain",
+   "options": [
+    "Latvia",
+    "Finland",
+    "Iceland",
+    "Ireland"
+   ],
+   "correct": 2,
+   "answer": "Iceland",
+   "fact": "It is Norway's flag with the red and the blue swapped.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-th",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/1920px-Flag_of_Thailand.svg.png",
+   "fit": "contain",
+   "options": [
+    "Thailand",
+    "Malaysia",
+    "Brunei",
+    "Timor-Leste"
+   ],
+   "correct": 0,
+   "answer": "Thailand",
+   "fact": "Its flag once showed a white elephant on a red field.",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-kr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/1920px-Flag_of_South_Korea.svg.png",
+   "fit": "contain",
+   "options": [
+    "North Korea",
+    "China",
+    "Taiwan",
+    "South Korea"
+   ],
+   "correct": 3,
+   "answer": "South Korea",
+   "fact": "The four sets of bars stand for heaven, earth, water and fire.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/1920px-Flag_of_the_Czech_Republic.svg.png",
+   "fit": "contain",
+   "options": [
+    "Czech Republic",
+    "Slovakia",
+    "Belarus",
+    "Moldova"
+   ],
+   "correct": 0,
+   "answer": "Czech Republic",
+   "fact": "It kept the flag of Czechoslovakia after the split of 1993.",
+   "credit": "Flag: Jaroslav Kursa · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-nz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/1920px-Flag_of_New_Zealand.svg.png",
+   "fit": "contain",
+   "options": [
+    "Samoa",
+    "Tonga",
+    "Vanuatu",
+    "New Zealand"
+   ],
+   "correct": 3,
+   "answer": "New Zealand",
+   "fact": "In 2016 New Zealanders voted on a new flag, and kept this one.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ee",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/1920px-Flag_of_Estonia.svg.png",
+   "fit": "contain",
+   "options": [
+    "United Kingdom",
+    "Iceland",
+    "Finland",
+    "Estonia"
+   ],
+   "correct": 3,
+   "answer": "Estonia",
+   "fact": "The blue, black and white flag began with a students' society in the 1880s.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lt",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/1920px-Flag_of_Lithuania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iceland",
+    "Ireland",
+    "Lithuania",
+    "Sweden"
+   ],
+   "correct": 2,
+   "answer": "Lithuania",
+   "fact": "Its capital is Vilnius.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sa",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/1920px-Flag_of_Saudi_Arabia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Georgia",
+    "Saudi Arabia",
+    "Turkey",
+    "Yemen"
+   ],
+   "correct": 1,
+   "answer": "Saudi Arabia",
+   "fact": "It carries a declaration of faith, so it is not flown at half-mast.",
+   "credit": "Flag: The Shura Council · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-rs",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/1920px-Flag_of_Serbia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Albania",
+    "Slovenia",
+    "Andorra",
+    "Serbia"
+   ],
+   "correct": 3,
+   "answer": "Serbia",
+   "fact": "Its capital is Belgrade.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-kz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/1920px-Flag_of_Kazakhstan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Turkmenistan",
+    "Kyrgyzstan",
+    "Uzbekistan",
+    "Kazakhstan"
+   ],
+   "correct": 3,
+   "answer": "Kazakhstan",
+   "fact": "Under the golden sun flies a steppe eagle.",
+   "credit": "Flag: Shaken Niyazbekop · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ng",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/1920px-Flag_of_Nigeria.svg.png",
+   "fit": "contain",
+   "options": [
+    "Senegal",
+    "Togo",
+    "Ghana",
+    "Nigeria"
+   ],
+   "correct": 3,
+   "answer": "Nigeria",
+   "fact": "Its capital is Abuja.",
+   "credit": "Flag: Jon Harald Søby. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-iq",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/1920px-Flag_of_Iraq.svg.png",
+   "fit": "contain",
+   "options": [
+    "Jordan",
+    "Iraq",
+    "Azerbaijan",
+    "Syria"
+   ],
+   "correct": 1,
+   "answer": "Iraq",
+   "fact": "Its capital is Baghdad.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ge",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Georgia.svg/1920px-Flag_of_Georgia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Turkey",
+    "Georgia",
+    "Armenia",
+    "Jordan"
+   ],
+   "correct": 1,
+   "answer": "Georgia",
+   "fact": "The Five Cross Flag is a medieval design, made official in 2004.",
+   "credit": "Flag: Last update by MapGrid SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-et",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/1920px-Flag_of_Ethiopia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Rwanda",
+    "Zimbabwe",
+    "Ethiopia",
+    "Tanzania"
+   ],
+   "correct": 2,
+   "answer": "Ethiopia",
+   "fact": "Its capital is Addis Ababa.",
+   "credit": "Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bd",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/1920px-Flag_of_Bangladesh.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bhutan",
+    "Bangladesh",
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "correct": 1,
+   "answer": "Bangladesh",
+   "fact": "The red circle sits slightly off centre, so it looks centred when the flag flies.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ro",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Romania.svg/1920px-Flag_of_Romania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Romania",
+    "Belarus",
+    "Slovakia",
+    "Bulgaria"
+   ],
+   "correct": 0,
+   "answer": "Romania",
+   "fact": "It is almost identical to the flag of Chad.",
+   "credit": "Flag: AdiJapan · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ve",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/1920px-Flag_of_Venezuela.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ecuador",
+    "Guyana",
+    "Colombia",
+    "Venezuela"
+   ],
+   "correct": 3,
+   "answer": "Venezuela",
+   "fact": "Its capital is Caracas.",
+   "credit": "Flag: Various, see File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-va",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_%282023%E2%80%93present%29.svg/1920px-Flag_of_Vatican_City_%282023%E2%80%93present%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Vatican City",
+    "Albania",
+    "Bosnia and Herzegovina",
+    "North Macedonia"
+   ],
+   "correct": 0,
+   "answer": "Vatican City",
+   "fact": "Its capital is Vatican City.",
+   "credit": "Flag: Goran_tek-en · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ie",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/1920px-Flag_of_Ireland.svg.png",
+   "fit": "contain",
+   "options": [
+    "United Kingdom",
+    "Ireland",
+    "Norway",
+    "Lithuania"
+   ],
+   "correct": 1,
+   "answer": "Ireland",
+   "fact": "The white stripe stands for peace between the green and the orange traditions.",
+   "credit": "Flag: Éire · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-my",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/1920px-Flag_of_Malaysia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Malaysia",
+    "Laos",
+    "Cambodia",
+    "Timor-Leste"
+   ],
+   "correct": 0,
+   "answer": "Malaysia",
+   "fact": "It has 14 stripes and a star with 14 points.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ba",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Bosnia_and_Herzegovina.svg/1920px-Flag_of_Bosnia_and_Herzegovina.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bosnia and Herzegovina",
+    "Serbia",
+    "Italy",
+    "Vatican City"
+   ],
+   "correct": 0,
+   "answer": "Bosnia and Herzegovina",
+   "fact": "The stars are cut off at the edges, to suggest that they go on forever.",
+   "credit": "Flag: Mladen Kolobarić · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sk",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Flag_of_Slovakia.svg/1920px-Flag_of_Slovakia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belarus",
+    "Moldova",
+    "Russia",
+    "Slovakia"
+   ],
+   "correct": 3,
+   "answer": "Slovakia",
+   "fact": "Its capital is Bratislava.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ke",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Kenya.svg/1920px-Flag_of_Kenya.svg.png",
+   "fit": "contain",
+   "options": [
+    "Kenya",
+    "Burundi",
+    "Mozambique",
+    "Madagascar"
+   ],
+   "correct": 0,
+   "answer": "Kenya",
+   "fact": "The shield and spears belong to the Maasai tradition.",
+   "credit": "Flag: User:Pumbaa80 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sy",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/1920px-Flag_of_Syria_%282025-%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Syria",
+    "Jordan",
+    "Georgia",
+    "Turkey"
+   ],
+   "correct": 0,
+   "answer": "Syria",
+   "fact": "Its capital is Damascus.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sd",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/1920px-Flag_of_Sudan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sudan",
+    "Egypt",
+    "Morocco",
+    "Algeria"
+   ],
+   "correct": 0,
+   "answer": "Sudan",
+   "fact": "Its capital is Khartoum.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cd",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg/1920px-Flag_of_the_Democratic_Republic_of_the_Congo.svg.png",
+   "fit": "contain",
+   "options": [
+    "Central African Republic",
+    "Congo",
+    "DR Congo",
+    "Gabon"
+   ],
+   "correct": 2,
+   "answer": "DR Congo",
+   "fact": "Its capital is Kinshasa.",
+   "credit": "Flag: Nightstallion · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lv",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/1920px-Flag_of_Latvia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Finland",
+    "Latvia",
+    "Ireland",
+    "United Kingdom"
+   ],
+   "correct": 1,
+   "answer": "Latvia",
+   "fact": "The dark red is so special that it is known as Latvian red.",
+   "credit": "Flag: Original: Ansis Cīrulis Vector: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ph",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/1920px-Flag_of_the_Philippines.svg.png",
+   "fit": "contain",
+   "options": [
+    "Brunei",
+    "Thailand",
+    "Philippines",
+    "Myanmar"
+   ],
+   "correct": 2,
+   "answer": "Philippines",
+   "fact": "In wartime it is flown upside down, with the red on top.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ma",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/1920px-Flag_of_Morocco.svg.png",
+   "fit": "contain",
+   "options": [
+    "Morocco",
+    "Egypt",
+    "Algeria",
+    "Libya"
+   ],
+   "correct": 0,
+   "answer": "Morocco",
+   "fact": "The green star is drawn with a single line that never breaks.",
+   "credit": "Flag: Denelson83, Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lu",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/1920px-Flag_of_Luxembourg.svg.png",
+   "fit": "contain",
+   "options": [
+    "Germany",
+    "Luxembourg",
+    "Belgium",
+    "France"
+   ],
+   "correct": 1,
+   "answer": "Luxembourg",
+   "fact": "It looks like the Dutch flag, but its blue is lighter.",
+   "credit": "Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ly",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/1920px-Flag_of_Libya.svg.png",
+   "fit": "contain",
+   "options": [
+    "Libya",
+    "Tunisia",
+    "Sudan",
+    "Morocco"
+   ],
+   "correct": 0,
+   "answer": "Libya",
+   "fact": "From 1977 to 2011 Libya's flag was plain green, with nothing on it.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/1920px-Flag_of_Singapore.svg.png",
+   "fit": "contain",
+   "options": [
+    "Timor-Leste",
+    "Singapore",
+    "Myanmar",
+    "Indonesia"
+   ],
+   "correct": 1,
+   "answer": "Singapore",
+   "fact": "Five stars: democracy, peace, progress, justice and equality.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-kh",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_Cambodia.svg/1920px-Flag_of_Cambodia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Timor-Leste",
+    "Cambodia",
+    "Philippines",
+    "Thailand"
+   ],
+   "correct": 1,
+   "answer": "Cambodia",
+   "fact": "The building in the centre is the temple of Angkor Wat.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-pe",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/1920px-Flag_of_Peru.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guyana",
+    "Uruguay",
+    "Peru",
+    "Ecuador"
+   ],
+   "correct": 2,
+   "answer": "Peru",
+   "fact": "Its capital is Lima.",
+   "credit": "Flag: David Benbennick · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ad",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Andorra.svg/1920px-Flag_of_Andorra.svg.png",
+   "fit": "contain",
+   "options": [
+    "Portugal",
+    "Greece",
+    "Malta",
+    "Andorra"
+   ],
+   "correct": 3,
+   "answer": "Andorra",
+   "fact": "Its capital is Andorra la Vella.",
+   "credit": "Flag: Original: Napoleon III Vector: HansenBCN · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-si",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Flag_of_Slovenia.svg/1920px-Flag_of_Slovenia.svg.png",
+   "fit": "contain",
+   "options": [
+    "North Macedonia",
+    "Bosnia and Herzegovina",
+    "Italy",
+    "Slovenia"
+   ],
+   "correct": 3,
+   "answer": "Slovenia",
+   "fact": "The mountain on the shield is Triglav, the highest in the country.",
+   "credit": "Flag: Original: Marko Pogačnik Vector: Achim1999 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-md",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Moldova.svg/1920px-Flag_of_Moldova.svg.png",
+   "fit": "contain",
+   "options": [
+    "Slovakia",
+    "Moldova",
+    "Czech Republic",
+    "Poland"
+   ],
+   "correct": 1,
+   "answer": "Moldova",
+   "fact": "Its capital is Chișinău.",
+   "credit": "Flag: Gheorghe Vrabie · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lb",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Flag_of_Lebanon.svg/1920px-Flag_of_Lebanon.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iraq",
+    "Lebanon",
+    "United Arab Emirates",
+    "Syria"
+   ],
+   "correct": 1,
+   "answer": "Lebanon",
+   "fact": "The tree is a cedar, the national symbol of Lebanon.",
+   "credit": "Flag: Henri Pharaon · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-tn",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/1920px-Flag_of_Tunisia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Egypt",
+    "Tunisia",
+    "Morocco",
+    "Sudan"
+   ],
+   "correct": 1,
+   "answer": "Tunisia",
+   "fact": "Its capital is Tunis.",
+   "credit": "Flag: Various Wikimedia Commons' contributors · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cy",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Cyprus.svg/1920px-Flag_of_Cyprus.svg.png",
+   "fit": "contain",
+   "options": [
+    "Israel",
+    "United Arab Emirates",
+    "Lebanon",
+    "Cyprus"
+   ],
+   "correct": 3,
+   "answer": "Cyprus",
+   "fact": "It shows a map of the island above two olive branches.",
+   "credit": "Flag: İsmet Güney, SVG by User:Vzb83~commonswiki · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mk",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_North_Macedonia.svg/1920px-Flag_of_North_Macedonia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Portugal",
+    "North Macedonia",
+    "Slovenia",
+    "Andorra"
+   ],
+   "correct": 1,
+   "answer": "North Macedonia",
+   "fact": "Its capital is Skopje.",
+   "credit": "Flag: User:SKopp, redrawn by User:Gabbe · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gh",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Ghana.svg/1920px-Flag_of_Ghana.svg.png",
+   "fit": "contain",
+   "options": [
+    "Togo",
+    "Ivory Coast",
+    "Ghana",
+    "Guinea"
+   ],
+   "correct": 2,
+   "answer": "Ghana",
+   "fact": "Its capital is Accra.",
+   "credit": "Flag: Theodosia Okoh · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-so",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_Somalia.svg/1920px-Flag_of_Somalia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Somalia",
+    "Eritrea",
+    "Uganda",
+    "Djibouti"
+   ],
+   "correct": 0,
+   "answer": "Somalia",
+   "fact": "Its capital is Mogadishu.",
+   "credit": "Flag: see upload history · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ao",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Flag_of_Angola.svg/1920px-Flag_of_Angola.svg.png",
+   "fit": "contain",
+   "options": [
+    "Gabon",
+    "Angola",
+    "Chad",
+    "Equatorial Guinea"
+   ],
+   "correct": 1,
+   "answer": "Angola",
+   "fact": "Its capital is Luanda.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mt",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Malta.svg/1920px-Flag_of_Malta.svg.png",
+   "fit": "contain",
+   "options": [
+    "Malta",
+    "North Macedonia",
+    "Croatia",
+    "Vatican City"
+   ],
+   "correct": 0,
+   "answer": "Malta",
+   "fact": "The medal in the corner is the George Cross, awarded to the whole island in 1942.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-uy",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/1920px-Flag_of_Uruguay.svg.png",
+   "fit": "contain",
+   "options": [
+    "Uruguay",
+    "Peru",
+    "Paraguay",
+    "Bolivia"
+   ],
+   "correct": 0,
+   "answer": "Uruguay",
+   "fact": "Its nine stripes stand for the nine original departments.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-np",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Flag_of_Nepal.svg/1920px-Flag_of_Nepal.svg.png",
+   "fit": "contain",
+   "options": [
+    "Afghanistan",
+    "Nepal",
+    "India",
+    "Bangladesh"
+   ],
+   "correct": 1,
+   "answer": "Nepal",
+   "fact": "The only national flag that is not a rectangle.",
+   "credit": "Flag: Drawn by Pumbaa80, Achim1999 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mn",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/1920px-Flag_of_Mongolia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mongolia",
+    "North Korea",
+    "Japan",
+    "China"
+   ],
+   "correct": 0,
+   "answer": "Mongolia",
+   "fact": "Its capital is Ulaanbaatar.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-me",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Montenegro.svg/1920px-Flag_of_Montenegro.svg.png",
+   "fit": "contain",
+   "options": [
+    "Montenegro",
+    "Italy",
+    "Croatia",
+    "Serbia"
+   ],
+   "correct": 0,
+   "answer": "Montenegro",
+   "fact": "Its capital is Podgorica.",
+   "credit": "Flag: B1mbo, Froztbyte, Great Brightstar · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-kg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Flag_of_Kyrgyzstan.svg/1920px-Flag_of_Kyrgyzstan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Turkmenistan",
+    "Kyrgyzstan",
+    "Tajikistan",
+    "Kazakhstan"
+   ],
+   "correct": 1,
+   "answer": "Kyrgyzstan",
+   "fact": "The centre of the sun shows the roof ring of a yurt, seen from inside.",
+   "credit": "Flag: Shakiev N.T., Primov U.B. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mc",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/1920px-Flag_of_Monaco.svg.png",
+   "fit": "contain",
+   "options": [
+    "France",
+    "Monaco",
+    "Luxembourg",
+    "Netherlands"
+   ],
+   "correct": 1,
+   "answer": "Monaco",
+   "fact": "Its capital is Monaco.",
+   "credit": "Flag: Drawn by User:SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Madagascar.svg/1920px-Flag_of_Madagascar.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ethiopia",
+    "Somalia",
+    "Madagascar",
+    "Mozambique"
+   ],
+   "correct": 2,
+   "answer": "Madagascar",
+   "fact": "Its capital is Antananarivo.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-tz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tanzania.svg/1920px-Flag_of_Tanzania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Zambia",
+    "Tanzania",
+    "Djibouti",
+    "Madagascar"
+   ],
+   "correct": 1,
+   "answer": "Tanzania",
+   "fact": "It mixes the flags of Tanganyika and Zanzibar, which joined in 1964.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-zw",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Flag_of_Zimbabwe.svg/1920px-Flag_of_Zimbabwe.svg.png",
+   "fit": "contain",
+   "options": [
+    "Djibouti",
+    "Kenya",
+    "Somalia",
+    "Zimbabwe"
+   ],
+   "correct": 3,
+   "answer": "Zimbabwe",
+   "fact": "The bird is based on ancient soapstone carvings found at Great Zimbabwe.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-td",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/1920px-Flag_of_Chad.svg.png",
+   "fit": "contain",
+   "options": [
+    "Equatorial Guinea",
+    "Chad",
+    "Angola",
+    "Congo"
+   ],
+   "correct": 1,
+   "answer": "Chad",
+   "fact": "It is almost identical to the flag of Romania.",
+   "credit": "Flag: SKopp &amp; others (see upload log) · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ae",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/1920px-Flag_of_the_United_Arab_Emirates.svg.png",
+   "fit": "contain",
+   "options": [
+    "Cyprus",
+    "United Arab Emirates",
+    "Turkey",
+    "Yemen"
+   ],
+   "correct": 1,
+   "answer": "United Arab Emirates",
+   "fact": "Its capital is Abu Dhabi.",
+   "credit": "Flag: Abdulla Mohammed Al Maainah · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ye",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Yemen.svg/1920px-Flag_of_Yemen.svg.png",
+   "fit": "contain",
+   "options": [
+    "United Arab Emirates",
+    "Lebanon",
+    "Turkey",
+    "Yemen"
+   ],
+   "correct": 3,
+   "answer": "Yemen",
+   "fact": "Its capital is Aden.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mm",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/1920px-Flag_of_Myanmar.svg.png",
+   "fit": "contain",
+   "options": [
+    "Vietnam",
+    "Philippines",
+    "Myanmar",
+    "Indonesia"
+   ],
+   "correct": 2,
+   "answer": "Myanmar",
+   "fact": "Its capital is Naypyidaw.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-la",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Laos.svg/1920px-Flag_of_Laos.svg.png",
+   "fit": "contain",
+   "options": [
+    "Timor-Leste",
+    "Malaysia",
+    "Laos",
+    "Myanmar"
+   ],
+   "correct": 2,
+   "answer": "Laos",
+   "fact": "The white disc is the moon shining over the Mekong River.",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ec",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/1920px-Flag_of_Ecuador.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guyana",
+    "Paraguay",
+    "Ecuador",
+    "Argentina"
+   ],
+   "correct": 2,
+   "answer": "Ecuador",
+   "fact": "It shares its three colours with Colombia and Venezuela, from the days of Gran Colombia.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-tw",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/1920px-Flag_of_the_Republic_of_China.svg.png",
+   "fit": "contain",
+   "options": [
+    "South Korea",
+    "Taiwan",
+    "North Korea",
+    "Japan"
+   ],
+   "correct": 1,
+   "answer": "Taiwan",
+   "fact": "Its capital is Taipei.",
+   "credit": "Flag: Sun Yat-sen · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-na",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Namibia.svg/1920px-Flag_of_Namibia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Lesotho",
+    "Eswatini",
+    "Namibia",
+    "Botswana"
+   ],
+   "correct": 2,
+   "answer": "Namibia",
+   "fact": "Its capital is Windhoek.",
+   "credit": "Flag: SVG by Vzb83~commonswiki et al. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-jo",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Flag_of_Jordan.svg/1920px-Flag_of_Jordan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Cyprus",
+    "Azerbaijan",
+    "Jordan",
+    "Turkey"
+   ],
+   "correct": 2,
+   "answer": "Jordan",
+   "fact": "The white star has seven points, for the seven verses that open the Quran.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bw",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_Botswana.svg/1920px-Flag_of_Botswana.svg.png",
+   "fit": "contain",
+   "options": [
+    "Namibia",
+    "Botswana",
+    "Lesotho",
+    "Eswatini"
+   ],
+   "correct": 1,
+   "answer": "Botswana",
+   "fact": "The black and white stripes also recall the zebra, the national animal.",
+   "credit": "Flag: SKopp, Gabbe, Madden · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-li",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Flag_of_Liechtenstein.svg/1920px-Flag_of_Liechtenstein.svg.png",
+   "fit": "contain",
+   "options": [
+    "Monaco",
+    "Austria",
+    "Switzerland",
+    "Liechtenstein"
+   ],
+   "correct": 3,
+   "answer": "Liechtenstein",
+   "fact": "The crown was added after the 1936 Olympics, where Haiti had the same flag.",
+   "credit": "Flag: Mnmazur and others · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bo",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/1920px-Flag_of_Bolivia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Brazil",
+    "Bolivia",
+    "Paraguay",
+    "Guyana"
+   ],
+   "correct": 1,
+   "answer": "Bolivia",
+   "fact": "Its capital is Sucre.",
+   "credit": "Flag: See file history' below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cm",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Flag_of_Cameroon.svg/1920px-Flag_of_Cameroon.svg.png",
+   "fit": "contain",
+   "options": [
+    "Congo",
+    "Cameroon",
+    "Angola",
+    "DR Congo"
+   ],
+   "correct": 1,
+   "answer": "Cameroon",
+   "fact": "Its capital is Yaoundé.",
+   "credit": "Flag: (of code) -xfi- · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-kp",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Flag_of_North_Korea_%282026%E2%80%93present%29.svg/1920px-Flag_of_North_Korea_%282026%E2%80%93present%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "North Korea",
+    "South Korea",
+    "Taiwan",
+    "China"
+   ],
+   "correct": 0,
+   "answer": "North Korea",
+   "fact": "Its capital is Pyongyang.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ci",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_C%C3%B4te_d%27Ivoire.svg/1920px-Flag_of_C%C3%B4te_d%27Ivoire.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mali",
+    "Benin",
+    "Ivory Coast",
+    "Senegal"
+   ],
+   "correct": 2,
+   "answer": "Ivory Coast",
+   "fact": "It is Ireland's flag in reverse, with orange next to the pole.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sm",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_San_Marino.svg/1920px-Flag_of_San_Marino.svg.png",
+   "fit": "contain",
+   "options": [
+    "San Marino",
+    "Croatia",
+    "Greece",
+    "Albania"
+   ],
+   "correct": 0,
+   "answer": "San Marino",
+   "fact": "Its capital is San Marino.",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ml",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Mali.svg/1920px-Flag_of_Mali.svg.png",
+   "fit": "contain",
+   "options": [
+    "Benin",
+    "Guinea",
+    "Togo",
+    "Mali"
+   ],
+   "correct": 3,
+   "answer": "Mali",
+   "fact": "Its capital is Bamako.",
+   "credit": "Flag: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cu",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/1920px-Flag_of_Cuba.svg.png",
+   "fit": "contain",
+   "options": [
+    "Cuba",
+    "Saint Vincent and the Grenadines",
+    "Grenada",
+    "Dominica"
+   ],
+   "correct": 0,
+   "answer": "Cuba",
+   "fact": "Its designers in 1849 were exiles living in New York.",
+   "credit": "Flag: Miguel Teurbe Tolón and Narciso López · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ug",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/1920px-Flag_of_Uganda.svg.png",
+   "fit": "contain",
+   "options": [
+    "Burundi",
+    "Rwanda",
+    "Uganda",
+    "Mozambique"
+   ],
+   "correct": 2,
+   "answer": "Uganda",
+   "fact": "Its capital is Kampala.",
+   "credit": "Flag: tobias · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-py",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Paraguay.svg/1920px-Flag_of_Paraguay.svg.png",
+   "fit": "contain",
+   "options": [
+    "Peru",
+    "Uruguay",
+    "Paraguay",
+    "Ecuador"
+   ],
+   "correct": 2,
+   "answer": "Paraguay",
+   "fact": "It is different on each side: the emblem on the back is another one.",
+   "credit": "Flag: Republica del Paraguay · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lk",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/1920px-Flag_of_Sri_Lanka.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sri Lanka",
+    "Bangladesh",
+    "Bhutan",
+    "Afghanistan"
+   ],
+   "correct": 0,
+   "answer": "Sri Lanka",
+   "fact": "The golden lion holds a sword.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-uz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Uzbekistan.svg/1920px-Flag_of_Uzbekistan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Uzbekistan",
+    "Kazakhstan",
+    "Turkmenistan",
+    "Tajikistan"
+   ],
+   "correct": 0,
+   "answer": "Uzbekistan",
+   "fact": "Its capital is Tashkent.",
+   "credit": "Flag: Farhod Yoʻldoshev · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-er",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Flag_of_Eritrea.svg/1920px-Flag_of_Eritrea.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eritrea",
+    "Kenya",
+    "Uganda",
+    "Ethiopia"
+   ],
+   "correct": 0,
+   "answer": "Eritrea",
+   "fact": "Its capital is Asmara.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-zm",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Zambia.svg/1920px-Flag_of_Zambia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Zimbabwe",
+    "Somalia",
+    "Zambia",
+    "Kenya"
+   ],
+   "correct": 2,
+   "answer": "Zambia",
+   "fact": "Its capital is Lusaka.",
+   "credit": "Flag: Gabriel Ellison · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sn",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/1920px-Flag_of_Senegal.svg.png",
+   "fit": "contain",
+   "options": [
+    "Ivory Coast",
+    "Senegal",
+    "Niger",
+    "Guinea-Bissau"
+   ],
+   "correct": 1,
+   "answer": "Senegal",
+   "fact": "Its capital is Dakar.",
+   "credit": "Flag: Original upload by Nightstallion · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bf",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Burkina_Faso.svg/1920px-Flag_of_Burkina_Faso.svg.png",
+   "fit": "contain",
+   "options": [
+    "Senegal",
+    "Guinea-Bissau",
+    "Burkina Faso",
+    "Togo"
+   ],
+   "correct": 2,
+   "answer": "Burkina Faso",
+   "fact": "Its capital is Ouagadougou.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-tj",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Tajikistan.svg/1920px-Flag_of_Tajikistan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Uzbekistan",
+    "Kyrgyzstan",
+    "Tajikistan",
+    "Kazakhstan"
+   ],
+   "correct": 2,
+   "answer": "Tajikistan",
+   "fact": "Its capital is Dushanbe.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bj",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/1920px-Flag_of_Benin.svg.png",
+   "fit": "contain",
+   "options": [
+    "Burkina Faso",
+    "Gambia",
+    "Benin",
+    "Mauritania"
+   ],
+   "correct": 2,
+   "answer": "Benin",
+   "fact": "Its capital is Porto-Novo.",
+   "credit": "Flag: Drawn by User:SKopp, rewritten by User:Gabbe · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Flag_of_Mauritania.svg/1920px-Flag_of_Mauritania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mauritania",
+    "Ivory Coast",
+    "Guinea-Bissau",
+    "Togo"
+   ],
+   "correct": 0,
+   "answer": "Mauritania",
+   "fact": "Its capital is Nouakchott.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bh",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Bahrain.svg/1920px-Flag_of_Bahrain.svg.png",
+   "fit": "contain",
+   "options": [
+    "Iraq",
+    "Bahrain",
+    "Yemen",
+    "Syria"
+   ],
+   "correct": 1,
+   "answer": "Bahrain",
+   "fact": "Its capital is Manama.",
+   "credit": "Flag: Source: Drawn by SKopp, rewritten by Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-kw",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Flag_of_Kuwait.svg/1920px-Flag_of_Kuwait.svg.png",
+   "fit": "contain",
+   "options": [
+    "Cyprus",
+    "Armenia",
+    "Israel",
+    "Kuwait"
+   ],
+   "correct": 3,
+   "answer": "Kuwait",
+   "fact": "Its capital is Kuwait City.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bt",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/1920px-Flag_of_Bhutan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sri Lanka",
+    "Bangladesh",
+    "Maldives",
+    "Bhutan"
+   ],
+   "correct": 3,
+   "answer": "Bhutan",
+   "fact": "The white dragon is the Druk, the Thunder Dragon.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bi",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Flag_of_Burundi.svg/1920px-Flag_of_Burundi.svg.png",
+   "fit": "contain",
+   "options": [
+    "Madagascar",
+    "Rwanda",
+    "Burundi",
+    "Zimbabwe"
+   ],
+   "correct": 2,
+   "answer": "Burundi",
+   "fact": "Its capital is Gitega.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-rw",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Rwanda.svg/1920px-Flag_of_Rwanda.svg.png",
+   "fit": "contain",
+   "options": [
+    "Zimbabwe",
+    "Burundi",
+    "Rwanda",
+    "Madagascar"
+   ],
+   "correct": 2,
+   "answer": "Rwanda",
+   "fact": "This flag replaced the old one in 2001, as a sign of a new start.",
+   "credit": "Flag: Original: Unknown Vector: Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-pa",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Flag_of_Panama.svg/1920px-Flag_of_Panama.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belize",
+    "Panama",
+    "Nicaragua",
+    "Guatemala"
+   ],
+   "correct": 1,
+   "answer": "Panama",
+   "fact": "Its capital is Panama City.",
+   "credit": "Flag: Zscout370 et al. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Mozambique.svg/1920px-Flag_of_Mozambique.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mozambique",
+    "Tanzania",
+    "Uganda",
+    "Kenya"
+   ],
+   "correct": 0,
+   "answer": "Mozambique",
+   "fact": "It is the only national flag that shows a modern assault rifle.",
+   "credit": "Flag: FRELIMO · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Costa_Rica.svg/1920px-Flag_of_Costa_Rica.svg.png",
+   "fit": "contain",
+   "options": [
+    "Nicaragua",
+    "Mexico",
+    "El Salvador",
+    "Costa Rica"
+   ],
+   "correct": 3,
+   "answer": "Costa Rica",
+   "fact": "Its capital is San José.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gn",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Flag_of_Guinea.svg/1920px-Flag_of_Guinea.svg.png",
+   "fit": "contain",
+   "options": [
+    "Benin",
+    "Guinea",
+    "Guinea-Bissau",
+    "Mali"
+   ],
+   "correct": 1,
+   "answer": "Guinea",
+   "fact": "Its capital is Conakry.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gw",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Guinea-Bissau.svg/1920px-Flag_of_Guinea-Bissau.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guinea-Bissau",
+    "Nigeria",
+    "Gambia",
+    "Ghana"
+   ],
+   "correct": 0,
+   "answer": "Guinea-Bissau",
+   "fact": "Its capital is Bissau.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ne",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Flag_of_Niger.svg/1920px-Flag_of_Niger.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mauritania",
+    "Ghana",
+    "Togo",
+    "Niger"
+   ],
+   "correct": 3,
+   "answer": "Niger",
+   "fact": "Its capital is Niamey.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cf",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Central_African_Republic.svg/1920px-Flag_of_the_Central_African_Republic.svg.png",
+   "fit": "contain",
+   "options": [
+    "Congo",
+    "Central African Republic",
+    "São Tomé and Príncipe",
+    "Gabon"
+   ],
+   "correct": 1,
+   "answer": "Central African Republic",
+   "fact": "Its capital is Bangui.",
+   "credit": "Flag: Barthélemy Boganda · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-tg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_Togo_%283-2%29.svg/1920px-Flag_of_Togo_%283-2%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Niger",
+    "Togo",
+    "Ghana",
+    "Gambia"
+   ],
+   "correct": 1,
+   "answer": "Togo",
+   "fact": "Its capital is Lomé.",
+   "credit": "Flag: Sangjinhwa · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-hn",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg/1920px-Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Costa Rica",
+    "Honduras",
+    "Guatemala",
+    "Nicaragua"
+   ],
+   "correct": 1,
+   "answer": "Honduras",
+   "fact": "Its capital is Tegucigalpa.",
+   "credit": "Flag: Kes47 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gm",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_The_Gambia.svg/1920px-Flag_of_The_Gambia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Gambia",
+    "Ivory Coast",
+    "Guinea",
+    "Ghana"
+   ],
+   "correct": 0,
+   "answer": "Gambia",
+   "fact": "The blue stripe is the Gambia River, running through the middle of the country.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-dj",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_Djibouti.svg/1920px-Flag_of_Djibouti.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mozambique",
+    "Kenya",
+    "Eritrea",
+    "Djibouti"
+   ],
+   "correct": 3,
+   "answer": "Djibouti",
+   "fact": "Its capital is Djibouti.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_the_Republic_of_the_Congo.svg/1920px-Flag_of_the_Republic_of_the_Congo.svg.png",
+   "fit": "contain",
+   "options": [
+    "Equatorial Guinea",
+    "Congo",
+    "DR Congo",
+    "São Tomé and Príncipe"
+   ],
+   "correct": 1,
+   "answer": "Congo",
+   "fact": "Its capital is Brazzaville.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-tm",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Turkmenistan.svg/1920px-Flag_of_Turkmenistan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Turkmenistan",
+    "Uzbekistan",
+    "Kyrgyzstan",
+    "Tajikistan"
+   ],
+   "correct": 0,
+   "answer": "Turkmenistan",
+   "fact": "The red band shows five traditional carpet patterns.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bn",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Brunei.svg/1920px-Flag_of_Brunei.svg.png",
+   "fit": "contain",
+   "options": [
+    "Singapore",
+    "Brunei",
+    "Myanmar",
+    "Timor-Leste"
+   ],
+   "correct": 1,
+   "answer": "Brunei",
+   "fact": "Its capital is Bandar Seri Begawan.",
+   "credit": "Flag: Nightstallion · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mw",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_Malawi.svg/1920px-Flag_of_Malawi.svg.png",
+   "fit": "contain",
+   "options": [
+    "Rwanda",
+    "Malawi",
+    "Zambia",
+    "Zimbabwe"
+   ],
+   "correct": 1,
+   "answer": "Malawi",
+   "fact": "Its capital is Lilongwe.",
+   "credit": "Flag: Original: Unknown author Vector: Achim1999 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ga",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Flag_of_Gabon.svg/1920px-Flag_of_Gabon.svg.png",
+   "fit": "contain",
+   "options": [
+    "Equatorial Guinea",
+    "Central African Republic",
+    "Gabon",
+    "Cameroon"
+   ],
+   "correct": 2,
+   "answer": "Gabon",
+   "fact": "Its capital is Libreville.",
+   "credit": "Flag: Léon Augé and Pierre Claver Eyeghe · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-cv",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Cape_Verde_%2810-17%29.svg/1920px-Flag_of_Cape_Verde_%2810-17%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mali",
+    "Togo",
+    "Guinea-Bissau",
+    "Cape Verde"
+   ],
+   "correct": 3,
+   "answer": "Cape Verde",
+   "fact": "Its capital is Praia.",
+   "credit": "Flag: Original: Pedro Gregório Vector: SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ht",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Haiti.svg/1920px-Flag_of_Haiti.svg.png",
+   "fit": "contain",
+   "options": [
+    "Cuba",
+    "Barbados",
+    "Grenada",
+    "Haiti"
+   ],
+   "correct": 3,
+   "answer": "Haiti",
+   "fact": "Its capital is Port-au-Prince.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sl",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Sierra_Leone.svg/1920px-Flag_of_Sierra_Leone.svg.png",
+   "fit": "contain",
+   "options": [
+    "Sierra Leone",
+    "Benin",
+    "Ghana",
+    "Niger"
+   ],
+   "correct": 0,
+   "answer": "Sierra Leone",
+   "fact": "Its capital is Freetown.",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-tl",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_East_Timor.svg/1920px-Flag_of_East_Timor.svg.png",
+   "fit": "contain",
+   "options": [
+    "Timor-Leste",
+    "Philippines",
+    "Cambodia",
+    "Thailand"
+   ],
+   "correct": 0,
+   "answer": "Timor-Leste",
+   "fact": "Its capital is Dili.",
+   "credit": "Flag: See File history, below, for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flag_of_Liberia.svg/1920px-Flag_of_Liberia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Guinea",
+    "Liberia",
+    "Mali",
+    "Ghana"
+   ],
+   "correct": 1,
+   "answer": "Liberia",
+   "fact": "Its capital is Monrovia.",
+   "credit": "Flag: Government of Liberia · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-qa",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Qatar.svg/1920px-Flag_of_Qatar.svg.png",
+   "fit": "contain",
+   "options": [
+    "Lebanon",
+    "Georgia",
+    "Armenia",
+    "Qatar"
+   ],
+   "correct": 3,
+   "answer": "Qatar",
+   "fact": "It is the widest of all national flags, more than twice as long as it is high.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mv",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Maldives.svg/1920px-Flag_of_Maldives.svg.png",
+   "fit": "contain",
+   "options": [
+    "Maldives",
+    "Bangladesh",
+    "Sri Lanka",
+    "Nepal"
+   ],
+   "correct": 0,
+   "answer": "Maldives",
+   "fact": "Its capital is Malé.",
+   "credit": "Flag: See File history, below, for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sv",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_El_Salvador.svg/1920px-Flag_of_El_Salvador.svg.png",
+   "fit": "contain",
+   "options": [
+    "Panama",
+    "El Salvador",
+    "Costa Rica",
+    "Mexico"
+   ],
+   "correct": 1,
+   "answer": "El Salvador",
+   "fact": "Its capital is San Salvador.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-pg",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/1920px-Flag_of_Papua_New_Guinea.svg.png",
+   "fit": "contain",
+   "options": [
+    "Fiji",
+    "New Zealand",
+    "Papua New Guinea",
+    "Tonga"
+   ],
+   "correct": 2,
+   "answer": "Papua New Guinea",
+   "fact": "It was designed by Susan Karike, a 15-year-old student.",
+   "credit": "Flag: User:Nightstallion · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Flag_of_Suriname.svg/1920px-Flag_of_Suriname.svg.png",
+   "fit": "contain",
+   "options": [
+    "Paraguay",
+    "Chile",
+    "Argentina",
+    "Suriname"
+   ],
+   "correct": 3,
+   "answer": "Suriname",
+   "fact": "Its capital is Paramaribo.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gy",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_Guyana.svg/1920px-Flag_of_Guyana.svg.png",
+   "fit": "contain",
+   "options": [
+    "Peru",
+    "Paraguay",
+    "Guyana",
+    "Chile"
+   ],
+   "correct": 2,
+   "answer": "Guyana",
+   "fact": "Its capital is Georgetown.",
+   "credit": "Flag: Whitney Smith · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Flag_of_Eswatini.svg/1920px-Flag_of_Eswatini.svg.png",
+   "fit": "contain",
+   "options": [
+    "Botswana",
+    "Lesotho",
+    "Eswatini",
+    "South Africa"
+   ],
+   "correct": 2,
+   "answer": "Eswatini",
+   "fact": "Its capital is Mbabane.",
+   "credit": "Flag: Sobhuza II · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mu",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Mauritius.svg/1920px-Flag_of_Mauritius.svg.png",
+   "fit": "contain",
+   "options": [
+    "Mauritius",
+    "Uganda",
+    "Tanzania",
+    "Ethiopia"
+   ],
+   "correct": 0,
+   "answer": "Mauritius",
+   "fact": "Its capital is Port Louis.",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gq",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Equatorial_Guinea.svg/1920px-Flag_of_Equatorial_Guinea.svg.png",
+   "fit": "contain",
+   "options": [
+    "Chad",
+    "Congo",
+    "São Tomé and Príncipe",
+    "Equatorial Guinea"
+   ],
+   "correct": 3,
+   "answer": "Equatorial Guinea",
+   "fact": "Its capital is Ciudad de la Paz.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-xk",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Kosovo.svg/1920px-Flag_of_Kosovo.svg.png",
+   "fit": "contain",
+   "options": [
+    "Andorra",
+    "Kosovo",
+    "Greece",
+    "Bosnia and Herzegovina"
+   ],
+   "correct": 1,
+   "answer": "Kosovo",
+   "fact": "Its capital is Pristina.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-km",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Flag_of_the_Comoros.svg/1920px-Flag_of_the_Comoros.svg.png",
+   "fit": "contain",
+   "options": [
+    "Kenya",
+    "Somalia",
+    "Ethiopia",
+    "Comoros"
+   ],
+   "correct": 3,
+   "answer": "Comoros",
+   "fact": "Its capital is Moroni.",
+   "credit": "Flag: Original: Comoros; Vector: see file history · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ni",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Nicaragua.svg/1920px-Flag_of_Nicaragua.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belize",
+    "Mexico",
+    "Nicaragua",
+    "Guatemala"
+   ],
+   "correct": 2,
+   "answer": "Nicaragua",
+   "fact": "Its capital is Managua.",
+   "credit": "Flag: C records · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ls",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Flag_of_Lesotho.svg/1920px-Flag_of_Lesotho.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eswatini",
+    "Botswana",
+    "Lesotho",
+    "Namibia"
+   ],
+   "correct": 2,
+   "answer": "Lesotho",
+   "fact": "Its capital is Maseru.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ss",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_South_Sudan.svg/1920px-Flag_of_South_Sudan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eritrea",
+    "Rwanda",
+    "South Sudan",
+    "Somalia"
+   ],
+   "correct": 2,
+   "answer": "South Sudan",
+   "fact": "Its capital is Juba.",
+   "credit": "Flag: Achim1999 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gt",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Flag_of_Guatemala.svg/1920px-Flag_of_Guatemala.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belize",
+    "Guatemala",
+    "Costa Rica",
+    "El Salvador"
+   ],
+   "correct": 1,
+   "answer": "Guatemala",
+   "fact": "Its capital is Guatemala City.",
+   "credit": "Flag: K21edgo · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-jm",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/1920px-Flag_of_Jamaica.svg.png",
+   "fit": "contain",
+   "options": [
+    "Saint Lucia",
+    "Barbados",
+    "Grenada",
+    "Jamaica"
+   ],
+   "correct": 3,
+   "answer": "Jamaica",
+   "fact": "One of the few national flags without red, white or blue.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bz",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Flag_of_Belize.svg/1920px-Flag_of_Belize.svg.png",
+   "fit": "contain",
+   "options": [
+    "Panama",
+    "Belize",
+    "Honduras",
+    "Nicaragua"
+   ],
+   "correct": 1,
+   "answer": "Belize",
+   "fact": "It is the only national flag with people as a main part of the design.",
+   "credit": "Flag: Caleb Moore · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-do",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_the_Dominican_Republic.svg/1920px-Flag_of_the_Dominican_Republic.svg.png",
+   "fit": "contain",
+   "options": [
+    "Dominican Republic",
+    "Antigua and Barbuda",
+    "Cuba",
+    "Haiti"
+   ],
+   "correct": 0,
+   "answer": "Dominican Republic",
+   "fact": "There is an open Bible in the centre of the coat of arms.",
+   "credit": "Flag: Juan Pablo Duarte · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-fj",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Fiji.svg/1920px-Flag_of_Fiji.svg.png",
+   "fit": "contain",
+   "options": [
+    "Tuvalu",
+    "Tonga",
+    "Vanuatu",
+    "Fiji"
+   ],
+   "correct": 3,
+   "answer": "Fiji",
+   "fact": "Its capital is Suva.",
+   "credit": "Flag: Tessa Mackenzie · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bs",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Flag_of_the_Bahamas.svg/1920px-Flag_of_the_Bahamas.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bahamas",
+    "Saint Vincent and the Grenadines",
+    "Antigua and Barbuda",
+    "Cuba"
+   ],
+   "correct": 0,
+   "answer": "Bahamas",
+   "fact": "Its capital is Nassau.",
+   "credit": "Flag: Government of Bahamas · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-bb",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/1920px-Flag_of_Barbados.svg.png",
+   "fit": "contain",
+   "options": [
+    "Saint Kitts and Nevis",
+    "Barbados",
+    "Haiti",
+    "Dominica"
+   ],
+   "correct": 1,
+   "answer": "Barbados",
+   "fact": "The black trident is broken at the shaft, as a sign of the break with colonial rule.",
+   "credit": "Flag: User:Denelson83 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sc",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Seychelles.svg/1920px-Flag_of_Seychelles.svg.png",
+   "fit": "contain",
+   "options": [
+    "Madagascar",
+    "Seychelles",
+    "Mozambique",
+    "Somalia"
+   ],
+   "correct": 1,
+   "answer": "Seychelles",
+   "fact": "Five colours fan out from a single corner.",
+   "credit": "Flag: User:Vxb83 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-st",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg/1920px-Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg.png",
+   "fit": "contain",
+   "options": [
+    "São Tomé and Príncipe",
+    "Chad",
+    "Central African Republic",
+    "Cameroon"
+   ],
+   "correct": 0,
+   "answer": "São Tomé and Príncipe",
+   "fact": "Its capital is São Tomé.",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-dm",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flag_of_Dominica.svg/1920px-Flag_of_Dominica.svg.png",
+   "fit": "contain",
+   "options": [
+    "Barbados",
+    "Saint Kitts and Nevis",
+    "Cuba",
+    "Dominica"
+   ],
+   "correct": 3,
+   "answer": "Dominica",
+   "fact": "The parrot is the sisserou, which lives only on this island.",
+   "credit": "Flag: Alwin Bully · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ag",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Antigua_and_Barbuda.svg/1920px-Flag_of_Antigua_and_Barbuda.svg.png",
+   "fit": "contain",
+   "options": [
+    "Antigua and Barbuda",
+    "Saint Kitts and Nevis",
+    "Saint Vincent and the Grenadines",
+    "Dominica"
+   ],
+   "correct": 0,
+   "answer": "Antigua and Barbuda",
+   "fact": "Its capital is St. John's.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-vu",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/1920px-Flag_of_Vanuatu.svg.png",
+   "fit": "contain",
+   "options": [
+    "Tuvalu",
+    "New Zealand",
+    "Vanuatu",
+    "Tonga"
+   ],
+   "correct": 2,
+   "answer": "Vanuatu",
+   "fact": "Its capital is Port Vila.",
+   "credit": "Flag: Kalontas Mahlon · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-nr",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Flag_of_Nauru.svg/1920px-Flag_of_Nauru.svg.png",
+   "fit": "contain",
+   "options": [
+    "Marshall Islands",
+    "Nauru",
+    "Palau",
+    "Kiribati"
+   ],
+   "correct": 1,
+   "answer": "Nauru",
+   "fact": "The star just below the line shows where the island is: right under the Equator.",
+   "credit": "Flag: User:Skimel · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ws",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Samoa.svg/1920px-Flag_of_Samoa.svg.png",
+   "fit": "contain",
+   "options": [
+    "Tuvalu",
+    "Papua New Guinea",
+    "Samoa",
+    "Solomon Islands"
+   ],
+   "correct": 2,
+   "answer": "Samoa",
+   "fact": "Its capital is Apia.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-to",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Tonga.svg/1920px-Flag_of_Tonga.svg.png",
+   "fit": "contain",
+   "options": [
+    "Tonga",
+    "Vanuatu",
+    "Australia",
+    "Papua New Guinea"
+   ],
+   "correct": 0,
+   "answer": "Tonga",
+   "fact": "Its capital is Nukuʻalofa.",
+   "credit": "Flag: Uelingatoni Ngu Tupoumalohi · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-pw",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Palau.svg/1920px-Flag_of_Palau.svg.png",
+   "fit": "contain",
+   "options": [
+    "Kiribati",
+    "Marshall Islands",
+    "Micronesia",
+    "Palau"
+   ],
+   "correct": 3,
+   "answer": "Palau",
+   "fact": "Its capital is Ngerulmud.",
+   "credit": "Flag: Original: John Blau Skebong Vector: Nightstallion · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-tv",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tuvalu.svg/1920px-Flag_of_Tuvalu.svg.png",
+   "fit": "contain",
+   "options": [
+    "Solomon Islands",
+    "Australia",
+    "Tuvalu",
+    "Papua New Guinea"
+   ],
+   "correct": 2,
+   "answer": "Tuvalu",
+   "fact": "Its capital is Funafuti.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-gd",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Grenada.svg/1920px-Flag_of_Grenada.svg.png",
+   "fit": "contain",
+   "options": [
+    "Bahamas",
+    "Grenada",
+    "Jamaica",
+    "Saint Vincent and the Grenadines"
+   ],
+   "correct": 1,
+   "answer": "Grenada",
+   "fact": "Its capital is St. George's.",
+   "credit": "Flag: See file history below for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ki",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kiribati.svg/1920px-Flag_of_Kiribati.svg.png",
+   "fit": "contain",
+   "options": [
+    "Marshall Islands",
+    "Kiribati",
+    "Nauru",
+    "Palau"
+   ],
+   "correct": 1,
+   "answer": "Kiribati",
+   "fact": "A frigatebird flies over the sun rising from the Pacific.",
+   "credit": "Flag: User:Hanzlan · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-tt",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Trinidad_and_Tobago.svg/1920px-Flag_of_Trinidad_and_Tobago.svg.png",
+   "fit": "contain",
+   "options": [
+    "Haiti",
+    "Cuba",
+    "Dominica",
+    "Trinidad and Tobago"
+   ],
+   "correct": 3,
+   "answer": "Trinidad and Tobago",
+   "fact": "Its capital is Port of Spain.",
+   "credit": "Flag: See File history, below, for details. · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-sb",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Flag_of_the_Solomon_Islands.svg/1920px-Flag_of_the_Solomon_Islands.svg.png",
+   "fit": "contain",
+   "options": [
+    "Fiji",
+    "Samoa",
+    "Solomon Islands",
+    "New Zealand"
+   ],
+   "correct": 2,
+   "answer": "Solomon Islands",
+   "fact": "Its capital is Honiara.",
+   "credit": "Flag: User:SKopp · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-kn",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Saint_Kitts_and_Nevis.svg/1920px-Flag_of_Saint_Kitts_and_Nevis.svg.png",
+   "fit": "contain",
+   "options": [
+    "Trinidad and Tobago",
+    "Saint Kitts and Nevis",
+    "Barbados",
+    "Jamaica"
+   ],
+   "correct": 1,
+   "answer": "Saint Kitts and Nevis",
+   "fact": "Its capital is Basseterre.",
+   "credit": "Flag: Edrice Lewis · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-mh",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flag_of_the_Marshall_Islands.svg/1920px-Flag_of_the_Marshall_Islands.svg.png",
+   "fit": "contain",
+   "options": [
+    "Marshall Islands",
+    "Nauru",
+    "Palau",
+    "Kiribati"
+   ],
+   "correct": 0,
+   "answer": "Marshall Islands",
+   "fact": "Its capital is Majuro.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-vc",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Flag_of_Saint_Vincent_and_the_Grenadines.svg/1920px-Flag_of_Saint_Vincent_and_the_Grenadines.svg.png",
+   "fit": "contain",
+   "options": [
+    "Saint Vincent and the Grenadines",
+    "Barbados",
+    "Cuba",
+    "Haiti"
+   ],
+   "correct": 0,
+   "answer": "Saint Vincent and the Grenadines",
+   "fact": "Its capital is Kingstown.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-lc",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Saint_Lucia.svg/1920px-Flag_of_Saint_Lucia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Barbados",
+    "Saint Lucia",
+    "Jamaica",
+    "Dominica"
+   ],
+   "correct": 1,
+   "answer": "Saint Lucia",
+   "fact": "Its capital is Castries.",
+   "credit": "Flag: Dunstan St Omer · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-ps",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/1920px-Flag_of_Palestine.svg.png",
+   "fit": "contain",
+   "options": [
+    "Syria",
+    "Palestine",
+    "Cyprus",
+    "Georgia"
+   ],
+   "correct": 1,
+   "answer": "Palestine",
+   "fact": "Its capital is Ramallah.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-fm",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Flag_of_the_Federated_States_of_Micronesia.svg/1920px-Flag_of_the_Federated_States_of_Micronesia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Nauru",
+    "Marshall Islands",
+    "Kiribati",
+    "Micronesia"
+   ],
+   "correct": 3,
+   "answer": "Micronesia",
+   "fact": "Its capital is Palikir.",
+   "credit": "Flag: Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "flag-nl",
+   "theme": "flags",
+   "question": "Which country does this flag belong to?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/1920px-Flag_of_the_Netherlands.svg.png",
+   "fit": "contain",
+   "options": [
+    "Belgium",
+    "Netherlands",
+    "Liechtenstein",
+    "Austria"
+   ],
+   "correct": 1,
+   "answer": "Netherlands",
+   "fact": "The top stripe used to be orange, before it became red.",
+   "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

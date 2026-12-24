@@ -1,0 +1,130 @@
+{
+ "id": "animals-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "animals",
+ "format": "short",
+ "series": "Guess the Animal",
+ "title": "Guess 6 Animals | Easy, Medium, Hard, Impossible",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Lion: Photo: Sumit.pamnani at English Wikipedia · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg)",
+  "Tiger: Photo: Seemaleena · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Adult_male_Royal_Bengal_tiger.jpg)",
+  "Bald Eagle: Photo: Lewis Hulbert · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg)",
+  "Polar Bear: Photo: Andreas Weith · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Polar_bear_(Ursus_maritimus)_in_the_drift_ice_region_north_of_Svalbard.jpg)",
+  "Koala: Photo: Diliff · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg)",
+  "Hippopotamus: Photo: Bernard DUPONT from FRANCE · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg)"
+ ],
+ "questions": [
+  {
+   "id": "animals-lion",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Lion_in_masai_mara.jpg/1280px-Lion_in_masai_mara.jpg",
+   "fit": "cover",
+   "options": [
+    "Giraffe",
+    "Koala",
+    "Tiger",
+    "Lion"
+   ],
+   "correct": 3,
+   "answer": "Lion",
+   "fact": "Female lions do most of the hunting.",
+   "credit": "Photo: Sumit.pamnani at English Wikipedia · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-tiger",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Adult_male_Royal_Bengal_tiger.jpg/1280px-Adult_male_Royal_Bengal_tiger.jpg",
+   "fit": "cover",
+   "options": [
+    "Polar Bear",
+    "Giant Panda",
+    "Giraffe",
+    "Tiger"
+   ],
+   "correct": 3,
+   "answer": "Tiger",
+   "fact": "Its stripes are on the skin too, not only on the fur.",
+   "credit": "Photo: Seemaleena · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-bald-eagle",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg/1280px-Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg",
+   "fit": "cover",
+   "options": [
+    "Emu",
+    "Scarlet Macaw",
+    "Bald Eagle",
+    "American Flamingo"
+   ],
+   "correct": 2,
+   "answer": "Bald Eagle",
+   "fact": "It is not bald: its head is covered in white feathers.",
+   "credit": "Photo: Lewis Hulbert · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-polar-bear",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Polar_bear_%28Ursus_maritimus%29_in_the_drift_ice_region_north_of_Svalbard.jpg/1280px-Polar_bear_%28Ursus_maritimus%29_in_the_drift_ice_region_north_of_Svalbard.jpg",
+   "fit": "cover",
+   "options": [
+    "Giraffe",
+    "Polar Bear",
+    "Hippopotamus",
+    "Koala"
+   ],
+   "correct": 1,
+   "answer": "Polar Bear",
+   "fact": "Under the white fur, its skin is black.",
+   "credit": "Photo: Andreas Weith · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-koala",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Koala_climbing_tree.jpg",
+   "fit": "cover",
+   "options": [
+    "Polar Bear",
+    "Giant Panda",
+    "Koala",
+    "Tiger"
+   ],
+   "correct": 2,
+   "answer": "Koala",
+   "fact": "Its fingerprints look remarkably like human ones.",
+   "credit": "Photo: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-hippopotamus",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hippo_%28Hippopotamus_amphibius%29_%2816485955207%29.jpg/1280px-Hippo_%28Hippopotamus_amphibius%29_%2816485955207%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Cheetah",
+    "Giant Panda",
+    "Hippopotamus",
+    "Red Fox"
+   ],
+   "correct": 2,
+   "answer": "Hippopotamus",
+   "fact": "Its closest living relatives are whales and dolphins.",
+   "credit": "Photo: Bernard DUPONT from FRANCE · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

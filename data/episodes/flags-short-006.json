@@ -32,7 +32,7 @@
    ],
    "correct": 2,
    "answer": "Afghanistan",
-   "fact": "Its capital is Kabul.",
+   "fact": "Afghanistan has changed its flag more often than almost any other country since 1900.",
    "credit": "Flag: Original: Taliban Vector: Lexicon · Public domain · Wikimedia Commons",
    "qa": "approved"
   },
@@ -50,7 +50,7 @@
    ],
    "correct": 0,
    "answer": "Armenia",
-   "fact": "Its capital is Yerevan.",
+   "fact": "The third stripe is officially called apricot, not orange.",
    "credit": "Flag: Original: Stepan Malkhasyants Vector: SKopp · Public domain · Wikimedia Commons",
    "qa": "approved"
   },
@@ -68,7 +68,7 @@
    ],
    "correct": 1,
    "answer": "South Korea",
-   "fact": "Its capital is Seoul.",
+   "fact": "The four sets of bars stand for heaven, earth, water and fire.",
    "credit": "Flag: Public domain · Wikimedia Commons",
    "qa": "approved"
   },
@@ -86,7 +86,7 @@
    ],
    "correct": 3,
    "answer": "Thailand",
-   "fact": "Its capital is Bangkok.",
+   "fact": "Its flag once showed a white elephant on a red field.",
    "credit": "Flag: Zscout370 · Public domain · Wikimedia Commons",
    "qa": "approved"
   },
@@ -104,7 +104,7 @@
    ],
    "correct": 2,
    "answer": "New Zealand",
-   "fact": "Its capital is Wellington.",
+   "fact": "In 2016 New Zealanders voted on a new flag, and kept this one.",
    "credit": "Flag: Public domain · Wikimedia Commons",
    "qa": "approved"
   },

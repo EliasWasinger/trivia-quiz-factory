@@ -1,0 +1,130 @@
+{
+ "id": "fruits-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "fruits",
+ "format": "short",
+ "series": "Guess the Fruit",
+ "title": "Guess 6 Fruits | From Easy to Exotic",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Banana: Photo: Wilfredo Rodríguez (Wilfredor) · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg)",
+  "Strawberry: Photo: CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Strawberries.JPG)",
+  "Pineapple: Photo: Markus Leupold-Löwenthal · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:AnanasComosusOnPlant.jpg)",
+  "Cherry: Photo: Benjamint444, edited by Fir0002 · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cherry_Stella444.jpg)",
+  "Raspberry: Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Raspberry_-_whole_(Rubus_idaeus).jpg)",
+  "Blueberry: Photo: Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dish_of_blueberries.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "fruits-banana",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Cavendish_banana_from_Maracaibo.jpg/1280px-Cavendish_banana_from_Maracaibo.jpg",
+   "fit": "cover",
+   "options": [
+    "Watermelon",
+    "Cherry",
+    "Banana",
+    "Raspberry"
+   ],
+   "correct": 2,
+   "answer": "Banana",
+   "fact": "Botanically, a banana is a berry.",
+   "credit": "Photo: Wilfredo Rodríguez (Wilfredor) · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-strawberry",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Strawberries.JPG/1280px-Strawberries.JPG",
+   "fit": "cover",
+   "options": [
+    "Banana",
+    "Raspberry",
+    "Strawberry",
+    "Watermelon"
+   ],
+   "correct": 2,
+   "answer": "Strawberry",
+   "fact": "The 'seeds' on the outside are really its tiny fruits.",
+   "credit": "Photo: CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-pineapple",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/AnanasComosusOnPlant.jpg/1280px-AnanasComosusOnPlant.jpg",
+   "fit": "cover",
+   "options": [
+    "Pineapple",
+    "Watermelon",
+    "Banana",
+    "Kiwi"
+   ],
+   "correct": 0,
+   "answer": "Pineapple",
+   "fact": "One pineapple forms from many flowers that join together.",
+   "credit": "Photo: Markus Leupold-Löwenthal · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-cherry",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cherry_Stella444.jpg",
+   "fit": "cover",
+   "options": [
+    "Cherry",
+    "Pineapple",
+    "Watermelon",
+    "Kiwi"
+   ],
+   "correct": 0,
+   "answer": "Cherry",
+   "fact": "It belongs to the same family as roses.",
+   "credit": "Photo: Benjamint444, edited by Fir0002 · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-raspberry",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Raspberry_-_whole_%28Rubus_idaeus%29.jpg/1280px-Raspberry_-_whole_%28Rubus_idaeus%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Kiwi",
+    "Blueberry",
+    "Raspberry",
+    "Cherry"
+   ],
+   "correct": 2,
+   "answer": "Raspberry",
+   "fact": "Its hollow centre is what sets it apart from a blackberry.",
+   "credit": "Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-blueberry",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Dish_of_blueberries.jpg/1280px-Dish_of_blueberries.jpg",
+   "fit": "cover",
+   "options": [
+    "Raspberry",
+    "Watermelon",
+    "Blueberry",
+    "Kiwi"
+   ],
+   "correct": 2,
+   "answer": "Blueberry",
+   "fact": "It is native to North America.",
+   "credit": "Photo: Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

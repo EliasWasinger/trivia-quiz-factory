@@ -1,0 +1,130 @@
+{
+ "id": "vowels-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "vowels",
+ "format": "short",
+ "series": "Country Without Vowels",
+ "title": "Can You Guess the Country Without Vowels? | 6 Countries Quiz",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Turkey: ",
+  "Finland: ",
+  "Australia: ",
+  "United Kingdom: ",
+  "Norway: ",
+  "Egypt: "
+ ],
+ "questions": [
+  {
+   "id": "vowels-tr",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "TRKY",
+   "options": [
+    "Turkmenistan",
+    "Timor-Leste",
+    "Tajikistan",
+    "Turkey"
+   ],
+   "correct": 3,
+   "answer": "Turkey",
+   "fact": "Istanbul, its biggest city, sits on two continents.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-fi",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "FNLND",
+   "options": [
+    "Poland",
+    "Finland",
+    "France",
+    "Ireland"
+   ],
+   "correct": 1,
+   "answer": "Finland",
+   "fact": "It is often called the land of a thousand lakes, but it has far more.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-au",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "STRL",
+   "options": [
+    "Australia",
+    "Slovenia",
+    "Suriname",
+    "Sweden"
+   ],
+   "correct": 0,
+   "answer": "Australia",
+   "fact": "It is the only country that covers a whole continent.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-gb",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "NTD   KNGDM",
+   "options": [
+    "North Macedonia",
+    "New Zealand",
+    "United Kingdom",
+    "United Arab Emirates"
+   ],
+   "correct": 2,
+   "answer": "United Kingdom",
+   "fact": "Nowhere in Great Britain is much more than 110 km from the sea.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-no",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "NRWY",
+   "options": [
+    "Norway",
+    "Germany",
+    "Nicaragua",
+    "Indonesia"
+   ],
+   "correct": 0,
+   "answer": "Norway",
+   "fact": "Its coast is so jagged with fjords that it is longer than that of many giants.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-eg",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "GYPT",
+   "options": [
+    "Grenada",
+    "Guinea-Bissau",
+    "Germany",
+    "Egypt"
+   ],
+   "correct": 3,
+   "answer": "Egypt",
+   "fact": "The Sinai Peninsula puts part of the country in Asia.",
+   "credit": "",
+   "qa": "approved"
+  }
+ ]
+}

@@ -32,7 +32,7 @@
    ],
    "correct": 1,
    "answer": "Pakistan",
-   "fact": "Its capital is Islamabad.",
+   "fact": "The white stripe stands for the country's religious minorities.",
    "credit": "Flag: User:Zscout370 · Public domain · Wikimedia Commons",
    "qa": "approved"
   },
@@ -50,7 +50,7 @@
    ],
    "correct": 0,
    "answer": "Georgia",
-   "fact": "Its capital is Tbilisi.",
+   "fact": "The Five Cross Flag is a medieval design, made official in 2004.",
    "credit": "Flag: Last update by MapGrid SKopp · Public domain · Wikimedia Commons",
    "qa": "approved"
   },
@@ -68,7 +68,7 @@
    ],
    "correct": 1,
    "answer": "Malaysia",
-   "fact": "Its capital is Kuala Lumpur.",
+   "fact": "It has 14 stripes and a star with 14 points.",
    "credit": "Flag: Public domain · Wikimedia Commons",
    "qa": "approved"
   },
@@ -104,7 +104,7 @@
    ],
    "correct": 1,
    "answer": "Singapore",
-   "fact": "Its capital is Singapore.",
+   "fact": "Five stars: democracy, peace, progress, justice and equality.",
    "credit": "Flag: Public domain · Wikimedia Commons",
    "qa": "approved"
   },
@@ -122,7 +122,7 @@
    ],
    "correct": 2,
    "answer": "Lebanon",
-   "fact": "Its capital is Beirut.",
+   "fact": "The tree is a cedar, the national symbol of Lebanon.",
    "credit": "Flag: Henri Pharaon · Public domain · Wikimedia Commons",
    "qa": "approved"
   }

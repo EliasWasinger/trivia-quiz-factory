@@ -1,0 +1,966 @@
+{
+ "id": "vowels-001",
+ "channel": "The Guess Gallery",
+ "theme": "vowels",
+ "format": "long",
+ "series": "Country Without Vowels",
+ "title": "Can You Guess the Country Without Vowels? | 50 Countries Quiz",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "France: ",
+  "United States: ",
+  "Finland: ",
+  "Australia: ",
+  "United Kingdom: ",
+  "Egypt: ",
+  "Poland: ",
+  "Portugal: ",
+  "Vietnam: ",
+  "Sweden: ",
+  "South Africa: ",
+  "Colombia: ",
+  "Indonesia: ",
+  "Afghanistan: ",
+  "Bulgaria: ",
+  "Belarus: ",
+  "Pakistan: ",
+  "Hungary: ",
+  "Iceland: ",
+  "Czech Republic: ",
+  "Lithuania: ",
+  "Saudi Arabia: ",
+  "Bangladesh: ",
+  "Venezuela: ",
+  "Vatican City: ",
+  "Ireland: ",
+  "Malaysia: ",
+  "Slovakia: ",
+  "Morocco: ",
+  "Philippines: ",
+  "DR Congo: ",
+  "Singapore: ",
+  "Andorra: ",
+  "Moldova: ",
+  "Lebanon: ",
+  "North Macedonia: ",
+  "Kyrgyzstan: ",
+  "Tanzania: ",
+  "Madagascar: ",
+  "Zimbabwe: ",
+  "Myanmar: ",
+  "Jordan: ",
+  "North Korea: ",
+  "Cameroon: ",
+  "San Marino: ",
+  "Paraguay: ",
+  "Burkina Faso: ",
+  "Tajikistan: ",
+  "Mauritania: ",
+  "Bahrain: "
+ ],
+ "questions": [
+  {
+   "id": "vowels-fr",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "FRNC",
+   "options": [
+    "Cameroon",
+    "France",
+    "Nicaragua",
+    "Dominica"
+   ],
+   "correct": 1,
+   "answer": "France",
+   "fact": "Its longest land border is not in Europe: it is with Brazil.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-us",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "NTD   STTS",
+   "options": [
+    "United States",
+    "Netherlands",
+    "United Kingdom",
+    "United Arab Emirates"
+   ],
+   "correct": 0,
+   "answer": "United States",
+   "fact": "Alaska alone is more than twice the size of Texas.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-fi",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "FNLND",
+   "options": [
+    "Thailand",
+    "Ireland",
+    "Finland",
+    "Iceland"
+   ],
+   "correct": 2,
+   "answer": "Finland",
+   "fact": "It is often called the land of a thousand lakes, but it has far more.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-au",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "STRL",
+   "options": [
+    "Slovakia",
+    "Sweden",
+    "Eswatini",
+    "Australia"
+   ],
+   "correct": 3,
+   "answer": "Australia",
+   "fact": "It is the only country that covers a whole continent.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-gb",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "NTD   KNGDM",
+   "options": [
+    "Antigua and Barbuda",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States"
+   ],
+   "correct": 2,
+   "answer": "United Kingdom",
+   "fact": "Nowhere in Great Britain is much more than 110 km from the sea.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-eg",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "GYPT",
+   "options": [
+    "Djibouti",
+    "Egypt",
+    "Guinea-Bissau",
+    "Guatemala"
+   ],
+   "correct": 1,
+   "answer": "Egypt",
+   "fact": "The Sinai Peninsula puts part of the country in Asia.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-pl",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "PLND",
+   "options": [
+    "Pakistan",
+    "Philippines",
+    "Portugal",
+    "Poland"
+   ],
+   "correct": 3,
+   "answer": "Poland",
+   "fact": "Its borders moved about 200 km west after the Second World War.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-pt",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "PRTGL",
+   "options": [
+    "Australia",
+    "Paraguay",
+    "Palestine",
+    "Portugal"
+   ],
+   "correct": 3,
+   "answer": "Portugal",
+   "fact": "Its border with Spain is one of the oldest in Europe.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-vn",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "VTNM",
+   "options": [
+    "Belgium",
+    "Vietnam",
+    "Ivory Coast",
+    "Suriname"
+   ],
+   "correct": 1,
+   "answer": "Vietnam",
+   "fact": "At its narrowest point it is only about 50 km wide.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-se",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "SWDN",
+   "options": [
+    "Eswatini",
+    "Senegal",
+    "Sweden",
+    "Australia"
+   ],
+   "correct": 2,
+   "answer": "Sweden",
+   "fact": "It has more islands than any other country.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-za",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "STH   FRC",
+   "options": [
+    "South Korea",
+    "Saint Lucia",
+    "Sri Lanka",
+    "South Africa"
+   ],
+   "correct": 3,
+   "answer": "South Africa",
+   "fact": "The hole in the shape is another country: Lesotho.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-co",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "CLMB",
+   "options": [
+    "Belgium",
+    "Comoros",
+    "Cambodia",
+    "Colombia"
+   ],
+   "correct": 3,
+   "answer": "Colombia",
+   "fact": "The only country in South America with coasts on both the Pacific and the Caribbean.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-id",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "NDNS",
+   "options": [
+    "Honduras",
+    "Netherlands",
+    "Indonesia",
+    "United States"
+   ],
+   "correct": 2,
+   "answer": "Indonesia",
+   "fact": "It is the largest country made only of islands.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-af",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "FGHNSTN",
+   "options": [
+    "Kyrgyzstan",
+    "France",
+    "Kazakhstan",
+    "Afghanistan"
+   ],
+   "correct": 3,
+   "answer": "Afghanistan",
+   "fact": "A thin strip in the northeast, the Wakhan Corridor, reaches all the way to China.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-bg",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "BLGR",
+   "options": [
+    "Bhutan",
+    "Brazil",
+    "Belgium",
+    "Bulgaria"
+   ],
+   "correct": 3,
+   "answer": "Bulgaria",
+   "fact": "The Danube forms most of its northern border.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-by",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "BLRS",
+   "options": [
+    "Brazil",
+    "Bulgaria",
+    "Belarus",
+    "Barbados"
+   ],
+   "correct": 2,
+   "answer": "Belarus",
+   "fact": "Forests cover around 40% of the country.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-pk",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "PKSTN",
+   "options": [
+    "Pakistan",
+    "Botswana",
+    "Paraguay",
+    "Poland"
+   ],
+   "correct": 0,
+   "answer": "Pakistan",
+   "fact": "K2, the second highest mountain on Earth, stands on its border with China.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-hu",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "HNGRY",
+   "options": [
+    "Honduras",
+    "Norway",
+    "Germany",
+    "Hungary"
+   ],
+   "correct": 3,
+   "answer": "Hungary",
+   "fact": "Lake Balaton is the largest lake in Central Europe.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-is",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "CLND",
+   "options": [
+    "Cape Verde",
+    "Cyprus",
+    "Iceland",
+    "Colombia"
+   ],
+   "correct": 2,
+   "answer": "Iceland",
+   "fact": "Two tectonic plates are slowly pulling it apart.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-cz",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "CZCH   RPBLC",
+   "options": [
+    "Czech Republic",
+    "Cape Verde",
+    "Cyprus",
+    "South Africa"
+   ],
+   "correct": 0,
+   "answer": "Czech Republic",
+   "fact": "Its borders follow mountains on almost every side.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-lt",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "LTHN",
+   "options": [
+    "Lebanon",
+    "Bhutan",
+    "Lesotho",
+    "Lithuania"
+   ],
+   "correct": 3,
+   "answer": "Lithuania",
+   "fact": "It shares the Curonian Spit, a thin strip of sand dunes, with Russia.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-sa",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "SD   RB",
+   "options": [
+    "Saudi Arabia",
+    "San Marino",
+    "Switzerland",
+    "South Korea"
+   ],
+   "correct": 0,
+   "answer": "Saudi Arabia",
+   "fact": "It is the largest country in the world without a permanent river.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-bd",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "BNGLDSH",
+   "options": [
+    "Barbados",
+    "Bangladesh",
+    "Burkina Faso",
+    "Bulgaria"
+   ],
+   "correct": 1,
+   "answer": "Bangladesh",
+   "fact": "Most of it lies on the largest river delta in the world.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ve",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "VNZL",
+   "options": [
+    "Venezuela",
+    "Australia",
+    "Brazil",
+    "Vietnam"
+   ],
+   "correct": 0,
+   "answer": "Venezuela",
+   "fact": "Angel Falls, the highest waterfall in the world, is here.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-va",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "VTCN   CTY",
+   "options": [
+    "Ivory Coast",
+    "North Macedonia",
+    "United Kingdom",
+    "Vatican City"
+   ],
+   "correct": 3,
+   "answer": "Vatican City",
+   "fact": "It is the smallest country in the world, about 0.5 square kilometres.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ie",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "RLND",
+   "options": [
+    "Iceland",
+    "Ireland",
+    "Argentina",
+    "Rwanda"
+   ],
+   "correct": 1,
+   "answer": "Ireland",
+   "fact": "About 5 million people live in Ireland.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-my",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "MLYS",
+   "options": [
+    "Morocco",
+    "Malaysia",
+    "Mongolia",
+    "Micronesia"
+   ],
+   "correct": 1,
+   "answer": "Malaysia",
+   "fact": "Its two halves are separated by the South China Sea.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-sk",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "SLVK",
+   "options": [
+    "Slovenia",
+    "Slovakia",
+    "Senegal",
+    "Sri Lanka"
+   ],
+   "correct": 1,
+   "answer": "Slovakia",
+   "fact": "Its capital, Bratislava, touches the borders of two other countries.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ma",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "MRCC",
+   "options": [
+    "Micronesia",
+    "Mongolia",
+    "Moldova",
+    "Morocco"
+   ],
+   "correct": 3,
+   "answer": "Morocco",
+   "fact": "Only about 14 km of sea separate it from Spain.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ph",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "PHLPPNS",
+   "options": [
+    "Portugal",
+    "Philippines",
+    "Poland",
+    "Seychelles"
+   ],
+   "correct": 1,
+   "answer": "Philippines",
+   "fact": "It is made of more than 7,000 islands.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-cd",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "DR   CNG",
+   "options": [
+    "DR Congo",
+    "Switzerland",
+    "Sri Lanka",
+    "Dominica"
+   ],
+   "correct": 0,
+   "answer": "DR Congo",
+   "fact": "It is the second largest country in Africa, but it has only a tiny coast.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-sg",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "SNGPR",
+   "options": [
+    "Australia",
+    "Senegal",
+    "Singapore",
+    "Suriname"
+   ],
+   "correct": 2,
+   "answer": "Singapore",
+   "fact": "About 6 million people live in Singapore.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ad",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "NDRR",
+   "options": [
+    "Indonesia",
+    "Andorra",
+    "Nicaragua",
+    "North Korea"
+   ],
+   "correct": 1,
+   "answer": "Andorra",
+   "fact": "About 89,752 people live in Andorra.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-md",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "MLDV",
+   "options": [
+    "Moldova",
+    "Morocco",
+    "Malaysia",
+    "Mauritania"
+   ],
+   "correct": 0,
+   "answer": "Moldova",
+   "fact": "It almost touches the Black Sea: it has a few hundred metres of the Danube instead.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-lb",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "LBNN",
+   "options": [
+    "Lesotho",
+    "Luxembourg",
+    "Lebanon",
+    "Lithuania"
+   ],
+   "correct": 2,
+   "answer": "Lebanon",
+   "fact": "About 6 million people live in Lebanon.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-mk",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "NRTH   MCDN",
+   "options": [
+    "United Kingdom",
+    "North Macedonia",
+    "Netherlands",
+    "New Zealand"
+   ],
+   "correct": 1,
+   "answer": "North Macedonia",
+   "fact": "About 2 million people live in North Macedonia.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-kg",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "KYRGYZSTN",
+   "options": [
+    "Switzerland",
+    "Kyrgyzstan",
+    "Afghanistan",
+    "Equatorial Guinea"
+   ],
+   "correct": 1,
+   "answer": "Kyrgyzstan",
+   "fact": "About 7 million people live in Kyrgyzstan.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-tz",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "TNZN",
+   "options": [
+    "Thailand",
+    "Tajikistan",
+    "Timor-Leste",
+    "Tanzania"
+   ],
+   "correct": 3,
+   "answer": "Tanzania",
+   "fact": "Kilimanjaro, the highest mountain in Africa, is here.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-mg",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "MDGSCR",
+   "options": [
+    "Montenegro",
+    "Micronesia",
+    "Madagascar",
+    "Maldives"
+   ],
+   "correct": 2,
+   "answer": "Madagascar",
+   "fact": "Most of its wildlife lives nowhere else on Earth.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-zw",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "ZMBBW",
+   "options": [
+    "Azerbaijan",
+    "Germany",
+    "Zimbabwe",
+    "Mozambique"
+   ],
+   "correct": 2,
+   "answer": "Zimbabwe",
+   "fact": "About 15 million people live in Zimbabwe.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-mm",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "MYNMR",
+   "options": [
+    "Mauritania",
+    "Montenegro",
+    "Myanmar",
+    "Madagascar"
+   ],
+   "correct": 2,
+   "answer": "Myanmar",
+   "fact": "About 53 million people live in Myanmar.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-jo",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "JRDN",
+   "options": [
+    "Sweden",
+    "Mauritania",
+    "Argentina",
+    "Jordan"
+   ],
+   "correct": 3,
+   "answer": "Jordan",
+   "fact": "Its shape has a sharp notch known as 'Winston's Hiccup'.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-kp",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "NRTH   KR",
+   "options": [
+    "North Korea",
+    "United States",
+    "New Zealand",
+    "South Korea"
+   ],
+   "correct": 0,
+   "answer": "North Korea",
+   "fact": "About 26 million people live in North Korea.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-cm",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "CMRN",
+   "options": [
+    "Cameroon",
+    "Mauritania",
+    "Cambodia",
+    "Comoros"
+   ],
+   "correct": 0,
+   "answer": "Cameroon",
+   "fact": "About 28 million people live in Cameroon.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-sm",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "SN   MRN",
+   "options": [
+    "Switzerland",
+    "San Marino",
+    "Sri Lanka",
+    "Saint Lucia"
+   ],
+   "correct": 1,
+   "answer": "San Marino",
+   "fact": "It is completely surrounded by Italy.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-py",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "PRGY",
+   "options": [
+    "Pakistan",
+    "Portugal",
+    "Paraguay",
+    "Palestine"
+   ],
+   "correct": 2,
+   "answer": "Paraguay",
+   "fact": "About 7 million people live in Paraguay.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-bf",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "BRKN   FS",
+   "options": [
+    "Burkina Faso",
+    "Botswana",
+    "Barbados",
+    "Belarus"
+   ],
+   "correct": 0,
+   "answer": "Burkina Faso",
+   "fact": "About 23 million people live in Burkina Faso.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-tj",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "TJKSTN",
+   "options": [
+    "Timor-Leste",
+    "Turkey",
+    "Tanzania",
+    "Tajikistan"
+   ],
+   "correct": 3,
+   "answer": "Tajikistan",
+   "fact": "About 10 million people live in Tajikistan.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-mr",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "MRTN",
+   "options": [
+    "Mauritania",
+    "Micronesia",
+    "Mongolia",
+    "Montenegro"
+   ],
+   "correct": 0,
+   "answer": "Mauritania",
+   "fact": "About 5 million people live in Mauritania.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-bh",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "BHRN",
+   "options": [
+    "Bahrain",
+    "Burundi",
+    "Belarus",
+    "Bulgaria"
+   ],
+   "correct": 0,
+   "answer": "Bahrain",
+   "fact": "About 2 million people live in Bahrain.",
+   "credit": "",
+   "qa": "approved"
+  }
+ ]
+}

@@ -50,7 +50,7 @@
    ],
    "correct": 2,
    "answer": "Saudi Arabia",
-   "fact": "Its capital is Riyadh.",
+   "fact": "It carries a declaration of faith, so it is not flown at half-mast.",
    "credit": "Flag: The Shura Council · Public domain · Wikimedia Commons",
    "qa": "approved"
   },
@@ -86,7 +86,7 @@
    ],
    "correct": 0,
    "answer": "Kazakhstan",
-   "fact": "Its capital is Astana.",
+   "fact": "Under the golden sun flies a steppe eagle.",
    "credit": "Flag: Shaken Niyazbekop · Public domain · Wikimedia Commons",
    "qa": "approved"
   },
@@ -122,7 +122,7 @@
    ],
    "correct": 1,
    "answer": "Bangladesh",
-   "fact": "Its capital is Dhaka.",
+   "fact": "The red circle sits slightly off centre, so it looks centred when the flag flies.",
    "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons",
    "qa": "approved"
   }

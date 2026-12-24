@@ -1,0 +1,130 @@
+{
+ "id": "vowels-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "vowels",
+ "format": "short",
+ "series": "Country Without Vowels",
+ "title": "Can You Guess the Country Without Vowels? | 6 Countries Quiz",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "United States: ",
+  "Germany: ",
+  "Switzerland: ",
+  "Belgium: ",
+  "Argentina: ",
+  "Portugal: "
+ ],
+ "questions": [
+  {
+   "id": "vowels-us",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "NTD   STTS",
+   "options": [
+    "United Arab Emirates",
+    "United States",
+    "North Korea",
+    "United Kingdom"
+   ],
+   "correct": 1,
+   "answer": "United States",
+   "fact": "Alaska alone is more than twice the size of Texas.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-de",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "GRMNY",
+   "options": [
+    "Egypt",
+    "Grenada",
+    "Germany",
+    "Guinea-Bissau"
+   ],
+   "correct": 2,
+   "answer": "Germany",
+   "fact": "It borders nine countries.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ch",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "SWTZRLND",
+   "options": [
+    "Sri Lanka",
+    "Saint Lucia",
+    "Sierra Leone",
+    "Switzerland"
+   ],
+   "correct": 3,
+   "answer": "Switzerland",
+   "fact": "It has four national languages, and one is Romansh.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-be",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "BLGM",
+   "options": [
+    "Belgium",
+    "Bahamas",
+    "Bahrain",
+    "Bulgaria"
+   ],
+   "correct": 0,
+   "answer": "Belgium",
+   "fact": "In Baarle, the border with the Netherlands runs through houses and cafés.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-ar",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "RGNTN",
+   "options": [
+    "Argentina",
+    "Pakistan",
+    "Azerbaijan",
+    "Rwanda"
+   ],
+   "correct": 0,
+   "answer": "Argentina",
+   "fact": "Aconcagua, the highest mountain outside Asia, is here.",
+   "credit": "",
+   "qa": "approved"
+  },
+  {
+   "id": "vowels-pt",
+   "theme": "vowels",
+   "question": "Which country is missing its vowels?",
+   "fit": "contain",
+   "clue": "PRTGL",
+   "options": [
+    "Philippines",
+    "Pakistan",
+    "Portugal",
+    "Paraguay"
+   ],
+   "correct": 2,
+   "answer": "Portugal",
+   "fact": "Its border with Spain is one of the oldest in Europe.",
+   "credit": "",
+   "qa": "approved"
+  }
+ ]
+}

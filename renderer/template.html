@@ -148,7 +148,8 @@ const DEMO = {
 };
 
 /* ---------- Scene contract ---------- */
-const T_IN = 0.5, T_GUESS = 5, T_REVEAL = 0.7, T_HOLD = 2.8;
+let T_GUESS = 5; // cfg.guess changes it
+const T_IN = 0.5, T_REVEAL = 0.7, T_HOLD = 2.8;
 window.SCENE_DURATION = T_IN + T_GUESS + T_REVEAL + T_HOLD; // 9 s per question
 const $ = id => document.getElementById(id);
 const clamp = x => Math.max(0, Math.min(1, x));
@@ -157,6 +158,7 @@ const RING = 2 * Math.PI * 74;
 let S = null;
 
 window.initScene = async function (cfg) {
+  T_GUESS = cfg.guess || 5; window.SCENE_DURATION = T_IN + T_GUESS + T_REVEAL + T_HOLD;
   const th = THEMES[cfg.theme], q = cfg.q;
   S = { th, q, silhouette: !!q.sil };
   const st = $('stage');
@@ -249,7 +251,7 @@ async function previewCfg() {
   if (!P.get('episode')) return { theme, format: short ? 'short' : 'long', showSafeZone: !!P.get('safe'),
     q: Object.assign(short ? { n: 3, total: 6 } : { n: 12, total: 100 }, DEMO[theme]) };
   const ep = await (await fetch(P.get('episode'))).json(), i = Number(P.get('q') || 1) - 1, q = ep.questions[i];
-  return { theme: q.theme || ep.theme, format: P.get('format') || ep.format, series: ep.series, showSafeZone: !!P.get('safe'), ui: ep.ui || {},
+  return { theme: q.theme || ep.theme, format: P.get('format') || ep.format, series: ep.series, guess: ep.guess, showSafeZone: !!P.get('safe'), ui: ep.ui || {},
            q: { ...q, n: i + 1, total: ep.questions.length } };
 }
 // The renderer loads this page with ?render=1 and calls initScene()/renderAtTime() itself.

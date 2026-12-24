@@ -36,7 +36,7 @@
    ],
    "correct": 2,
    "answer": "South Korea",
-   "fact": "About 51 million people live in South Korea.",
+   "fact": "It has only one land border, and it is one of the most guarded in the world.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -58,7 +58,7 @@
    ],
    "correct": 3,
    "answer": "Iceland",
-   "fact": "About 364,260 people live in Iceland.",
+   "fact": "Two tectonic plates are slowly pulling it apart.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -80,7 +80,7 @@
    ],
    "correct": 3,
    "answer": "Czech Republic",
-   "fact": "About 11 million people live in Czech Republic.",
+   "fact": "Its borders follow mountains on almost every side.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -102,7 +102,7 @@
    ],
    "correct": 0,
    "answer": "Saudi Arabia",
-   "fact": "About 33 million people live in Saudi Arabia.",
+   "fact": "It is the largest country in the world without a permanent river.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -124,7 +124,7 @@
    ],
    "correct": 3,
    "answer": "Nigeria",
-   "fact": "About 211 million people live in Nigeria.",
+   "fact": "It has more people than any other country in Africa.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -146,7 +146,7 @@
    ],
    "correct": 0,
    "answer": "Georgia",
-   "fact": "About 4 million people live in Georgia.",
+   "fact": "The Caucasus Mountains form its northern border.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   }

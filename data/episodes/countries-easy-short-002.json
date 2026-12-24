@@ -36,7 +36,7 @@
    ],
    "correct": 2,
    "answer": "Indonesia",
-   "fact": "About 275 million people live in Indonesia.",
+   "fact": "It is the largest country made only of islands.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -58,7 +58,7 @@
    ],
    "correct": 1,
    "answer": "Croatia",
-   "fact": "About 4 million people live in Croatia.",
+   "fact": "Its coast is cut in two by a small strip of Bosnia and Herzegovina.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -80,7 +80,7 @@
    ],
    "correct": 3,
    "answer": "Pakistan",
-   "fact": "About 255 million people live in Pakistan.",
+   "fact": "K2, the second highest mountain on Earth, stands on its border with China.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -102,7 +102,7 @@
    ],
    "correct": 1,
    "answer": "Armenia",
-   "fact": "About 3 million people live in Armenia.",
+   "fact": "Mount Ararat, its national symbol, is across the border in Turkey.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -124,7 +124,7 @@
    ],
    "correct": 0,
    "answer": "Thailand",
-   "fact": "About 66 million people live in Thailand.",
+   "fact": "The only country in Southeast Asia that was never a European colony.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -146,7 +146,7 @@
    ],
    "correct": 0,
    "answer": "New Zealand",
-   "fact": "About 5 million people live in New Zealand.",
+   "fact": "No place in the country is much more than 120 km from the sea.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   }

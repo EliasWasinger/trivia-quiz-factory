@@ -82,3 +82,13 @@ THEMES.xmas = { series: 'Christmas Quiz', silhouette: false, vars: {
     <g transform='translate(1760 130)' fill='none' stroke='#e3b448' stroke-width='4' opacity='.7'>${[0, 60, 120].map((a) =>
       `<g transform='rotate(${a})'><line x1='0' y1='-64' x2='0' y2='64'/><path d='M-14 -46 L0 -32 L14 -46 M-14 46 L0 32 L14 46'/></g>`).join('')}</g>
     <path d='M0 1040 Q480 1000 960 1040 T1920 1040 V1080 H0Z' fill='rgba(255,255,255,.18)'/></svg>` };
+
+// Photo and word themes. Animals: deep jungle green and amber. Fruits: the light kitchen skin. Vowels: the flag skin in ink blue.
+THEMES.animals = { series: 'Guess the Animal', silhouette: false, vars: {
+    '--bg': 'radial-gradient(1300px 900px at 35% 40%, #1f4a3a, #0c2620 70%, #071712)', '--ink': '#f6f1e2', '--accent': '#f2a93b', '--onaccent': '#0c2620',
+    '--display': "'Playfair Display', serif", '--numfont': "'Playfair Display', serif", '--pill': 'rgba(255,255,255,.07)', '--pillborder': 'rgba(242,169,59,.5)',
+    '--track': 'rgba(242,169,59,.2)', '--timerbg': '#0c2620', '--radius': '18px', '--lradius': '50%', '--factbg': 'rgba(242,169,59,.12)', '--glow': 'none', '--sil': '#000', '--silfx': 'none' },
+  frameCss: 'border:3px solid #f2a93b; border-radius:20px; background:#0a1f19; box-shadow:0 26px 60px rgba(0,0,0,.45);', imgCss: '',
+  decor: `<svg width='1920' height='1080'><g fill='rgba(255,255,255,.035)'>${Array.from({ length: 14 }, (_, i) => `<path transform='translate(${(i * 389) % 1920} ${(i * 211) % 1080}) rotate(${i * 47}) scale(${1 + (i % 3) * .5})' d='M0 0 C40 -50 120 -50 170 0 C120 50 40 50 0 0Z'/>`).join('')}</g></svg>` };
+THEMES.fruits = { ...THEMES.food, series: 'Guess the Fruit', imgCss: '' };
+THEMES.vowels = { ...THEMES.flags, series: 'Country Without Vowels', vars: { ...THEMES.flags.vars, '--clueink': '#d9b45b' } };

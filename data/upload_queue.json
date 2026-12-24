@@ -25,6 +25,9 @@
     "level": "medium"
    },
    {
+    "theme": "vowels"
+   },
+   {
     "theme": "countries",
     "region": "Europe"
    },
@@ -35,6 +38,10 @@
    {
     "theme": "countries",
     "level": "medium"
+   },
+   {
+    "theme": "animals",
+    "questions": 45
    }
   ],
   "short_plan": [
@@ -49,6 +56,9 @@
     "level": "easy"
    },
    {
+    "theme": "animals"
+   },
+   {
     "theme": "flags",
     "level": "easy"
    },
@@ -63,6 +73,9 @@
     "region": "Europe"
    },
    {
+    "theme": "vowels"
+   },
+   {
     "theme": "flags",
     "region": "Europe"
    },
@@ -71,6 +84,9 @@
    },
    {
     "theme": "flags"
+   },
+   {
+    "theme": "animals"
    },
    {
     "theme": "countries",
@@ -85,6 +101,9 @@
    },
    {
     "theme": "flags"
+   },
+   {
+    "theme": "fruits"
    },
    {
     "theme": "countries",
@@ -118,9 +137,82 @@
    ]
   },
   "hours_ahead": 30,
-  "max_uploads_24h": 9
+  "max_uploads_24h": 9,
+  "themes_note": "2026-12-24 (owner): new videos on the most viewed themes of similar channels (animals, fruits, all flags in 3 seconds, country without vowels) go first; the earlier queue follows."
  },
  "pending": [
+  {
+   "episode": "data/episodes/animals-001.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/vowels-001.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/flags-004.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/fruits-001.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/animals-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/vowels-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/fruits-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/animals-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/animals-short-003.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/vowels-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/fruits-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/animals-short-004.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
   {
    "episode": "data/episodes/countries-easy-short-002.json",
    "format": "short",

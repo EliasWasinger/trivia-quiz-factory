@@ -14,7 +14,7 @@ export async function getJson(url, tries = 5) {
       }
     }
     if (i >= tries - 1 || ![429, 500, 502, 503, 504].includes(r.status)) throw new Error(`HTTP ${r.status} for ${url.slice(0, 140)}`);
-    await sleep(3000 * (i + 1));
+    await sleep(Math.max(3000 * (i + 1), 1000 * Math.min(120, Number(r.headers.get("retry-after")) || (r.status === 429 ? 20 : 0))));
   }
 }
 

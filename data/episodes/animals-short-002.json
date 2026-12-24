@@ -1,0 +1,130 @@
+{
+ "id": "animals-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "animals",
+ "format": "short",
+ "series": "Guess the Animal",
+ "title": "Guess 6 Animals | Easy, Medium, Hard, Impossible",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "African Elephant: Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg)",
+  "Ostrich: Photo: Gzen92 · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Autruche_d%27Afrique_(Struthio_camelus)_(2).jpg)",
+  "Cheetah: Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg)",
+  "Red Fox: Photo: Uoaei1 · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Mallnitz_01.jpg)",
+  "American Flamingo: Photo: Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg)",
+  "Green Sea Turtle: Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "animals-african-elephant",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/1280px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+   "fit": "cover",
+   "options": [
+    "African Elephant",
+    "Lion",
+    "Polar Bear",
+    "Giant Panda"
+   ],
+   "correct": 0,
+   "answer": "African Elephant",
+   "fact": "The largest land animal alive today.",
+   "credit": "Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-ostrich",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Autruche_d%27Afrique_%28Struthio_camelus%29_%282%29.jpg/1280px-Autruche_d%27Afrique_%28Struthio_camelus%29_%282%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Ostrich",
+    "American Flamingo",
+    "Toco Toucan",
+    "Emu"
+   ],
+   "correct": 0,
+   "answer": "Ostrich",
+   "fact": "The largest bird, and the fastest on two legs.",
+   "credit": "Photo: Gzen92 · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-cheetah",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Cheetah_%28Acinonyx_jubatus%29_female_2.jpg/1280px-Cheetah_%28Acinonyx_jubatus%29_female_2.jpg",
+   "fit": "cover",
+   "options": [
+    "Gorilla",
+    "Red Fox",
+    "Cheetah",
+    "Polar Bear"
+   ],
+   "correct": 2,
+   "answer": "Cheetah",
+   "fact": "The fastest animal on land.",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-red-fox",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vulpes_vulpes_Mallnitz_01.jpg/1280px-Vulpes_vulpes_Mallnitz_01.jpg",
+   "fit": "cover",
+   "options": [
+    "Hippopotamus",
+    "Gorilla",
+    "Red Fox",
+    "Koala"
+   ],
+   "correct": 2,
+   "answer": "Red Fox",
+   "fact": "It can hear a mouse moving under the snow.",
+   "credit": "Photo: Uoaei1 · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-american-flamingo",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg/1280px-Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg",
+   "fit": "cover",
+   "options": [
+    "Scarlet Macaw",
+    "Ostrich",
+    "American Flamingo",
+    "Bald Eagle"
+   ],
+   "correct": 2,
+   "answer": "American Flamingo",
+   "fact": "Its pink colour comes from its food.",
+   "credit": "Photo: Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-green-sea-turtle",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/1280px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+   "fit": "cover",
+   "options": [
+    "Green Sea Turtle",
+    "Green Iguana",
+    "Nile Crocodile",
+    "Komodo Dragon"
+   ],
+   "correct": 0,
+   "answer": "Green Sea Turtle",
+   "fact": "Females return to the area where they were born to lay their eggs.",
+   "credit": "Photo: Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

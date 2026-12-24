@@ -1,0 +1,130 @@
+{
+ "id": "fruits-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "fruits",
+ "format": "short",
+ "series": "Guess the Fruit",
+ "title": "Guess 6 Fruits | From Easy to Exotic",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Watermelon: Photo: Harsha K R · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sliced_Watermelon.jpg)",
+  "Pear: Photo: Bahnmoeller · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Clairgeaus_Butterbirne.jpg)",
+  "Mango: Photo: W.A. Djatmiko (Wie146) · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mangga_aneka_071019-0835_tmo.jpg)",
+  "Avocado: Photo: B.navez · CC BY-SA 3.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG)",
+  "Coconut: Photo: Bijay chaurasia · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sliced_coconut_in_Vivah_Mandap,_Janakpur-September_22,_2016-IMG_7411.jpg)",
+  "Papaya: Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Papaya_-_longitudinal_section.jpg)"
+ ],
+ "questions": [
+  {
+   "id": "fruits-watermelon",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sliced_Watermelon.jpg/1280px-Sliced_Watermelon.jpg",
+   "fit": "cover",
+   "options": [
+    "Raspberry",
+    "Cherry",
+    "Watermelon",
+    "Strawberry"
+   ],
+   "correct": 2,
+   "answer": "Watermelon",
+   "fact": "It is more than 90% water.",
+   "credit": "Photo: Harsha K R · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-pear",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Clairgeaus_Butterbirne.jpg/1280px-Clairgeaus_Butterbirne.jpg",
+   "fit": "cover",
+   "options": [
+    "Cherry",
+    "Avocado",
+    "Coconut",
+    "Pear"
+   ],
+   "correct": 3,
+   "answer": "Pear",
+   "fact": "It ripens best after it has been picked.",
+   "credit": "Photo: Bahnmoeller · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-mango",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Mangga_aneka_071019-0835_tmo.jpg",
+   "fit": "cover",
+   "options": [
+    "Pear",
+    "Raspberry",
+    "Coconut",
+    "Mango"
+   ],
+   "correct": 3,
+   "answer": "Mango",
+   "fact": "It is the national fruit of India.",
+   "credit": "Photo: W.A. Djatmiko (Wie146) · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-avocado",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Persea_americana_fruit_2.JPG/1280px-Persea_americana_fruit_2.JPG",
+   "fit": "contain",
+   "options": [
+    "Pear",
+    "Mango",
+    "Avocado",
+    "Blueberry"
+   ],
+   "correct": 2,
+   "answer": "Avocado",
+   "fact": "Yes, it is a fruit: a berry with one big seed.",
+   "credit": "Photo: B.navez · CC BY-SA 3.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-coconut",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sliced_coconut_in_Vivah_Mandap%2C_Janakpur-September_22%2C_2016-IMG_7411.jpg/1280px-Sliced_coconut_in_Vivah_Mandap%2C_Janakpur-September_22%2C_2016-IMG_7411.jpg",
+   "fit": "cover",
+   "options": [
+    "Apricot",
+    "Coconut",
+    "Pear",
+    "Papaya"
+   ],
+   "correct": 1,
+   "answer": "Coconut",
+   "fact": "It can float across the sea and sprout on another beach.",
+   "credit": "Photo: Bijay chaurasia · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "fruits-papaya",
+   "theme": "fruits",
+   "question": "Which fruit is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Papaya_-_longitudinal_section.jpg/1280px-Papaya_-_longitudinal_section.jpg",
+   "fit": "cover",
+   "options": [
+    "Blackberry",
+    "Apricot",
+    "Pomegranate",
+    "Papaya"
+   ],
+   "correct": 3,
+   "answer": "Papaya",
+   "fact": "Its black seeds are edible and taste peppery.",
+   "credit": "Photo: Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}

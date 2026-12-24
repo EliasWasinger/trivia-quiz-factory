@@ -80,7 +80,7 @@ function refill() {
 
 function writeStatus(lines) {
   const q = load(), cat = {};
-  for (const t of ["flags", "countries", "food", "celebs", "brands"]) {
+  for (const t of ["flags", "countries", "animals", "fruits", "food", "celebs", "brands"]) {
     const f = `data/questions/${t}.json`;
     if (!fs.existsSync(f)) continue;
     const items = JSON.parse(fs.readFileSync(f, "utf8")).items;

@@ -98,14 +98,15 @@ async function renderThumb(browser, file) {
 
 function renderQuestion(browser, format, i, outFile) {
   const q = episode.questions[i];
-  const cfg = { theme: q.theme || episode.theme, format, series: q.series || episode.series, ui: episode.ui || {}, q: { ...q, n: i + 1, total: N } };
+  const cfg = { theme: q.theme || episode.theme, format, series: q.series || episode.series, ui: episode.ui || {}, guess: episode.guess, q: { ...q, n: i + 1, total: N } };
   return renderClip(browser, format, templateUrl, { fn: (c) => window.initScene(c), arg: cfg }, outFile, `q${i + 1}`, "window.SCENE_DURATION");
 }
 
 async function makeSfx(duration, file) {
-  // Countdown ticks at 0.5–4.5 s (higher pitch for the last two), then a two-tone chime at the reveal (5.5 s).
-  const expr = "0.3*sin(2*PI*if(gte(t,3.5),1600,1200)*t)*exp(-60*mod(t-0.5,1))*between(t,0.5,5.49)" +
-               "+0.35*(sin(2*PI*880*t)+0.6*sin(2*PI*1320*t))*exp(-4*(t-5.5))*gte(t,5.5)";
+  // One tick per second while guessing (higher pitch for the last two), then a two-tone chime at the reveal.
+  const g = 0.5 + (episode.guess || 5);
+  const expr = `0.3*sin(2*PI*if(gte(t,${g - 2}),1600,1200)*t)*exp(-60*mod(t-0.5,1))*between(t,0.5,${g - 0.01})` +
+               `+0.35*(sin(2*PI*880*t)+0.6*sin(2*PI*1320*t))*exp(-4*(t-${g}))*gte(t,${g})`;
   await synth(expr, duration, file);
 }
 const synth = (expr, d, file) => run("ffmpeg", ["-y", "-loglevel", "error", "-f", "lavfi", "-i", `aevalsrc='${expr}':s=48000:d=${d}`, "-ac", "2", file]);

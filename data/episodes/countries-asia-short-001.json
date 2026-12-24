@@ -36,7 +36,7 @@
    ],
    "correct": 0,
    "answer": "Iraq",
-   "fact": "About 38 million people live in Iraq.",
+   "fact": "Its coast on the Persian Gulf is less than 60 km long.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -58,7 +58,7 @@
    ],
    "correct": 1,
    "answer": "Kazakhstan",
-   "fact": "About 20 million people live in Kazakhstan.",
+   "fact": "It is the largest country with no access to the ocean.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -80,7 +80,7 @@
    ],
    "correct": 0,
    "answer": "Malaysia",
-   "fact": "About 34 million people live in Malaysia.",
+   "fact": "Its two halves are separated by the South China Sea.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },
@@ -124,7 +124,7 @@
    ],
    "correct": 0,
    "answer": "Cambodia",
-   "fact": "About 17 million people live in Cambodia.",
+   "fact": "Its great lake, Tonlé Sap, grows several times larger every rainy season.",
    "credit": "Map data: Natural Earth · public domain",
    "qa": "approved"
   },

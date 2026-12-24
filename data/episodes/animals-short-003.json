@@ -1,0 +1,130 @@
+{
+ "id": "animals-short-003",
+ "channel": "The Guess Gallery",
+ "theme": "animals",
+ "format": "short",
+ "series": "Guess the Animal",
+ "title": "Guess 6 Animals | Easy, Medium, Hard, Impossible",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "credits": [
+  "Giant Panda: Photo: Jeff Kubina · Public domain · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg)",
+  "Gorilla: Photo: Macinate · CC BY 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gorille.jpg)",
+  "Raccoon: Photo: Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg)",
+  "Snowy Owl: Photo: Bill Bouton from San Luis Obispo, CA, USA · CC BY-SA 2.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg)",
+  "Toco Toucan: Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg)",
+  "Meerkat: Photo: Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta).jpg)"
+ ],
+ "questions": [
+  {
+   "id": "animals-giant-panda",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Giant_Panda_2004-03-2.jpg/1280px-Giant_Panda_2004-03-2.jpg",
+   "fit": "cover",
+   "options": [
+    "Polar Bear",
+    "Giant Panda",
+    "African Elephant",
+    "Koala"
+   ],
+   "correct": 1,
+   "answer": "Giant Panda",
+   "fact": "Bamboo makes up almost all of its food.",
+   "credit": "Photo: Jeff Kubina · Public domain · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-gorilla",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gorille.jpg/1280px-Gorille.jpg",
+   "fit": "cover",
+   "options": [
+    "Hippopotamus",
+    "Gorilla",
+    "Meerkat",
+    "Red Fox"
+   ],
+   "correct": 1,
+   "answer": "Gorilla",
+   "fact": "Adult males are called silverbacks, for the grey hair on their backs.",
+   "credit": "Photo: Macinate · CC BY 2.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-raccoon",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Raccoon_in_Central_Park_%2835264%29.jpg/1280px-Raccoon_in_Central_Park_%2835264%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Gorilla",
+    "Raccoon",
+    "Walrus",
+    "Cheetah"
+   ],
+   "correct": 1,
+   "answer": "Raccoon",
+   "fact": "It explores its food mostly by touch, with very sensitive front paws.",
+   "credit": "Photo: Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-snowy-owl",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bubo_scandiacus_male_Muskegon.jpg",
+   "fit": "cover",
+   "options": [
+    "Toco Toucan",
+    "Scarlet Macaw",
+    "Snowy Owl",
+    "Ostrich"
+   ],
+   "correct": 2,
+   "answer": "Snowy Owl",
+   "fact": "Unlike most owls, it often hunts by day.",
+   "credit": "Photo: Bill Bouton from San Luis Obispo, CA, USA · CC BY-SA 2.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-toco-toucan",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+   "fit": "cover",
+   "options": [
+    "Atlantic Puffin",
+    "Toco Toucan",
+    "Snowy Owl",
+    "American Flamingo"
+   ],
+   "correct": 1,
+   "answer": "Toco Toucan",
+   "fact": "Its huge beak also helps it lose heat.",
+   "credit": "Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  },
+  {
+   "id": "animals-meerkat",
+   "theme": "animals",
+   "question": "Which animal is this?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Meerkat_%28Suricata_suricatta%29.jpg/1280px-Meerkat_%28Suricata_suricatta%29.jpg",
+   "fit": "cover",
+   "options": [
+    "Ring-tailed Lemur",
+    "Meerkat",
+    "Walrus",
+    "Red Fox"
+   ],
+   "correct": 1,
+   "answer": "Meerkat",
+   "fact": "One of the group always stands guard while the others look for food.",
+   "credit": "Photo: Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons",
+   "qa": "approved"
+  }
+ ]
+}
