@@ -1,7 +1,7 @@
 {
  "settings": {
   "long_per_run": 1,
-  "short_per_run": 4,
+  "short_per_run": 6,
   "long_questions": 40,
   "short_questions": 6,
   "note": "2026-12-22 (owner): prioritize the formats with most views. Shorts on flags/countries with well-known countries and no level got 1.2-1.3K views each; flags lead among long videos. Hard/expert, states and capitals are out of the rotation for now.",
@@ -103,8 +103,22 @@
    "short_per_run": 6,
    "note": "Christmas paused 2026-12-21 (owner): flags/countries Shorts got about 10x the views. Last Christmas batch 2026-12-21; the rest is parked in \"paused\" (move back to \"pending\" to resume)."
   },
-  "pace_note": "2026-12-21 (owner): 1 long + 4 Shorts a day, 3 of 4 Shorts on countries/flags. Review after a week; the channel cap was 10 uploads in 24 h on 2026-12-19, before phone verification.",
-  "slot_gap_minutes": 170
+  "pace_note": "2026-12-24 (owner): as many as possible a day. 1 long + 6 Shorts at fixed release times (UTC), under the 10 uploads in 24 h that stopped the channel on 2026-12-19.",
+  "slots": {
+   "long": [
+    "15:00"
+   ],
+   "short": [
+    "11:00",
+    "13:00",
+    "17:00",
+    "19:30",
+    "22:00",
+    "00:30"
+   ]
+  },
+  "hours_ahead": 30,
+  "max_uploads_24h": 9
  },
  "pending": [
   {

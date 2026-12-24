@@ -14,7 +14,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { buildMetadata, creditsMarkdown } from "./lib/metadata.mjs";
-import { hasCredentials, uploadVideo, setThumbnail, addToPlaylist, ensurePlaylist, setVideoPrivacy, bestEffort } from "./lib/youtube.mjs";
+import { freeSlots, liveAt, findLost, checkVideos } from "./lib/keeper.mjs";
+import { API, call, hasCredentials, uploadVideo, setThumbnail, addToPlaylist, ensurePlaylist, setVideoPrivacy, bestEffort } from "./lib/youtube.mjs";
 
 const QUEUE = "data/upload_queue.json";
 const [cmd, ...rest] = process.argv.slice(2);
@@ -31,22 +32,34 @@ function perRun(s, fmt) {
   const b = s.boost, today = new Date().toISOString().slice(0, 10);
   return b && today <= b.until && b[`${fmt}_per_run`] != null ? b[`${fmt}_per_run`] : s[`${fmt}_per_run`] ?? 1;
 }
-// Scheduled runs (SLOT=true) spread the daily pace: each one publishes at most one long and one Short, never more
-// than the daily pace per UTC day, and no Short within settings.slot_gap_minutes of the previous one. The hourly
-// slots make up for runs that GitHub delays or drops.
-function slotCount(q, fmt, now = new Date()) {
-  const day = now.toISOString().slice(0, 10), mine = q.uploaded.filter((x) => x.format === fmt);
-  if (mine.filter((x) => x.date === day).length >= perRun(q.settings, fmt)) return 0;
-  const last = Math.max(0, ...mine.map((x) => Date.parse(x.uploaded_at || 0) || 0));
-  return now - last < (q.settings.slot_gap_minutes ?? 170) * 60000 ? 0 : 1;
+// Scheduled runs (SLOT=true) upload ahead: every free release time (settings.slots, UTC) of the next settings.hours_ahead
+// hours gets a video, private until YouTube releases it. One good run a day is enough, however late GitHub starts it.
+const room = (q) => Math.max(0, q.settings.max_uploads_24h - [...q.uploaded, ...q.pending].filter((x) => Date.now() - (Date.parse(x.uploaded_at) || 0) < 864e5).length);
+const freeFor = (q, fmt) => freeSlots(q.settings.slots[fmt], [...q.uploaded, ...q.pending].filter((x) => x.format === fmt).map((x) => x.publish_at), q.settings.hours_ahead).slice(0, room(q));
+// Items that failed less come first, so a broken one never blocks the queue; after 3 failures it waits for a person.
+const usable = (q, fmt) => q.pending.filter((x) => x.format === fmt && (x.fails || 0) < 3).sort((a, b) => (a.fails || 0) - (b.fails || 0));
+// Looks at the uploaded videos on YouTube: broken ones go back to the queue, late ones are released, the rest is noted.
+async function check(q) {
+  q.problems = [];
+  for (const { item: i, act, why } of await checkVideos(q.uploaded)) {
+    const again = act === "again" && (i.redo || 0) < 2;
+    if (again) {
+      q.uploaded.splice(q.uploaded.indexOf(i), 1);
+      q.pending.unshift({ episode: i.episode, format: i.format, added: i.added, auto: i.auto, redo: (i.redo || 0) + 1, old_ids: [...(i.old_ids || []), i.video_id] });
+    }
+    if (act === "release") await setVideoPrivacy(i.video_id, "public");
+    q.problems.push(`${i.title}: ${why}${again ? "; failed video, uploading it again" : act === "release" ? "; made public now" : " (missing action: check it in YouTube Studio)"}`);
+  }
+  save(q);
+  console.log(q.problems.join("\n") || "every uploaded video is fine");
 }
 function refill() {
   const q = load(), s = q.settings, made = [];
   for (const fmt of ["long", "short"]) {
-    const want = perRun(s, fmt), n = fmt === "long" ? s.long_questions || 40 : s.short_questions || 6;
+    const want = Math.max(perRun(s, fmt), freeFor(q, fmt).length), n = fmt === "long" ? s.long_questions || 40 : s.short_questions || 6;
     const plan = s[`${fmt}_plan`] || (s.themes || ["flags", "countries"]).map((theme) => ({ theme }));
     const key = `${fmt}_plan_next`;
-    let have = q.pending.filter((x) => x.format === fmt).length;
+    let have = usable(q, fmt).length;
     for (let tries = 0; have < want && tries < plan.length; tries++) {
       const rec = plan[(s[key] || 0) % plan.length];
       s[key] = ((s[key] || 0) + 1) % plan.length;
@@ -76,17 +89,19 @@ function writeStatus(lines) {
   const today = new Date().toISOString().slice(0, 10);
   const status = { channel: "The Guess Gallery", handle: "@TheGuessGallery", updated: new Date().toISOString(),
     // last 24 h: Shorts are spread over the day and the shared report reads this once a day
-    published_today: q.uploaded.filter((x) => x.uploaded_at ? Date.now() - Date.parse(x.uploaded_at) < 864e5 : x.date === today).map((x) => ({ title: x.title, url: `https://youtu.be/${x.video_id}`, privacy: x.privacy, format: x.format })),
+    published_today: q.uploaded.filter((x) => x.uploaded_at ? liveAt(x) <= Date.now() && Date.now() - liveAt(x) < 864e5 : x.date === today).map((x) => ({ title: x.title, url: `https://youtu.be/${x.video_id}`, privacy: x.privacy, format: x.format })),
+    scheduled_next: q.uploaded.filter((x) => x.publish_at && liveAt(x) > Date.now()).sort((a, b) => liveAt(a) - liveAt(b)).map((x) => ({ title: x.title, url: `https://youtu.be/${x.video_id}`, publish_at: x.publish_at })),
     uploaded_total: q.uploaded.length, pending: { long: q.pending.filter((x) => x.format === "long").length, short: q.pending.filter((x) => x.format === "short").length },
     thumbnails_pending: q.uploaded.filter((x) => x.thumb_pending).length, catalog: cat,
-    notes: lines.filter((l) => !l.startsWith("- **")).map((l) => l.replace(/^- /, "")) };
+    notes: [...lines.filter((l) => !l.startsWith("- **")).map((l) => l.replace(/^- /, "")), ...(q.problems || []),
+      ...q.pending.filter((x) => x.fails >= 3).map((x) => `${x.episode} failed 3 times and waits for a person`)] };
   fs.mkdirSync("docs", { recursive: true });
   fs.writeFileSync("docs/status.json", JSON.stringify(status, null, 1) + "\n");
 }
 
 if (cmd === "due") { // cheap check before installing anything: does this scheduled slot have something to publish?
   const q = load();
-  console.log(["long", "short"].some((f) => slotCount(q, f)) ? "true" : "false");
+  console.log(["long", "short"].some((f) => freeFor(q, f).length) ? "true" : "false");
 } else if (cmd === "refill") {
   console.log(refill().join("\n") || "queue is full enough");
 } else if (cmd === "add") {
@@ -138,13 +153,14 @@ if (cmd === "due") { // cheap check before installing anything: does this schedu
   console.log(report.join("\n"));
 } else if (cmd === "next") {
   if (!dry && !hasCredentials()) { console.error("YouTube secrets are missing: run scripts/get_youtube_token.mjs in your own terminal first (see docs/publishing.md)."); process.exit(1); }
-  const slot = process.env.SLOT === "true", due = {};
-  for (const fmt of ["long", "short"]) due[fmt] = slot ? slotCount(load(), fmt) : perRun(load().settings, fmt);
-  if (!due.long && !due.short) { console.log("Nothing due in this slot (daily pace reached or too soon)."); process.exit(0); }
+  const slot = process.env.SLOT === "true" && !dry, due = {}, when = {};
+  if (slot) await bestEffort(() => check(load()), "check of the uploaded videos");
+  for (const fmt of ["long", "short"]) { when[fmt] = slot ? freeFor(load(), fmt) : []; due[fmt] = slot ? when[fmt].length : perRun(load().settings, fmt); }
+  if (!due.long && !due.short) { console.log("Every release time ahead is filled."); if (slot) writeStatus([]); process.exit(0); }
   if (!dry && process.env.AUTO_REFILL !== "false") report.push(...refill());
   const q = load(), privacy = process.env.YOUTUBE_PRIVACY || "private";
-  const take = (fmt, n) => q.pending.filter((x) => x.format === fmt).slice(0, n);
-  const batch = [...take("long", due.long), ...take("short", due.short)];
+  const take = (fmt, n) => usable(q, fmt).slice(0, n);
+  const batch = [...take("long", due.long), ...take("short", due.short)].slice(0, slot ? room(q) : undefined);
   if (!batch.length) { report.push("- Queue is empty: nothing to publish. Add episodes with `node scripts/publish.mjs add`."); }
   for (const item of batch) {
     const ep = JSON.parse(fs.readFileSync(item.episode, "utf8"));
@@ -152,7 +168,7 @@ if (cmd === "due") { // cheap check before installing anything: does this schedu
     const outDir = `out/${ep.id}`, video = path.join(outDir, `${ep.id}-${item.format}.mp4`);
     if (rest.includes("--render") && !item.video_id && !fs.existsSync(video)) {
       const r = spawnSync("node", ["renderer/render_episode.mjs", item.episode, "--format", item.format, "--out", outDir], { stdio: "inherit" });
-      if (r.status !== 0) { report.push(`- Render failed for ${ep.id} (${item.format}).`); continue; }
+      if (r.status !== 0) { if (!dry) { item.fails = (item.fails || 0) + 1; save(q); } report.push(`- Render failed for ${ep.id} (${item.format}).`); continue; }
     }
     fs.mkdirSync("credits", { recursive: true });
     fs.writeFileSync(`credits/${ep.id}.md`, creditsMarkdown(ep));
@@ -170,8 +186,15 @@ if (cmd === "due") { // cheap check before installing anything: does this schedu
     if (!fs.existsSync(video) && !item.video_id) { report.push(`- Missing ${video}: render it first (--render).`); continue; }
     try {
       if (!item.video_id) {
-        item.video_id = await uploadVideo(video, snippet, status);
-        item.privacy = privacy; item.uploaded_at = new Date().toISOString(); save(q); // never upload the same video twice
+        const at = slot && when[item.format].shift();
+        if (at) Object.assign(status, { privacyStatus: "private", publishAt: at });
+        const lost = await findLost(m.title, [...q.uploaded, ...q.pending].flatMap((x) => [x.video_id, ...(x.old_ids || [])]));
+        if (lost) console.log(`[youtube] already on the channel: ${lost}`);
+        item.video_id = lost || await uploadVideo(video, snippet, status);
+        if (lost && at) await call("PUT", `${API}/videos?part=status`, { id: lost, status }, "videos.update");
+        if (at) item.publish_at = at;
+        delete item.fails;
+        item.privacy = at ? "public" : privacy; item.uploaded_at = new Date().toISOString(); save(q); // never upload the same video twice
         console.log(`[youtube] uploaded ${ep.id} -> ${item.video_id}`);
       }
       const thumb = path.join(outDir, "thumb.jpg");
@@ -181,7 +204,7 @@ if (cmd === "due") { // cheap check before installing anything: does this schedu
       q.pending.splice(q.pending.indexOf(item), 1);
       q.uploaded.push({ ...item, title: m.title, date: new Date().toISOString().slice(0, 10) });
       save(q);
-      report.push(`- **${m.title}** → https://youtu.be/${item.video_id} (${privacy})`);
+      report.push(`- **${m.title}** → https://youtu.be/${item.video_id} (${item.publish_at ? "public at " + item.publish_at : privacy})`);
     } catch (e) {
       report.push(`- Error on ${ep.id} (${item.format}): ${e.message}`);
       console.error(e.message);

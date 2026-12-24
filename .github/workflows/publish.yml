@@ -29,9 +29,9 @@ on:
         default: true
         type: boolean
   schedule:
-    # Hourly check; most runs stop at "Check slot". A run publishes at most 1 Short (plus the daily long), with
-    # settings.slot_gap_minutes between Shorts and the daily pace as the cap, so delayed or dropped runs do no harm.
-    - cron: "17 10-23 * * *"
+    # GitHub starts only a few of these, often hours late. Videos are uploaded up to 30 hours ahead and YouTube releases them
+    # on time, so one good run a day is enough; a run with nothing to do ends in seconds.
+    - cron: "17 */2 * * *"
 
 permissions:
   contents: write # commit the queue and credits/<id>.md back
@@ -43,7 +43,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
