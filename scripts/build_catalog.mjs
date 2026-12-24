@@ -63,7 +63,7 @@ async function loadCountries() {
   const list = [...by.values()].map((r) => {
     const f = feat[r.iso];
     return { qid: qid(r.c), iso: r.iso, en: r.en, es: r.es || r.en, flag: r.flag, capital: r.capEn, pop: Number(r.pop) || null,
-             area: Number(r.area) || null, links: Number(r.links), feature: f,
+             area: Number(r.area) || null, links: r.iso === "NL" ? 386 : Number(r.links) /* Wikidata has the Kingdom here, which few wikis cover */, feature: f,
              continent: f?.properties.CONTINENT || null, subregion: f?.properties.SUBREGION || null };
   });
   // Distractor group: subregion when it has enough members, else continent.
