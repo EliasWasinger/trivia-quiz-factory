@@ -1,280 +1,755 @@
 {
-"animals":{
-"Lion":["León","Las leonas son las que más cazan."],
-"African Elephant":["Elefante africano","El animal terrestre más grande que existe hoy."],
-"Giraffe":["Jirafa","Tiene siete vértebras en el cuello, igual que tú."],
-"Tiger":["Tigre","Sus rayas también están en la piel, no solo en el pelo."],
-"Giant Panda":["Panda gigante","Casi todo lo que come es bambú."],
-"Polar Bear":["Oso polar","Debajo del pelo blanco, su piel es negra."],
-"Koala":["Koala","Sus huellas dactilares se parecen mucho a las humanas."],
-"Hippopotamus":["Hipopótamo","Sus parientes vivos más cercanos son las ballenas y los delfines."],
-"Cheetah":["Guepardo","El animal más rápido en tierra."],
-"Red Fox":["Zorro rojo","Puede oír a un ratón moverse bajo la nieve."],
-"Gorilla":["Gorila","A los machos adultos se les llama espalda plateada."],
-"Raccoon":["Mapache","Explora la comida sobre todo con el tacto de sus patas delanteras."],
-"Meerkat":["Suricata","Siempre hay una de guardia mientras las demás buscan comida."],
-"Moose":["Alce","El miembro más grande de la familia de los ciervos."],
-"Ring-tailed Lemur":["Lémur de cola anillada","En libertad, los lémures solo viven en Madagascar."],
-"Warthog":["Facóquero","Suele arrodillarse sobre las patas delanteras para comer pasto."],
-"Red Panda":["Panda rojo","Se describió antes que el panda gigante, y no son parientes cercanos."],
-"Bactrian Camel":["Camello bactriano","Tiene dos jorobas: el de una sola es el dromedario."],
-"Orangutan":["Orangután","Su nombre viene del malayo y significa 'persona del bosque'."],
-"Platypus":["Ornitorrinco","Un mamífero que pone huevos, y los machos tienen espolones venenosos."],
-"Capybara":["Carpincho (capibara)","El roedor más grande del mundo."],
-"Wolverine":["Glotón","Es el mayor de los mustélidos que viven en tierra."],
-"Giant Anteater":["Oso hormiguero gigante","No tiene dientes, y su lengua mide unos 60 cm."],
-"Okapi":["Okapi","Su pariente más cercano es la jirafa, no la cebra."],
-"Malayan Tapir":["Tapir malayo","Sus crías nacen con rayas y manchas."],
-"Caracal":["Caracal","Puede saltar unos tres metros para atrapar un ave."],
-"Tasmanian Devil":["Demonio de Tasmania","El marsupial carnívoro más grande que existe hoy."],
-"Maned Wolf":["Aguará guazú (lobo de crin)","No es un lobo ni un zorro, y tiene las patas larguísimas."],
-"Fennec Fox":["Zorro fénec","El zorro más pequeño: sus orejas lo ayudan a no pasar calor."],
-"Mandrill":["Mandril","El mono más grande del mundo."],
-"Pronghorn":["Berrendo","El animal terrestre más rápido de América."],
-"Saiga Antelope":["Antílope saiga","Su extraña nariz calienta el aire frío y filtra el polvo."],
-"Quokka":["Quokka","Famoso por su sonrisa, vive sobre todo en una isla de Australia."],
-"Aardvark":["Cerdo hormiguero","Su nombre en afrikáans significa 'cerdo de tierra'."],
-"Binturong":["Binturong","Dicen que huele a palomitas de maíz con manteca."],
-"Walrus":["Morsa","Tanto los machos como las hembras tienen colmillos."],
-"Bald Eagle":["Águila calva","No es calva: tiene la cabeza cubierta de plumas blancas."],
-"Ostrich":["Avestruz","El ave más grande, y la más rápida en dos patas."],
-"American Flamingo":["Flamenco del Caribe","Su color rosado viene de lo que come."],
-"Snowy Owl":["Búho nival","A diferencia de casi todos los búhos, suele cazar de día."],
-"Toco Toucan":["Tucán toco","Su pico enorme también lo ayuda a perder calor."],
-"Atlantic Puffin":["Frailecillo atlántico","Su pico es más colorido en la época de cría."],
-"Scarlet Macaw":["Guacamaya roja","El ave nacional de Honduras."],
-"Mute Swan":["Cisne blanco","Una de las aves más pesadas que pueden volar."],
-"Barn Owl":["Lechuza común","Su cara con forma de corazón funciona como una antena de sonido."],
-"Common Kingfisher":["Martín pescador","Sus plumas se ven azules por cómo dispersan la luz."],
-"Southern Cassowary":["Casuario","Tiene una garra como una daga en cada pata."],
-"Shoebill":["Picozapato","Su pico tiene, de verdad, la forma de un zueco."],
-"Secretary Bird":["Pájaro secretario","Mata serpientes a pisotones."],
-"Marabou Stork":["Marabú","Tiene una de las mayores envergaduras entre las aves terrestres."],
-"Blue-footed Booby":["Piquero de patas azules","Los machos lucen sus patas azules en un baile."],
-"Emu":["Emú","La segunda ave más alta del mundo."],
-"Hoatzin":["Hoacín","Sus polluelos tienen garras en las alas."],
-"Harpy Eagle":["Águila arpía","Sus garras traseras pueden medir tanto como las de un oso grizzly."],
-"Grey Crowned Crane":["Grulla coronada","Aparece en la bandera de Uganda."],
-"Green Sea Turtle":["Tortuga verde","Las hembras vuelven a poner huevos a la zona donde nacieron."],
-"Nile Crocodile":["Cocodrilo del Nilo","Lleva a sus crías recién nacidas con cuidado en la boca."],
-"King Cobra":["Cobra real","La serpiente venenosa más larga del mundo."],
-"Komodo Dragon":["Dragón de Komodo","El lagarto más grande que existe hoy."],
-"Panther Chameleon":["Camaleón pantera","Mueve cada ojo por separado."],
-"Green Iguana":["Iguana verde","Puede soltar la cola para escapar."],
-"Red-eyed Tree Frog":["Rana de ojos rojos","Muestra de golpe sus ojos rojos para asustar a quien la ataca."],
-"Galápagos Tortoise":["Tortuga gigante de Galápagos","Puede vivir más de 100 años."],
-"Gharial":["Gavial","Su hocico tan fino es perfecto para atrapar peces."],
-"Fire Salamander":["Salamandra común","Sus colores avisan que es venenosa."],
-"Thorny Devil":["Diablo espinoso","Bebe agua por pequeños canales que tiene en la piel."],
-"Frilled Lizard":["Lagarto de gorguera","Abre su cuello y escapa corriendo en dos patas."],
-"Tuatara":["Tuátara","Parece un lagarto, pero es de un grupo mucho más antiguo."],
-"Gila Monster":["Monstruo de Gila","Uno de los pocos lagartos venenosos."],
-"Great White Shark":["Tiburón blanco","Detecta los campos eléctricos mínimos de otros animales."],
-"Orca":["Orca","La llamada 'ballena asesina' es en realidad el delfín más grande."],
-"Clownfish":["Pez payaso","Todos nacen machos, y algunos después se vuelven hembras."],
-"Lionfish":["Pez león","Sus largas espinas son venenosas."],
-"Leafy Seadragon":["Dragón de mar foliáceo","Los machos llevan los huevos."],
-"Ocean Sunfish":["Pez luna","Uno de los peces óseos más pesados del mundo."],
-"Horseshoe Crab":["Cangrejo herradura","Tiene sangre azul, y es más cercano a las arañas que a los cangrejos."],
-"Peacock Mantis Shrimp":["Camarón mantis pavo real","Su golpe es uno de los movimientos más rápidos del mundo animal."],
-"Manatee":["Manatí","Entre sus parientes vivos más cercanos están los elefantes."],
-"Narwhal":["Narval","Su 'cuerno' es en realidad un diente larguísimo."],
-"Beluga Whale":["Beluga","Hace tantos sonidos que los marineros la llamaban canario del mar."],
-"Monarch Butterfly":["Mariposa monarca","Algunas vuelan miles de kilómetros para pasar el invierno en México."],
-"Ladybug":["Mariquita","Sus colores vivos avisan a las aves que sabe mal."],
-"Praying Mantis":["Mantis religiosa","Puede girar la cabeza para mirar hacia atrás."],
-"Atlas Moth":["Mariposa atlas","De adulta no tiene una boca que funcione, y nunca come."],
-"Hercules Beetle":["Escarabajo hércules","Con el cuerno, es uno de los escarabajos más largos del mundo."]
-},
-"fruits":{
-"Banana":["Banana (plátano)","Para la botánica, la banana es una baya."],
-"Strawberry":["Fresa (frutilla)","Las 'semillas' de afuera son en realidad sus frutos."],
-"Pineapple":["Piña (ananá)","Se forma con muchas flores que se unen en una sola fruta."],
-"Watermelon":["Sandía","Más del 90 % es agua."],
-"Kiwi":["Kiwi","Viene de China, y antes lo llamaban grosella china."],
-"Cherry":["Cereza","Es de la misma familia que las rosas."],
-"Raspberry":["Frambuesa","Su centro hueco la distingue de la mora."],
-"Blueberry":["Arándano","Es originario de América del Norte."],
-"Pear":["Pera","Madura mejor después de cosechada."],
-"Mango":["Mango","Es la fruta nacional de la India."],
-"Avocado":["Aguacate (palta)","Sí, es una fruta: una baya con una sola semilla grande."],
-"Coconut":["Coco","Puede flotar por el mar y brotar en otra playa."],
-"Pomegranate":["Granada","Una sola puede tener cientos de semillas."],
-"Papaya":["Papaya","Sus semillas negras se pueden comer y son picantes."],
-"Apricot":["Albaricoque (damasco)","Es pariente cercano de la ciruela y del durazno."],
-"Common Fig":["Higo","Un higo es, en realidad, un ramo de flores dado vuelta hacia adentro."],
-"Blackberry":["Mora","No es una baya verdadera, sino un grupo de frutos diminutos."],
-"Passion Fruit":["Maracuyá","También se llama fruta de la pasión, por su flor."],
-"Lychee":["Lichi","Se cultiva en China desde hace muchos siglos."],
-"Star Fruit":["Carambola","Córtala a lo ancho y cada rodaja es una estrella."],
-"Persimmon":["Caqui","Algunos son muy ásperos hasta que maduran del todo."],
-"Rambutan":["Rambután","Su nombre viene de la palabra malaya para 'pelo'."],
-"Durian":["Durián","Huele tan fuerte que muchos hoteles no lo permiten."],
-"Jackfruit":["Jaca (yaca)","La fruta más grande que crece en un árbol."],
-"Kumquat":["Kumquat (quinoto)","Se come entero, con cáscara."],
-"Mangosteen":["Mangostán","Dentro de la cáscara violeta hay gajos blancos y suaves."],
-"Physalis":["Uchuva (aguaymanto)","Crece dentro de su propio farolito de papel."],
-"Tamarind":["Tamarindo","La pulpa agridulce crece dentro de una vaina marrón."],
-"Buddha's Hand":["Mano de Buda","Un cítrico con 'dedos', y muchas veces sin nada de jugo."],
-"Cherimoya":["Chirimoya","Mark Twain dijo que era la fruta más deliciosa que se conoce."],
-"Horned Melon":["Kiwano","También se llama melón con cuernos, y viene de África."],
-"Prickly Pear":["Tuna (higo chumbo)","Es la fruta de un cactus."],
-"Longan":["Longan","Su nombre significa 'ojo de dragón' en chino."],
-"Salak":["Salak","Su cáscara se parece a la piel de una serpiente."],
-"Ackee":["Ackee","La fruta nacional de Jamaica."]
-},
-"vowels":{
-"France":"Su frontera terrestre más larga no está en Europa: es con Brasil.",
-"United States":"Solo Alaska mide más del doble que Texas.",
-"Finland":"La llaman la tierra de los mil lagos, pero tiene muchos más.",
-"Australia":"Es el único país que ocupa un continente entero.",
-"United Kingdom":"Ningún punto de Gran Bretaña está a mucho más de 110 km del mar.",
-"Brazil":"Limita con todos los países de Sudamérica, menos Chile y Ecuador.",
-"Belgium":"En Baarle, la frontera con los Países Bajos cruza casas y cafés.",
-"Argentina":"Aquí está el Aconcagua, la montaña más alta fuera de Asia.",
-"Portugal":"Su frontera con España es una de las más antiguas de Europa.",
-"Vietnam":"En su parte más angosta mide solo unos 50 km.",
-"South Africa":"El hueco en su mapa es otro país: Lesoto.",
-"Colombia":"El único país de Sudamérica con costas en el Pacífico y en el Caribe.",
-"Indonesia":"Es el país más grande formado solo por islas.",
-"Azerbaijan":"Una parte, Najicheván, está separada del resto por Armenia.",
-"Afghanistan":"Una franja angosta, el corredor de Wakhan, llega hasta China.",
-"Bulgaria":"El Danubio forma casi toda su frontera norte.",
-"Belarus":"Los bosques cubren cerca del 40 % del país.",
-"Hungary":"El Balatón es el lago más grande de Europa Central.",
-"Pakistan":"El K2, la segunda montaña más alta, está en su frontera con China.",
-"Iceland":"Dos placas tectónicas la separan muy despacio.",
-"South Korea":"Tiene una sola frontera terrestre, una de las más vigiladas del mundo.",
-"Thailand":"El único país del sudeste asiático que nunca fue colonia europea.",
-"Czech Republic":"Sus fronteras siguen montañas casi por todos lados.",
-"New Zealand":"Ningún lugar del país está a mucho más de 120 km del mar.",
-"Saudi Arabia":"Es el país más grande del mundo sin un río permanente.",
-"Kazakhstan":"Es el país más grande sin salida al océano.",
-"Bangladesh":"Casi todo el país está en el delta más grande del mundo.",
-"Venezuela":"Aquí está el Salto Ángel, la cascada más alta del mundo.",
-"Vatican City":"Es el país más pequeño del mundo: cerca de medio kilómetro cuadrado.",
-"Ireland":"Comparte la isla con Irlanda del Norte, que es parte del Reino Unido.",
-"Slovakia":"Su capital, Bratislava, toca la frontera de otros dos países.",
-"DR Congo":"Es el segundo país más grande de África, con una costa diminuta.",
-"Philippines":"Está formado por más de 7.000 islas.",
-"Morocco":"Solo unos 14 km de mar lo separan de España.",
-"Luxembourg":"Es el único gran ducado del mundo.",
-"Singapore":"Es una ciudad y un país al mismo tiempo.",
-"Cambodia":"Su gran lago, el Tonlé Sap, crece varias veces en la temporada de lluvias.",
-"Andorra":"Está en los Pirineos, entre Francia y España.",
-"Slovenia":"Su costa sobre el Adriático mide menos de 50 km.",
-"Moldova":"Casi toca el mar Negro: tiene unos cientos de metros del Danubio.",
-"North Macedonia":"Cambió su nombre en 2019, después de un acuerdo con Grecia.",
-"Cyprus":"Es una isla del Mediterráneo, y su mapa aparece en su propia bandera.",
-"Mongolia":"Es el país soberano con menos habitantes por kilómetro cuadrado.",
-"Kyrgyzstan":"Las montañas cubren la mayor parte del país.",
-"Montenegro":"Su nombre significa, tal cual, 'monte negro'.",
-"Madagascar":"La mayoría de sus animales y plantas no vive en ningún otro lugar.",
-"Tanzania":"Aquí está el Kilimanjaro, la montaña más alta de África.",
-"Zimbabwe":"Comparte con Zambia las cataratas Victoria.",
-"Myanmar":"También se la conoce como Birmania, su nombre anterior.",
-"Jordan":"Aquí está Petra, la ciudad tallada en la roca."
-},
-"flags":{
-"Turkey":"La media luna y la estrella ya estaban en la bandera del Imperio otomano.",
-"France":"El azul y el rojo son los colores de París; el blanco era el del rey.",
-"United States":"El diseño de 50 estrellas nació como trabajo escolar de Robert Heft.",
-"Russia":"Rusia recuperó esta bandera en 1991, al terminar la Unión Soviética.",
-"Japan":"El disco rojo es el sol, y la bandera se llama Hinomaru.",
-"Italy":"La tricolor italiana se adoptó por primera vez en 1797, en Reggio Emilia.",
-"India":"La rueda del centro, el chakra de Ashoka, tiene 24 rayos.",
-"Germany":"Negro, rojo y dorado fueron los colores nacionales en la revolución de 1848.",
-"Finland":"El azul representa los lagos de Finlandia, y el blanco, la nieve.",
-"Mexico":"El águila que devora una serpiente viene de la leyenda de Tenochtitlan.",
-"China":"Cada una de las cuatro estrellas chicas apunta al centro de la grande.",
-"Australia":"La estrella grande tiene siete puntas: seis estados y los territorios.",
-"Canada":"La bandera con la hoja de arce es de 1965.",
-"United Kingdom":"Une tres cruces: la de San Jorge, la de San Andrés y la de San Patricio.",
-"Spain":"Las dos columnas del escudo son las de Hércules, en Gibraltar.",
-"Norway":"Mira bien: adentro se esconden las banderas de Francia, Polonia y Finlandia.",
-"Egypt":"El ave dorada del centro es el águila de Saladino.",
-"Poland":"Dala vuelta y tienes la bandera de Mónaco o la de Indonesia.",
-"Ukraine":"Suele leerse como un cielo azul sobre campos de trigo amarillo.",
-"Albania":"Los albaneses llaman a su país Shqipëria, 'tierra de las águilas'.",
-"Brazil":"Sus 27 estrellas muestran el cielo de Río de Janeiro el 15/11/1889.",
-"Switzerland":"Solo dos países soberanos tienen bandera cuadrada: Suiza y el Vaticano.",
-"Belgium":"Sus proporciones oficiales son 13 a 15: es casi cuadrada.",
-"Chile":"Su apodo es La Estrella Solitaria.",
-"Israel":"Las dos franjas azules recuerdan al talit, el manto judío de oración.",
-"Iran":"'Dios es grande' está escrito 22 veces en los bordes de las franjas.",
-"Greece":"Sus nueve franjas se asocian a las sílabas de 'Libertad o muerte' en griego.",
-"Portugal":"Detrás del escudo hay una esfera armilar, instrumento de los navegantes.",
-"Argentina":"La cara dorada es el Sol de Mayo, por la Revolución de Mayo de 1810.",
-"Austria":"Uno de los diseños más antiguos en uso, conocido desde el siglo XIII.",
-"Vietnam":"Las cinco puntas: obreros, campesinos, soldados, intelectuales y comerciantes.",
-"Sweden":"La cruz amarilla sobre azul lleva los colores del escudo sueco.",
-"South Africa":"Se diseñó en 1994 como bandera provisoria, y la gente quiso conservarla.",
-"Colombia":"El amarillo ocupa la mitad de la bandera, el doble que los otros colores.",
-"Indonesia":"Es casi idéntica a la de Mónaco: solo cambian las proporciones.",
-"Afghanistan":"Es uno de los países que más cambió de bandera desde 1900.",
-"Bulgaria":"Es la tricolor eslava con verde en lugar de azul.",
-"Belarus":"El dibujo rojo del costado copia un tejido tradicional.",
-"Pakistan":"La franja blanca representa a las minorías religiosas del país.",
-"Hungary":"Tiene los mismos colores que Italia, pero acostados.",
-"Croatia":"El tablero rojo y blanco se llama šahovnica.",
-"Armenia":"La tercera franja, oficialmente, es de color damasco, no naranja.",
-"Iceland":"Es la bandera de Noruega con el rojo y el azul intercambiados.",
-"Thailand":"Su bandera mostraba antes un elefante blanco sobre fondo rojo.",
-"South Korea":"Los cuatro grupos de barras son el cielo, la tierra, el agua y el fuego.",
-"Czech Republic":"Conservó la bandera de Checoslovaquia tras la separación de 1993.",
-"New Zealand":"En 2016 votaron si cambiarla, y eligieron quedarse con esta.",
-"Estonia":"El azul, negro y blanco nació en una sociedad de estudiantes en la década de 1880.",
-"Saudi Arabia":"Lleva una declaración de fe, por eso no se iza a media asta.",
-"Kazakhstan":"Bajo el sol dorado vuela un águila esteparia.",
-"Georgia":"La bandera de las cinco cruces es medieval, y es oficial desde 2004.",
-"Bangladesh":"El círculo está un poco corrido, para verse centrado cuando flamea.",
-"Romania":"Es casi idéntica a la bandera de Chad.",
-"Ireland":"El blanco representa la paz entre la tradición verde y la naranja.",
-"Malaysia":"Tiene 14 franjas y una estrella de 14 puntas.",
-"Bosnia and Herzegovina":"Las estrellas están cortadas en los bordes, como si siguieran para siempre.",
-"Kenya":"El escudo y las lanzas son de la tradición masái.",
-"Latvia":"Su rojo oscuro es tan especial que se conoce como rojo letón.",
-"Philippines":"En tiempos de guerra se iza al revés, con el rojo arriba.",
-"Morocco":"La estrella verde se dibuja con una sola línea continua.",
-"Luxembourg":"Se parece a la de los Países Bajos, pero su azul es más claro.",
-"Libya":"De 1977 a 2011 fue toda verde, sin ningún dibujo.",
-"Singapore":"Cinco estrellas: democracia, paz, progreso, justicia e igualdad.",
-"Cambodia":"El edificio del centro es el templo de Angkor Wat.",
-"Slovenia":"La montaña del escudo es el Triglav, la más alta del país.",
-"Lebanon":"El árbol es un cedro, el símbolo nacional del Líbano.",
-"Cyprus":"Muestra el mapa de la isla sobre dos ramas de olivo.",
-"Malta":"La medalla de la esquina es la Cruz de Jorge, dada a toda la isla en 1942.",
-"Uruguay":"Sus nueve franjas representan los nueve departamentos originales.",
-"Nepal":"La única bandera nacional que no es un rectángulo.",
-"Kyrgyzstan":"El centro del sol es el techo de una yurta, visto desde adentro.",
-"Tanzania":"Mezcla las banderas de Tanganica y Zanzíbar, que se unieron en 1964.",
-"Zimbabwe":"El ave copia antiguas esculturas de piedra de Gran Zimbabue.",
-"Chad":"Es casi idéntica a la bandera de Rumania.",
-"Laos":"El disco blanco es la luna que brilla sobre el río Mekong.",
-"Ecuador":"Comparte colores con Colombia y Venezuela, por la Gran Colombia.",
-"Jordan":"La estrella tiene siete puntas, por los siete versos que abren el Corán.",
-"Botswana":"Las franjas negras y blancas recuerdan a la cebra, el animal nacional.",
-"Liechtenstein":"Sumó la corona tras los Juegos de 1936: Haití tenía la misma bandera.",
-"Ivory Coast":"Es la de Irlanda al revés, con el naranja junto al mástil.",
-"Cuba":"Quienes la diseñaron en 1849 eran exiliados que vivían en Nueva York.",
-"Paraguay":"Es distinta de cada lado: el emblema de atrás es otro.",
-"Sri Lanka":"El león dorado sostiene una espada.",
-"Bhutan":"El dragón blanco es el Druk, el Dragón del Trueno.",
-"Rwanda":"Reemplazó a la anterior en 2001, como señal de un nuevo comienzo.",
-"Mozambique":"La única bandera nacional que muestra un fusil de asalto moderno.",
-"Gambia":"La franja azul es el río Gambia, que atraviesa el país por el medio.",
-"Turkmenistan":"La banda roja muestra cinco diseños tradicionales de alfombras.",
-"Qatar":"Es la más alargada de todas: mide más del doble de largo que de alto.",
-"Papua New Guinea":"La diseñó Susan Karike, una estudiante de 15 años.",
-"Jamaica":"Una de las pocas banderas nacionales sin rojo, blanco ni azul.",
-"Belize":"La única bandera nacional con personas como parte principal del diseño.",
-"Dominican Republic":"Hay una Biblia abierta en el centro del escudo.",
-"Barbados":"El tridente está roto en el mango: es la ruptura con el pasado colonial.",
-"Seychelles":"Cinco colores se abren desde una sola esquina.",
-"Dominica":"El loro es el sisserou, que vive solo en esta isla.",
-"Nauru":"La estrella bajo la línea marca la isla: justo debajo del ecuador.",
-"Kiribati":"Una fragata vuela sobre el sol que sale del Pacífico.",
-"Netherlands":"La franja de arriba era naranja, antes de volverse roja."
-},
-"capitals":{"Algeria":"Argel","Azerbaijan":"Bakú","Lithuania":"Vilna","Serbia":"Belgrado","Nigeria":"Abuya","Iraq":"Bagdad","Ethiopia":"Adís Abeba","Syria":"Damasco","Sudan":"Jartum","DR Congo":"Kinsasa","Tunisia":"Túnez","Moldova":"Chisináu","North Macedonia":"Skopie","Ghana":"Acra","Somalia":"Mogadiscio","Mongolia":"Ulán Bator","Yemen":"Saná","Myanmar":"Naipyidó","Taiwan":"Taipéi","Cameroon":"Yaundé","North Korea":"Pionyang","Uzbekistan":"Taskent","Burkina Faso":"Uagadugú","Tajikistan":"Dusambé","Benin":"Porto Novo","Mauritania":"Nuakchot","Kuwait":"Ciudad de Kuwait","Panama":"Ciudad de Panamá","Guinea":"Conakri","Guinea-Bissau":"Bisáu","Djibouti":"Yibuti","Malawi":"Lilongüe","Haiti":"Puerto Príncipe","Timor-Leste":"Dili","Suriname":"Paramaribo","Eswatini":"Mbabane","Guatemala":"Ciudad de Guatemala","São Tomé and Príncipe":"Santo Tomé","Antigua and Barbuda":"Saint John's","Grenada":"Saint George's","Tonga":"Nukualofa","Trinidad and Tobago":"Puerto España","Palestine":"Ramala","United Arab Emirates":"Abu Dabi","Vatican City":"","Comoros":"Moroni","Senegal":"Dakar"}
+ "animals": {
+  "Lion": [
+   "León",
+   "Las leonas son las que más cazan."
+  ],
+  "African Elephant": [
+   "Elefante africano",
+   "El animal terrestre más grande que existe hoy."
+  ],
+  "Giraffe": [
+   "Jirafa",
+   "Tiene siete vértebras en el cuello, igual que tú."
+  ],
+  "Tiger": [
+   "Tigre",
+   "Sus rayas también están en la piel, no solo en el pelo."
+  ],
+  "Giant Panda": [
+   "Panda gigante",
+   "Casi todo lo que come es bambú."
+  ],
+  "Polar Bear": [
+   "Oso polar",
+   "Debajo del pelo blanco, su piel es negra."
+  ],
+  "Koala": [
+   "Koala",
+   "Sus huellas dactilares se parecen mucho a las humanas."
+  ],
+  "Hippopotamus": [
+   "Hipopótamo",
+   "Sus parientes vivos más cercanos son las ballenas y los delfines."
+  ],
+  "Cheetah": [
+   "Guepardo",
+   "El animal más rápido en tierra."
+  ],
+  "Red Fox": [
+   "Zorro rojo",
+   "Puede oír a un ratón moverse bajo la nieve."
+  ],
+  "Gorilla": [
+   "Gorila",
+   "A los machos adultos se les llama espalda plateada."
+  ],
+  "Raccoon": [
+   "Mapache",
+   "Explora la comida sobre todo con el tacto de sus patas delanteras."
+  ],
+  "Meerkat": [
+   "Suricata",
+   "Siempre hay una de guardia mientras las demás buscan comida."
+  ],
+  "Moose": [
+   "Alce",
+   "El miembro más grande de la familia de los ciervos."
+  ],
+  "Ring-tailed Lemur": [
+   "Lémur de cola anillada",
+   "En libertad, los lémures solo viven en Madagascar."
+  ],
+  "Warthog": [
+   "Facóquero",
+   "Suele arrodillarse sobre las patas delanteras para comer pasto."
+  ],
+  "Red Panda": [
+   "Panda rojo",
+   "Se describió antes que el panda gigante, y no son parientes cercanos."
+  ],
+  "Bactrian Camel": [
+   "Camello bactriano",
+   "Tiene dos jorobas: el de una sola es el dromedario."
+  ],
+  "Orangutan": [
+   "Orangután",
+   "Su nombre viene del malayo y significa 'persona del bosque'."
+  ],
+  "Platypus": [
+   "Ornitorrinco",
+   "Un mamífero que pone huevos, y los machos tienen espolones venenosos."
+  ],
+  "Capybara": [
+   "Carpincho (capibara)",
+   "El roedor más grande del mundo."
+  ],
+  "Wolverine": [
+   "Glotón",
+   "Es el mayor de los mustélidos que viven en tierra."
+  ],
+  "Giant Anteater": [
+   "Oso hormiguero gigante",
+   "No tiene dientes, y su lengua mide unos 60 cm."
+  ],
+  "Okapi": [
+   "Okapi",
+   "Su pariente más cercano es la jirafa, no la cebra."
+  ],
+  "Malayan Tapir": [
+   "Tapir malayo",
+   "Sus crías nacen con rayas y manchas."
+  ],
+  "Caracal": [
+   "Caracal",
+   "Puede saltar unos tres metros para atrapar un ave."
+  ],
+  "Tasmanian Devil": [
+   "Demonio de Tasmania",
+   "El marsupial carnívoro más grande que existe hoy."
+  ],
+  "Maned Wolf": [
+   "Aguará guazú (lobo de crin)",
+   "No es un lobo ni un zorro, y tiene las patas larguísimas."
+  ],
+  "Fennec Fox": [
+   "Zorro fénec",
+   "El zorro más pequeño: sus orejas lo ayudan a no pasar calor."
+  ],
+  "Mandrill": [
+   "Mandril",
+   "El mono más grande del mundo."
+  ],
+  "Pronghorn": [
+   "Berrendo",
+   "El animal terrestre más rápido de América."
+  ],
+  "Saiga Antelope": [
+   "Antílope saiga",
+   "Su extraña nariz calienta el aire frío y filtra el polvo."
+  ],
+  "Quokka": [
+   "Quokka",
+   "Famoso por su sonrisa, vive sobre todo en una isla de Australia."
+  ],
+  "Aardvark": [
+   "Cerdo hormiguero",
+   "Su nombre en afrikáans significa 'cerdo de tierra'."
+  ],
+  "Binturong": [
+   "Binturong",
+   "Dicen que huele a palomitas de maíz con manteca."
+  ],
+  "Walrus": [
+   "Morsa",
+   "Tanto los machos como las hembras tienen colmillos."
+  ],
+  "Bald Eagle": [
+   "Águila calva",
+   "No es calva: tiene la cabeza cubierta de plumas blancas."
+  ],
+  "Ostrich": [
+   "Avestruz",
+   "El ave más grande, y la más rápida en dos patas."
+  ],
+  "American Flamingo": [
+   "Flamenco del Caribe",
+   "Su color rosado viene de lo que come."
+  ],
+  "Snowy Owl": [
+   "Búho nival",
+   "A diferencia de casi todos los búhos, suele cazar de día."
+  ],
+  "Toco Toucan": [
+   "Tucán toco",
+   "Su pico enorme también lo ayuda a perder calor."
+  ],
+  "Atlantic Puffin": [
+   "Frailecillo atlántico",
+   "Su pico es más colorido en la época de cría."
+  ],
+  "Scarlet Macaw": [
+   "Guacamaya roja",
+   "El ave nacional de Honduras."
+  ],
+  "Mute Swan": [
+   "Cisne blanco",
+   "Una de las aves más pesadas que pueden volar."
+  ],
+  "Barn Owl": [
+   "Lechuza común",
+   "Su cara con forma de corazón funciona como una antena de sonido."
+  ],
+  "Common Kingfisher": [
+   "Martín pescador",
+   "Sus plumas se ven azules por cómo dispersan la luz."
+  ],
+  "Southern Cassowary": [
+   "Casuario",
+   "Tiene una garra como una daga en cada pata."
+  ],
+  "Shoebill": [
+   "Picozapato",
+   "Su pico tiene, de verdad, la forma de un zueco."
+  ],
+  "Secretary Bird": [
+   "Pájaro secretario",
+   "Mata serpientes a pisotones."
+  ],
+  "Marabou Stork": [
+   "Marabú",
+   "Tiene una de las mayores envergaduras entre las aves terrestres."
+  ],
+  "Blue-footed Booby": [
+   "Piquero de patas azules",
+   "Los machos lucen sus patas azules en un baile."
+  ],
+  "Emu": [
+   "Emú",
+   "La segunda ave más alta del mundo."
+  ],
+  "Hoatzin": [
+   "Hoacín",
+   "Sus polluelos tienen garras en las alas."
+  ],
+  "Harpy Eagle": [
+   "Águila arpía",
+   "Sus garras traseras pueden medir tanto como las de un oso grizzly."
+  ],
+  "Grey Crowned Crane": [
+   "Grulla coronada",
+   "Aparece en la bandera de Uganda."
+  ],
+  "Green Sea Turtle": [
+   "Tortuga verde",
+   "Las hembras vuelven a poner huevos a la zona donde nacieron."
+  ],
+  "Nile Crocodile": [
+   "Cocodrilo del Nilo",
+   "Lleva a sus crías recién nacidas con cuidado en la boca."
+  ],
+  "King Cobra": [
+   "Cobra real",
+   "La serpiente venenosa más larga del mundo."
+  ],
+  "Komodo Dragon": [
+   "Dragón de Komodo",
+   "El lagarto más grande que existe hoy."
+  ],
+  "Panther Chameleon": [
+   "Camaleón pantera",
+   "Mueve cada ojo por separado."
+  ],
+  "Green Iguana": [
+   "Iguana verde",
+   "Puede soltar la cola para escapar."
+  ],
+  "Red-eyed Tree Frog": [
+   "Rana de ojos rojos",
+   "Muestra de golpe sus ojos rojos para asustar a quien la ataca."
+  ],
+  "Galápagos Tortoise": [
+   "Tortuga gigante de Galápagos",
+   "Puede vivir más de 100 años."
+  ],
+  "Gharial": [
+   "Gavial",
+   "Su hocico tan fino es perfecto para atrapar peces."
+  ],
+  "Fire Salamander": [
+   "Salamandra común",
+   "Sus colores avisan que es venenosa."
+  ],
+  "Thorny Devil": [
+   "Diablo espinoso",
+   "Bebe agua por pequeños canales que tiene en la piel."
+  ],
+  "Frilled Lizard": [
+   "Lagarto de gorguera",
+   "Abre su cuello y escapa corriendo en dos patas."
+  ],
+  "Tuatara": [
+   "Tuátara",
+   "Parece un lagarto, pero es de un grupo mucho más antiguo."
+  ],
+  "Gila Monster": [
+   "Monstruo de Gila",
+   "Uno de los pocos lagartos venenosos."
+  ],
+  "Great White Shark": [
+   "Tiburón blanco",
+   "Detecta los campos eléctricos mínimos de otros animales."
+  ],
+  "Orca": [
+   "Orca",
+   "La llamada 'ballena asesina' es en realidad el delfín más grande."
+  ],
+  "Clownfish": [
+   "Pez payaso",
+   "Todos nacen machos, y algunos después se vuelven hembras."
+  ],
+  "Lionfish": [
+   "Pez león",
+   "Sus largas espinas son venenosas."
+  ],
+  "Leafy Seadragon": [
+   "Dragón de mar foliáceo",
+   "Los machos llevan los huevos."
+  ],
+  "Ocean Sunfish": [
+   "Pez luna",
+   "Uno de los peces óseos más pesados del mundo."
+  ],
+  "Horseshoe Crab": [
+   "Cangrejo herradura",
+   "Tiene sangre azul, y es más cercano a las arañas que a los cangrejos."
+  ],
+  "Peacock Mantis Shrimp": [
+   "Camarón mantis pavo real",
+   "Su golpe es uno de los movimientos más rápidos del mundo animal."
+  ],
+  "Manatee": [
+   "Manatí",
+   "Entre sus parientes vivos más cercanos están los elefantes."
+  ],
+  "Narwhal": [
+   "Narval",
+   "Su 'cuerno' es en realidad un diente larguísimo."
+  ],
+  "Beluga Whale": [
+   "Beluga",
+   "Hace tantos sonidos que los marineros la llamaban canario del mar."
+  ],
+  "Monarch Butterfly": [
+   "Mariposa monarca",
+   "Algunas vuelan miles de kilómetros para pasar el invierno en México."
+  ],
+  "Ladybug": [
+   "Mariquita",
+   "Sus colores vivos avisan a las aves que sabe mal."
+  ],
+  "Praying Mantis": [
+   "Mantis religiosa",
+   "Puede girar la cabeza para mirar hacia atrás."
+  ],
+  "Atlas Moth": [
+   "Mariposa atlas",
+   "De adulta no tiene una boca que funcione, y nunca come."
+  ],
+  "Hercules Beetle": [
+   "Escarabajo hércules",
+   "Con el cuerno, es uno de los escarabajos más largos del mundo."
+  ]
+ },
+ "fruits": {
+  "Banana": [
+   "Banana (plátano)",
+   "Para la botánica, la banana es una baya."
+  ],
+  "Strawberry": [
+   "Fresa (frutilla)",
+   "Las 'semillas' de afuera son en realidad sus frutos."
+  ],
+  "Pineapple": [
+   "Piña (ananá)",
+   "Se forma con muchas flores que se unen en una sola fruta."
+  ],
+  "Watermelon": [
+   "Sandía",
+   "Más del 90 % es agua."
+  ],
+  "Kiwi": [
+   "Kiwi",
+   "Viene de China, y antes lo llamaban grosella china."
+  ],
+  "Cherry": [
+   "Cereza",
+   "Es de la misma familia que las rosas."
+  ],
+  "Raspberry": [
+   "Frambuesa",
+   "Su centro hueco la distingue de la mora."
+  ],
+  "Blueberry": [
+   "Arándano",
+   "Es originario de América del Norte."
+  ],
+  "Pear": [
+   "Pera",
+   "Madura mejor después de cosechada."
+  ],
+  "Mango": [
+   "Mango",
+   "Es la fruta nacional de la India."
+  ],
+  "Avocado": [
+   "Aguacate (palta)",
+   "Sí, es una fruta: una baya con una sola semilla grande."
+  ],
+  "Coconut": [
+   "Coco",
+   "Puede flotar por el mar y brotar en otra playa."
+  ],
+  "Pomegranate": [
+   "Granada",
+   "Una sola puede tener cientos de semillas."
+  ],
+  "Papaya": [
+   "Papaya",
+   "Sus semillas negras se pueden comer y son picantes."
+  ],
+  "Apricot": [
+   "Albaricoque (damasco)",
+   "Es pariente cercano de la ciruela y del durazno."
+  ],
+  "Common Fig": [
+   "Higo",
+   "Un higo es, en realidad, un ramo de flores dado vuelta hacia adentro."
+  ],
+  "Blackberry": [
+   "Mora",
+   "No es una baya verdadera, sino un grupo de frutos diminutos."
+  ],
+  "Passion Fruit": [
+   "Maracuyá",
+   "También se llama fruta de la pasión, por su flor."
+  ],
+  "Lychee": [
+   "Lichi",
+   "Se cultiva en China desde hace muchos siglos."
+  ],
+  "Star Fruit": [
+   "Carambola",
+   "Córtala a lo ancho y cada rodaja es una estrella."
+  ],
+  "Persimmon": [
+   "Caqui",
+   "Algunos son muy ásperos hasta que maduran del todo."
+  ],
+  "Rambutan": [
+   "Rambután",
+   "Su nombre viene de la palabra malaya para 'pelo'."
+  ],
+  "Durian": [
+   "Durián",
+   "Huele tan fuerte que muchos hoteles no lo permiten."
+  ],
+  "Jackfruit": [
+   "Jaca (yaca)",
+   "La fruta más grande que crece en un árbol."
+  ],
+  "Kumquat": [
+   "Kumquat (quinoto)",
+   "Se come entero, con cáscara."
+  ],
+  "Mangosteen": [
+   "Mangostán",
+   "Dentro de la cáscara violeta hay gajos blancos y suaves."
+  ],
+  "Physalis": [
+   "Uchuva (aguaymanto)",
+   "Crece dentro de su propio farolito de papel."
+  ],
+  "Tamarind": [
+   "Tamarindo",
+   "La pulpa agridulce crece dentro de una vaina marrón."
+  ],
+  "Buddha's Hand": [
+   "Mano de Buda",
+   "Un cítrico con 'dedos', y muchas veces sin nada de jugo."
+  ],
+  "Cherimoya": [
+   "Chirimoya",
+   "Mark Twain dijo que era la fruta más deliciosa que se conoce."
+  ],
+  "Horned Melon": [
+   "Kiwano",
+   "También se llama melón con cuernos, y viene de África."
+  ],
+  "Prickly Pear": [
+   "Tuna (higo chumbo)",
+   "Es la fruta de un cactus."
+  ],
+  "Longan": [
+   "Longan",
+   "Su nombre significa 'ojo de dragón' en chino."
+  ],
+  "Salak": [
+   "Salak",
+   "Su cáscara se parece a la piel de una serpiente."
+  ],
+  "Ackee": [
+   "Ackee",
+   "La fruta nacional de Jamaica."
+  ]
+ },
+ "flags": {
+  "Turkey": "La media luna y la estrella ya estaban en la bandera del Imperio otomano.",
+  "France": "El azul y el rojo son los colores de París; el blanco era el del rey.",
+  "United States": "El diseño de 50 estrellas nació como trabajo escolar de Robert Heft.",
+  "Russia": "Rusia recuperó esta bandera en 1991, al terminar la Unión Soviética.",
+  "Japan": "El disco rojo es el sol, y la bandera se llama Hinomaru.",
+  "Italy": "La tricolor italiana se adoptó por primera vez en 1797, en Reggio Emilia.",
+  "India": "La rueda del centro, el chakra de Ashoka, tiene 24 rayos.",
+  "Germany": "Negro, rojo y dorado fueron los colores nacionales en la revolución de 1848.",
+  "Finland": "El azul representa los lagos de Finlandia, y el blanco, la nieve.",
+  "Mexico": "El águila que devora una serpiente viene de la leyenda de Tenochtitlan.",
+  "China": "Cada una de las cuatro estrellas chicas apunta al centro de la grande.",
+  "Australia": "La estrella grande tiene siete puntas: seis estados y los territorios.",
+  "Canada": "La bandera con la hoja de arce es de 1965.",
+  "United Kingdom": "Une tres cruces: la de San Jorge, la de San Andrés y la de San Patricio.",
+  "Spain": "Las dos columnas del escudo son las de Hércules, en Gibraltar.",
+  "Norway": "Mira bien: adentro se esconden las banderas de Francia, Polonia y Finlandia.",
+  "Egypt": "El ave dorada del centro es el águila de Saladino.",
+  "Poland": "Dala vuelta y tienes la bandera de Mónaco o la de Indonesia.",
+  "Ukraine": "Suele leerse como un cielo azul sobre campos de trigo amarillo.",
+  "Albania": "Los albaneses llaman a su país Shqipëria, 'tierra de las águilas'.",
+  "Brazil": "Sus 27 estrellas muestran el cielo de Río de Janeiro el 15/11/1889.",
+  "Switzerland": "Solo dos países soberanos tienen bandera cuadrada: Suiza y el Vaticano.",
+  "Belgium": "Sus proporciones oficiales son 13 a 15: es casi cuadrada.",
+  "Chile": "Su apodo es La Estrella Solitaria.",
+  "Israel": "Las dos franjas azules recuerdan al talit, el manto judío de oración.",
+  "Iran": "'Dios es grande' está escrito 22 veces en los bordes de las franjas.",
+  "Greece": "Sus nueve franjas se asocian a las sílabas de 'Libertad o muerte' en griego.",
+  "Portugal": "Detrás del escudo hay una esfera armilar, instrumento de los navegantes.",
+  "Argentina": "La cara dorada es el Sol de Mayo, por la Revolución de Mayo de 1810.",
+  "Austria": "Uno de los diseños más antiguos en uso, conocido desde el siglo XIII.",
+  "Vietnam": "Las cinco puntas: obreros, campesinos, soldados, intelectuales y comerciantes.",
+  "Sweden": "La cruz amarilla sobre azul lleva los colores del escudo sueco.",
+  "South Africa": "Se diseñó en 1994 como bandera provisoria, y la gente quiso conservarla.",
+  "Colombia": "El amarillo ocupa la mitad de la bandera, el doble que los otros colores.",
+  "Indonesia": "Es casi idéntica a la de Mónaco: solo cambian las proporciones.",
+  "Afghanistan": "Es uno de los países que más cambió de bandera desde 1900.",
+  "Bulgaria": "Es la tricolor eslava con verde en lugar de azul.",
+  "Belarus": "El dibujo rojo del costado copia un tejido tradicional.",
+  "Pakistan": "La franja blanca representa a las minorías religiosas del país.",
+  "Hungary": "Tiene los mismos colores que Italia, pero acostados.",
+  "Croatia": "El tablero rojo y blanco se llama šahovnica.",
+  "Armenia": "La tercera franja, oficialmente, es de color damasco, no naranja.",
+  "Iceland": "Es la bandera de Noruega con el rojo y el azul intercambiados.",
+  "Thailand": "Su bandera mostraba antes un elefante blanco sobre fondo rojo.",
+  "South Korea": "Los cuatro grupos de barras son el cielo, la tierra, el agua y el fuego.",
+  "Czech Republic": "Conservó la bandera de Checoslovaquia tras la separación de 1993.",
+  "New Zealand": "En 2016 votaron si cambiarla, y eligieron quedarse con esta.",
+  "Estonia": "El azul, negro y blanco nació en una sociedad de estudiantes en la década de 1880.",
+  "Saudi Arabia": "Lleva una declaración de fe, por eso no se iza a media asta.",
+  "Kazakhstan": "Bajo el sol dorado vuela un águila esteparia.",
+  "Georgia": "La bandera de las cinco cruces es medieval, y es oficial desde 2004.",
+  "Bangladesh": "El círculo está un poco corrido, para verse centrado cuando flamea.",
+  "Romania": "Es casi idéntica a la bandera de Chad.",
+  "Ireland": "El blanco representa la paz entre la tradición verde y la naranja.",
+  "Malaysia": "Tiene 14 franjas y una estrella de 14 puntas.",
+  "Bosnia and Herzegovina": "Las estrellas están cortadas en los bordes, como si siguieran para siempre.",
+  "Kenya": "El escudo y las lanzas son de la tradición masái.",
+  "Latvia": "Su rojo oscuro es tan especial que se conoce como rojo letón.",
+  "Philippines": "En tiempos de guerra se iza al revés, con el rojo arriba.",
+  "Morocco": "La estrella verde se dibuja con una sola línea continua.",
+  "Luxembourg": "Se parece a la de los Países Bajos, pero su azul es más claro.",
+  "Libya": "De 1977 a 2011 fue toda verde, sin ningún dibujo.",
+  "Singapore": "Cinco estrellas: democracia, paz, progreso, justicia e igualdad.",
+  "Cambodia": "El edificio del centro es el templo de Angkor Wat.",
+  "Slovenia": "La montaña del escudo es el Triglav, la más alta del país.",
+  "Lebanon": "El árbol es un cedro, el símbolo nacional del Líbano.",
+  "Cyprus": "Muestra el mapa de la isla sobre dos ramas de olivo.",
+  "Malta": "La medalla de la esquina es la Cruz de Jorge, dada a toda la isla en 1942.",
+  "Uruguay": "Sus nueve franjas representan los nueve departamentos originales.",
+  "Nepal": "La única bandera nacional que no es un rectángulo.",
+  "Kyrgyzstan": "El centro del sol es el techo de una yurta, visto desde adentro.",
+  "Tanzania": "Mezcla las banderas de Tanganica y Zanzíbar, que se unieron en 1964.",
+  "Zimbabwe": "El ave copia antiguas esculturas de piedra de Gran Zimbabue.",
+  "Chad": "Es casi idéntica a la bandera de Rumania.",
+  "Laos": "El disco blanco es la luna que brilla sobre el río Mekong.",
+  "Ecuador": "Comparte colores con Colombia y Venezuela, por la Gran Colombia.",
+  "Jordan": "La estrella tiene siete puntas, por los siete versos que abren el Corán.",
+  "Botswana": "Las franjas negras y blancas recuerdan a la cebra, el animal nacional.",
+  "Liechtenstein": "Sumó la corona tras los Juegos de 1936: Haití tenía la misma bandera.",
+  "Ivory Coast": "Es la de Irlanda al revés, con el naranja junto al mástil.",
+  "Cuba": "Quienes la diseñaron en 1849 eran exiliados que vivían en Nueva York.",
+  "Paraguay": "Es distinta de cada lado: el emblema de atrás es otro.",
+  "Sri Lanka": "El león dorado sostiene una espada.",
+  "Bhutan": "El dragón blanco es el Druk, el Dragón del Trueno.",
+  "Rwanda": "Reemplazó a la anterior en 2001, como señal de un nuevo comienzo.",
+  "Mozambique": "La única bandera nacional que muestra un fusil de asalto moderno.",
+  "Gambia": "La franja azul es el río Gambia, que atraviesa el país por el medio.",
+  "Turkmenistan": "La banda roja muestra cinco diseños tradicionales de alfombras.",
+  "Qatar": "Es la más alargada de todas: mide más del doble de largo que de alto.",
+  "Papua New Guinea": "La diseñó Susan Karike, una estudiante de 15 años.",
+  "Jamaica": "Una de las pocas banderas nacionales sin rojo, blanco ni azul.",
+  "Belize": "La única bandera nacional con personas como parte principal del diseño.",
+  "Dominican Republic": "Hay una Biblia abierta en el centro del escudo.",
+  "Barbados": "El tridente está roto en el mango: es la ruptura con el pasado colonial.",
+  "Seychelles": "Cinco colores se abren desde una sola esquina.",
+  "Dominica": "El loro es el sisserou, que vive solo en esta isla.",
+  "Nauru": "La estrella bajo la línea marca la isla: justo debajo del ecuador.",
+  "Kiribati": "Una fragata vuela sobre el sol que sale del Pacífico.",
+  "Netherlands": "La franja de arriba era naranja, antes de volverse roja."
+ },
+ "capitals": {
+  "Algeria": "Argel",
+  "Azerbaijan": "Bakú",
+  "Lithuania": "Vilna",
+  "Serbia": "Belgrado",
+  "Nigeria": "Abuya",
+  "Iraq": "Bagdad",
+  "Ethiopia": "Adís Abeba",
+  "Syria": "Damasco",
+  "Sudan": "Jartum",
+  "DR Congo": "Kinsasa",
+  "Tunisia": "Túnez",
+  "Moldova": "Chisináu",
+  "North Macedonia": "Skopie",
+  "Ghana": "Acra",
+  "Somalia": "Mogadiscio",
+  "Mongolia": "Ulán Bator",
+  "Yemen": "Saná",
+  "Myanmar": "Naipyidó",
+  "Taiwan": "Taipéi",
+  "Cameroon": "Yaundé",
+  "North Korea": "Pionyang",
+  "Uzbekistan": "Taskent",
+  "Burkina Faso": "Uagadugú",
+  "Tajikistan": "Dusambé",
+  "Benin": "Porto Novo",
+  "Mauritania": "Nuakchot",
+  "Kuwait": "Ciudad de Kuwait",
+  "Panama": "Ciudad de Panamá",
+  "Guinea": "Conakri",
+  "Guinea-Bissau": "Bisáu",
+  "Djibouti": "Yibuti",
+  "Malawi": "Lilongüe",
+  "Haiti": "Puerto Príncipe",
+  "Timor-Leste": "Dili",
+  "Suriname": "Paramaribo",
+  "Eswatini": "Mbabane",
+  "Guatemala": "Ciudad de Guatemala",
+  "São Tomé and Príncipe": "Santo Tomé",
+  "Antigua and Barbuda": "Saint John's",
+  "Grenada": "Saint George's",
+  "Tonga": "Nukualofa",
+  "Trinidad and Tobago": "Puerto España",
+  "Palestine": "Ramala",
+  "United Arab Emirates": "Abu Dabi",
+  "Vatican City": "",
+  "Comoros": "Moroni",
+  "Senegal": "Dakar"
+ },
+ "countries": {
+  "France": "Su frontera terrestre más larga no está en Europa: es con Brasil.",
+  "United States": "Solo Alaska mide más del doble que Texas.",
+  "Finland": "La llaman la tierra de los mil lagos, pero tiene muchos más.",
+  "Australia": "Es el único país que ocupa un continente entero.",
+  "United Kingdom": "Ningún punto de Gran Bretaña está a mucho más de 110 km del mar.",
+  "Brazil": "Limita con todos los países de Sudamérica, menos Chile y Ecuador.",
+  "Belgium": "En Baarle, la frontera con los Países Bajos cruza casas y cafés.",
+  "Argentina": "Aquí está el Aconcagua, la montaña más alta fuera de Asia.",
+  "Portugal": "Su frontera con España es una de las más antiguas de Europa.",
+  "Vietnam": "En su parte más angosta mide solo unos 50 km.",
+  "South Africa": "El hueco en su mapa es otro país: Lesoto.",
+  "Colombia": "El único país de Sudamérica con costas en el Pacífico y en el Caribe.",
+  "Indonesia": "Es el país más grande formado solo por islas.",
+  "Azerbaijan": "Una parte, Najicheván, está separada del resto por Armenia.",
+  "Afghanistan": "Una franja angosta, el corredor de Wakhan, llega hasta China.",
+  "Bulgaria": "El Danubio forma casi toda su frontera norte.",
+  "Belarus": "Los bosques cubren cerca del 40 % del país.",
+  "Hungary": "El Balatón es el lago más grande de Europa Central.",
+  "Pakistan": "El K2, la segunda montaña más alta, está en su frontera con China.",
+  "Iceland": "Dos placas tectónicas la separan muy despacio.",
+  "South Korea": "Tiene una sola frontera terrestre, una de las más vigiladas del mundo.",
+  "Thailand": "El único país del sudeste asiático que nunca fue colonia europea.",
+  "Czech Republic": "Sus fronteras siguen montañas casi por todos lados.",
+  "New Zealand": "Ningún lugar del país está a mucho más de 120 km del mar.",
+  "Saudi Arabia": "Es el país más grande del mundo sin un río permanente.",
+  "Kazakhstan": "Es el país más grande sin salida al océano.",
+  "Bangladesh": "Casi todo el país está en el delta más grande del mundo.",
+  "Venezuela": "Aquí está el Salto Ángel, la cascada más alta del mundo.",
+  "Vatican City": "Es el país más pequeño del mundo: cerca de medio kilómetro cuadrado.",
+  "Ireland": "Comparte la isla con Irlanda del Norte, que es parte del Reino Unido.",
+  "Slovakia": "Su capital, Bratislava, toca la frontera de otros dos países.",
+  "DR Congo": "Es el segundo país más grande de África, con una costa diminuta.",
+  "Philippines": "Está formado por más de 7.000 islas.",
+  "Morocco": "Solo unos 14 km de mar lo separan de España.",
+  "Luxembourg": "Es el único gran ducado del mundo.",
+  "Singapore": "Es una ciudad y un país al mismo tiempo.",
+  "Cambodia": "Su gran lago, el Tonlé Sap, crece varias veces en la temporada de lluvias.",
+  "Andorra": "Está en los Pirineos, entre Francia y España.",
+  "Slovenia": "Su costa sobre el Adriático mide menos de 50 km.",
+  "Moldova": "Casi toca el mar Negro: tiene unos cientos de metros del Danubio.",
+  "North Macedonia": "Cambió su nombre en 2019, después de un acuerdo con Grecia.",
+  "Cyprus": "Es una isla del Mediterráneo, y su mapa aparece en su propia bandera.",
+  "Mongolia": "Es el país soberano con menos habitantes por kilómetro cuadrado.",
+  "Kyrgyzstan": "Las montañas cubren la mayor parte del país.",
+  "Montenegro": "Su nombre significa, tal cual, 'monte negro'.",
+  "Madagascar": "La mayoría de sus animales y plantas no vive en ningún otro lugar.",
+  "Tanzania": "Aquí está el Kilimanjaro, la montaña más alta de África.",
+  "Zimbabwe": "Comparte con Zambia las cataratas Victoria.",
+  "Myanmar": "También se la conoce como Birmania, su nombre anterior.",
+  "Jordan": "Aquí está Petra, la ciudad tallada en la roca.",
+  "Turkey": "Estambul, su ciudad más grande, está en dos continentes.",
+  "Russia": "Abarca 11 husos horarios, del Báltico al Pacífico.",
+  "Japan": "Tiene miles de islas, pero casi toda la gente vive en cuatro.",
+  "Italy": "Dentro de su territorio hay dos países: San Marino y el Vaticano.",
+  "India": "En 2023 superó a China como el país con más habitantes.",
+  "Germany": "Limita con nueve países.",
+  "Mexico": "Su capital se construyó sobre un lago.",
+  "China": "Es tan ancha como cinco husos horarios, pero usa uno solo.",
+  "Canada": "Tiene la costa más larga de todos los países.",
+  "Spain": "Tiene dos ciudades en el continente africano: Ceuta y Melilla.",
+  "Norway": "Con tantos fiordos, su costa es más larga que la de muchos gigantes.",
+  "Egypt": "La península del Sinaí pone una parte del país en Asia.",
+  "Poland": "Sus fronteras se movieron unos 200 km al oeste tras la Segunda Guerra Mundial.",
+  "Ukraine": "Es el país más grande que está por completo en Europa.",
+  "Albania": "En su punto más cercano está a solo unos 70 km de Italia.",
+  "Switzerland": "Tiene cuatro lenguas nacionales, y una es el romanche.",
+  "Chile": "Mide unos 4.300 km de largo, pero en promedio solo 180 de ancho.",
+  "Israel": "La orilla del mar Muerto es la tierra seca más baja del planeta.",
+  "Iran": "Toca el mar Caspio y también el golfo Pérsico.",
+  "Greece": "Tiene miles de islas, y solo unas doscientas están habitadas.",
+  "Algeria": "Es el país más grande de África.",
+  "Austria": "Limita con ocho países y no tiene costa.",
+  "Sweden": "Tiene más islas que cualquier otro país.",
+  "Croatia": "Una pequeña franja de Bosnia y Herzegovina corta su costa en dos.",
+  "Armenia": "El monte Ararat, su símbolo nacional, está del otro lado, en Turquía.",
+  "Estonia": "Tiene más de 2.000 islas.",
+  "Lithuania": "Comparte con Rusia el istmo de Curlandia, una franja de dunas.",
+  "Georgia": "Las montañas del Cáucaso forman su frontera norte.",
+  "Iraq": "Su costa en el golfo Pérsico mide menos de 60 km.",
+  "Nigeria": "Es el país con más habitantes de África.",
+  "Ethiopia": "Es el país sin salida al mar con más habitantes.",
+  "Romania": "Aquí termina el Danubio, en un delta enorme sobre el mar Negro.",
+  "Malaysia": "El mar de China Meridional separa sus dos mitades.",
+  "Bosnia and Herzegovina": "Su costa mide solo unos 20 km.",
+  "Kenya": "La línea del ecuador lo atraviesa.",
+  "Sudan": "Tiene más pirámides antiguas que Egipto.",
+  "Libya": "Más del 90 % es desierto.",
+  "Peru": "El lago Titicaca, que comparte con Bolivia, está a unos 3.800 metros.",
+  "Tunisia": "Aquí está el punto más al norte de África.",
+  "Ghana": "El lago Volta es uno de los lagos artificiales más grandes del mundo.",
+  "Angola": "Una de sus provincias, Cabinda, está separada del resto.",
+  "Somalia": "Tiene la costa más larga del África continental.",
+  "Nepal": "Ocho de las diez montañas más altas están en Nepal o en su frontera.",
+  "Monaco": "Es más pequeño que el Central Park de Nueva York.",
+  "Laos": "El único país del sudeste asiático sin costa.",
+  "Ecuador": "Se llama así por la línea del ecuador, que lo cruza.",
+  "Namibia": "El brazo angosto del noreste se llama franja de Caprivi.",
+  "Liechtenstein": "Es uno de los dos países rodeados solo por países sin mar.",
+  "Bolivia": "No tiene costa, pero sí tiene una armada.",
+  "San Marino": "Está completamente rodeado por Italia.",
+  "Cuba": "Es la isla más grande del Caribe.",
+  "Uzbekistan": "Es uno de los dos países rodeados solo por países sin mar.",
+  "Senegal": "Envuelve a otro país: Gambia.",
+  "Panama": "Une dos continentes, y su canal une dos océanos.",
+  "Costa Rica": "No tiene ejército desde 1948.",
+  "Gambia": "El país más pequeño del África continental sigue el curso de un río.",
+  "Haiti": "Comparte una isla con la República Dominicana.",
+  "Maldives": "Es el país más bajo del mundo: en promedio, 1,5 metros sobre el mar.",
+  "Papua New Guinea": "Aquí se hablan más de 800 lenguas, más que en ningún otro país.",
+  "El Salvador": "El único país de Centroamérica sin costa en el Caribe.",
+  "Suriname": "Es el país soberano más pequeño de Sudamérica.",
+  "Lesotho": "El único país del mundo que está entero por encima de los 1.000 metros.",
+  "South Sudan": "Es uno de los países más nuevos: independiente desde 2011.",
+  "Dominican Republic": "Comparte una isla con Haití.",
+  "Belize": "El único país de Centroamérica con el inglés como idioma oficial.",
+  "Kiribati": "Sus islas se reparten por los cuatro hemisferios.",
+  "Netherlands": "Cerca de un cuarto del país está por debajo del nivel del mar."
+ }
 }

@@ -1,0 +1,190 @@
+{
+ "id": "es-flags-asia-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina la bandera · Asia",
+ "title": "Banderas de Asia | ¿Aciertas las 6?",
+ "level": null,
+ "region": "Asia",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Banderas",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Viajero",
+   "Diplomático",
+   "Embajador"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Banderas de Asia | ¿Aciertas las 6?",
+  "shortTitle": "Adivina la bandera en 5 segundos · Asia #1 · ¿Cuál te engaña? #Shorts",
+  "hook": "¿Puedes nombrar 6 banderas de Asia? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #banderas",
+  "tags": [
+   "adivina la bandera",
+   "quiz de banderas",
+   "banderas del mundo",
+   "banderas de países",
+   "quiz de geografía",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina la bandera (español)"
+ },
+ "credits": [
+  "Pakistán: Bandera: User:Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg)",
+  "Georgia: Bandera: Last update by MapGrid SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg)",
+  "Malasia: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg)",
+  "Siria: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg)",
+  "Singapur: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg)",
+  "Líbano: Bandera: Henri Pharaon · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-pk",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/1920px-Flag_of_Pakistan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Nepal",
+    "Pakistán",
+    "India",
+    "Irán"
+   ],
+   "correct": 1,
+   "answer": "Pakistán",
+   "fact": "La franja blanca representa a las minorías religiosas del país.",
+   "credit": "Bandera: User:Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg"
+  },
+  {
+   "id": "flag-ge",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Georgia.svg/1920px-Flag_of_Georgia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Georgia",
+    "Turquía",
+    "Israel",
+    "Emiratos Árabes Unidos"
+   ],
+   "correct": 0,
+   "answer": "Georgia",
+   "fact": "La bandera de las cinco cruces es medieval, y es oficial desde 2004.",
+   "credit": "Bandera: Last update by MapGrid SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg"
+  },
+  {
+   "id": "flag-my",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/1920px-Flag_of_Malaysia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Brunéi",
+    "Malasia",
+    "Timor Oriental",
+    "Singapur"
+   ],
+   "correct": 1,
+   "answer": "Malasia",
+   "fact": "Tiene 14 franjas y una estrella de 14 puntas.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg"
+  },
+  {
+   "id": "flag-sy",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/1920px-Flag_of_Syria_%282025-%29.svg.png",
+   "fit": "contain",
+   "options": [
+    "Azerbaiyán",
+    "Siria",
+    "Emiratos Árabes Unidos",
+    "Irak"
+   ],
+   "correct": 1,
+   "answer": "Siria",
+   "fact": "Su capital es Damasco.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg"
+  },
+  {
+   "id": "flag-sg",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/1920px-Flag_of_Singapore.svg.png",
+   "fit": "contain",
+   "options": [
+    "Myanmar",
+    "Singapur",
+    "Camboya",
+    "Tailandia"
+   ],
+   "correct": 1,
+   "answer": "Singapur",
+   "fact": "Cinco estrellas: democracia, paz, progreso, justicia e igualdad.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg"
+  },
+  {
+   "id": "flag-lb",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Flag_of_Lebanon.svg/1920px-Flag_of_Lebanon.svg.png",
+   "fit": "contain",
+   "options": [
+    "Chipre",
+    "Georgia",
+    "Líbano",
+    "Azerbaiyán"
+   ],
+   "correct": 2,
+   "answer": "Líbano",
+   "fact": "El árbol es un cedro, el símbolo nacional del Líbano.",
+   "credit": "Bandera: Henri Pharaon · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg"
+  }
+ ]
+}

@@ -72,6 +72,12 @@ function refill() {
       if (r.status !== 0 || !m) { made.push(`- Not enough approved items for "${label}" (${fmt}); skipped.`); continue; }
       q.pending.push({ episode: `data/episodes/${m[1]}.json`, format: fmt, added: new Date().toISOString().slice(0, 10), auto: true });
       made.push(`- Queued new episode ${m[1]} (${fmt}).`); have++;
+      // Its Spanish version follows as a video of its own. If it cannot be made, the English one still goes out.
+      if (!(s.languages || []).includes("es")) continue;
+      const es = spawnSync("node", ["scripts/make_spanish.mjs", m[1]], { encoding: "utf8" });
+      if (es.status !== 0) { made.push(`- No Spanish version of ${m[1]}: ${(/Error: (.*)/.exec(es.stderr || "")?.[1] || "unknown error").slice(0, 160)}`); continue; }
+      q.pending.push({ episode: `data/episodes/es-${m[1]}.json`, format: fmt, added: new Date().toISOString().slice(0, 10), auto: true });
+      made.push(`- Queued new episode es-${m[1]} (${fmt}).`); have++;
     }
   }
   save(q);

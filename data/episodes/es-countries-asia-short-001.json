@@ -1,0 +1,208 @@
+{
+ "id": "es-countries-asia-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina el país · Asia",
+ "title": "Países de Asia | ¿Aciertas las 6?",
+ "level": null,
+ "region": "Asia",
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Países",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Navegante",
+   "Cartógrafo",
+   "Genio de la geografía"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Países de Asia | ¿Aciertas las 6?",
+  "shortTitle": "Adivina el país en 5 segundos · Asia #1 · ¿Cuál te engaña? #Shorts",
+  "hook": "¿Puedes nombrar 6 países de Asia? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #geografia",
+  "tags": [
+   "adivina el país",
+   "quiz de países",
+   "países del mundo",
+   "quiz de geografía",
+   "quiz de mapas",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el país (español)"
+ },
+ "credits": [
+  "Irak: Mapa: Natural Earth · dominio público",
+  "Kazajistán: Mapa: Natural Earth · dominio público",
+  "Malasia: Mapa: Natural Earth · dominio público",
+  "Singapur: Mapa: Natural Earth · dominio público",
+  "Camboya: Mapa: Natural Earth · dominio público",
+  "Líbano: Mapa: Natural Earth · dominio público"
+ ],
+ "questions": [
+  {
+   "id": "country-iq",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/iq-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/iq-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Irak",
+    "Siria",
+    "Yemen",
+    "Líbano"
+   ],
+   "correct": 0,
+   "answer": "Irak",
+   "fact": "Su costa en el golfo Pérsico mide menos de 60 km.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-kz",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/kz-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/kz-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Tayikistán",
+    "Kazajistán",
+    "Kirguistán",
+    "Uzbekistán"
+   ],
+   "correct": 1,
+   "answer": "Kazajistán",
+   "fact": "Es el país más grande sin salida al océano.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-my",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/my-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/my-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Malasia",
+    "Camboya",
+    "Timor Oriental",
+    "Myanmar"
+   ],
+   "correct": 0,
+   "answer": "Malasia",
+   "fact": "El mar de China Meridional separa sus dos mitades.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-sg",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/sg-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/sg-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Timor Oriental",
+    "Singapur",
+    "Malasia",
+    "Camboya"
+   ],
+   "correct": 1,
+   "answer": "Singapur",
+   "fact": "Es una ciudad y un país al mismo tiempo.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-kh",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/kh-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/kh-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Camboya",
+    "Indonesia",
+    "Vietnam",
+    "Brunéi"
+   ],
+   "correct": 0,
+   "answer": "Camboya",
+   "fact": "Su gran lago, el Tonlé Sap, crece varias veces en la temporada de lluvias.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-lb",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/lb-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/lb-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Irak",
+    "Turquía",
+    "Líbano",
+    "Armenia"
+   ],
+   "correct": 2,
+   "answer": "Líbano",
+   "fact": "Viven allí unos 6 millones de personas.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  }
+ ]
+}

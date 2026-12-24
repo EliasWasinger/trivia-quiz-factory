@@ -1,0 +1,208 @@
+{
+ "id": "es-countries-short-006",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina el país",
+ "title": "Adivina el país por su forma | 6 países",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Países",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Navegante",
+   "Cartógrafo",
+   "Genio de la geografía"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina el país por su forma | 6 países",
+  "shortTitle": "Adivina el país en 5 segundos #6 · Contra el reloj #Shorts",
+  "hook": "¿Puedes reconocer 6 países solo por su forma? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #geografia",
+  "tags": [
+   "adivina el país",
+   "quiz de países",
+   "países del mundo",
+   "quiz de geografía",
+   "quiz de mapas",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el país (español)"
+ },
+ "credits": [
+  "Corea del Sur: Mapa: Natural Earth · dominio público",
+  "Islandia: Mapa: Natural Earth · dominio público",
+  "República Checa: Mapa: Natural Earth · dominio público",
+  "Arabia Saudita: Mapa: Natural Earth · dominio público",
+  "Nigeria: Mapa: Natural Earth · dominio público",
+  "Georgia: Mapa: Natural Earth · dominio público"
+ ],
+ "questions": [
+  {
+   "id": "country-kr",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/kr-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/kr-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "China",
+    "Japón",
+    "Corea del Sur",
+    "Taiwán"
+   ],
+   "correct": 2,
+   "answer": "Corea del Sur",
+   "fact": "Tiene una sola frontera terrestre, una de las más vigiladas del mundo.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-is",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/is-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/is-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Letonia",
+    "Irlanda",
+    "Lituania",
+    "Islandia"
+   ],
+   "correct": 3,
+   "answer": "Islandia",
+   "fact": "Dos placas tectónicas la separan muy despacio.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-cz",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/cz-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/cz-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Ucrania",
+    "Rusia",
+    "Hungría",
+    "República Checa"
+   ],
+   "correct": 3,
+   "answer": "República Checa",
+   "fact": "Sus fronteras siguen montañas casi por todos lados.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-sa",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/sa-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/sa-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Arabia Saudita",
+    "Líbano",
+    "Turquía",
+    "Georgia"
+   ],
+   "correct": 0,
+   "answer": "Arabia Saudita",
+   "fact": "Es el país más grande del mundo sin un río permanente.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ng",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/ng-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ng-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Mauritania",
+    "Togo",
+    "Costa de Marfil",
+    "Nigeria"
+   ],
+   "correct": 3,
+   "answer": "Nigeria",
+   "fact": "Es el país con más habitantes de África.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ge",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/ge-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ge-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Georgia",
+    "Yemen",
+    "Turquía",
+    "Israel"
+   ],
+   "correct": 0,
+   "answer": "Georgia",
+   "fact": "Las montañas del Cáucaso forman su frontera norte.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "id": "es-flags-short-006",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina la bandera",
+ "title": "Adivina 6 banderas del mundo en 5 segundos | De fácil a imposible",
+ "level": null,
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Banderas",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Viajero",
+   "Diplomático",
+   "Embajador"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina 6 banderas del mundo en 5 segundos | De fácil a imposible",
+  "shortTitle": "Adivina la bandera en 5 segundos #6 · Contra el reloj #Shorts",
+  "hook": "¿Puedes nombrar 6 banderas del mundo? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #banderas",
+  "tags": [
+   "adivina la bandera",
+   "quiz de banderas",
+   "banderas del mundo",
+   "banderas de países",
+   "quiz de geografía",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina la bandera (español)"
+ },
+ "credits": [
+  "Afganistán: Bandera: Original: Taliban Vector: Lexicon · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg)",
+  "Armenia: Bandera: Original: Stepan Malkhasyants Vector: SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg)",
+  "Corea del Sur: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg)",
+  "Tailandia: Bandera: Zscout370 · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg)",
+  "Nueva Zelanda: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg)",
+  "Lituania: Bandera: dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-af",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_the_Taliban.svg/1920px-Flag_of_the_Taliban.svg.png",
+   "fit": "contain",
+   "options": [
+    "Maldivas",
+    "Irán",
+    "Afganistán",
+    "Bangladés"
+   ],
+   "correct": 2,
+   "answer": "Afganistán",
+   "fact": "Es uno de los países que más cambió de bandera desde 1900.",
+   "credit": "Bandera: Original: Taliban Vector: Lexicon · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg"
+  },
+  {
+   "id": "flag-am",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_Armenia.svg/1920px-Flag_of_Armenia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Armenia",
+    "Turquía",
+    "Jordania",
+    "Chipre"
+   ],
+   "correct": 0,
+   "answer": "Armenia",
+   "fact": "La tercera franja, oficialmente, es de color damasco, no naranja.",
+   "credit": "Bandera: Original: Stepan Malkhasyants Vector: SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg"
+  },
+  {
+   "id": "flag-kr",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/1920px-Flag_of_South_Korea.svg.png",
+   "fit": "contain",
+   "options": [
+    "Corea del Norte",
+    "Corea del Sur",
+    "Mongolia",
+    "Taiwán"
+   ],
+   "correct": 1,
+   "answer": "Corea del Sur",
+   "fact": "Los cuatro grupos de barras son el cielo, la tierra, el agua y el fuego.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg"
+  },
+  {
+   "id": "flag-th",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/1920px-Flag_of_Thailand.svg.png",
+   "fit": "contain",
+   "options": [
+    "Brunéi",
+    "Camboya",
+    "Vietnam",
+    "Tailandia"
+   ],
+   "correct": 3,
+   "answer": "Tailandia",
+   "fact": "Su bandera mostraba antes un elefante blanco sobre fondo rojo.",
+   "credit": "Bandera: Zscout370 · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg"
+  },
+  {
+   "id": "flag-nz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/1920px-Flag_of_New_Zealand.svg.png",
+   "fit": "contain",
+   "options": [
+    "Fiyi",
+    "Samoa",
+    "Nueva Zelanda",
+    "Islas Salomón"
+   ],
+   "correct": 2,
+   "answer": "Nueva Zelanda",
+   "fact": "En 2016 votaron si cambiarla, y eligieron quedarse con esta.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg"
+  },
+  {
+   "id": "flag-lt",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/1920px-Flag_of_Lithuania.svg.png",
+   "fit": "contain",
+   "options": [
+    "Lituania",
+    "Finlandia",
+    "Letonia",
+    "Islandia"
+   ],
+   "correct": 0,
+   "answer": "Lituania",
+   "fact": "Su capital es Vilna.",
+   "credit": "Bandera: dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg"
+  }
+ ]
+}

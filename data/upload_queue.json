@@ -138,7 +138,11 @@
   },
   "hours_ahead": 30,
   "max_uploads_24h": 9,
-  "themes_note": "2026-12-24 (owner): new videos on the most viewed themes of similar channels (animals, fruits, all flags in 3 seconds, country without vowels) go first; the earlier queue follows."
+  "themes_note": "2026-12-24 (owner): new videos on the most viewed themes of similar channels (animals, fruits, all flags in 3 seconds, country without vowels) go first; the earlier queue follows.",
+  "languages": [
+   "en",
+   "es"
+  ]
  },
  "pending": [
   {
@@ -292,7 +296,19 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/es-countries-easy-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
    "episode": "data/episodes/flags-medium-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/es-flags-medium-short-001.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
@@ -304,7 +320,19 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/es-countries-short-006.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
    "episode": "data/episodes/flags-short-006.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/es-flags-short-006.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
@@ -316,7 +344,19 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/es-countries-asia-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
    "episode": "data/episodes/flags-asia-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/es-flags-asia-short-001.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true

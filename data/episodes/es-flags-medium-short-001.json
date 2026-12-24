@@ -1,0 +1,184 @@
+{
+ "id": "es-flags-medium-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "flags",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina la bandera · Medio",
+ "title": "Adivina la bandera · Nivel medio (2/4) | ¿Aciertas las 6?",
+ "level": "medium",
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Banderas",
+  "seconds": "5 segundos por pregunta",
+  "order": "nivel medio",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Viajero",
+   "Diplomático",
+   "Embajador"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina la bandera · Nivel medio (2/4) | ¿Aciertas las 6?",
+  "shortTitle": "Adivina la bandera en 5 segundos · Medio #1 · ¿Cuál te engaña? #Shorts",
+  "hook": "¿Puedes nombrar 6 banderas? Este es el nivel medio (2 de 4). Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": null,
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #banderas",
+  "tags": [
+   "adivina la bandera",
+   "quiz de banderas",
+   "banderas del mundo",
+   "banderas de países",
+   "quiz de geografía",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina la bandera (español)"
+ },
+ "credits": [
+  "Serbia: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg)",
+  "Arabia Saudita: Bandera: The Shura Council · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg)",
+  "Irak: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg)",
+  "Kazajistán: Bandera: Shaken Niyazbekop · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg)",
+  "Etiopía: Bandera: Drawn by User:SKopp · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg)",
+  "Bangladés: Bandera: See File history below for details. · dominio público · Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg)"
+ ],
+ "questions": [
+  {
+   "id": "flag-rs",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/1920px-Flag_of_Serbia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Serbia",
+    "Portugal",
+    "Italia",
+    "Albania"
+   ],
+   "correct": 0,
+   "answer": "Serbia",
+   "fact": "Su capital es Belgrado.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg"
+  },
+  {
+   "id": "flag-sa",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/1920px-Flag_of_Saudi_Arabia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Irak",
+    "Turquía",
+    "Arabia Saudita",
+    "Georgia"
+   ],
+   "correct": 2,
+   "answer": "Arabia Saudita",
+   "fact": "Lleva una declaración de fe, por eso no se iza a media asta.",
+   "credit": "Bandera: The Shura Council · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg"
+  },
+  {
+   "id": "flag-iq",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/1920px-Flag_of_Iraq.svg.png",
+   "fit": "contain",
+   "options": [
+    "Emiratos Árabes Unidos",
+    "Irak",
+    "Jordania",
+    "Israel"
+   ],
+   "correct": 1,
+   "answer": "Irak",
+   "fact": "Su capital es Bagdad.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg"
+  },
+  {
+   "id": "flag-kz",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/1920px-Flag_of_Kazakhstan.svg.png",
+   "fit": "contain",
+   "options": [
+    "Kazajistán",
+    "Uzbekistán",
+    "Turkmenistán",
+    "Tayikistán"
+   ],
+   "correct": 0,
+   "answer": "Kazajistán",
+   "fact": "Bajo el sol dorado vuela un águila esteparia.",
+   "credit": "Bandera: Shaken Niyazbekop · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg"
+  },
+  {
+   "id": "flag-et",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/1920px-Flag_of_Ethiopia.svg.png",
+   "fit": "contain",
+   "options": [
+    "Eritrea",
+    "Burundi",
+    "Mozambique",
+    "Etiopía"
+   ],
+   "correct": 3,
+   "answer": "Etiopía",
+   "fact": "Su capital es Adís Abeba.",
+   "credit": "Bandera: Drawn by User:SKopp · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg"
+  },
+  {
+   "id": "flag-bd",
+   "theme": "flags",
+   "question": "¿De qué país es esta bandera?",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/1920px-Flag_of_Bangladesh.svg.png",
+   "fit": "contain",
+   "options": [
+    "India",
+    "Bangladés",
+    "Sri Lanka",
+    "Bután"
+   ],
+   "correct": 1,
+   "answer": "Bangladés",
+   "fact": "El círculo está un poco corrido, para verse centrado cuando flamea.",
+   "credit": "Bandera: See File history below for details. · dominio público · Wikimedia Commons",
+   "qa": "approved",
+   "link": "https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg"
+  }
+ ]
+}

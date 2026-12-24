@@ -1,0 +1,202 @@
+{
+ "id": "es-countries-easy-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina el país · Fácil",
+ "title": "Adivina el país · Nivel fácil (1/4) | ¿Aciertas las 6?",
+ "level": "easy",
+ "region": null,
+ "created": "2026-12-24",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Países",
+  "seconds": "5 segundos por pregunta",
+  "order": "nivel fácil",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Navegante",
+   "Cartógrafo",
+   "Genio de la geografía"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina el país · Nivel fácil (1/4) | ¿Aciertas las 6?",
+  "shortTitle": "Adivina el país en 5 segundos · Fácil #2 · ¿Aciertas todas? #Shorts",
+  "hook": "¿Puedes nombrar 6 países? Este es el nivel fácil (1 de 4). Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": null,
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #geografia",
+  "tags": [
+   "adivina el país",
+   "quiz de países",
+   "países del mundo",
+   "quiz de geografía",
+   "quiz de mapas",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el país (español)"
+ },
+ "credits": [
+  "Indonesia: Mapa: Natural Earth · dominio público",
+  "Croacia: Mapa: Natural Earth · dominio público",
+  "Pakistán: Mapa: Natural Earth · dominio público",
+  "Armenia: Mapa: Natural Earth · dominio público",
+  "Tailandia: Mapa: Natural Earth · dominio público",
+  "Nueva Zelanda: Mapa: Natural Earth · dominio público"
+ ],
+ "questions": [
+  {
+   "id": "country-id",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/id-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/id-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Laos",
+    "Brunéi",
+    "Indonesia",
+    "Malasia"
+   ],
+   "correct": 2,
+   "answer": "Indonesia",
+   "fact": "Es el país más grande formado solo por islas.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-hr",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/hr-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/hr-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Portugal",
+    "Croacia",
+    "Eslovenia",
+    "Italia"
+   ],
+   "correct": 1,
+   "answer": "Croacia",
+   "fact": "Una pequeña franja de Bosnia y Herzegovina corta su costa en dos.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-pk",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/pk-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/pk-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Bután",
+    "India",
+    "Afganistán",
+    "Pakistán"
+   ],
+   "correct": 3,
+   "answer": "Pakistán",
+   "fact": "El K2, la segunda montaña más alta, está en su frontera con China.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-am",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/am-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/am-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Yemen",
+    "Armenia",
+    "Jordania",
+    "Líbano"
+   ],
+   "correct": 1,
+   "answer": "Armenia",
+   "fact": "El monte Ararat, su símbolo nacional, está del otro lado, en Turquía.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-th",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/th-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/th-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Tailandia",
+    "Malasia",
+    "Brunéi",
+    "Timor Oriental"
+   ],
+   "correct": 0,
+   "answer": "Tailandia",
+   "fact": "El único país del sudeste asiático que nunca fue colonia europea.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-nz",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/nz-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/nz-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Nueva Zelanda",
+    "Tonga",
+    "Tuvalu",
+    "Australia"
+   ],
+   "correct": 0,
+   "answer": "Nueva Zelanda",
+   "fact": "Ningún lugar del país está a mucho más de 120 km del mar.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  }
+ ]
+}
