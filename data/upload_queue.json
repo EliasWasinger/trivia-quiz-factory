@@ -146,6 +146,26 @@
  },
  "pending": [
   {
+   "episode": "data/episodes/newyear-short-001.json",
+   "format": "short",
+   "added": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/es-newyear-short-001.json",
+   "format": "short",
+   "added": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/newyear-short-002.json",
+   "format": "short",
+   "added": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/es-newyear-short-002.json",
+   "format": "short",
+   "added": "2026-12-25"
+  },
+  {
    "episode": "data/episodes/animals-001.json",
    "format": "long",
    "added": "2026-12-24",
