@@ -1,0 +1,183 @@
+{
+ "id": "newyear-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "newyear",
+ "format": "short",
+ "lang": "en",
+ "series": "New Year Quiz",
+ "title": "Guess the Country by Its New Year Tradition | 6 Countries",
+ "created": "2026-12-25",
+ "test_only": false,
+ "ui": {
+  "lang": "en",
+  "question": "Question",
+  "didYouKnow": "Did you know?",
+  "unit": "Countries"
+ },
+ "meta": {
+  "series": "New Year Quiz",
+  "title": "Guess the Country by Its New Year Tradition | 6 Countries",
+  "playlist": "New Year Quiz",
+  "hook": "How does the world welcome the New Year? Guess 6 countries from their shape and one tradition. You have 5 seconds for each one. Pause if you need more time, and tell us your score in the comments!",
+  "creditsHead": "Image credits (also shown on screen)",
+  "creditsAll": "Full list with links",
+  "channelLine": "The Guess Gallery: picture quizzes about flags, countries, animals, fruits and more.",
+  "subscribe": "Subscribe for a new gallery",
+  "hashtags": "#newyear #quiz #geographyquiz",
+  "tags": [
+   "new year quiz",
+   "new year traditions",
+   "new years eve trivia",
+   "new year around the world",
+   "guess the country",
+   "country shape quiz",
+   "geography quiz",
+   "5 second quiz",
+   "quiz shorts"
+  ],
+  "lang": "en",
+  "shortTitle": "Guess the Country by Its New Year Tradition 🎆 Can You Get All 6? #Shorts"
+ },
+ "credits": [
+  "Japan: Map data: Natural Earth · public domain",
+  "Spain: Map data: Natural Earth · public domain",
+  "Brazil: Map data: Natural Earth · public domain",
+  "Greece: Map data: Natural Earth · public domain",
+  "Philippines: Map data: Natural Earth · public domain",
+  "Ecuador: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "newyear-jp",
+   "theme": "newyear",
+   "question": "Temple bells ring 108 times 🔔 Where?",
+   "image": "/assets/countries/jp-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/jp-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "South Korea",
+    "Indonesia",
+    "Japan",
+    "Vietnam"
+   ],
+   "correct": 2,
+   "answer": "Japan",
+   "fact": "The bell ritual is called Joya no Kane.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-es",
+   "theme": "newyear",
+   "question": "12 grapes at midnight 🍇 Which country?",
+   "image": "/assets/countries/es-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/es-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Spain",
+    "France",
+    "Italy",
+    "Turkey"
+   ],
+   "correct": 0,
+   "answer": "Spain",
+   "fact": "One grape for each chime of the clock. It took off in 1909.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-br",
+   "theme": "newyear",
+   "question": "Wear white, jump 7 waves 🌊 Which country?",
+   "image": "/assets/countries/br-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/br-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Argentina",
+    "Peru",
+    "Bolivia",
+    "Brazil"
+   ],
+   "correct": 3,
+   "answer": "Brazil",
+   "fact": "Many people make a wish with each wave.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-gr",
+   "theme": "newyear",
+   "question": "A lucky coin hides in a cake 🪙 Where?",
+   "image": "/assets/countries/gr-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/gr-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Italy",
+    "Greece",
+    "Croatia",
+    "Turkey"
+   ],
+   "correct": 1,
+   "answer": "Greece",
+   "fact": "The cake is called vasilopita. Find the coin and luck is yours.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-ph",
+   "theme": "newyear",
+   "question": "Polka dots and round fruit for luck ⚪ Where?",
+   "image": "/assets/countries/ph-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ph-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Philippines",
+    "Malaysia",
+    "Japan",
+    "Indonesia"
+   ],
+   "correct": 0,
+   "answer": "Philippines",
+   "fact": "Round shapes stand for coins and money.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-ec",
+   "theme": "newyear",
+   "question": "Giant dolls burn at midnight 🔥 Which country?",
+   "image": "/assets/countries/ec-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ec-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Uruguay",
+    "Paraguay",
+    "Ecuador",
+    "Bolivia"
+   ],
+   "correct": 2,
+   "answer": "Ecuador",
+   "fact": "The dolls are called años viejos: the old year goes up in flames.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

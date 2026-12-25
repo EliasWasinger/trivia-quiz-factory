@@ -1,0 +1,183 @@
+{
+ "id": "newyear-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "newyear",
+ "format": "short",
+ "lang": "en",
+ "series": "New Year Quiz",
+ "title": "Guess the Country by Its New Year Tradition | 6 Countries",
+ "created": "2026-12-25",
+ "test_only": false,
+ "ui": {
+  "lang": "en",
+  "question": "Question",
+  "didYouKnow": "Did you know?",
+  "unit": "Countries"
+ },
+ "meta": {
+  "series": "New Year Quiz",
+  "title": "Guess the Country by Its New Year Tradition | 6 Countries",
+  "playlist": "New Year Quiz",
+  "hook": "How does the world welcome the New Year? Guess 6 countries from their shape and one tradition. You have 5 seconds for each one. Pause if you need more time, and tell us your score in the comments!",
+  "creditsHead": "Image credits (also shown on screen)",
+  "creditsAll": "Full list with links",
+  "channelLine": "The Guess Gallery: picture quizzes about flags, countries, animals, fruits and more.",
+  "subscribe": "Subscribe for a new gallery",
+  "hashtags": "#newyear #quiz #geographyquiz",
+  "tags": [
+   "new year quiz",
+   "new year traditions",
+   "new years eve trivia",
+   "new year around the world",
+   "guess the country",
+   "country shape quiz",
+   "geography quiz",
+   "5 second quiz",
+   "quiz shorts"
+  ],
+  "lang": "en",
+  "shortTitle": "New Year Around the World 🎆 Guess the Country in 5 Seconds #Shorts"
+ },
+ "credits": [
+  "United States: Map data: Natural Earth · public domain",
+  "Italy: Map data: Natural Earth · public domain",
+  "Germany: Map data: Natural Earth · public domain",
+  "Thailand: Map data: Natural Earth · public domain",
+  "Colombia: Map data: Natural Earth · public domain",
+  "Ethiopia: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "newyear-us",
+   "theme": "newyear",
+   "question": "A giant ball drops at midnight 🎇 Where?",
+   "image": "/assets/newyear/us.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/us-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Canada",
+    "United States",
+    "Mexico",
+    "Australia"
+   ],
+   "correct": 1,
+   "answer": "United States",
+   "fact": "The first ball drop in Times Square was in 1907.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-it",
+   "theme": "newyear",
+   "question": "Lentils for good luck 🍀 Which country?",
+   "image": "/assets/countries/it-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/it-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Spain",
+    "Greece",
+    "Croatia",
+    "Italy"
+   ],
+   "correct": 3,
+   "answer": "Italy",
+   "fact": "The round lentils stand for coins.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-de",
+   "theme": "newyear",
+   "question": "The same comedy sketch every year 📺 Where?",
+   "image": "/assets/countries/de-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/de-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Germany",
+    "Poland",
+    "France",
+    "Czech Republic"
+   ],
+   "correct": 0,
+   "answer": "Germany",
+   "fact": "Dinner for One has been a New Year's Eve fixture since 1972.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-th",
+   "theme": "newyear",
+   "question": "New Year in April, with water fights 💦 Where?",
+   "image": "/assets/countries/th-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/th-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Vietnam",
+    "Malaysia",
+    "Thailand",
+    "Indonesia"
+   ],
+   "correct": 2,
+   "answer": "Thailand",
+   "fact": "The festival is called Songkran and starts on April 13.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-co",
+   "theme": "newyear",
+   "question": "A walk with a suitcase at midnight 🧳 Where?",
+   "image": "/assets/countries/co-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/co-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Uruguay",
+    "Paraguay",
+    "Guyana",
+    "Colombia"
+   ],
+   "correct": 3,
+   "answer": "Colombia",
+   "fact": "It is said to bring a year full of travel.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-et",
+   "theme": "newyear",
+   "question": "New Year is in September 🌼 Which country?",
+   "image": "/assets/countries/et-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/et-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Kenya",
+    "Ethiopia",
+    "Egypt",
+    "Sudan"
+   ],
+   "correct": 1,
+   "answer": "Ethiopia",
+   "fact": "Its calendar has 13 months.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

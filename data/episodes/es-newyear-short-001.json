@@ -1,0 +1,183 @@
+{
+ "id": "es-newyear-short-001",
+ "channel": "The Guess Gallery",
+ "theme": "newyear",
+ "format": "short",
+ "lang": "es",
+ "series": "Quiz de Año Nuevo",
+ "title": "Adivina el país por su tradición de Año Nuevo | 6 países",
+ "created": "2026-12-25",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Países"
+ },
+ "meta": {
+  "series": "Quiz de Año Nuevo",
+  "title": "Adivina el país por su tradición de Año Nuevo | 6 países",
+  "playlist": "Quiz de Año Nuevo (español)",
+  "hook": "¿Cómo recibe el mundo el Año Nuevo? Adivina 6 países por su forma y una tradición. Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "creditsHead": "Créditos de las imágenes (también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#añonuevo #quiz #geografia",
+  "tags": [
+   "quiz de año nuevo",
+   "tradiciones de año nuevo",
+   "fin de año",
+   "año nuevo en el mundo",
+   "adivina el país",
+   "quiz de países",
+   "quiz de geografía",
+   "quiz en español",
+   "trivia en español"
+  ],
+  "lang": "es",
+  "shortTitle": "Adivina el país por su tradición de Año Nuevo 🎆 ¿Las sabes todas? #Shorts"
+ },
+ "credits": [
+  "Japón: Mapa: Natural Earth · dominio público",
+  "España: Mapa: Natural Earth · dominio público",
+  "Brasil: Mapa: Natural Earth · dominio público",
+  "Grecia: Mapa: Natural Earth · dominio público",
+  "Filipinas: Mapa: Natural Earth · dominio público",
+  "Ecuador: Mapa: Natural Earth · dominio público"
+ ],
+ "questions": [
+  {
+   "id": "newyear-jp",
+   "theme": "newyear",
+   "question": "Las campanas suenan 108 veces 🔔 ¿Dónde?",
+   "image": "/assets/countries/jp-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/jp-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Corea del Sur",
+    "Indonesia",
+    "Japón",
+    "Vietnam"
+   ],
+   "correct": 2,
+   "answer": "Japón",
+   "fact": "El ritual de las campanas se llama Joya no Kane.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-es",
+   "theme": "newyear",
+   "question": "12 uvas a medianoche 🍇 ¿Qué país?",
+   "image": "/assets/countries/es-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/es-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "España",
+    "Francia",
+    "Italia",
+    "Turquía"
+   ],
+   "correct": 0,
+   "answer": "España",
+   "fact": "Una uva por campanada. Se hizo popular en 1909.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-br",
+   "theme": "newyear",
+   "question": "Ropa blanca y 7 olas 🌊 ¿Qué país?",
+   "image": "/assets/countries/br-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/br-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Argentina",
+    "Perú",
+    "Bolivia",
+    "Brasil"
+   ],
+   "correct": 3,
+   "answer": "Brasil",
+   "fact": "Muchos piden un deseo con cada ola.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-gr",
+   "theme": "newyear",
+   "question": "Una moneda escondida en el pastel 🪙 ¿Dónde?",
+   "image": "/assets/countries/gr-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/gr-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Italia",
+    "Grecia",
+    "Croacia",
+    "Turquía"
+   ],
+   "correct": 1,
+   "answer": "Grecia",
+   "fact": "Se llama vasilópita. Quien halla la moneda tiene suerte.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-ph",
+   "theme": "newyear",
+   "question": "Lunares y frutas redondas para la suerte ⚪ ¿Dónde?",
+   "image": "/assets/countries/ph-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ph-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Filipinas",
+    "Malasia",
+    "Japón",
+    "Indonesia"
+   ],
+   "correct": 0,
+   "answer": "Filipinas",
+   "fact": "Las formas redondas representan monedas y dinero.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-ec",
+   "theme": "newyear",
+   "question": "Queman muñecos a medianoche 🔥 ¿Qué país?",
+   "image": "/assets/countries/ec-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ec-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Uruguay",
+    "Paraguay",
+    "Ecuador",
+    "Bolivia"
+   ],
+   "correct": 2,
+   "answer": "Ecuador",
+   "fact": "Los llaman años viejos: el año que termina arde.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  }
+ ]
+}

@@ -92,3 +92,12 @@ THEMES.animals = { series: 'Guess the Animal', silhouette: false, vars: {
   decor: `<svg width='1920' height='1080'><g fill='rgba(255,255,255,.035)'>${Array.from({ length: 14 }, (_, i) => `<path transform='translate(${(i * 389) % 1920} ${(i * 211) % 1080}) rotate(${i * 47}) scale(${1 + (i % 3) * .5})' d='M0 0 C40 -50 120 -50 170 0 C120 50 40 50 0 0Z'/>`).join('')}</g></svg>` };
 THEMES.fruits = { ...THEMES.food, series: 'Guess the Fruit', imgCss: '' };
 THEMES.vowels = { ...THEMES.flags, series: 'Country Without Vowels', vars: { ...THEMES.flags.vars, '--clueink': '#d9b45b' } };
+// New Year: midnight blue and gold, with fireworks. Same country silhouettes as the "countries" theme.
+THEMES.newyear = { ...THEMES.flags, series: 'New Year Quiz', silhouette: true,
+  vars: { ...THEMES.flags.vars, '--bg': 'radial-gradient(1300px 1000px at 50% 30%, #2a2160, #0c0a24 75%)', '--accent': '#f4cd6a', '--onaccent': '#17123a',
+    '--timerbg': '#17123a', '--track': 'rgba(244,205,106,.2)', '--pillborder': 'rgba(244,205,106,.5)', '--factbg': 'rgba(244,205,106,.1)', '--sil': '#f4cd6a',
+    '--qfont': "'Playfair Display', 'Noto Color Emoji', serif", '--display': "'Playfair Display', serif", '--capink': '#f4cd6a' },
+  frameCss: 'border:3px solid #f4cd6a; border-radius:16px; background:#17123a; box-shadow:0 26px 60px rgba(0,0,0,.45);', imgCss: '',
+  decor: `<svg width='1920' height='1080'>${[[1225, 62, 52, '#f4cd6a'], [700, 960, 120, '#ff7aa8'], [1190, 940, 85, '#7fd6ff']].map(([x, y, r, c]) =>
+    `<g transform='translate(${x} ${y})' stroke='${c}' stroke-width='3' stroke-linecap='round' opacity='.5'>${Array.from({ length: 16 }, (_, i) =>
+      `<path transform='rotate(${i * 22.5})' d='M0 -${r * .35} V-${r * (i % 2 ? .75 : 1)}'/>`).join('')}</g>`).join('')}</svg>` };

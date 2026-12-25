@@ -1,0 +1,183 @@
+{
+ "id": "es-newyear-short-002",
+ "channel": "The Guess Gallery",
+ "theme": "newyear",
+ "format": "short",
+ "lang": "es",
+ "series": "Quiz de Año Nuevo",
+ "title": "Adivina el país por su tradición de Año Nuevo | 6 países",
+ "created": "2026-12-25",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Países"
+ },
+ "meta": {
+  "series": "Quiz de Año Nuevo",
+  "title": "Adivina el país por su tradición de Año Nuevo | 6 países",
+  "playlist": "Quiz de Año Nuevo (español)",
+  "hook": "¿Cómo recibe el mundo el Año Nuevo? Adivina 6 países por su forma y una tradición. Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "creditsHead": "Créditos de las imágenes (también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#añonuevo #quiz #geografia",
+  "tags": [
+   "quiz de año nuevo",
+   "tradiciones de año nuevo",
+   "fin de año",
+   "año nuevo en el mundo",
+   "adivina el país",
+   "quiz de países",
+   "quiz de geografía",
+   "quiz en español",
+   "trivia en español"
+  ],
+  "lang": "es",
+  "shortTitle": "Año Nuevo en el mundo 🎆 Adivina el país en 5 segundos #Shorts"
+ },
+ "credits": [
+  "Estados Unidos: Mapa: Natural Earth · dominio público",
+  "Italia: Mapa: Natural Earth · dominio público",
+  "Alemania: Mapa: Natural Earth · dominio público",
+  "Tailandia: Mapa: Natural Earth · dominio público",
+  "Colombia: Mapa: Natural Earth · dominio público",
+  "Etiopía: Mapa: Natural Earth · dominio público"
+ ],
+ "questions": [
+  {
+   "id": "newyear-us",
+   "theme": "newyear",
+   "question": "Una bola gigante baja a medianoche 🎇 ¿Dónde?",
+   "image": "/assets/newyear/us.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/us-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Canadá",
+    "Estados Unidos",
+    "México",
+    "Australia"
+   ],
+   "correct": 1,
+   "answer": "Estados Unidos",
+   "fact": "La primera bola de Times Square bajó en 1907.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-it",
+   "theme": "newyear",
+   "question": "Lentejas para la buena suerte 🍀 ¿Qué país?",
+   "image": "/assets/countries/it-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/it-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "España",
+    "Grecia",
+    "Croacia",
+    "Italia"
+   ],
+   "correct": 3,
+   "answer": "Italia",
+   "fact": "Las lentejas redondas representan monedas.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-de",
+   "theme": "newyear",
+   "question": "El mismo sketch en la tele cada año 📺 ¿Dónde?",
+   "image": "/assets/countries/de-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/de-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Alemania",
+    "Polonia",
+    "Francia",
+    "República Checa"
+   ],
+   "correct": 0,
+   "answer": "Alemania",
+   "fact": "Dinner for One es un clásico de fin de año desde 1972.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-th",
+   "theme": "newyear",
+   "question": "Año Nuevo en abril, con guerra de agua 💦 ¿Dónde?",
+   "image": "/assets/countries/th-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/th-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Vietnam",
+    "Malasia",
+    "Tailandia",
+    "Indonesia"
+   ],
+   "correct": 2,
+   "answer": "Tailandia",
+   "fact": "La fiesta se llama Songkran y empieza el 13 de abril.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-co",
+   "theme": "newyear",
+   "question": "Una vuelta con la valija a medianoche 🧳 ¿Dónde?",
+   "image": "/assets/countries/co-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/co-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Uruguay",
+    "Paraguay",
+    "Guyana",
+    "Colombia"
+   ],
+   "correct": 3,
+   "answer": "Colombia",
+   "fact": "Dicen que trae un año lleno de viajes.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "newyear-et",
+   "theme": "newyear",
+   "question": "El Año Nuevo es en septiembre 🌼 ¿Qué país?",
+   "image": "/assets/countries/et-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/et-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Kenia",
+    "Etiopía",
+    "Egipto",
+    "Sudán"
+   ],
+   "correct": 1,
+   "answer": "Etiopía",
+   "fact": "Su calendario tiene 13 meses.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  }
+ ]
+}
