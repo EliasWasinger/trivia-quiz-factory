@@ -188,12 +188,6 @@
    "auto": true
   },
   {
-   "episode": "data/episodes/fruits-short-001.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/es-fruits-short-001.json",
    "format": "short",
    "added": "2026-12-24",
@@ -831,6 +825,18 @@
    "privacy": "public",
    "uploaded_at": "2026-12-25T18:54:13.422Z",
    "title": "Adivina el país sin vocales en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
+   "date": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/fruits-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "f3YfbrivA9Y",
+   "publish_at": "2026-12-26T19:30:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-25T23:57:21.128Z",
+   "title": "Guess the Fruit in 5 Seconds #1 · Which One Tricks You? #Shorts",
    "date": "2026-12-25"
   }
  ],
