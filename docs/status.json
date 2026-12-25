@@ -1,20 +1,8 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-24T22:50:05.308Z",
+ "updated": "2026-12-25T05:55:42.632Z",
  "published_today": [
-  {
-   "title": "Flags of Europe Quiz | Can You Name All 40?",
-   "url": "https://youtu.be/p0IHYdtaaIA",
-   "privacy": "public",
-   "format": "long"
-  },
-  {
-   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
-   "url": "https://youtu.be/ry4PCfgNVGk",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
    "url": "https://youtu.be/vtPJvVPXQy8",
@@ -32,14 +20,15 @@
    "url": "https://youtu.be/zFm33RjWXHU",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
    "url": "https://youtu.be/26OOmr-vn8U",
-   "publish_at": "2026-12-25T00:30:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
    "url": "https://youtu.be/vB8-UcETRvc",
@@ -54,12 +43,22 @@
    "title": "Guess the Country by Its Shape | 40 Countries Quiz",
    "url": "https://youtu.be/verQen1xjNA",
    "publish_at": "2026-12-25T15:00:00.000Z"
+  },
+  {
+   "title": "Adivina el animal en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
+   "url": "https://youtu.be/hpwEZls8CSA",
+   "publish_at": "2026-12-25T17:00:00.000Z"
+  },
+  {
+   "title": "Guess the Country Without Vowels in 5 Seconds #1 · Which One Tricks You? #Shorts",
+   "url": "https://youtu.be/ujGdvM2LD_E",
+   "publish_at": "2026-12-25T19:30:00.000Z"
   }
  ],
- "uploaded_total": 39,
+ "uploaded_total": 41,
  "pending": {
   "long": 8,
-  "short": 27
+  "short": 25
  },
  "thumbnails_pending": 0,
  "catalog": {

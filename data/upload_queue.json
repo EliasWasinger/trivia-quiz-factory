@@ -194,18 +194,6 @@
    "auto": true
   },
   {
-   "episode": "data/episodes/es-animals-short-001.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/vowels-short-001.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/es-vowels-short-001.json",
    "format": "short",
    "added": "2026-12-24",
@@ -764,6 +752,30 @@
    "uploaded_at": "2026-12-24T22:49:57.964Z",
    "title": "Guess the Animal in 5 Seconds #1 · Which One Tricks You? #Shorts",
    "date": "2026-12-24"
+  },
+  {
+   "episode": "data/episodes/es-animals-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "hpwEZls8CSA",
+   "publish_at": "2026-12-25T17:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-25T05:54:51.331Z",
+   "title": "Adivina el animal en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
+   "date": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/vowels-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "ujGdvM2LD_E",
+   "publish_at": "2026-12-25T19:30:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-25T05:55:41.878Z",
+   "title": "Guess the Country Without Vowels in 5 Seconds #1 · Which One Tricks You? #Shorts",
+   "date": "2026-12-25"
   }
  ],
  "paused": [
