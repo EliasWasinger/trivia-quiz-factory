@@ -146,32 +146,6 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/newyear-short-001.json",
-   "format": "short",
-   "added": "2026-12-25"
-  },
-  {
-   "episode": "data/episodes/es-newyear-short-001.json",
-   "format": "short",
-   "added": "2026-12-25"
-  },
-  {
-   "episode": "data/episodes/newyear-short-002.json",
-   "format": "short",
-   "added": "2026-12-25"
-  },
-  {
-   "episode": "data/episodes/es-newyear-short-002.json",
-   "format": "short",
-   "added": "2026-12-25"
-  },
-  {
-   "episode": "data/episodes/animals-001.json",
-   "format": "long",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/es-animals-001.json",
    "format": "long",
    "added": "2026-12-24",
@@ -210,12 +184,6 @@
   {
    "episode": "data/episodes/es-fruits-001.json",
    "format": "long",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/es-vowels-short-001.json",
-   "format": "short",
    "added": "2026-12-24",
    "auto": true
   },
@@ -795,6 +763,74 @@
    "privacy": "public",
    "uploaded_at": "2026-12-25T05:55:41.878Z",
    "title": "Guess the Country Without Vowels in 5 Seconds #1 · Which One Tricks You? #Shorts",
+   "date": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/animals-001.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "m3sBCTBl_YY",
+   "publish_at": "2026-12-26T15:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-25T18:50:43.913Z",
+   "title": "Guess 85 Animals in 3 Seconds | Easy, Medium, Hard, Impossible",
+   "date": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/newyear-short-001.json",
+   "format": "short",
+   "added": "2026-12-25",
+   "video_id": "gAcsBMLr7Pk",
+   "publish_at": "2026-12-25T22:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-25T18:51:25.664Z",
+   "title": "Guess the Country by Its New Year Tradition 🎆 Can You Get All 6? #Shorts",
+   "date": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/es-newyear-short-001.json",
+   "format": "short",
+   "added": "2026-12-25",
+   "video_id": "pMa1ZoaPMKk",
+   "publish_at": "2026-12-26T00:30:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-25T18:52:11.322Z",
+   "title": "Adivina el país por su tradición de Año Nuevo 🎆 ¿Las sabes todas? #Shorts",
+   "date": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/newyear-short-002.json",
+   "format": "short",
+   "added": "2026-12-25",
+   "video_id": "O9IrZj77WXk",
+   "publish_at": "2026-12-26T11:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-25T18:52:55.978Z",
+   "title": "New Year Around the World 🎆 Guess the Country in 5 Seconds #Shorts",
+   "date": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/es-newyear-short-002.json",
+   "format": "short",
+   "added": "2026-12-25",
+   "video_id": "NGH5lKq96cU",
+   "publish_at": "2026-12-26T13:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-25T18:53:34.703Z",
+   "title": "Año Nuevo en el mundo 🎆 Adivina el país en 5 segundos #Shorts",
+   "date": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/es-vowels-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "LH7qvGzUNvA",
+   "publish_at": "2026-12-26T17:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-25T18:54:13.422Z",
+   "title": "Adivina el país sin vocales en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
    "date": "2026-12-25"
   }
  ],
