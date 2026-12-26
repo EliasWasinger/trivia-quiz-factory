@@ -1,31 +1,13 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-26T13:05:15.303Z",
+ "updated": "2026-12-26T23:44:03.703Z",
  "published_today": [
   {
-   "title": "Guess the Country by Its Shape | 40 Countries Quiz",
-   "url": "https://youtu.be/verQen1xjNA",
+   "title": "Guess 85 Animals in 3 Seconds | Easy, Medium, Hard, Impossible",
+   "url": "https://youtu.be/m3sBCTBl_YY",
    "privacy": "public",
    "format": "long"
-  },
-  {
-   "title": "Adivina el animal en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
-   "url": "https://youtu.be/hpwEZls8CSA",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Guess the Country Without Vowels in 5 Seconds #1 · Which One Tricks You? #Shorts",
-   "url": "https://youtu.be/ujGdvM2LD_E",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Guess the Country by Its New Year Tradition 🎆 Can You Get All 6? #Shorts",
-   "url": "https://youtu.be/gAcsBMLr7Pk",
-   "privacy": "public",
-   "format": "short"
   },
   {
    "title": "Adivina el país por su tradición de Año Nuevo 🎆 ¿Las sabes todas? #Shorts",
@@ -44,39 +26,67 @@
    "url": "https://youtu.be/NGH5lKq96cU",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
-  {
-   "title": "Guess 85 Animals in 3 Seconds | Easy, Medium, Hard, Impossible",
-   "url": "https://youtu.be/m3sBCTBl_YY",
-   "publish_at": "2026-12-26T15:00:00.000Z"
   },
   {
    "title": "Adivina el país sin vocales en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
    "url": "https://youtu.be/LH7qvGzUNvA",
-   "publish_at": "2026-12-26T17:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Guess the Fruit in 5 Seconds #1 · Which One Tricks You? #Shorts",
    "url": "https://youtu.be/f3YfbrivA9Y",
-   "publish_at": "2026-12-26T19:30:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Adivina la fruta en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
    "url": "https://youtu.be/I1aCihiIH3w",
-   "publish_at": "2026-12-26T22:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
+  {
+   "title": "Guess the Animal in 5 Seconds #2 · Can You Get All 6? #Shorts",
+   "url": "https://youtu.be/y9V35KrnCdY",
+   "publish_at": "2026-12-27T00:30:00.000Z"
+  },
+  {
+   "title": "Adivina el animal en 5 segundos #2 · ¿Aciertas todas? #Shorts",
+   "url": "https://youtu.be/0KxwIGErUZU",
+   "publish_at": "2026-12-27T11:00:00.000Z"
+  },
+  {
+   "title": "Guess the Animal in 5 Seconds #3 · The Last One Is the Hardest #Shorts",
+   "url": "https://youtu.be/i8KDIQ8F6BU",
+   "publish_at": "2026-12-27T13:00:00.000Z"
   },
   {
    "title": "Adivina 85 animales en 3 segundos | Fácil, medio, difícil, imposible",
    "url": "https://youtu.be/o026EvzH-_A",
    "publish_at": "2026-12-27T15:00:00.000Z"
+  },
+  {
+   "title": "Adivina el animal en 5 segundos #3 · La última es la más difícil #Shorts",
+   "url": "https://youtu.be/Gw-Hl5x2paA",
+   "publish_at": "2026-12-27T17:00:00.000Z"
+  },
+  {
+   "title": "Guess the Country Without Vowels in 5 Seconds #2 · Can You Get All 6? #Shorts",
+   "url": "https://youtu.be/luarKVyDaoc",
+   "publish_at": "2026-12-27T19:30:00.000Z"
+  },
+  {
+   "title": "Adivina el país sin vocales en 5 segundos #2 · ¿Aciertas todas? #Shorts",
+   "url": "https://youtu.be/T_M0lJMWHyM",
+   "publish_at": "2026-12-27T22:00:00.000Z"
   }
  ],
- "uploaded_total": 50,
+ "uploaded_total": 56,
  "pending": {
   "long": 6,
-  "short": 22
+  "short": 16
  },
  "thumbnails_pending": 0,
  "catalog": {

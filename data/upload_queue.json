@@ -182,42 +182,6 @@
    "auto": true
   },
   {
-   "episode": "data/episodes/animals-short-002.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/es-animals-short-002.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/animals-short-003.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/es-animals-short-003.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/vowels-short-002.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/es-vowels-short-002.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/fruits-short-002.json",
    "format": "short",
    "added": "2026-12-24",
@@ -849,6 +813,78 @@
    "privacy": "public",
    "uploaded_at": "2026-12-26T13:05:08.341Z",
    "title": "Adivina la fruta en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
+   "date": "2026-12-26"
+  },
+  {
+   "episode": "data/episodes/animals-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "y9V35KrnCdY",
+   "publish_at": "2026-12-27T00:30:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-26T23:39:54.817Z",
+   "title": "Guess the Animal in 5 Seconds #2 · Can You Get All 6? #Shorts",
+   "date": "2026-12-26"
+  },
+  {
+   "episode": "data/episodes/es-animals-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "0KxwIGErUZU",
+   "publish_at": "2026-12-27T11:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-26T23:40:46.188Z",
+   "title": "Adivina el animal en 5 segundos #2 · ¿Aciertas todas? #Shorts",
+   "date": "2026-12-26"
+  },
+  {
+   "episode": "data/episodes/animals-short-003.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "i8KDIQ8F6BU",
+   "publish_at": "2026-12-27T13:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-26T23:41:36.941Z",
+   "title": "Guess the Animal in 5 Seconds #3 · The Last One Is the Hardest #Shorts",
+   "date": "2026-12-26"
+  },
+  {
+   "episode": "data/episodes/es-animals-short-003.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "Gw-Hl5x2paA",
+   "publish_at": "2026-12-27T17:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-26T23:42:28.893Z",
+   "title": "Adivina el animal en 5 segundos #3 · La última es la más difícil #Shorts",
+   "date": "2026-12-26"
+  },
+  {
+   "episode": "data/episodes/vowels-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "luarKVyDaoc",
+   "publish_at": "2026-12-27T19:30:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-26T23:43:15.636Z",
+   "title": "Guess the Country Without Vowels in 5 Seconds #2 · Can You Get All 6? #Shorts",
+   "date": "2026-12-26"
+  },
+  {
+   "episode": "data/episodes/es-vowels-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "T_M0lJMWHyM",
+   "publish_at": "2026-12-27T22:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-26T23:44:02.925Z",
+   "title": "Adivina el país sin vocales en 5 segundos #2 · ¿Aciertas todas? #Shorts",
    "date": "2026-12-26"
   }
  ],
