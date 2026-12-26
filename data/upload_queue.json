@@ -146,12 +146,6 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/es-animals-001.json",
-   "format": "long",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/vowels-001.json",
    "format": "long",
    "added": "2026-12-24",
@@ -184,12 +178,6 @@
   {
    "episode": "data/episodes/es-fruits-001.json",
    "format": "long",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/es-fruits-short-001.json",
-   "format": "short",
    "added": "2026-12-24",
    "auto": true
   },
@@ -838,6 +826,30 @@
    "uploaded_at": "2026-12-25T23:57:21.128Z",
    "title": "Guess the Fruit in 5 Seconds #1 · Which One Tricks You? #Shorts",
    "date": "2026-12-25"
+  },
+  {
+   "episode": "data/episodes/es-animals-001.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "o026EvzH-_A",
+   "publish_at": "2026-12-27T15:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-26T13:04:10.861Z",
+   "title": "Adivina 85 animales en 3 segundos | Fácil, medio, difícil, imposible",
+   "date": "2026-12-26"
+  },
+  {
+   "episode": "data/episodes/es-fruits-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "I1aCihiIH3w",
+   "publish_at": "2026-12-26T22:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-26T13:05:08.341Z",
+   "title": "Adivina la fruta en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
+   "date": "2026-12-26"
   }
  ],
  "paused": [

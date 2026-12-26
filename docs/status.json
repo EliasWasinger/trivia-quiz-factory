@@ -1,31 +1,13 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-25T23:57:27.788Z",
+ "updated": "2026-12-26T13:05:15.303Z",
  "published_today": [
-  {
-   "title": "Guess the Country in 5 Seconds · 6 countries #Shorts",
-   "url": "https://youtu.be/26OOmr-vn8U",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Guess the Flag in 5 Seconds · 6 flags #Shorts",
-   "url": "https://youtu.be/vB8-UcETRvc",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Guess the Country by Its Shape | 40 Countries Quiz",
    "url": "https://youtu.be/verQen1xjNA",
    "privacy": "public",
    "format": "long"
-  },
-  {
-   "title": "Guess the Animal in 5 Seconds #1 · Which One Tricks You? #Shorts",
-   "url": "https://youtu.be/LnQqVPLcKbo",
-   "privacy": "public",
-   "format": "short"
   },
   {
    "title": "Adivina el animal en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
@@ -44,24 +26,27 @@
    "url": "https://youtu.be/gAcsBMLr7Pk",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Adivina el país por su tradición de Año Nuevo 🎆 ¿Las sabes todas? #Shorts",
    "url": "https://youtu.be/pMa1ZoaPMKk",
-   "publish_at": "2026-12-26T00:30:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "New Year Around the World 🎆 Guess the Country in 5 Seconds #Shorts",
    "url": "https://youtu.be/O9IrZj77WXk",
-   "publish_at": "2026-12-26T11:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Año Nuevo en el mundo 🎆 Adivina el país en 5 segundos #Shorts",
    "url": "https://youtu.be/NGH5lKq96cU",
-   "publish_at": "2026-12-26T13:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Guess 85 Animals in 3 Seconds | Easy, Medium, Hard, Impossible",
    "url": "https://youtu.be/m3sBCTBl_YY",
@@ -76,12 +61,22 @@
    "title": "Guess the Fruit in 5 Seconds #1 · Which One Tricks You? #Shorts",
    "url": "https://youtu.be/f3YfbrivA9Y",
    "publish_at": "2026-12-26T19:30:00.000Z"
+  },
+  {
+   "title": "Adivina la fruta en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
+   "url": "https://youtu.be/I1aCihiIH3w",
+   "publish_at": "2026-12-26T22:00:00.000Z"
+  },
+  {
+   "title": "Adivina 85 animales en 3 segundos | Fácil, medio, difícil, imposible",
+   "url": "https://youtu.be/o026EvzH-_A",
+   "publish_at": "2026-12-27T15:00:00.000Z"
   }
  ],
- "uploaded_total": 48,
+ "uploaded_total": 50,
  "pending": {
-  "long": 7,
-  "short": 23
+  "long": 6,
+  "short": 22
  },
  "thumbnails_pending": 0,
  "catalog": {
