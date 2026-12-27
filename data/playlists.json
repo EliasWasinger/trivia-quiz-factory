@@ -11,14 +11,67 @@
    "lang": "es",
    "description": "Todos los quizzes en español de The Guess Gallery en una sola lista: banderas, países, animales y más, con 5 segundos por pregunta. ¿Hasta dónde llegas?\n\nQuizzes nuevos todas las semanas. Suscríbete y deja tu puntaje en los comentarios.",
    "match": "adivina|bandera|gallo",
-   "not": "navidad"
+   "not": "navidad",
+   "only_lang": "es"
   },
   {
    "title": "Flags & Countries Marathon 🌍 Guess Them All",
    "lang": "en",
    "description": "Every flag and country quiz of The Guess Gallery in one playlist: flags, country shapes, capitals and more, 5 seconds each. How far can you get?\n\nNew quizzes every day. Subscribe and tell us your score in the comments!",
    "match": "flag|countr(y|ies)|capital city|us state",
-   "not": "christmas|bandera|pa[ií]s"
+   "not": "christmas|bandera|pa[ií]s",
+   "only_lang": "en"
+  },
+  {
+   "title": "Países del mundo 🗺️ Quiz en español",
+   "lang": "es",
+   "description": "Adivina el país: siluetas, nombres sin vocales y tradiciones de todo el mundo, con 5 segundos por pregunta.",
+   "match": "pa[ií]s",
+   "only_lang": "es",
+   "not": "navidad|bandera"
+  },
+  {
+   "title": "Banderas del mundo 🚩 Quiz en español",
+   "lang": "es",
+   "description": "Adivina la bandera, encuentra la falsa y juega con las banderas del mundo. Todos nuestros videos de banderas en español.",
+   "match": "bandera",
+   "only_lang": "es"
+  },
+  {
+   "title": "Animals & Fruits Quiz 🦁 Guess Them All",
+   "lang": "en",
+   "description": "Guess the animal and guess the fruit: from the easy ones to the ones almost nobody knows.",
+   "match": "animal|fruit",
+   "only_lang": "en"
+  },
+  {
+   "title": "Animales y frutas 🦁 Quiz en español",
+   "lang": "es",
+   "description": "Adivina el animal y adivina la fruta: de los fáciles a los que casi nadie conoce.",
+   "match": "animal|fruta",
+   "only_lang": "es"
+  },
+  {
+   "title": "Easy Geography Quizzes 🟢 Great for Beginners",
+   "lang": "en",
+   "description": "Start here: easy flags, countries and capitals, 5 seconds each.",
+   "match": "\\beasy\\b",
+   "only_lang": "en",
+   "not": "animal|fruit"
+  },
+  {
+   "title": "Christmas Quizzes in English 🎄",
+   "lang": "en",
+   "description": "Christmas quizzes: treats, carols and traditions from the US, the UK and around the world.",
+   "match": "christmas",
+   "only_lang": "en"
+  },
+  {
+   "title": "Quizzes de Navidad en español 🎄",
+   "lang": "es",
+   "description": "Trivias de Navidad: comidas, villancicos y tradiciones de Argentina, España y el mundo.",
+   "match": "navidad",
+   "only_lang": "es"
   }
  ]
 }
