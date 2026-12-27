@@ -1,0 +1,65 @@
+{
+ "id": "flagfun-more-color-es",
+ "theme": "flags",
+ "format": "short",
+ "lang": "es",
+ "title": "¿Qué bandera tiene MÁS azul, rojo o verde? 🎨 La última es difícil",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-more-color-es.mp4",
+  "sha256": "f5184d5a6fce084bbf268575dd424815b9e9e6cf4e239f7ab0402a386510b679"
+ },
+ "questions": [
+  {
+   "id": "flag-us",
+   "answer": "Estados Unidos",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-cl",
+   "answer": "Chile",
+   "credit": "Flag: See file history below for details. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ca",
+   "answer": "Canadá",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-no",
+   "answer": "Noruega",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-br",
+   "answer": "Brasil",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ng",
+   "answer": "Nigeria",
+   "credit": "Flag: Jon Harald Søby. · Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "¿Qué bandera tiene MÁS azul, rojo o verde? 🎨 La última es difícil #Shorts",
+  "description": "El color cae de cada bandera y así ves cuánto hay de verdad. ¿Estados Unidos o Chile? ¿Canadá o Noruega? ¿Brasil o Nigeria? Los porcentajes están medidos sobre las banderas reales.\n\n¿Cuál te engañó?\n\nThe Guess Gallery: juegos y quizzes de banderas, países, animales y más.\nSuscríbete: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#banderas #geografia #countryballs",
+  "tags": [
+   "qué bandera tiene más color",
+   "colores de las banderas",
+   "comparación de banderas",
+   "countryballs",
+   "banderas del mundo",
+   "quiz de banderas",
+   "geografía",
+   "banderas animadas",
+   "retos",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "es",
+  "playlist": "Banderas con vida · Shorts"
+ }
+}

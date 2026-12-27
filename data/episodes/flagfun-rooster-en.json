@@ -1,0 +1,75 @@
+{
+ "id": "flagfun-rooster-en",
+ "theme": "flags",
+ "format": "short",
+ "lang": "en",
+ "title": "Same Rooster, 8 Countries 🐓 Wait for Vietnam!",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-rooster-en.mp4",
+  "sha256": "ddcd0e6357a6baf1096c5c8a951dabfa4465f4dda9d5560749efd32427aa1333"
+ },
+ "questions": [
+  {
+   "id": "flag-us",
+   "answer": "United States",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-fr",
+   "answer": "France",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-de",
+   "answer": "Germany",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-jp",
+   "answer": "Japan",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-it",
+   "answer": "Italy",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-id",
+   "answer": "Indonesia",
+   "credit": "Flag: Jayakatwang · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-mx",
+   "answer": "Mexico",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-vn",
+   "answer": "Vietnam",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "Same Rooster, 8 Countries 🐓 Wait for Vietnam! #Shorts",
+  "description": "Cock-a-doodle-doo, cocorico, kikeriki… the same rooster says something different in every language.\n\nHow does it sound where you live? Write it in the comments!\n\nThe Guess Gallery: games and quizzes about flags, countries, animals and more.\nSubscribe: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#flags #geography #countryballs",
+  "tags": [
+   "animal sounds in different languages",
+   "rooster sound",
+   "cock a doodle doo in other languages",
+   "countryballs",
+   "flags of the world",
+   "flag quiz",
+   "geography",
+   "animated flags",
+   "quiz shorts",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "en",
+  "playlist": "Flags Come Alive · Shorts"
+ }
+}

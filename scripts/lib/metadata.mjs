@@ -75,6 +75,7 @@ export function creditsMarkdown(ep) {
 }
 
 export function buildMetadata(ep) {
+  if (ep.ready) return ep.ready; // written by hand with the video
   if (ep.meta) return localMetadata(ep);
   const Q = qLen(ep), n = ep.questions.length, theme = ep.theme, short = ep.format === "short";
   const era = ep.level || ep.region ? "" : (ep.series.split(" · ")[1] || "").trim();

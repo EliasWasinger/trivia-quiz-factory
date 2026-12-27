@@ -1,0 +1,75 @@
+{
+ "id": "flagfun-rooster-es",
+ "theme": "flags",
+ "format": "short",
+ "lang": "es",
+ "title": "El mismo gallo en 8 países 🐓 ¡Espera a Vietnam!",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-rooster-es.mp4",
+  "sha256": "a8e4a06c09b9f034c5136f3ba7b6b63a136fbccfa2804f54ab892d141118663f"
+ },
+ "questions": [
+  {
+   "id": "flag-us",
+   "answer": "Estados Unidos",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-fr",
+   "answer": "Francia",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-de",
+   "answer": "Alemania",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-jp",
+   "answer": "Japón",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-it",
+   "answer": "Italia",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-id",
+   "answer": "Indonesia",
+   "credit": "Flag: Jayakatwang · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-mx",
+   "answer": "México",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-vn",
+   "answer": "Vietnam",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "El mismo gallo en 8 países 🐓 ¡Espera a Vietnam! #Shorts",
+  "description": "Quiquiriquí, cocorico, kikeriki… el mismo gallo dice algo distinto en cada idioma.\n\n¿Cómo canta el gallo donde vives tú? ¡Escríbelo en los comentarios!\n\nThe Guess Gallery: juegos y quizzes de banderas, países, animales y más.\nSuscríbete: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#banderas #geografia #countryballs",
+  "tags": [
+   "sonidos de animales en otros idiomas",
+   "cómo canta el gallo",
+   "quiquiriquí en otros idiomas",
+   "countryballs",
+   "banderas del mundo",
+   "quiz de banderas",
+   "geografía",
+   "banderas animadas",
+   "retos",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "es",
+  "playlist": "Banderas con vida · Shorts"
+ }
+}

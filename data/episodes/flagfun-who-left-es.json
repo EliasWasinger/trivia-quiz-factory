@@ -1,0 +1,110 @@
+{
+ "id": "flagfun-who-left-es",
+ "theme": "flags",
+ "format": "short",
+ "lang": "es",
+ "title": "Memoriza las banderas… ¿Quién SE FUE cuando se apagó la luz? 👀",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-who-left-es.mp4",
+  "sha256": "2cfd3c1027a860c9d02c615df58ee1940c25369c42f6b40bc4cee300dca4e935"
+ },
+ "questions": [
+  {
+   "id": "flag-jp",
+   "answer": "Japón",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-br",
+   "answer": "Brasil",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-fr",
+   "answer": "Francia",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ca",
+   "answer": "Canadá",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ar",
+   "answer": "Argentina",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-za",
+   "answer": "Sudáfrica",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-kr",
+   "answer": "Corea del Sur",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-se",
+   "answer": "Suecia",
+   "credit": "Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-mx",
+   "answer": "México",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-us",
+   "answer": "Estados Unidos",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-de",
+   "answer": "Alemania",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-gb",
+   "answer": "Reino Unido",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-it",
+   "answer": "Italia",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-in",
+   "answer": "India",
+   "credit": "Flag: Government of India · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-tr",
+   "answer": "Turquía",
+   "credit": "Flag: David Benbennick (original author) · Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "Memoriza las banderas… ¿Quién SE FUE cuando se apagó la luz? 👀 #Shorts",
+  "description": "Mira las banderas, se apaga la luz y falta una. ¿Sabes cuál es? La segunda ronda tiene 12 banderas.\n\n¿Acertaste las dos? ¡Cuéntanos en los comentarios!\n\nThe Guess Gallery: juegos y quizzes de banderas, países, animales y más.\nSuscríbete: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#banderas #geografia #countryballs",
+  "tags": [
+   "juego de memoria",
+   "memoria de banderas",
+   "quién falta",
+   "countryballs",
+   "banderas del mundo",
+   "quiz de banderas",
+   "geografía",
+   "banderas animadas",
+   "retos",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "es",
+  "playlist": "Banderas con vida · Shorts"
+ }
+}

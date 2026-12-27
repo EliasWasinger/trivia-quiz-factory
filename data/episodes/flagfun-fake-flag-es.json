@@ -1,0 +1,95 @@
+{
+ "id": "flagfun-fake-flag-es",
+ "theme": "flags",
+ "format": "short",
+ "lang": "es",
+ "title": "Una de estas banderas es FALSA 🚩 ¿Encuentras las 3?",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-fake-flag-es.mp4",
+  "sha256": "ee1c8bb215cdcbff3c5a33bfb64cc5cdfe57c48d3b682d10248d721e4c1c5f74"
+ },
+ "questions": [
+  {
+   "id": "flag-de",
+   "answer": "Alemania",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-jp",
+   "answer": "Japón",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-se",
+   "answer": "Suecia",
+   "credit": "Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ar",
+   "answer": "Argentina",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-jm",
+   "answer": "Jamaica",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ca",
+   "answer": "Canadá",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-it",
+   "answer": "Italia",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-tr",
+   "answer": "Turquía",
+   "credit": "Flag: David Benbennick (original author) · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-kr",
+   "answer": "Corea del Sur",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-us",
+   "answer": "Estados Unidos",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-mx",
+   "answer": "México",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-br",
+   "answer": "Brasil",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "Una de estas banderas es FALSA 🚩 ¿Encuentras las 3? #Shorts",
+  "description": "Tres rondas, cuatro banderas en cada una, y una es falsa. ¿La encuentras antes de que se acabe el tiempo? Al final de cada ronda aparece la verdadera.\n\nDeja tu puntaje en los comentarios: ¿0, 1, 2 o 3?\n\nThe Guess Gallery: juegos y quizzes de banderas, países, animales y más.\nSuscríbete: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#banderas #geografia #countryballs",
+  "tags": [
+   "bandera falsa",
+   "encuentra la bandera falsa",
+   "reto de banderas",
+   "countryballs",
+   "banderas del mundo",
+   "quiz de banderas",
+   "geografía",
+   "banderas animadas",
+   "retos",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "es",
+  "playlist": "Banderas con vida · Shorts"
+ }
+}

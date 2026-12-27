@@ -70,6 +70,7 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_PRIVACY: ${{ inputs.privacy || vars.SCHEDULED_PRIVACY || 'private' }}
+          GH_TOKEN: ${{ github.token }} # finished videos wait in a draft release
           SLOT: ${{ (github.event_name == 'schedule' || inputs.slot) && 'true' || 'false' }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
         run: |

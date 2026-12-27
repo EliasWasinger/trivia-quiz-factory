@@ -1,0 +1,65 @@
+{
+ "id": "flagfun-more-color-en",
+ "theme": "flags",
+ "format": "short",
+ "lang": "en",
+ "title": "Which Flag Has MORE Blue, Red or Green? 🎨 The Last One Is Close",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-more-color-en.mp4",
+  "sha256": "ff51e6b4d6f5127e6489c235b135d62c4ac545eef6dfc7586fc7bb78f84dae77"
+ },
+ "questions": [
+  {
+   "id": "flag-us",
+   "answer": "United States",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-cl",
+   "answer": "Chile",
+   "credit": "Flag: See file history below for details. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ca",
+   "answer": "Canada",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-no",
+   "answer": "Norway",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-br",
+   "answer": "Brazil",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ng",
+   "answer": "Nigeria",
+   "credit": "Flag: Jon Harald Søby. · Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "Which Flag Has MORE Blue, Red or Green? 🎨 The Last One Is Close #Shorts",
+  "description": "The colour drains out of each flag so you can see how much there really is. USA or Chile? Canada or Norway? Brazil or Nigeria? The percentages are measured from the real flags.\n\nWhich one tricked you?\n\nThe Guess Gallery: games and quizzes about flags, countries, animals and more.\nSubscribe: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#flags #geography #countryballs",
+  "tags": [
+   "which flag has more color",
+   "flag colors",
+   "flag comparison",
+   "countryballs",
+   "flags of the world",
+   "flag quiz",
+   "geography",
+   "animated flags",
+   "quiz shorts",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "en",
+  "playlist": "Flags Come Alive · Shorts"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "flagfun-who-left-en",
+ "theme": "flags",
+ "format": "short",
+ "lang": "en",
+ "title": "Memorize the Flags… Who LEFT When the Lights Went Out? 👀",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-who-left-en.mp4",
+  "sha256": "d3782f3ba461f8544095a411a4e390691f8af4fab4394cc573c4428784d02978"
+ },
+ "questions": [
+  {
+   "id": "flag-jp",
+   "answer": "Japan",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-br",
+   "answer": "Brazil",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-fr",
+   "answer": "France",
+   "credit": "Flag: Original: Unknown Vector: SKopp · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ca",
+   "answer": "Canada",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ar",
+   "answer": "Argentina",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-za",
+   "answer": "South Africa",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-kr",
+   "answer": "South Korea",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-se",
+   "answer": "Sweden",
+   "credit": "Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-mx",
+   "answer": "Mexico",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-us",
+   "answer": "United States",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-de",
+   "answer": "Germany",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-gb",
+   "answer": "United Kingdom",
+   "credit": "Flag: Original: Acts of Union 1800 Vector: Yaddah · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-it",
+   "answer": "Italy",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-in",
+   "answer": "India",
+   "credit": "Flag: Government of India · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-tr",
+   "answer": "Turkey",
+   "credit": "Flag: David Benbennick (original author) · Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "Memorize the Flags… Who LEFT When the Lights Went Out? 👀 #Shorts",
+  "description": "Look at the flags, the lights go out, and one of them is gone. Can you tell which one? The second round has 12 flags.\n\nDid you get both? Tell us in the comments!\n\nThe Guess Gallery: games and quizzes about flags, countries, animals and more.\nSubscribe: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#flags #geography #countryballs",
+  "tags": [
+   "memory game",
+   "flag memory game",
+   "who is missing",
+   "countryballs",
+   "flags of the world",
+   "flag quiz",
+   "geography",
+   "animated flags",
+   "quiz shorts",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "en",
+  "playlist": "Flags Come Alive · Shorts"
+ }
+}

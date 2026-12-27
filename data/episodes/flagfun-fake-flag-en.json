@@ -1,0 +1,95 @@
+{
+ "id": "flagfun-fake-flag-en",
+ "theme": "flags",
+ "format": "short",
+ "lang": "en",
+ "title": "One of These Flags Is FAKE 🚩 Can You Spot All 3?",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-fake-flag-en.mp4",
+  "sha256": "43e095b4b7395a894b6184f0b49b5624d66e815d2b6126f06ab66204e736b594"
+ },
+ "questions": [
+  {
+   "id": "flag-de",
+   "answer": "Germany",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-jp",
+   "answer": "Japan",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-se",
+   "answer": "Sweden",
+   "credit": "Flag: Jon Harald Søby and others. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ar",
+   "answer": "Argentina",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-jm",
+   "answer": "Jamaica",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ca",
+   "answer": "Canada",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-it",
+   "answer": "Italy",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-tr",
+   "answer": "Turkey",
+   "credit": "Flag: David Benbennick (original author) · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-kr",
+   "answer": "South Korea",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-us",
+   "answer": "United States",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-mx",
+   "answer": "Mexico",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-br",
+   "answer": "Brazil",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "One of These Flags Is FAKE 🚩 Can You Spot All 3? #Shorts",
+  "description": "Three rounds, four flags each, and one is a forgery. Can you find the fake before the time runs out? After each round you see the real flag.\n\nTell us your score in the comments: 0, 1, 2 or 3?\n\nThe Guess Gallery: games and quizzes about flags, countries, animals and more.\nSubscribe: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#flags #geography #countryballs",
+  "tags": [
+   "fake flag",
+   "spot the fake flag",
+   "find the fake flag",
+   "countryballs",
+   "flags of the world",
+   "flag quiz",
+   "geography",
+   "animated flags",
+   "quiz shorts",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "en",
+  "playlist": "Flags Come Alive · Shorts"
+ }
+}

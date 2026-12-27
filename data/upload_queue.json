@@ -116,7 +116,7 @@
    "short_per_run": 6,
    "note": "Christmas paused 2026-12-21 (owner): flags/countries Shorts got about 10x the views. Last Christmas batch 2026-12-21; the rest is parked in \"paused\" (move back to \"pending\" to resume)."
   },
-  "pace_note": "2026-12-27 (owner): 4 Shorts a day and 2 long videos a week. 6 Shorts + 1 long a day did not bring more views, and long videos got 0-53. Fruits and no-vowels are out of the Shorts rotation. Two of the 4 daily Shorts are meant for the animated flags once the owner approves the pilots.",
+  "pace_note": "2026-12-27 (owner): 4 Shorts a day and 2 long videos a week. 6 Shorts + 1 long a day did not bring more views, and long videos got 0-53. Fruits and no-vowels are out of the Shorts rotation. Two of the 4 daily Shorts are the animated flags (flagfun-*, approved by the owner 2026-12-27): they alternate with the classic ones in the queue.",
   "slots": {
    "long": [
     "Tue 15:00",
@@ -169,10 +169,20 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/flagfun-fake-flag-en.json",
+   "format": "short",
+   "added": "2026-12-27"
+  },
+  {
    "episode": "data/episodes/animals-short-004.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
+  },
+  {
+   "episode": "data/episodes/flagfun-fake-flag-es.json",
+   "format": "short",
+   "added": "2026-12-27"
   },
   {
    "episode": "data/episodes/es-animals-short-004.json",
@@ -181,10 +191,20 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/flagfun-more-color-en.json",
+   "format": "short",
+   "added": "2026-12-27"
+  },
+  {
    "episode": "data/episodes/countries-easy-short-002.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
+  },
+  {
+   "episode": "data/episodes/flagfun-more-color-es.json",
+   "format": "short",
+   "added": "2026-12-27"
   },
   {
    "episode": "data/episodes/es-countries-easy-short-002.json",
@@ -193,10 +213,20 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/flagfun-rooster-en.json",
+   "format": "short",
+   "added": "2026-12-27"
+  },
+  {
    "episode": "data/episodes/flags-medium-short-001.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
+  },
+  {
+   "episode": "data/episodes/flagfun-rooster-es.json",
+   "format": "short",
+   "added": "2026-12-27"
   },
   {
    "episode": "data/episodes/es-flags-medium-short-001.json",
@@ -205,10 +235,20 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/flagfun-who-left-en.json",
+   "format": "short",
+   "added": "2026-12-27"
+  },
+  {
    "episode": "data/episodes/countries-short-006.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
+  },
+  {
+   "episode": "data/episodes/flagfun-who-left-es.json",
+   "format": "short",
+   "added": "2026-12-27"
   },
   {
    "episode": "data/episodes/es-countries-short-006.json",

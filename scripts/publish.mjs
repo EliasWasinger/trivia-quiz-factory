@@ -13,6 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { buildMetadata, creditsMarkdown } from "./lib/metadata.mjs";
 import { freeSlots, liveAt, findLost, checkVideos } from "./lib/keeper.mjs";
 import { API, call, hasCredentials, uploadVideo, setThumbnail, addToPlaylist, ensurePlaylist, setVideoPrivacy, bestEffort } from "./lib/youtube.mjs";
@@ -36,6 +37,14 @@ function perRun(s, fmt) {
 // hours gets a video, private until YouTube releases it. One good run a day is enough, however late GitHub starts it.
 const room = (q) => Math.max(0, q.settings.max_uploads_24h - [...q.uploaded, ...q.pending].filter((x) => Date.now() - (Date.parse(x.uploaded_at) || 0) < 864e5).length);
 const freeFor = (q, fmt) => freeSlots(q.settings.slots[fmt], [...q.uploaded, ...q.pending].filter((x) => x.format === fmt).map((x) => x.publish_at), q.settings.hours_ahead).slice(0, room(q));
+// Finished videos (ep.video, e.g. the animated flags) are not rendered here: they come from a draft release and must be the approved file.
+function fetchReady(ep, file) {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  const r = spawnSync("gh", ["release", "download", ep.video.release, "-p", ep.video.file, "-O", file, "--clobber"], { stdio: "inherit" });
+  if (r.status === 0 && createHash("sha256").update(fs.readFileSync(file)).digest("hex") === ep.video.sha256) return 0;
+  console.error(`${ep.id}: the finished video could not be fetched or is not the approved file`); fs.rmSync(file, { force: true });
+  return 1;
+}
 // Items that failed less come first, so a broken one never blocks the queue; after 3 failures it waits for a person.
 const usable = (q, fmt) => q.pending.filter((x) => x.format === fmt && (x.fails || 0) < 3).sort((a, b) => (a.fails || 0) - (b.fails || 0));
 // Looks at the uploaded videos on YouTube: broken ones go back to the queue, late ones are released, the rest is noted.
@@ -174,7 +183,7 @@ if (cmd === "due") { // cheap check before installing anything: does this schedu
     if (ep.test_only) { report.push(`- Skipped ${ep.id}: it uses items that are not approved.`); continue; }
     const outDir = `out/${ep.id}`, video = path.join(outDir, `${ep.id}-${item.format}.mp4`);
     if (rest.includes("--render") && !item.video_id && !fs.existsSync(video)) {
-      const r = spawnSync("node", ["renderer/render_episode.mjs", item.episode, "--format", item.format, "--out", outDir], { stdio: "inherit" });
+      const r = ep.video ? { status: fetchReady(ep, video) } : spawnSync("node", ["renderer/render_episode.mjs", item.episode, "--format", item.format, "--out", outDir], { stdio: "inherit" });
       if (r.status !== 0) { if (!dry) { item.fails = (item.fails || 0) + 1; save(q); } report.push(`- Render failed for ${ep.id} (${item.format}).`); continue; }
     }
     fs.mkdirSync("credits", { recursive: true });
