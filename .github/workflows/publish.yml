@@ -75,6 +75,14 @@ jobs:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
         run: |
           case "${{ inputs.mode }}" in thumbs) node scripts/publish.mjs thumbs ;; publicize) node scripts/publish.mjs publicize ;; *) node scripts/publish.mjs next --render ;; esac
+      - name: Complete the playlists
+        if: ${{ steps.slot.outputs.due == 'true' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        continue-on-error: true # the videos are already up; what is missing is added by the next run
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: node scripts/playlists.mjs sync
       - name: Upload rendered files (dry run check)
         if: ${{ always() && github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         uses: actions/upload-artifact@v4

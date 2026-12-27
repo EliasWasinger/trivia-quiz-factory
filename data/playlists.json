@@ -1,0 +1,24 @@
+{
+ "note": "Rules of scripts/playlists.mjs. match / not: regular expressions on the video title. format: long or short, or leave it out for both.",
+ "max_adds": 15,
+ "show": [
+  "Flags Come Alive · Shorts",
+  "Banderas con vida · Shorts"
+ ],
+ "playlists": [
+  {
+   "title": "Flags & Countries Marathon 🌍 Guess Them All",
+   "lang": "en",
+   "description": "Every flag and country quiz of The Guess Gallery in one playlist: flags, country shapes, capitals and more, 5 seconds each. How far can you get?\n\nNew quizzes every day. Subscribe and tell us your score in the comments!",
+   "match": "flag|countr(y|ies)|capital city|us state",
+   "not": "christmas|bandera|pa[ií]s"
+  },
+  {
+   "title": "Maratón de quizzes en español 🌍 Banderas, países y animales",
+   "lang": "es",
+   "description": "Todos los quizzes en español de The Guess Gallery en una sola lista: banderas, países, animales y más, con 5 segundos por pregunta. ¿Hasta dónde llegas?\n\nQuizzes nuevos todas las semanas. Suscríbete y deja tu puntaje en los comentarios.",
+   "match": "adivina|bandera|gallo",
+   "not": "navidad"
+  }
+ ]
+}
