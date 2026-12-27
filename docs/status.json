@@ -1,7 +1,7 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-27T23:49:24.847Z",
+ "updated": "2026-12-27T23:57:18.311Z",
  "published_today": [
   {
    "title": "Adivina 85 animales en 3 segundos | Fácil, medio, difícil, imposible",
@@ -61,12 +61,17 @@
    "title": "Can You Guess the Country Without Vowels? | 50 Countries Quiz",
    "url": "https://youtu.be/cIuMCGsrMpw",
    "publish_at": "2026-12-28T15:00:00.000Z"
+  },
+  {
+   "title": "Guess the Animal in 5 Seconds #4 · No Pausing! #Shorts",
+   "url": "https://youtu.be/aPEdIyS7JKI",
+   "publish_at": "2026-12-28T17:00:00.000Z"
   }
  ],
- "uploaded_total": 59,
+ "uploaded_total": 60,
  "pending": {
   "long": 5,
-  "short": 26
+  "short": 25
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -99,9 +104,8 @@
   }
  },
  "notes": [
-  "Error on flagfun-fake-flag-en (short): uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
-  "Error on animals-short-004 (short): uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
+  "Error on flagfun-fake-flag-en (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
   "Error on flagfun-fake-flag-es (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
-  "Error on es-animals-short-004 (short): uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
+  "Error on es-animals-short-004 (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
  ]
 }

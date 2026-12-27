@@ -174,12 +174,6 @@
    "added": "2026-12-27"
   },
   {
-   "episode": "data/episodes/animals-short-004.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/flagfun-fake-flag-es.json",
    "format": "short",
    "added": "2026-12-27"
@@ -956,6 +950,18 @@
    "privacy": "public",
    "uploaded_at": "2026-12-27T13:14:27.324Z",
    "title": "Adivina la fruta en 5 segundos #2 · ¿Aciertas todas? #Shorts",
+   "date": "2026-12-27"
+  },
+  {
+   "episode": "data/episodes/animals-short-004.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "aPEdIyS7JKI",
+   "publish_at": "2026-12-28T17:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-27T23:56:28.499Z",
+   "title": "Guess the Animal in 5 Seconds #4 · No Pausing! #Shorts",
    "date": "2026-12-27"
   }
  ],
