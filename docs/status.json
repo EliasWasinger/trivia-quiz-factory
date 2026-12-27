@@ -1,31 +1,13 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-27T13:14:28.026Z",
+ "updated": "2026-12-27T23:49:24.847Z",
  "published_today": [
   {
-   "title": "Guess 85 Animals in 3 Seconds | Easy, Medium, Hard, Impossible",
-   "url": "https://youtu.be/m3sBCTBl_YY",
+   "title": "Adivina 85 animales en 3 segundos | Fácil, medio, difícil, imposible",
+   "url": "https://youtu.be/o026EvzH-_A",
    "privacy": "public",
    "format": "long"
-  },
-  {
-   "title": "Adivina el país sin vocales en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
-   "url": "https://youtu.be/LH7qvGzUNvA",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Guess the Fruit in 5 Seconds #1 · Which One Tricks You? #Shorts",
-   "url": "https://youtu.be/f3YfbrivA9Y",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Adivina la fruta en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
-   "url": "https://youtu.be/I1aCihiIH3w",
-   "privacy": "public",
-   "format": "short"
   },
   {
    "title": "Guess the Animal in 5 Seconds #2 · Can You Get All 6? #Shorts",
@@ -44,29 +26,27 @@
    "url": "https://youtu.be/i8KDIQ8F6BU",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
-  {
-   "title": "Adivina 85 animales en 3 segundos | Fácil, medio, difícil, imposible",
-   "url": "https://youtu.be/o026EvzH-_A",
-   "publish_at": "2026-12-27T15:00:00.000Z"
   },
   {
    "title": "Adivina el animal en 5 segundos #3 · La última es la más difícil #Shorts",
    "url": "https://youtu.be/Gw-Hl5x2paA",
-   "publish_at": "2026-12-27T17:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Guess the Country Without Vowels in 5 Seconds #2 · Can You Get All 6? #Shorts",
    "url": "https://youtu.be/luarKVyDaoc",
-   "publish_at": "2026-12-27T19:30:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Adivina el país sin vocales en 5 segundos #2 · ¿Aciertas todas? #Shorts",
    "url": "https://youtu.be/T_M0lJMWHyM",
-   "publish_at": "2026-12-27T22:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Guess the Fruit in 5 Seconds #2 · Can You Get All 6? #Shorts",
    "url": "https://youtu.be/iO8DUM_mlG4",
@@ -86,7 +66,7 @@
  "uploaded_total": 59,
  "pending": {
   "long": 5,
-  "short": 14
+  "short": 26
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -118,5 +98,10 @@
    "rejected": 16
   }
  },
- "notes": []
+ "notes": [
+  "Error on flagfun-fake-flag-en (short): uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
+  "Error on animals-short-004 (short): uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
+  "Error on flagfun-fake-flag-es (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
+  "Error on es-animals-short-004 (short): uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
+ ]
 }
