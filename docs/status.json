@@ -1,19 +1,13 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-26T23:44:03.703Z",
+ "updated": "2026-12-27T05:38:19.767Z",
  "published_today": [
   {
    "title": "Guess 85 Animals in 3 Seconds | Easy, Medium, Hard, Impossible",
    "url": "https://youtu.be/m3sBCTBl_YY",
    "privacy": "public",
    "format": "long"
-  },
-  {
-   "title": "Adivina el país por su tradición de Año Nuevo 🎆 ¿Las sabes todas? #Shorts",
-   "url": "https://youtu.be/pMa1ZoaPMKk",
-   "privacy": "public",
-   "format": "short"
   },
   {
    "title": "New Year Around the World 🎆 Guess the Country in 5 Seconds #Shorts",
@@ -44,14 +38,15 @@
    "url": "https://youtu.be/I1aCihiIH3w",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Guess the Animal in 5 Seconds #2 · Can You Get All 6? #Shorts",
    "url": "https://youtu.be/y9V35KrnCdY",
-   "publish_at": "2026-12-27T00:30:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Adivina el animal en 5 segundos #2 · ¿Aciertas todas? #Shorts",
    "url": "https://youtu.be/0KxwIGErUZU",
@@ -81,12 +76,17 @@
    "title": "Adivina el país sin vocales en 5 segundos #2 · ¿Aciertas todas? #Shorts",
    "url": "https://youtu.be/T_M0lJMWHyM",
    "publish_at": "2026-12-27T22:00:00.000Z"
+  },
+  {
+   "title": "Guess the Fruit in 5 Seconds #2 · Can You Get All 6? #Shorts",
+   "url": "https://youtu.be/iO8DUM_mlG4",
+   "publish_at": "2026-12-28T00:30:00.000Z"
   }
  ],
- "uploaded_total": 56,
+ "uploaded_total": 57,
  "pending": {
   "long": 6,
-  "short": 16
+  "short": 15
  },
  "thumbnails_pending": 0,
  "catalog": {

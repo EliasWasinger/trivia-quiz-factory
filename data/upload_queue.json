@@ -182,12 +182,6 @@
    "auto": true
   },
   {
-   "episode": "data/episodes/fruits-short-002.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/es-fruits-short-002.json",
    "format": "short",
    "added": "2026-12-24",
@@ -886,6 +880,18 @@
    "uploaded_at": "2026-12-26T23:44:02.925Z",
    "title": "Adivina el país sin vocales en 5 segundos #2 · ¿Aciertas todas? #Shorts",
    "date": "2026-12-26"
+  },
+  {
+   "episode": "data/episodes/fruits-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "iO8DUM_mlG4",
+   "publish_at": "2026-12-28T00:30:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-27T05:38:18.827Z",
+   "title": "Guess the Fruit in 5 Seconds #2 · Can You Get All 6? #Shorts",
+   "date": "2026-12-27"
   }
  ],
  "paused": [
