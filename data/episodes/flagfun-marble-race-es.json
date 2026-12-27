@@ -1,0 +1,75 @@
+{
+ "id": "flagfun-marble-race-es",
+ "theme": "flags",
+ "format": "short",
+ "lang": "es",
+ "title": "8 países, 1 carrera de canicas 🏁 ¡Elige el tuyo antes de que empiece!",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-marble-race-es.mp4",
+  "sha256": "08a450148c9648374052c88d833140eea3d3ec835951f2b5ba339d03f55657d5"
+ },
+ "questions": [
+  {
+   "id": "flag-ar",
+   "answer": "Argentina",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-de",
+   "answer": "Alemania",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-co",
+   "answer": "Colombia",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-mx",
+   "answer": "México",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-jp",
+   "answer": "Japón",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-br",
+   "answer": "Brasil",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-es",
+   "answer": "España",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-us",
+   "answer": "Estados Unidos",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "8 países, 1 carrera de canicas 🏁 ¡Elige el tuyo antes de que empiece! #Shorts",
+  "description": "Ocho países bajan por un tablero de madera: clavos, aspas que giran, rebotes y un final muy reñido. ¿Cuál elegiste?\n\n¿Faltó tu país? ¡Escríbelo en los comentarios para la próxima carrera!\n\nThe Guess Gallery: juegos y quizzes de banderas, países, animales y más.\nSuscríbete: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#carreradecanicas #countryballs #banderas",
+  "tags": [
+   "carrera de canicas",
+   "carrera de países",
+   "canicas de países",
+   "marble race",
+   "countryballs",
+   "banderas del mundo",
+   "carrera de banderas",
+   "banderas animadas",
+   "geografía",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "es",
+  "playlist": "Banderas con vida · Shorts"
+ }
+}

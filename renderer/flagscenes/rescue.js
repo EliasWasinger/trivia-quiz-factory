@@ -1,0 +1,65 @@
+// Mexico builds a bridge over lava to save Argentina: every right flag is a plank. Three choices, the hardest last.
+export const flags = ['mx', 'ar', 'it', 'ie', 'co', 'ec', 'au', 'nz'];
+export default (k) => {
+  const { x, W, H, CX, L, lerp, prog, ease, inout, back, clamp, rnd, blink, mk, circle, rr } = k, I = 2.3, R = 4.7, G = 2.9;
+  const rounds = [{ ask: ['Italy', 'Italia'], set: ['ie', 'it'], ok: 1 }, { ask: ['Colombia', 'Colombia'], set: ['co', 'ec'], ok: 0 }, { ask: ['New Zealand', 'Nueva Zelanda'], set: ['au', 'nz'], ok: 1 }];
+  const Q = I + 3 * R, SNAP = Q + .25, HIT = SNAP + .55, HOME = HIT + 2.1, total = HOME + 2.1, TOP = 1250, slot = [345, 510, 675], ARX = 690, start = 150;
+  const lava = (t) => 1640 - 95 * clamp(t / Q) - (t > HIT ? 30 * prog(t, HIT, .6) : 0);
+
+  // ---- cave, drawn once ----
+  const bg = mk(W, H), g = bg.getContext('2d'); let q = g.createLinearGradient(0, 0, 0, H); [[0, '#120b1f'], [.35, '#2b1230'], [.62, '#6a1d25'], [.82, '#d1481a'], [1, '#ffb52e']].forEach(([a, c]) => q.addColorStop(a, c)); g.fillStyle = q; g.fillRect(0, 0, W, H);
+  for (let l = 0; l < 3; l++) { g.fillStyle = ['#2c1430', '#200e26', '#140919'][l]; for (const s of [0, 1]) { g.beginPath(); const e = s ? W : 0; g.moveTo(e, 0); for (let y = 0; y <= H; y += 70) g.lineTo(e + (s ? -1 : 1) * ((180 - l * 55) + rnd(y + l * 31 + s * 77) * 90 + (l === 0 ? 60 * Math.sin(y / 260 + s) : 0)), y); g.lineTo(e, H); g.fill(); } }
+  g.fillStyle = '#140919'; for (let i = 0; i < 13; i++) { const X = i * 90 - 10, h = 420 + rnd(i) * 80; g.beginPath(); g.moveTo(X - 50, 0); g.lineTo(X + 65, 0); g.lineTo(X + 10 + rnd(i + 4) * 20, h * .28 + 20); g.fill(); }
+  const cliff = mk(330, 800), c = cliff.getContext('2d'); c.beginPath(); c.moveTo(0, 16); c.lineTo(250, 0); c.lineTo(268, 30); for (let y = 90; y <= 800; y += 60) c.lineTo(236 + rnd(y) * 40 - y * .06, y); c.lineTo(0, 800); c.closePath(); q = c.createLinearGradient(0, 0, 0, 640); q.addColorStop(0, '#6d5a63'); q.addColorStop(.25, '#46343f'); q.addColorStop(.75, '#5a2320'); q.addColorStop(1, '#d9541f'); c.fillStyle = q; c.fill(); c.save(); c.clip();
+  for (let i = 0; i < 70; i++) { c.fillStyle = i % 2 ? 'rgba(255,220,200,.07)' : 'rgba(0,0,0,.18)'; c.beginPath(); const a = rnd(i) * 280, b = 30 + rnd(i + 50) * 700, s = 14 + rnd(i + 9) * 40; c.moveTo(a, b); c.lineTo(a + s, b + s * .3); c.lineTo(a + s * .6, b + s); c.lineTo(a - s * .3, b + s * .6); c.fill(); } c.fillStyle = 'rgba(255,214,170,.35)'; c.fillRect(0, 0, 268, 12); c.restore();
+
+  function drawLava(t, front) { const y0 = lava(t) + (front ? 46 : 0); x.save(); const gr = x.createLinearGradient(0, y0 - 20, 0, H); gr.addColorStop(0, front ? '#ff9d2a' : '#ffe07a'); gr.addColorStop(.12, '#ff7a1c'); gr.addColorStop(.55, '#e23b10'); gr.addColorStop(1, '#8d1407'); x.fillStyle = gr; x.beginPath(); x.moveTo(0, H); for (let X = 0; X <= W; X += 20) x.lineTo(X, y0 + 13 * Math.sin(X / 74 + t * (front ? 2.1 : -1.6)) + 7 * Math.sin(X / 31 - t * 2.7)); x.lineTo(W, H); x.fill();
+    if (front) for (let i = 0; i < 9; i++) { const p = (t * .55 + rnd(i)) % 1, X = 60 + rnd(i + 20) * 960, r = (10 + rnd(i + 3) * 24) * Math.sin(p * Math.PI); x.fillStyle = 'rgba(255,226,120,.75)'; circle(X, y0 + 70 + rnd(i + 8) * 170, r); x.fill(); x.fillStyle = 'rgba(200,50,10,.5)'; circle(X + r * .2, y0 + 73 + rnd(i + 8) * 170, r * .6); x.fill(); } x.restore(); }
+  function sparks(t) { x.save(); x.globalCompositeOperation = 'lighter'; for (let i = 0; i < 34; i++) { const p = (t * (.16 + rnd(i) * .2) + rnd(i + 70)) % 1; x.globalAlpha = Math.sin(p * Math.PI) * .8; x.fillStyle = '#ff9a3a'; circle(rnd(i + 12) * W + 30 * Math.sin(t + i), 1650 - p * 1250, 2 + rnd(i + 31) * 4); x.fill(); } x.restore(); }
+  function glow(t) { const y = lava(t), gr = x.createLinearGradient(0, y - 560, 0, y); gr.addColorStop(0, 'rgba(255,120,30,0)'); gr.addColorStop(1, `rgba(255,130,40,${.42 + .06 * Math.sin(t * 5)})`); x.fillStyle = gr; x.fillRect(0, y - 560, W, 580); }
+  function splash(u, X, Y) { if (u <= 0 || u > .9) return; for (let i = 0; i < 18; i++) { const a = -Math.PI * (.15 + .7 * rnd(i)), v = 260 + rnd(i + 5) * 420; x.fillStyle = i % 2 ? '#ffd45a' : '#ff7a1c'; circle(X + Math.cos(a) * v * u, Y + Math.sin(a) * v * u + 900 * u * u, 15 * (1 - u)); x.fill(); } }
+  // A plank with the flag painted on its front edge, held by two chains.
+  function plank(id, X, Y, o = {}) { const { rot = 0, w = 158 } = o; x.save(); x.translate(X, Y); x.rotate(rot); x.shadowColor = 'rgba(0,0,0,.5)'; x.shadowBlur = 16; x.shadowOffsetY = 10; let gr = x.createLinearGradient(0, 0, 0, 34); gr.addColorStop(0, '#d79a57'); gr.addColorStop(1, '#8b5526'); x.fillStyle = gr; rr(-w / 2, 0, w, 34, 8); x.fill(); x.shadowColor = 'transparent'; x.strokeStyle = 'rgba(70,35,10,.55)'; x.lineWidth = 3; for (const j of [11, 22]) { x.beginPath(); x.moveTo(-w / 2 + 8, j); x.lineTo(w / 2 - 8, j + 1); x.stroke(); }
+    x.fillStyle = '#5b3414'; rr(-w / 2 + 6, 30, w - 12, 74, 6); x.fill(); x.drawImage(k.flags[id], -w / 2 + 13, 36, w - 26, 62); x.fillStyle = 'rgba(255,255,255,.12)'; x.fillRect(-w / 2 + 13, 36, w - 26, 20); x.restore(); }
+  const chain = (X, Y, a) => { x.save(); x.globalAlpha = a; x.lineWidth = 7; x.setLineDash([15, 8]); x.strokeStyle = '#2a2027'; for (const s of [-66, 66]) { x.beginPath(); x.moveTo(X + s, 430); x.lineTo(X + s, Y + 6); x.stroke(); } x.restore(); };
+  const hop = (p, h) => 4 * p * (1 - p) * h, RM = 110, foot = (y) => y - RM;
+  // Mexico: hops to a new plank after every answer, then runs home with Argentina on its head.
+  function hero(t) { let X = start, Y = foot(TOP), sq = 0; for (let n = 0; n < 3; n++) { const a = I + n * R + G + .95, p = prog(t, a, .5); if (p > 0) { const from = n ? slot[n - 1] : start; X = lerp(from, slot[n], inout(p)); Y = foot(TOP) - hop(p, 150); if (t > a + .5) sq = .16 * Math.max(0, 1 - (t - a - .5) / .22); } }
+    if (t > HIT) { sq = .34 * Math.max(0, 1 - (t - HIT) / .35); const go = HIT + .45, stops = [slot[2], slot[1], slot[0], start]; for (let n = 0; n < 3; n++) { const p = prog(t, go + n * .48, .42); if (p > 0) { X = lerp(stops[n], stops[n + 1], p); Y = foot(TOP) - hop(p, 95); sq = 0; } } if (t > HOME) sq = .12 * Math.max(0, 1 - (t - HOME) / .3); }
+    return { X, Y, sq }; }
+  const falls = (t) => [HIT + 1.94, HIT + 1.42, HIT + .94]; // time each plank gives way, from the first slot to the last
+  return { total, music: .42, beats: [0, .9, 2.6, 4.4, 5.6, 6.4, 8.5, 10, 13, 14.7, 16, SNAP + .3, HIT + .1, HIT + 1, HIT + 1.7, HOME + .6, total - .1],
+    draw(t) {
+      const n = Math.min(2, Math.max(0, Math.floor((t - I) / R))), u = t - I - n * R, rd = rounds[n], quiz = t >= I && t < Q, rev = quiz && u > G, h = hero(t), shake = (t > SNAP && t < SNAP + .3) || (t > HIT && t < HIT + .3) ? 9 : 0;
+      x.save(); x.translate(shake * Math.sin(t * 90), shake * Math.cos(t * 77)); x.drawImage(bg, 0, 0); drawLava(t, false); glow(t);
+      // Argentina on its rope, which comes down and frays with every question
+      const drop = 40 * clamp(t / Q), sway = Math.sin(t * 1.9) * (.045 + .02 * clamp(t / Q)), snapped = t >= SNAP, len = 520 + drop; let ax = ARX + 30 + Math.sin(sway) * len * .5, ay = 800 + drop, ar = sway * 1.5;
+      if (snapped) { const p = prog(t, SNAP + .25, HIT - SNAP - .25); ax = lerp(ARX + 30, slot[2], p); ay = lerp(800 + drop, foot(TOP) - 205, p * p) + (p ? 0 : 5 * Math.sin(t * 60)); ar = 0; } if (t >= HIT) { ax = h.X; ay = h.Y - 205 + h.sq * 100; ar = t < HOME ? .13 * Math.sin(t * 16) : 0; }
+      if (!snapped) { x.save(); x.lineCap = 'round'; const top = [ARX + 30, 300], thin = 15 - 7 * clamp(t / Q); x.strokeStyle = '#5c3a17'; x.lineWidth = thin + 6; x.beginPath(); x.moveTo(...top); x.lineTo(ax, ay - 100); x.stroke(); x.strokeStyle = '#d9ae6a'; x.lineWidth = thin; x.setLineDash([16, 9]); x.beginPath(); x.moveTo(...top); x.lineTo(ax, ay - 100); x.stroke(); x.setLineDash([]); const N = 2 + 3 * n + (quiz ? 1 : 0); x.lineWidth = 4; for (let i = 0; i < N; i++) { const p = .55 + i * .045, X = lerp(top[0], ax, p), Y = lerp(top[1], ay - 100, p); x.beginPath(); x.moveTo(X, Y); x.quadraticCurveTo(X + (i % 2 ? 26 : -26), Y - 4, X + (i % 2 ? 34 : -34), Y + 20 + 5 * Math.sin(t * 6 + i)); x.stroke(); } x.restore(); }
+      else if (t < SNAP + 1.2) { x.strokeStyle = '#d9ae6a'; x.lineWidth = 11; x.lineCap = 'round'; x.beginPath(); x.moveTo(ARX + 30, 300); x.quadraticCurveTo(ARX + 30 + 80 * Math.sin((t - SNAP) * 14), 440, ARX + 30 + 40 * Math.cos((t - SNAP) * 11), 560); x.stroke(); }
+      x.drawImage(cliff, 0, TOP - 14);
+      // planks already won
+      for (let i = 0; i < 3; i++) { const at = I + i * R + G + .45; if (t < at) { if (t < HIT) { x.save(); x.setLineDash([12, 10]); x.lineWidth = 6; x.strokeStyle = `rgba(255,236,200,${i === n && quiz ? 1 : .45})`; rr(slot[i] - 76, TOP, 152, 34, 8); x.stroke(); x.restore(); } continue; }
+        const f = t - falls(t)[i], Y = f > 0 ? TOP + 1500 * f * f : TOP; if (Y < lava(t) + 60) plank(rounds[i].set[rounds[i].ok], slot[i], Y + (f > -.25 && f < 0 ? 4 * Math.sin(t * 80) : 0), { rot: f > 0 ? f * 1.3 * (i % 2 ? 1 : -1) : 0 }); else splash(f - .42, slot[i], lava(t)); }
+      // the two planks to choose from
+      if (quiz) for (let i = 0; i < 2; i++) { const good = i === rd.ok, X0 = [275, 745][i], inn = back(prog(u, .05 + i * .1, .4)), Y0 = 545, w = 330;
+        if (!rev) { const s = inn * (1 + .02 * Math.sin(t * 5 + i * 2)); x.save(); x.translate(X0, Y0); x.scale(s || .001, s || .001); k.framed(rd.set[i], 0, 0, w); x.restore(); if (inn > .5) { x.fillStyle = k.GOLD; circle(X0 - w / 2 - 6, Y0 - 122, 42); x.fill(); k.text('AB'[i], X0 - w / 2 - 6, Y0 - 120, 54, { fam: 900, color: '#141021', outline: false }); } }
+        else { const r = u - G; if (good) { const p = inout(prog(r, .06, .4)); k.framed(rd.set[i], lerp(X0, slot[n], p), lerp(Y0, TOP + 40, p), lerp(w, 132, p), { glow: k.GREEN, alpha: p >= 1 ? 0 : 1 }); } else { const Y = Y0 + 1500 * r * r; if (Y < lava(t) + 40) k.framed(rd.set[i], X0, Y, w * (1 - r * .35), { rot: r * (i ? 1.4 : -1.4), glow: k.RED }); else splash(r - .84, X0, lava(t)); } } }
+      // characters
+      const danger = t < SNAP, scared = !snapped || t < HIT, hy = h.Y;
+      k.ball('mx', h.X, hy, RM, { shadow: t < HIT || t > HOME ? TOP + 4 : null, look: t < HIT ? [.75, -.45] : t < HOME ? [-.8, .1] : [.1, t < HOME + 1 ? -.7 : -.1], lid: blink(t, 3), mouth: t < HOME ? (rev || t > SNAP ? 'open' : 'o') : 'smile', sq: h.sq + .012 * Math.sin(t * 6), rot: t > HIT + .45 && t < HOME ? -.12 : 0 });
+      k.ball('ar', ax, ay, 112, { look: scared ? [-.6, t < SNAP && Math.sin(t * 1.3) > .4 ? .8 : .35] : [.1, .1], lid: danger ? 0 : t > HOME ? blink(t, 8) : 0, mouth: t < HOME ? 'o' : 'smile', talk: t < 1.9 ? .5 + .5 * Math.abs(Math.sin(t * 11)) : 0, rot: ar, sq: t >= HIT ? .2 * Math.max(0, 1 - (t - HIT) / .3) : 0, brow: 0 });
+      if (danger && t > .1) { x.fillStyle = '#9fe0ff'; for (const s of [-1, 1]) { const p = (t * 1.2 + (s > 0 ? .5 : 0)) % 1; x.save(); x.globalAlpha = 1 - p; x.beginPath(); x.ellipse(ax + s * (108 + p * 40), ay - 80 + p * p * 60, 8, 13, s * -.5, 0, 7); x.fill(); x.restore(); } }
+      if (t < 1.95) k.bubble(L('HELP!', '¡AYUDA!'), ax - 250, ay - 135, prog(t, .05, .25), { size: 78, tail: 130 });
+      drawLava(t, true); sparks(t); if (t > HOME) k.confetti(t - HOME, 330, 900, 80);
+      if (t >= HIT && t < HIT + .8) k.stamp(L('CAUGHT!', '¡LO TIENE!'), CX, 590, prog(t, HIT + .04, .18), k.GREEN, 104); x.restore();
+      // words
+      if (t < I) k.title(L('*Save Argentina*', '*Salva a Argentina*'), L('Pick the right flag', 'Elige la bandera correcta'));
+      else if (quiz) { k.title(L(`Which one is`, '¿Cuál es'), `*${L(...rd.ask)}?*`, u); if (!rev) k.timer(1 - u / G); else k.stamp(L(`It was ${'AB'[rd.ok]}`, `Era la ${'AB'[rd.ok]}`), 340, 840, prog(u, G + .02, .16) * (u < G + 1.5 ? 1 : 0), k.GREEN, 84); }
+      else if (t < HIT) k.title(L('*Oh no...*', '*¡Ay, no!*'), L('The rope!', '¡La cuerda!'), t - Q); else if (t < HOME) k.title(L('*Run, Mexico!*', '*¡Corre, México!*'), '', t - HIT);
+      else k.title(L('Did you get *all 3?*', '¿Acertaste *las 3?*'), L('Who do *we save next?*', '¿A quién *salvamos ahora?*'), t - HOME);
+    },
+    sfx(A) { const { tone, hiss } = A; hiss(0, total - .1, .07, 160, 'lowpass', .2); for (let i = 0; i < 3; i++) tone(.08 + i * .3, 620, 880, .2, .16, 'triangle'); for (let i = 0; i < total * 2; i++) tone(i * .5 + rnd(i) * .3, 90 + rnd(i) * 60, 210, .08, .1);
+      for (let n = 0; n < 3; n++) { const a = I + n * R; A.whoosh(a, .25); for (let i = 0; i < 6; i++) A.tick(a + .4 + i * .42 - (i > 3 ? 0 : 0), 1 + i * .04); A.win(a + G); A.thud(a + G + .46); hiss(a + G + .88, .4, .34, 700, 'lowpass'); A.whoosh(a + G + .95, .3); A.pop(a + G + 1.45, .8); tone(a + 1.6, 120, 90, .5, .1, 'sawtooth'); }
+      hiss(SNAP, .12, .5, 2600); tone(SNAP, 900, 160, HIT - SNAP, .24, 'triangle'); A.thud(HIT); A.pop(HIT + .05); for (let i = 0; i < 3; i++) { A.pop(HIT + .45 + i * .48, 1 + i * .15); A.thud(HIT + .87 + i * .48); hiss(HIT + 1.36 + i * .48, .4, .3, 700, 'lowpass'); } A.win(HOME); A.win(HOME + .4); } };
+};

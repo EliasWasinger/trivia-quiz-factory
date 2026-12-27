@@ -1,0 +1,75 @@
+{
+ "id": "flagfun-marble-race-en",
+ "theme": "flags",
+ "format": "short",
+ "lang": "en",
+ "title": "8 Countries, 1 Marble Race 🏁 Pick Yours Before It Starts!",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-marble-race-en.mp4",
+  "sha256": "deaab1a0a77fe3a8aa15b518e1341ea0a2be5cb30ff63224506f21273b4fc1ed"
+ },
+ "questions": [
+  {
+   "id": "flag-ar",
+   "answer": "Argentina",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-de",
+   "answer": "Germany",
+   "credit": "Flag: User:SKopp, User:Madden, and other users · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-co",
+   "answer": "Colombia",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-mx",
+   "answer": "Mexico",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-jp",
+   "answer": "Japan",
+   "credit": "Flag: Various · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-br",
+   "answer": "Brazil",
+   "credit": "Flag: Raimundo Teixeira Mendes · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-es",
+   "answer": "Spain",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-us",
+   "answer": "United States",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "8 Countries, 1 Marble Race 🏁 Pick Yours Before It Starts! #Shorts",
+  "description": "Eight countries race down a wooden board: pegs, spinning crosses, bumpers and a photo finish. Which one did you pick?\n\nWas your country missing? Write it in the comments for the next race!\n\nThe Guess Gallery: games and quizzes about flags, countries, animals and more.\nSubscribe: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#marblerace #countryballs #flags",
+  "tags": [
+   "marble race",
+   "country marble race",
+   "marble run",
+   "countryballs",
+   "flags of the world",
+   "country race",
+   "marble race countries",
+   "animated flags",
+   "geography",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "en",
+  "playlist": "Flags Come Alive · Shorts"
+ }
+}

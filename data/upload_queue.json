@@ -257,10 +257,20 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/flagfun-marble-race-en.json",
+   "format": "short",
+   "added": "2026-12-27"
+  },
+  {
    "episode": "data/episodes/flags-short-006.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
+  },
+  {
+   "episode": "data/episodes/flagfun-marble-race-es.json",
+   "format": "short",
+   "added": "2026-12-27"
   },
   {
    "episode": "data/episodes/es-flags-short-006.json",
@@ -269,10 +279,20 @@
    "auto": true
   },
   {
+   "episode": "data/episodes/flagfun-rescue-en.json",
+   "format": "short",
+   "added": "2026-12-27"
+  },
+  {
    "episode": "data/episodes/countries-asia-short-001.json",
    "format": "short",
    "added": "2026-12-24",
    "auto": true
+  },
+  {
+   "episode": "data/episodes/flagfun-rescue-es.json",
+   "format": "short",
+   "added": "2026-12-27"
   },
   {
    "episode": "data/episodes/es-countries-asia-short-001.json",

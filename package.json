@@ -9,6 +9,7 @@
     "preview": "node tools/serve.mjs . 8766"
   },
   "dependencies": {
-    "playwright": "1.65.2"
+    "playwright": "1.65.2",
+    "three": "0.188.0"
   }
 }

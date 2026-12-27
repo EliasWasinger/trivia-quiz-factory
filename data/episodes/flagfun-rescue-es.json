@@ -1,0 +1,75 @@
+{
+ "id": "flagfun-rescue-es",
+ "theme": "flags",
+ "format": "short",
+ "lang": "es",
+ "title": "¡Salva a Argentina! Elige la bandera correcta o se corta la cuerda 🌋",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-rescue-es.mp4",
+  "sha256": "0f14e6d00ad7c5c985c07b194e5ac2f058551974624c0b5a7600476d245551a7"
+ },
+ "questions": [
+  {
+   "id": "flag-ar",
+   "answer": "Argentina",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-mx",
+   "answer": "México",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-it",
+   "answer": "Italia",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ie",
+   "answer": "Irlanda",
+   "credit": "Flag: Éire · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-co",
+   "answer": "Colombia",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ec",
+   "answer": "Ecuador",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-nz",
+   "answer": "Nueva Zelanda",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-au",
+   "answer": "Australia",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "¡Salva a Argentina! Elige la bandera correcta o se corta la cuerda 🌋 #Shorts",
+  "description": "Argentina cuelga sobre la lava y México necesita un puente. Elige la bandera correcta tres veces: Italia, Colombia y Nueva Zelanda.\n\n¿Acertaste las 3? ¿A quién salvamos ahora? ¡Escríbelo en los comentarios!\n\nThe Guess Gallery: juegos y quizzes de banderas, países, animales y más.\nSuscríbete: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#banderas #geografia #countryballs",
+  "tags": [
+   "quiz de banderas",
+   "adivina la bandera",
+   "banderas parecidas",
+   "countryballs",
+   "banderas del mundo",
+   "salva al país",
+   "bandera de nueva zelanda o australia",
+   "banderas animadas",
+   "retos",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "es",
+  "playlist": "Banderas con vida · Shorts"
+ }
+}

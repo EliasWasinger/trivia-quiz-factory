@@ -1,0 +1,75 @@
+{
+ "id": "flagfun-rescue-en",
+ "theme": "flags",
+ "format": "short",
+ "lang": "en",
+ "title": "Save Argentina! Pick the Right Flag or the Rope Snaps 🌋",
+ "test_only": false,
+ "created": "2026-12-27",
+ "video": {
+  "release": "flag-shorts",
+  "file": "flagfun-rescue-en.mp4",
+  "sha256": "63a45cf26e0c8a7b342bcc6f35ec32fd92dfdb85ae958c0caadf4217f0425888"
+ },
+ "questions": [
+  {
+   "id": "flag-ar",
+   "answer": "Argentina",
+   "credit": "Flag: Manuel Belgrano · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-mx",
+   "answer": "Mexico",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-it",
+   "answer": "Italy",
+   "credit": "Flag: See below. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ie",
+   "answer": "Ireland",
+   "credit": "Flag: Éire · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-co",
+   "answer": "Colombia",
+   "credit": "Flag: See File history below for details. · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-ec",
+   "answer": "Ecuador",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-nz",
+   "answer": "New Zealand",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "flag-au",
+   "answer": "Australia",
+   "credit": "Flag: Public domain · Wikimedia Commons"
+  }
+ ],
+ "ready": {
+  "title": "Save Argentina! Pick the Right Flag or the Rope Snaps 🌋 #Shorts",
+  "description": "Argentina is hanging over the lava and Mexico needs a bridge. Pick the right flag three times: Italy, Colombia and New Zealand.\n\nDid you get all 3? Who should we save next? Tell us in the comments!\n\nThe Guess Gallery: games and quizzes about flags, countries, animals and more.\nSubscribe: https://www.youtube.com/@TheGuessGallery?sub_confirmation=1\n\n#flags #geography #countryballs",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "similar flags",
+   "countryballs",
+   "flags of the world",
+   "save the country",
+   "new zealand or australia flag",
+   "animated flags",
+   "quiz shorts",
+   "the guess gallery"
+  ],
+  "categoryId": "24",
+  "defaultLanguage": "en",
+  "playlist": "Flags Come Alive · Shorts"
+ }
+}
