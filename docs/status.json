@@ -1,25 +1,13 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-27T05:38:19.767Z",
+ "updated": "2026-12-27T13:14:28.026Z",
  "published_today": [
   {
    "title": "Guess 85 Animals in 3 Seconds | Easy, Medium, Hard, Impossible",
    "url": "https://youtu.be/m3sBCTBl_YY",
    "privacy": "public",
    "format": "long"
-  },
-  {
-   "title": "New Year Around the World 🎆 Guess the Country in 5 Seconds #Shorts",
-   "url": "https://youtu.be/O9IrZj77WXk",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Año Nuevo en el mundo 🎆 Adivina el país en 5 segundos #Shorts",
-   "url": "https://youtu.be/NGH5lKq96cU",
-   "privacy": "public",
-   "format": "short"
   },
   {
    "title": "Adivina el país sin vocales en 5 segundos #1 · ¿Cuál te engaña? #Shorts",
@@ -44,19 +32,21 @@
    "url": "https://youtu.be/y9V35KrnCdY",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Adivina el animal en 5 segundos #2 · ¿Aciertas todas? #Shorts",
    "url": "https://youtu.be/0KxwIGErUZU",
-   "publish_at": "2026-12-27T11:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Guess the Animal in 5 Seconds #3 · The Last One Is the Hardest #Shorts",
    "url": "https://youtu.be/i8KDIQ8F6BU",
-   "publish_at": "2026-12-27T13:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Adivina 85 animales en 3 segundos | Fácil, medio, difícil, imposible",
    "url": "https://youtu.be/o026EvzH-_A",
@@ -81,12 +71,22 @@
    "title": "Guess the Fruit in 5 Seconds #2 · Can You Get All 6? #Shorts",
    "url": "https://youtu.be/iO8DUM_mlG4",
    "publish_at": "2026-12-28T00:30:00.000Z"
+  },
+  {
+   "title": "Adivina la fruta en 5 segundos #2 · ¿Aciertas todas? #Shorts",
+   "url": "https://youtu.be/mxtcyMO9dPE",
+   "publish_at": "2026-12-28T11:00:00.000Z"
+  },
+  {
+   "title": "Can You Guess the Country Without Vowels? | 50 Countries Quiz",
+   "url": "https://youtu.be/cIuMCGsrMpw",
+   "publish_at": "2026-12-28T15:00:00.000Z"
   }
  ],
- "uploaded_total": 57,
+ "uploaded_total": 59,
  "pending": {
-  "long": 6,
-  "short": 15
+  "long": 5,
+  "short": 14
  },
  "thumbnails_pending": 0,
  "catalog": {

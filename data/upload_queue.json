@@ -146,12 +146,6 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/vowels-001.json",
-   "format": "long",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/es-vowels-001.json",
    "format": "long",
    "added": "2026-12-24",
@@ -178,12 +172,6 @@
   {
    "episode": "data/episodes/es-fruits-001.json",
    "format": "long",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/es-fruits-short-002.json",
-   "format": "short",
    "added": "2026-12-24",
    "auto": true
   },
@@ -891,6 +879,30 @@
    "privacy": "public",
    "uploaded_at": "2026-12-27T05:38:18.827Z",
    "title": "Guess the Fruit in 5 Seconds #2 · Can You Get All 6? #Shorts",
+   "date": "2026-12-27"
+  },
+  {
+   "episode": "data/episodes/vowels-001.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "cIuMCGsrMpw",
+   "publish_at": "2026-12-28T15:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-27T13:13:26.711Z",
+   "title": "Can You Guess the Country Without Vowels? | 50 Countries Quiz",
+   "date": "2026-12-27"
+  },
+  {
+   "episode": "data/episodes/es-fruits-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "mxtcyMO9dPE",
+   "publish_at": "2026-12-28T11:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-27T13:14:27.324Z",
+   "title": "Adivina la fruta en 5 segundos #2 · ¿Aciertas todas? #Shorts",
    "date": "2026-12-27"
   }
  ],
