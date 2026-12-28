@@ -139,12 +139,6 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/es-vowels-001.json",
-   "format": "long",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/flags-004.json",
    "format": "long",
    "added": "2026-12-24",
@@ -167,27 +161,6 @@
    "format": "long",
    "added": "2026-12-24",
    "auto": true
-  },
-  {
-   "episode": "data/episodes/flagfun-fake-flag-es.json",
-   "format": "short",
-   "added": "2026-12-27"
-  },
-  {
-   "episode": "data/episodes/flagfun-more-color-en.json",
-   "format": "short",
-   "added": "2026-12-27"
-  },
-  {
-   "episode": "data/episodes/countries-easy-short-002.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
-   "episode": "data/episodes/flagfun-more-color-es.json",
-   "format": "short",
-   "added": "2026-12-27"
   },
   {
    "episode": "data/episodes/es-countries-easy-short-002.json",
@@ -974,6 +947,63 @@
    "privacy": "public",
    "uploaded_at": "2026-12-28T06:14:00.435Z",
    "title": "One of These Flags Is FAKE 🚩 Can You Spot All 3? #Shorts",
+   "date": "2026-12-28"
+  },
+  {
+   "episode": "data/episodes/es-vowels-001.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "CF-TpdVzZEY",
+   "publish_at": "2026-12-29T15:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-28T16:40:23.532Z",
+   "title": "¿Adivinas el país sin vocales? | 50 países",
+   "date": "2026-12-28"
+  },
+  {
+   "episode": "data/episodes/flagfun-fake-flag-es.json",
+   "format": "short",
+   "added": "2026-12-27",
+   "video_id": "5iAxaPuEF6k",
+   "publish_at": "2026-12-28T22:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-28T16:40:37.411Z",
+   "title": "Una de estas banderas es FALSA 🚩 ¿Encuentras las 3? #Shorts",
+   "date": "2026-12-28"
+  },
+  {
+   "episode": "data/episodes/flagfun-more-color-en.json",
+   "format": "short",
+   "added": "2026-12-27",
+   "video_id": "NdY0P71gzDk",
+   "publish_at": "2026-12-29T13:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-28T16:40:47.992Z",
+   "title": "Which Flag Has MORE Blue, Red or Green? 🎨 The Last One Is Close #Shorts",
+   "date": "2026-12-28"
+  },
+  {
+   "episode": "data/episodes/countries-easy-short-002.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "aePCwsC74KY",
+   "publish_at": "2026-12-29T17:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-28T16:41:34.317Z",
+   "title": "Guess the Country in 5 Seconds · Easy #2 · Can You Get All 6? #Shorts",
+   "date": "2026-12-28"
+  },
+  {
+   "episode": "data/episodes/flagfun-more-color-es.json",
+   "format": "short",
+   "added": "2026-12-27",
+   "video_id": "c8p-1pAA1Ew",
+   "publish_at": "2026-12-29T22:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-28T16:41:37.967Z",
+   "title": "¿Qué bandera tiene MÁS azul, rojo o verde? 🎨 La última es difícil #Shorts",
    "date": "2026-12-28"
   }
  ],
