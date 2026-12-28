@@ -1,7 +1,7 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-27T23:57:18.311Z",
+ "updated": "2026-12-28T00:04:32.213Z",
  "published_today": [
   {
    "title": "Adivina 85 animales en 3 segundos | Fácil, medio, difícil, imposible",
@@ -66,12 +66,17 @@
    "title": "Guess the Animal in 5 Seconds #4 · No Pausing! #Shorts",
    "url": "https://youtu.be/aPEdIyS7JKI",
    "publish_at": "2026-12-28T17:00:00.000Z"
+  },
+  {
+   "title": "Adivina el animal en 5 segundos #4 · ¡Sin pausar! #Shorts",
+   "url": "https://youtu.be/GlBT0Lu88VE",
+   "publish_at": "2026-12-29T00:30:00.000Z"
   }
  ],
- "uploaded_total": 60,
+ "uploaded_total": 61,
  "pending": {
   "long": 5,
-  "short": 25
+  "short": 24
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -105,7 +110,6 @@
  },
  "notes": [
   "Error on flagfun-fake-flag-en (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
-  "Error on flagfun-fake-flag-es (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
-  "Error on es-animals-short-004 (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
+  "Error on flagfun-fake-flag-es (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
  ]
 }
