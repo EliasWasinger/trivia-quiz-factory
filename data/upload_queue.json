@@ -163,11 +163,6 @@
    "auto": true
   },
   {
-   "episode": "data/episodes/flagfun-rooster-en.json",
-   "format": "short",
-   "added": "2026-12-27"
-  },
-  {
    "episode": "data/episodes/flags-medium-short-001.json",
    "format": "short",
    "added": "2026-12-24",
@@ -1010,6 +1005,17 @@
    "privacy": "public",
    "uploaded_at": "2026-12-29T01:49:58.162Z",
    "title": "Adivina el país en 5 segundos · Fácil #2 · ¿Aciertas todas? #Shorts",
+   "date": "2026-12-29"
+  },
+  {
+   "episode": "data/episodes/flagfun-rooster-en.json",
+   "format": "short",
+   "added": "2026-12-27",
+   "video_id": "k3Pd_eV1ZLw",
+   "publish_at": "2026-12-30T13:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-29T09:28:33.273Z",
+   "title": "Same Rooster, 8 Countries 🐓 Wait for Vietnam! #Shorts",
    "date": "2026-12-29"
   }
  ],

@@ -1,7 +1,7 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-29T01:49:58.216Z",
+ "updated": "2026-12-29T09:28:34.072Z",
  "published_today": [
   {
    "title": "Can You Guess the Country Without Vowels? | 50 Countries Quiz",
@@ -65,12 +65,17 @@
    "title": "Adivina el país en 5 segundos · Fácil #2 · ¿Aciertas todas? #Shorts",
    "url": "https://youtu.be/0tu7weqBNeE",
    "publish_at": "2026-12-30T00:30:00.000Z"
+  },
+  {
+   "title": "Same Rooster, 8 Countries 🐓 Wait for Vietnam! #Shorts",
+   "url": "https://youtu.be/k3Pd_eV1ZLw",
+   "publish_at": "2026-12-30T13:00:00.000Z"
   }
  ],
- "uploaded_total": 68,
+ "uploaded_total": 69,
  "pending": {
   "long": 4,
-  "short": 18
+  "short": 17
  },
  "thumbnails_pending": 0,
  "catalog": {
