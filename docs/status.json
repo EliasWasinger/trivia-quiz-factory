@@ -1,32 +1,8 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-28T16:41:38.494Z",
+ "updated": "2026-12-29T01:49:58.216Z",
  "published_today": [
-  {
-   "title": "Adivina el animal en 5 segundos #3 · La última es la más difícil #Shorts",
-   "url": "https://youtu.be/Gw-Hl5x2paA",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Guess the Country Without Vowels in 5 Seconds #2 · Can You Get All 6? #Shorts",
-   "url": "https://youtu.be/luarKVyDaoc",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Adivina el país sin vocales en 5 segundos #2 · ¿Aciertas todas? #Shorts",
-   "url": "https://youtu.be/T_M0lJMWHyM",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Guess the Fruit in 5 Seconds #2 · Can You Get All 6? #Shorts",
-   "url": "https://youtu.be/iO8DUM_mlG4",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Can You Guess the Country Without Vowels? | 50 Countries Quiz",
    "url": "https://youtu.be/cIuMCGsrMpw",
@@ -40,28 +16,31 @@
    "format": "short"
   },
   {
+   "title": "Guess the Animal in 5 Seconds #4 · No Pausing! #Shorts",
+   "url": "https://youtu.be/aPEdIyS7JKI",
+   "privacy": "public",
+   "format": "short"
+  },
+  {
+   "title": "Adivina el animal en 5 segundos #4 · ¡Sin pausar! #Shorts",
+   "url": "https://youtu.be/GlBT0Lu88VE",
+   "privacy": "public",
+   "format": "short"
+  },
+  {
    "title": "One of These Flags Is FAKE 🚩 Can You Spot All 3? #Shorts",
    "url": "https://youtu.be/QGqWMSma8qQ",
+   "privacy": "public",
+   "format": "short"
+  },
+  {
+   "title": "Una de estas banderas es FALSA 🚩 ¿Encuentras las 3? #Shorts",
+   "url": "https://youtu.be/5iAxaPuEF6k",
    "privacy": "public",
    "format": "short"
   }
  ],
  "scheduled_next": [
-  {
-   "title": "Guess the Animal in 5 Seconds #4 · No Pausing! #Shorts",
-   "url": "https://youtu.be/aPEdIyS7JKI",
-   "publish_at": "2026-12-28T17:00:00.000Z"
-  },
-  {
-   "title": "Una de estas banderas es FALSA 🚩 ¿Encuentras las 3? #Shorts",
-   "url": "https://youtu.be/5iAxaPuEF6k",
-   "publish_at": "2026-12-28T22:00:00.000Z"
-  },
-  {
-   "title": "Adivina el animal en 5 segundos #4 · ¡Sin pausar! #Shorts",
-   "url": "https://youtu.be/GlBT0Lu88VE",
-   "publish_at": "2026-12-29T00:30:00.000Z"
-  },
   {
    "title": "Which Flag Has MORE Blue, Red or Green? 🎨 The Last One Is Close #Shorts",
    "url": "https://youtu.be/NdY0P71gzDk",
@@ -81,12 +60,17 @@
    "title": "¿Qué bandera tiene MÁS azul, rojo o verde? 🎨 La última es difícil #Shorts",
    "url": "https://youtu.be/c8p-1pAA1Ew",
    "publish_at": "2026-12-29T22:00:00.000Z"
+  },
+  {
+   "title": "Adivina el país en 5 segundos · Fácil #2 · ¿Aciertas todas? #Shorts",
+   "url": "https://youtu.be/0tu7weqBNeE",
+   "publish_at": "2026-12-30T00:30:00.000Z"
   }
  ],
- "uploaded_total": 67,
+ "uploaded_total": 68,
  "pending": {
   "long": 4,
-  "short": 19
+  "short": 18
  },
  "thumbnails_pending": 0,
  "catalog": {
