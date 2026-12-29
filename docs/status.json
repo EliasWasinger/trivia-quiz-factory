@@ -1,26 +1,8 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-29T09:28:34.072Z",
+ "updated": "2026-12-29T17:58:23.718Z",
  "published_today": [
-  {
-   "title": "Can You Guess the Country Without Vowels? | 50 Countries Quiz",
-   "url": "https://youtu.be/cIuMCGsrMpw",
-   "privacy": "public",
-   "format": "long"
-  },
-  {
-   "title": "Adivina la fruta en 5 segundos #2 · ¿Aciertas todas? #Shorts",
-   "url": "https://youtu.be/mxtcyMO9dPE",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "Guess the Animal in 5 Seconds #4 · No Pausing! #Shorts",
-   "url": "https://youtu.be/aPEdIyS7JKI",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Adivina el animal en 5 segundos #4 · ¡Sin pausar! #Shorts",
    "url": "https://youtu.be/GlBT0Lu88VE",
@@ -28,34 +10,31 @@
    "format": "short"
   },
   {
-   "title": "One of These Flags Is FAKE 🚩 Can You Spot All 3? #Shorts",
-   "url": "https://youtu.be/QGqWMSma8qQ",
+   "title": "¿Adivinas el país sin vocales? | 50 países",
+   "url": "https://youtu.be/CF-TpdVzZEY",
    "privacy": "public",
-   "format": "short"
+   "format": "long"
   },
   {
    "title": "Una de estas banderas es FALSA 🚩 ¿Encuentras las 3? #Shorts",
    "url": "https://youtu.be/5iAxaPuEF6k",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Which Flag Has MORE Blue, Red or Green? 🎨 The Last One Is Close #Shorts",
    "url": "https://youtu.be/NdY0P71gzDk",
-   "publish_at": "2026-12-29T13:00:00.000Z"
-  },
-  {
-   "title": "¿Adivinas el país sin vocales? | 50 países",
-   "url": "https://youtu.be/CF-TpdVzZEY",
-   "publish_at": "2026-12-29T15:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Guess the Country in 5 Seconds · Easy #2 · Can You Get All 6? #Shorts",
    "url": "https://youtu.be/aePCwsC74KY",
-   "publish_at": "2026-12-29T17:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "¿Qué bandera tiene MÁS azul, rojo o verde? 🎨 La última es difícil #Shorts",
    "url": "https://youtu.be/c8p-1pAA1Ew",
@@ -107,5 +86,8 @@
    "rejected": 16
   }
  },
- "notes": []
+ "notes": [
+  "Error on flags-medium-short-001 (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
+  "Error on flagfun-rooster-es (short): uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
+ ]
 }
