@@ -1,20 +1,8 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-30T14:13:18.549Z",
+ "updated": "2026-12-30T20:46:30.758Z",
  "published_today": [
-  {
-   "title": "¿Adivinas el país sin vocales? | 50 países",
-   "url": "https://youtu.be/CF-TpdVzZEY",
-   "privacy": "public",
-   "format": "long"
-  },
-  {
-   "title": "Guess the Country in 5 Seconds · Easy #2 · Can You Get All 6? #Shorts",
-   "url": "https://youtu.be/aePCwsC74KY",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "¿Qué bandera tiene MÁS azul, rojo o verde? 🎨 La última es difícil #Shorts",
    "url": "https://youtu.be/c8p-1pAA1Ew",
@@ -32,14 +20,15 @@
    "url": "https://youtu.be/k3Pd_eV1ZLw",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Guess the Flag in 5 Seconds · Medium #1 · Which One Tricks You? #Shorts",
    "url": "https://youtu.be/vb8CzmtCl-E",
-   "publish_at": "2026-12-30T17:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "El mismo gallo en 8 países 🐓 ¡Espera a Vietnam! #Shorts",
    "url": "https://youtu.be/8I-jviXQq-I",
@@ -96,5 +85,8 @@
    "rejected": 16
   }
  },
- "notes": []
+ "notes": [
+  "Error on flagfun-who-left-es (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
+  "Error on es-countries-short-006 (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
+ ]
 }
