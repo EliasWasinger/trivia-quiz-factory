@@ -1,19 +1,13 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-30T06:24:20.549Z",
+ "updated": "2026-12-30T14:13:18.549Z",
  "published_today": [
   {
    "title": "¿Adivinas el país sin vocales? | 50 países",
    "url": "https://youtu.be/CF-TpdVzZEY",
    "privacy": "public",
    "format": "long"
-  },
-  {
-   "title": "Which Flag Has MORE Blue, Red or Green? 🎨 The Last One Is Close #Shorts",
-   "url": "https://youtu.be/NdY0P71gzDk",
-   "privacy": "public",
-   "format": "short"
   },
   {
    "title": "Guess the Country in 5 Seconds · Easy #2 · Can You Get All 6? #Shorts",
@@ -32,29 +26,45 @@
    "url": "https://youtu.be/0tu7weqBNeE",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Same Rooster, 8 Countries 🐓 Wait for Vietnam! #Shorts",
    "url": "https://youtu.be/k3Pd_eV1ZLw",
-   "publish_at": "2026-12-30T13:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Guess the Flag in 5 Seconds · Medium #1 · Which One Tricks You? #Shorts",
    "url": "https://youtu.be/vb8CzmtCl-E",
    "publish_at": "2026-12-30T17:00:00.000Z"
   },
   {
+   "title": "El mismo gallo en 8 países 🐓 ¡Espera a Vietnam! #Shorts",
+   "url": "https://youtu.be/8I-jviXQq-I",
+   "publish_at": "2026-12-30T22:00:00.000Z"
+  },
+  {
    "title": "Adivina la bandera en 5 segundos · Medio #1 · ¿Cuál te engaña? #Shorts",
    "url": "https://youtu.be/cyFGuUeUoCs",
    "publish_at": "2026-12-31T00:30:00.000Z"
+  },
+  {
+   "title": "Memorize the Flags… Who LEFT When the Lights Went Out? 👀 #Shorts",
+   "url": "https://youtu.be/H4EZ5f2UsIM",
+   "publish_at": "2026-12-31T13:00:00.000Z"
+  },
+  {
+   "title": "Guess the Country in 5 Seconds #6 · Beat the Clock #Shorts",
+   "url": "https://youtu.be/O5zYu5iBFgM",
+   "publish_at": "2026-12-31T17:00:00.000Z"
   }
  ],
- "uploaded_total": 71,
+ "uploaded_total": 74,
  "pending": {
   "long": 4,
-  "short": 15
+  "short": 12
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -86,7 +96,5 @@
    "rejected": 16
   }
  },
- "notes": [
-  "Error on flagfun-rooster-es (short): uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
- ]
+ "notes": []
 }

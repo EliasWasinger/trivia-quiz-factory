@@ -163,22 +163,6 @@
    "auto": true
   },
   {
-   "episode": "data/episodes/flagfun-rooster-es.json",
-   "format": "short",
-   "added": "2026-12-27"
-  },
-  {
-   "episode": "data/episodes/flagfun-who-left-en.json",
-   "format": "short",
-   "added": "2026-12-27"
-  },
-  {
-   "episode": "data/episodes/countries-short-006.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/flagfun-who-left-es.json",
    "format": "short",
    "added": "2026-12-27"
@@ -1028,6 +1012,40 @@
    "privacy": "public",
    "uploaded_at": "2026-12-30T06:11:42.189Z",
    "title": "Guess the Flag in 5 Seconds · Medium #1 · Which One Tricks You? #Shorts",
+   "date": "2026-12-30"
+  },
+  {
+   "episode": "data/episodes/flagfun-rooster-es.json",
+   "format": "short",
+   "added": "2026-12-27",
+   "video_id": "8I-jviXQq-I",
+   "publish_at": "2026-12-30T22:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-30T14:12:18.637Z",
+   "title": "El mismo gallo en 8 países 🐓 ¡Espera a Vietnam! #Shorts",
+   "date": "2026-12-30"
+  },
+  {
+   "episode": "data/episodes/flagfun-who-left-en.json",
+   "format": "short",
+   "added": "2026-12-27",
+   "video_id": "H4EZ5f2UsIM",
+   "publish_at": "2026-12-31T13:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-30T14:12:24.303Z",
+   "title": "Memorize the Flags… Who LEFT When the Lights Went Out? 👀 #Shorts",
+   "date": "2026-12-30"
+  },
+  {
+   "episode": "data/episodes/countries-short-006.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "O5zYu5iBFgM",
+   "publish_at": "2026-12-31T17:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-30T14:13:16.583Z",
+   "title": "Guess the Country in 5 Seconds #6 · Beat the Clock #Shorts",
    "date": "2026-12-30"
   }
  ],
