@@ -1,7 +1,7 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-30T06:17:58.648Z",
+ "updated": "2026-12-30T06:24:20.549Z",
  "published_today": [
   {
    "title": "¿Adivinas el país sin vocales? | 50 países",
@@ -87,6 +87,6 @@
   }
  },
  "notes": [
-  "Error on flagfun-rooster-es (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
+  "Error on flagfun-rooster-es (short): uploads list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
  ]
 }
