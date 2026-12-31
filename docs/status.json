@@ -1,7 +1,7 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-31T02:51:43.662Z",
+ "updated": "2026-12-31T12:17:02.667Z",
  "published_today": [
   {
    "title": "Same Rooster, 8 Countries 🐓 Wait for Vietnam! #Shorts",
@@ -38,12 +38,32 @@
    "title": "Guess the Country in 5 Seconds #6 · Beat the Clock #Shorts",
    "url": "https://youtu.be/O5zYu5iBFgM",
    "publish_at": "2026-12-31T17:00:00.000Z"
+  },
+  {
+   "title": "Memoriza las banderas… ¿Quién SE FUE cuando se apagó la luz? 👀 #Shorts",
+   "url": "https://youtu.be/-tBDt9orxlQ",
+   "publish_at": "2026-12-31T22:00:00.000Z"
+  },
+  {
+   "title": "Adivina el país en 5 segundos #6 · Contra el reloj #Shorts",
+   "url": "https://youtu.be/biyvFwGn8yo",
+   "publish_at": "2027-01-01T00:30:00.000Z"
+  },
+  {
+   "title": "8 Countries, 1 Marble Race 🏁 Pick Yours Before It Starts! #Shorts",
+   "url": "https://youtu.be/vNxZ9l1FPdI",
+   "publish_at": "2027-01-01T13:00:00.000Z"
+  },
+  {
+   "title": "Guess the Flag in 5 Seconds #6 · Beat the Clock #Shorts",
+   "url": "https://youtu.be/ZVdAoMk-1wg",
+   "publish_at": "2027-01-01T17:00:00.000Z"
   }
  ],
- "uploaded_total": 74,
+ "uploaded_total": 78,
  "pending": {
   "long": 4,
-  "short": 12
+  "short": 8
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -75,8 +95,5 @@
    "rejected": 16
   }
  },
- "notes": [
-  "Error on flagfun-who-left-es (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\",
-  "Error on es-countries-short-006 (short): channels.list: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-started#quota\\\"\\u003equota\\u003c/a\\u003e.\",\n    \"errors\": [\n      {\n        \"message\": \"The request cannot be completed because you have exceeded your \\"
- ]
+ "notes": []
 }
