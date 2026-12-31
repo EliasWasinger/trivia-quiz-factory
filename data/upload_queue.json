@@ -163,17 +163,6 @@
    "auto": true
   },
   {
-   "episode": "data/episodes/flagfun-marble-race-es.json",
-   "format": "short",
-   "added": "2026-12-27"
-  },
-  {
-   "episode": "data/episodes/es-flags-short-006.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/flagfun-rescue-en.json",
    "format": "short",
    "added": "2026-12-27"
@@ -1070,6 +1059,29 @@
    "privacy": "public",
    "uploaded_at": "2026-12-31T12:17:01.358Z",
    "title": "Guess the Flag in 5 Seconds #6 · Beat the Clock #Shorts",
+   "date": "2026-12-31"
+  },
+  {
+   "episode": "data/episodes/flagfun-marble-race-es.json",
+   "format": "short",
+   "added": "2026-12-27",
+   "video_id": "sP70T_hnkv4",
+   "publish_at": "2027-01-01T22:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-31T19:50:24.275Z",
+   "title": "8 países, 1 carrera de canicas 🏁 ¡Elige el tuyo antes de que empiece! #Shorts",
+   "date": "2026-12-31"
+  },
+  {
+   "episode": "data/episodes/es-flags-short-006.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "k8ZNBChGsbk",
+   "publish_at": "2027-01-02T00:30:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2026-12-31T19:51:26.450Z",
+   "title": "Adivina la bandera en 5 segundos #6 · Contra el reloj #Shorts",
    "date": "2026-12-31"
   }
  ],
