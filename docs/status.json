@@ -1,14 +1,8 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2027-01-01T18:11:48.555Z",
+ "updated": "2027-01-01T23:32:46.671Z",
  "published_today": [
-  {
-   "title": "Memoriza las banderas… ¿Quién SE FUE cuando se apagó la luz? 👀 #Shorts",
-   "url": "https://youtu.be/-tBDt9orxlQ",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Adivina el país en 5 segundos #6 · Contra el reloj #Shorts",
    "url": "https://youtu.be/biyvFwGn8yo",
@@ -26,14 +20,15 @@
    "url": "https://youtu.be/ZVdAoMk-1wg",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "8 países, 1 carrera de canicas 🏁 ¡Elige el tuyo antes de que empiece! #Shorts",
    "url": "https://youtu.be/sP70T_hnkv4",
-   "publish_at": "2027-01-01T22:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Adivina la bandera en 5 segundos #6 · Contra el reloj #Shorts",
    "url": "https://youtu.be/k8ZNBChGsbk",
@@ -58,12 +53,17 @@
    "title": "¡Salva a Argentina! Elige la bandera correcta o se corta la cuerda 🌋 #Shorts",
    "url": "https://youtu.be/ApDjaQm3v_g",
    "publish_at": "2027-01-02T22:00:00.000Z"
+  },
+  {
+   "title": "Adivina el país en 5 segundos · Asia #1 · ¿Cuál te engaña? #Shorts",
+   "url": "https://youtu.be/69WmgqtzW3Q",
+   "publish_at": "2027-01-03T00:30:00.000Z"
   }
  ],
- "uploaded_total": 84,
+ "uploaded_total": 85,
  "pending": {
   "long": 3,
-  "short": 3
+  "short": 4
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -95,5 +95,8 @@
    "rejected": 16
   }
  },
- "notes": []
+ "notes": [
+  "Queued new episode countries-short-007 (short).",
+  "Queued new episode es-countries-short-007 (short)."
+ ]
 }

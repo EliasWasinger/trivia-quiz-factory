@@ -1,0 +1,154 @@
+{
+ "id": "countries-short-007",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "series": "Guess the Country",
+ "title": "Guess the Country by Its Shape | 6 Countries Quiz",
+ "level": null,
+ "region": null,
+ "created": "2027-01-01",
+ "test_only": false,
+ "credits": [
+  "Serbia: Map data: Natural Earth · public domain",
+  "Bangladesh: Map data: Natural Earth · public domain",
+  "Ethiopia: Map data: Natural Earth · public domain",
+  "Romania: Map data: Natural Earth · public domain",
+  "Venezuela: Map data: Natural Earth · public domain",
+  "Bosnia and Herzegovina: Map data: Natural Earth · public domain"
+ ],
+ "questions": [
+  {
+   "id": "country-rs",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/rs-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/rs-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Spain",
+    "Albania",
+    "Serbia",
+    "Bosnia and Herzegovina"
+   ],
+   "correct": 2,
+   "answer": "Serbia",
+   "fact": "About 7 million people live in Serbia.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-bd",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/bd-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/bd-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Sri Lanka",
+    "Bangladesh",
+    "Nepal",
+    "Maldives"
+   ],
+   "correct": 1,
+   "answer": "Bangladesh",
+   "fact": "Most of it lies on the largest river delta in the world.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-et",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/et-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/et-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Madagascar",
+    "Somalia",
+    "Zimbabwe",
+    "Ethiopia"
+   ],
+   "correct": 3,
+   "answer": "Ethiopia",
+   "fact": "It is the landlocked country with the most people.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ro",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ro-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ro-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Belarus",
+    "Romania",
+    "Bulgaria",
+    "Czech Republic"
+   ],
+   "correct": 1,
+   "answer": "Romania",
+   "fact": "The Danube ends its journey here, in a huge delta on the Black Sea.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ve",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ve-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ve-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Suriname",
+    "Brazil",
+    "Venezuela",
+    "Colombia"
+   ],
+   "correct": 2,
+   "answer": "Venezuela",
+   "fact": "Angel Falls, the highest waterfall in the world, is here.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ba",
+   "theme": "countries",
+   "question": "Which country has this shape?",
+   "image": "/assets/countries/ba-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ba-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Spain",
+    "North Macedonia",
+    "Italy",
+    "Bosnia and Herzegovina"
+   ],
+   "correct": 3,
+   "answer": "Bosnia and Herzegovina",
+   "fact": "Its coast is only about 20 km long.",
+   "credit": "Map data: Natural Earth · public domain",
+   "qa": "approved"
+  }
+ ]
+}

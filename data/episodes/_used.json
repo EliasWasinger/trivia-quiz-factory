@@ -256,7 +256,13 @@
   "country-my",
   "country-sg",
   "country-kh",
-  "country-lb"
+  "country-lb",
+  "country-rs",
+  "country-bd",
+  "country-et",
+  "country-ro",
+  "country-ve",
+  "country-ba"
  ],
  "food": [],
  "celebs": [],
@@ -528,12 +534,6 @@
   "vowels-pt"
  ],
  "_recent_short": [
-  "Lion",
-  "Tiger",
-  "Bald Eagle",
-  "Polar Bear",
-  "Koala",
-  "Hippopotamus",
   "African Elephant",
   "Ostrich",
   "Cheetah",
@@ -563,7 +563,13 @@
   "Mango",
   "Avocado",
   "Coconut",
-  "Papaya"
+  "Papaya",
+  "Serbia",
+  "Bangladesh",
+  "Ethiopia",
+  "Romania",
+  "Venezuela",
+  "Bosnia and Herzegovina"
  ],
  "animals": [
   "animals-lion",

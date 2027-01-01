@@ -1,0 +1,208 @@
+{
+ "id": "es-countries-short-007",
+ "channel": "The Guess Gallery",
+ "theme": "countries",
+ "format": "short",
+ "lang": "es",
+ "series": "Adivina el país",
+ "title": "Adivina el país por su forma | 6 países",
+ "level": null,
+ "region": null,
+ "created": "2027-01-01",
+ "test_only": false,
+ "ui": {
+  "lang": "es",
+  "question": "Pregunta",
+  "didYouKnow": "¿Sabías que…?",
+  "unit": "Países",
+  "seconds": "5 segundos por pregunta",
+  "order": "de fácil a difícil",
+  "all": "Las",
+  "ranks": [
+   "Turista",
+   "Navegante",
+   "Cartógrafo",
+   "Genio de la geografía"
+  ],
+  "outroTitle": "¿Cuántas acertaste?",
+  "next": "Juega la próxima galería ▸",
+  "cta": "Deja tu puntaje en los comentarios",
+  "thumbSmall": "¿Las sabes todas?"
+ },
+ "meta": {
+  "lang": "es",
+  "title": "Adivina el país por su forma | 6 países",
+  "shortTitle": "Adivina el país en 5 segundos #7 · ¿Fallas alguna? #Shorts",
+  "hook": "¿Puedes reconocer 6 países solo por su forma? Tienes 5 segundos por pregunta. Pausa si necesitas más tiempo y cuéntanos tu puntaje en los comentarios.",
+  "chapters": "Capítulos",
+  "intro": "Inicio",
+  "score": "Tu puntaje",
+  "block": 10,
+  "blocks": [
+   "Fácil",
+   "Medio",
+   "Difícil",
+   "Experto",
+   "Leyenda"
+  ],
+  "unitChapter": "Preguntas",
+  "creditsHead": "Créditos de las imágenes (reales y de uso libre; también se ven en pantalla)",
+  "creditsAll": "Lista completa con enlaces",
+  "channelLine": "The Guess Gallery: juegos de adivinar con banderas, países, animales, frutas y más.",
+  "subscribe": "Suscríbete para jugar la próxima galería",
+  "hashtags": "#quiz #trivia #geografia",
+  "tags": [
+   "adivina el país",
+   "quiz de países",
+   "países del mundo",
+   "quiz de geografía",
+   "quiz de mapas",
+   "quiz en español",
+   "trivia en español",
+   "juego de adivinar"
+  ],
+  "playlist": "Adivina el país (español)"
+ },
+ "credits": [
+  "Serbia: Mapa: Natural Earth · dominio público",
+  "Bangladés: Mapa: Natural Earth · dominio público",
+  "Etiopía: Mapa: Natural Earth · dominio público",
+  "Rumania: Mapa: Natural Earth · dominio público",
+  "Venezuela: Mapa: Natural Earth · dominio público",
+  "Bosnia y Herzegovina: Mapa: Natural Earth · dominio público"
+ ],
+ "questions": [
+  {
+   "id": "country-rs",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/rs-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/rs-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "España",
+    "Albania",
+    "Serbia",
+    "Bosnia y Herzegovina"
+   ],
+   "correct": 2,
+   "answer": "Serbia",
+   "fact": "Viven allí unos 7 millones de personas.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-bd",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/bd-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/bd-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Sri Lanka",
+    "Bangladés",
+    "Nepal",
+    "Maldivas"
+   ],
+   "correct": 1,
+   "answer": "Bangladés",
+   "fact": "Casi todo el país está en el delta más grande del mundo.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-et",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/et-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/et-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Madagascar",
+    "Somalia",
+    "Zimbabue",
+    "Etiopía"
+   ],
+   "correct": 3,
+   "answer": "Etiopía",
+   "fact": "Es el país sin salida al mar con más habitantes.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ro",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/ro-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ro-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Bielorrusia",
+    "Rumania",
+    "Bulgaria",
+    "República Checa"
+   ],
+   "correct": 1,
+   "answer": "Rumania",
+   "fact": "Aquí termina el Danubio, en un delta enorme sobre el mar Negro.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ve",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/ve-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ve-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "Surinam",
+    "Brasil",
+    "Venezuela",
+    "Colombia"
+   ],
+   "correct": 2,
+   "answer": "Venezuela",
+   "fact": "Aquí está el Salto Ángel, la cascada más alta del mundo.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  },
+  {
+   "id": "country-ba",
+   "theme": "countries",
+   "question": "¿Qué país tiene esta forma?",
+   "image": "/assets/countries/ba-map.svg",
+   "fit": "contain",
+   "sil": {
+    "src": "/assets/countries/ba-shape.svg",
+    "mode": "alpha"
+   },
+   "options": [
+    "España",
+    "Macedonia del Norte",
+    "Italia",
+    "Bosnia y Herzegovina"
+   ],
+   "correct": 3,
+   "answer": "Bosnia y Herzegovina",
+   "fact": "Su costa mide solo unos 20 km.",
+   "credit": "Mapa: Natural Earth · dominio público",
+   "qa": "approved"
+  }
+ ]
+}

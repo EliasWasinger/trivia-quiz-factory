@@ -109,7 +109,7 @@
    }
   ],
   "long_plan_next": 4,
-  "short_plan_next": 0,
+  "short_plan_next": 1,
   "boost": {
    "until": "2026-12-21",
    "long_per_run": 2,
@@ -157,12 +157,6 @@
    "auto": true
   },
   {
-   "episode": "data/episodes/es-countries-asia-short-001.json",
-   "format": "short",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/flags-asia-short-001.json",
    "format": "short",
    "added": "2026-12-24",
@@ -172,6 +166,18 @@
    "episode": "data/episodes/es-flags-asia-short-001.json",
    "format": "short",
    "added": "2026-12-24",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/countries-short-007.json",
+   "format": "short",
+   "added": "2027-01-01",
+   "auto": true
+  },
+  {
+   "episode": "data/episodes/es-countries-short-007.json",
+   "format": "short",
+   "added": "2027-01-01",
    "auto": true
   }
  ],
@@ -1106,6 +1112,18 @@
    "privacy": "public",
    "uploaded_at": "2027-01-01T18:11:47.747Z",
    "title": "¡Salva a Argentina! Elige la bandera correcta o se corta la cuerda 🌋 #Shorts",
+   "date": "2027-01-01"
+  },
+  {
+   "episode": "data/episodes/es-countries-asia-short-001.json",
+   "format": "short",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "69WmgqtzW3Q",
+   "publish_at": "2027-01-03T00:30:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2027-01-01T23:32:46.043Z",
+   "title": "Adivina el país en 5 segundos · Asia #1 · ¿Cuál te engaña? #Shorts",
    "date": "2027-01-01"
   }
  ],
