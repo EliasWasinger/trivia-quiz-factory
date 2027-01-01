@@ -139,12 +139,6 @@
  },
  "pending": [
   {
-   "episode": "data/episodes/flags-004.json",
-   "format": "long",
-   "added": "2026-12-24",
-   "auto": true
-  },
-  {
    "episode": "data/episodes/es-flags-004.json",
    "format": "long",
    "added": "2026-12-24",
@@ -161,11 +155,6 @@
    "format": "long",
    "added": "2026-12-24",
    "auto": true
-  },
-  {
-   "episode": "data/episodes/flagfun-rescue-en.json",
-   "format": "short",
-   "added": "2026-12-27"
   },
   {
    "episode": "data/episodes/countries-asia-short-001.json",
@@ -1083,6 +1072,29 @@
    "uploaded_at": "2026-12-31T19:51:26.450Z",
    "title": "Adivina la bandera en 5 segundos #6 · Contra el reloj #Shorts",
    "date": "2026-12-31"
+  },
+  {
+   "episode": "data/episodes/flags-004.json",
+   "format": "long",
+   "added": "2026-12-24",
+   "auto": true,
+   "video_id": "QohEZyRlLq8",
+   "publish_at": "2027-01-02T15:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2027-01-01T10:03:42.861Z",
+   "title": "Guess 195 Flags of the World in 3 Seconds | Easy to Impossible",
+   "date": "2027-01-01"
+  },
+  {
+   "episode": "data/episodes/flagfun-rescue-en.json",
+   "format": "short",
+   "added": "2026-12-27",
+   "video_id": "wTkHWlaL4WY",
+   "publish_at": "2027-01-02T13:00:00.000Z",
+   "privacy": "public",
+   "uploaded_at": "2027-01-01T10:03:50.423Z",
+   "title": "Save Argentina! Pick the Right Flag or the Rope Snaps 🌋 #Shorts",
+   "date": "2027-01-01"
   }
  ],
  "paused": [

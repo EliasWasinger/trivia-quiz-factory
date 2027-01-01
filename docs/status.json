@@ -1,20 +1,8 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2026-12-31T19:51:33.371Z",
+ "updated": "2027-01-01T10:03:51.121Z",
  "published_today": [
-  {
-   "title": "Adivina la bandera en 5 segundos · Medio #1 · ¿Cuál te engaña? #Shorts",
-   "url": "https://youtu.be/cyFGuUeUoCs",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "El mismo gallo en 8 países 🐓 ¡Espera a Vietnam! #Shorts",
-   "url": "https://youtu.be/8I-jviXQq-I",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Memorize the Flags… Who LEFT When the Lights Went Out? 👀 #Shorts",
    "url": "https://youtu.be/H4EZ5f2UsIM",
@@ -26,19 +14,21 @@
    "url": "https://youtu.be/O5zYu5iBFgM",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Memoriza las banderas… ¿Quién SE FUE cuando se apagó la luz? 👀 #Shorts",
    "url": "https://youtu.be/-tBDt9orxlQ",
-   "publish_at": "2026-12-31T22:00:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Adivina el país en 5 segundos #6 · Contra el reloj #Shorts",
    "url": "https://youtu.be/biyvFwGn8yo",
-   "publish_at": "2027-01-01T00:30:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "8 Countries, 1 Marble Race 🏁 Pick Yours Before It Starts! #Shorts",
    "url": "https://youtu.be/vNxZ9l1FPdI",
@@ -58,12 +48,22 @@
    "title": "Adivina la bandera en 5 segundos #6 · Contra el reloj #Shorts",
    "url": "https://youtu.be/k8ZNBChGsbk",
    "publish_at": "2027-01-02T00:30:00.000Z"
+  },
+  {
+   "title": "Save Argentina! Pick the Right Flag or the Rope Snaps 🌋 #Shorts",
+   "url": "https://youtu.be/wTkHWlaL4WY",
+   "publish_at": "2027-01-02T13:00:00.000Z"
+  },
+  {
+   "title": "Guess 195 Flags of the World in 3 Seconds | Easy to Impossible",
+   "url": "https://youtu.be/QohEZyRlLq8",
+   "publish_at": "2027-01-02T15:00:00.000Z"
   }
  ],
- "uploaded_total": 80,
+ "uploaded_total": 82,
  "pending": {
-  "long": 4,
-  "short": 6
+  "long": 3,
+  "short": 5
  },
  "thumbnails_pending": 0,
  "catalog": {
