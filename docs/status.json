@@ -1,20 +1,8 @@
 {
  "channel": "The Guess Gallery",
  "handle": "@TheGuessGallery",
- "updated": "2027-01-01T23:32:46.671Z",
+ "updated": "2027-01-02T13:36:41.431Z",
  "published_today": [
-  {
-   "title": "Adivina el país en 5 segundos #6 · Contra el reloj #Shorts",
-   "url": "https://youtu.be/biyvFwGn8yo",
-   "privacy": "public",
-   "format": "short"
-  },
-  {
-   "title": "8 Countries, 1 Marble Race 🏁 Pick Yours Before It Starts! #Shorts",
-   "url": "https://youtu.be/vNxZ9l1FPdI",
-   "privacy": "public",
-   "format": "short"
-  },
   {
    "title": "Guess the Flag in 5 Seconds #6 · Beat the Clock #Shorts",
    "url": "https://youtu.be/ZVdAoMk-1wg",
@@ -26,19 +14,21 @@
    "url": "https://youtu.be/sP70T_hnkv4",
    "privacy": "public",
    "format": "short"
-  }
- ],
- "scheduled_next": [
+  },
   {
    "title": "Adivina la bandera en 5 segundos #6 · Contra el reloj #Shorts",
    "url": "https://youtu.be/k8ZNBChGsbk",
-   "publish_at": "2027-01-02T00:30:00.000Z"
+   "privacy": "public",
+   "format": "short"
   },
   {
    "title": "Save Argentina! Pick the Right Flag or the Rope Snaps 🌋 #Shorts",
    "url": "https://youtu.be/wTkHWlaL4WY",
-   "publish_at": "2027-01-02T13:00:00.000Z"
-  },
+   "privacy": "public",
+   "format": "short"
+  }
+ ],
+ "scheduled_next": [
   {
    "title": "Guess 195 Flags of the World in 3 Seconds | Easy to Impossible",
    "url": "https://youtu.be/QohEZyRlLq8",
@@ -58,12 +48,22 @@
    "title": "Adivina el país en 5 segundos · Asia #1 · ¿Cuál te engaña? #Shorts",
    "url": "https://youtu.be/69WmgqtzW3Q",
    "publish_at": "2027-01-03T00:30:00.000Z"
+  },
+  {
+   "title": "Guess the Flag in 5 Seconds · Asia #1 · Which One Tricks You? #Shorts",
+   "url": "https://youtu.be/Dr9w7ZirlJc",
+   "publish_at": "2027-01-03T13:00:00.000Z"
+  },
+  {
+   "title": "Adivina la bandera en 5 segundos · Asia #1 · ¿Cuál te engaña? #Shorts",
+   "url": "https://youtu.be/q5-DXCmB1iQ",
+   "publish_at": "2027-01-03T17:00:00.000Z"
   }
  ],
- "uploaded_total": 85,
+ "uploaded_total": 87,
  "pending": {
   "long": 3,
-  "short": 4
+  "short": 2
  },
  "thumbnails_pending": 0,
  "catalog": {
@@ -95,8 +95,5 @@
    "rejected": 16
   }
  },
- "notes": [
-  "Queued new episode countries-short-007 (short).",
-  "Queued new episode es-countries-short-007 (short)."
- ]
+ "notes": []
 }
